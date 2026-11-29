@@ -947,10 +947,10 @@ def test_dagcontrole_28_november_amateurwedstrijd_met_tegen_en_inbreng():
         assert not not_an_outing(_event(titel)), titel
 
 
-# Dagcontrole 29 november 2026: zeehondenspeurtochten zijn natuur; een kerknaam als titel is geen uitje.
-def test_dagcontrole_29_november_zeehonden_en_kerknaam():
+# Dagcontrole 29 november 2026: zeehondenspeurtochten zijn natuur. Een kerknaam als titel ('NGK De Arke Drachten') laten we
+# staan: een regel daarvoor haalt te makkelijk echte uitjes weg (twijfel: laten staan).
+def test_dagcontrole_29_november_zeehonden():
     for titel in ("De Grote Zeehondenspeurtocht", "Duik in het zeehondenmysterie"):
         assert classify(_event(titel), OVERRIDES)["kind"] == "natuur", titel
-    assert not_an_outing(_event("NGK De Arke Drachten"))
-    for titel in ("NGK Kerstmarkt Drachten", "PKN Kerstmarkt Drachten", "Pkn", "GKV de Hoeksteen kerstconcert"):
+    for titel in ("NGK de Arke Lezing", "NGK de Arke Tentoonstelling", "CGK de Ark Orgelspel", "NGK de Arke Gospelnight"):
         assert not not_an_outing(_event(titel)), titel
