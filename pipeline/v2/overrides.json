@@ -223,6 +223,11 @@
    "reden": "Dagcontrole 21 november 2026: het dreumesuurtje van de bibliotheek is voor kinderen van 0 tot 3 jaar, geen lezing (het woord voorlezen gaf lezing)."
   },
   {
+   "naam": "\\bzeehond(?:en)?(?:speurtocht|mysterie)",
+   "soort": "natuur",
+   "reden": "Dagcontrole 29 november 2026: een zeehondenspeurtocht of -mysterie bij Lauwersoog is natuur, geen kunst (de soort van de website ontdekwec.nl gaf kunst)."
+  },
+  {
    "naam": "^zeehondenkijktocht\\b",
    "soort": "natuur",
    "reden": "Dagcontrole 24 november 2026: een kijktocht naar zeehonden is natuur, geen kunst (de soort van de website gaf kunst)."
