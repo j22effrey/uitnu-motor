@@ -1,6 +1,6 @@
 {
  "version": 2,
- "refreshedAt": "2026-11-29T03:53:14+00:00",
+ "refreshedAt": "2026-11-29T05:46:16+00:00",
  "today": "2026-11-29",
  "total": 5255,
  "bewaardVanVorigeKeer": {},
@@ -38,8 +38,8 @@
   "overig": 253,
   "feest": 242,
   "markt": 230,
-  "kunst": 184,
-  "natuur": 179,
+  "kunst": 182,
+  "natuur": 181,
   "eten": 68,
   "festival": 14
  },
@@ -855,7 +855,7 @@
   "wikimedia": 2547,
   "zonder": 101
  },
- "twijfel": 494,
+ "twijfel": 492,
  "groot": {
   "aantal": 59,
   "redenen": {
@@ -894,9 +894,9 @@
   "groot": "Groot evenement"
  },
  "changes": {
-  "new": 75,
-  "changed": 24,
-  "removed": 171
+  "new": 0,
+  "changed": 2,
+  "removed": 0
  },
  "gate": {
   "passed": true,
@@ -904,7 +904,7 @@
    {
     "name": "aantal_tegenover_vorige_run",
     "passed": true,
-    "detail": "5255 nu, 5202 vorige keer (minimaal 85%)"
+    "detail": "5255 nu, 5255 vorige keer (minimaal 85%)"
    },
    {
     "name": "geen_bron_ineens_leeg",

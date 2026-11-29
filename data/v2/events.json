@@ -9714,17 +9714,18 @@
     "seenAt": "2026-11-29"
    }
   ],
-  "kind": "kunst",
-  "kindLabel": "Kunst en erfgoed",
+  "kind": "natuur",
+  "kindLabel": "Natuur en buiten",
   "tags": [
+   "buiten",
    "kinderen"
   ],
   "classification": {
-   "method": "locatie",
-   "reason": "website ontdekwec.nl",
-   "confidence": 0.6
+   "method": "correctie",
+   "reason": "Dagcontrole 29 november 2026: een zeehondenspeurtocht of -mysterie bij Lauwersoog is natuur, geen kunst (de soort van de website ontdekwec.nl gaf kunst).",
+   "confidence": 1.0
   },
-  "hash": "8d77d2b6d858",
+  "hash": "45cd6d6d5192",
   "image": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Lauwersoog_haven.JPG/1280px-Lauwersoog_haven.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
@@ -9766,15 +9767,17 @@
     "seenAt": "2026-11-29"
    }
   ],
-  "kind": "kunst",
-  "kindLabel": "Kunst en erfgoed",
-  "tags": [],
+  "kind": "natuur",
+  "kindLabel": "Natuur en buiten",
+  "tags": [
+   "buiten"
+  ],
   "classification": {
-   "method": "locatie",
-   "reason": "website ontdekwec.nl",
-   "confidence": 0.6
+   "method": "correctie",
+   "reason": "Dagcontrole 29 november 2026: een zeehondenspeurtocht of -mysterie bij Lauwersoog is natuur, geen kunst (de soort van de website ontdekwec.nl gaf kunst).",
+   "confidence": 1.0
   },
-  "hash": "0b577006bac7",
+  "hash": "db30e50c611f",
   "image": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/00_1286_Lauwersoog_-_NL.jpg/1280px-00_1286_Lauwersoog_-_NL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
