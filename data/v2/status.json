@@ -1,6 +1,6 @@
 {
  "version": 2,
- "refreshedAt": "2026-11-30T16:36:27+00:00",
+ "refreshedAt": "2026-11-30T16:51:51+00:00",
  "today": "2026-11-30",
  "total": 5433,
  "bewaardVanVorigeKeer": {},
@@ -32,9 +32,9 @@
   "muziek": 1425,
   "theater": 1199,
   "film": 699,
-  "lezing": 356,
+  "lezing": 347,
   "sport": 294,
-  "kinderen": 266,
+  "kinderen": 275,
   "overig": 257,
   "feest": 238,
   "markt": 223,
@@ -887,9 +887,9 @@
   "groot": "Groot evenement"
  },
  "changes": {
-  "new": 326,
-  "changed": 16,
-  "removed": 35
+  "new": 0,
+  "changed": 13,
+  "removed": 0
  },
  "gate": {
   "passed": true,
@@ -897,7 +897,7 @@
    {
     "name": "aantal_tegenover_vorige_run",
     "passed": true,
-    "detail": "5433 nu, 5142 vorige keer (minimaal 85%)"
+    "detail": "5433 nu, 5433 vorige keer (minimaal 85%)"
    },
    {
     "name": "geen_bron_ineens_leeg",
