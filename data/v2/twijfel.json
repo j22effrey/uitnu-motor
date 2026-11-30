@@ -1,25 +1,5 @@
 [
  {
-  "id": "evt_b2410a60ea28ea",
-  "title": "Mantgumer Maten",
-  "kind": "overig",
-  "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
-  "url": "https://wjukken.nl/agenda/mantgumer-maten-40/",
-  "waarom": [
-   "soort niet uit de titel en niet van de organisator zelf"
-  ]
- },
- {
-  "id": "evt_b1df76170c4fb6",
-  "title": "Biobak",
-  "kind": "overig",
-  "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
-  "url": "https://minnertsga.frl/evenement/biobak-19",
-  "waarom": [
-   "soort niet uit de titel en niet van de organisator zelf"
-  ]
- },
- {
   "id": "evt_ac52a5a8410be5",
   "title": "2e avond Nij Beets gaat BLOEIEN",
   "kind": "overig",
@@ -75,6 +55,16 @@
   "kind": "overig",
   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
   "url": "https://onstwedde.info/agenda/artikel/lefier-sluit-aan-bij-t-inloophuus-op-dinsdag-3-november-1-1",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
+  "id": "evt_f888dd28030293",
+  "title": "Tumult in het UMCG: Houtdrukken",
+  "kind": "overig",
+  "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
+  "url": "https://tumultgroningen.nl/agenda/tumult-in-het-umcg-houtdrukken",
   "waarom": [
    "soort niet uit de titel en niet van de organisator zelf"
   ]
@@ -155,6 +145,16 @@
   "kind": "sport",
   "reason": "oude categorie 'sport'",
   "url": "https://levendigmusselkanaal.nl/agenda/151828/2026-12-03/doe-mee-met-de-sportinstuif",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
+  "id": "evt_75467a015b87f9",
+  "title": "Fjord",
+  "kind": "film",
+  "reason": "website sliekerfilm.nl",
+  "url": "https://sliekerfilm.nl/programma/default",
   "waarom": [
    "soort niet uit de titel en niet van de organisator zelf"
   ]
@@ -400,6 +400,16 @@
   ]
  },
  {
+  "id": "evt_505d3d1b2dbd1c",
+  "title": "The Debut",
+  "kind": "film",
+  "reason": "website sliekerfilm.nl",
+  "url": "https://sliekerfilm.nl/programma/default",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
   "id": "evt_873dab4733f992",
   "title": "Op de Bühne",
   "kind": "overig",
@@ -425,16 +435,6 @@
   "kind": "overig",
   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
   "url": "https://www.eeserveen.info/",
-  "waarom": [
-   "soort niet uit de titel en niet van de organisator zelf"
-  ]
- },
- {
-  "id": "evt_2325590c061b94",
-  "title": "Grijs",
-  "kind": "overig",
-  "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
-  "url": "https://schoonloo.com/agenda",
   "waarom": [
    "soort niet uit de titel en niet van de organisator zelf"
   ]
@@ -715,7 +715,7 @@
   "title": "Organisator",
   "kind": "overig",
   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
-  "url": "https://hooghalen.nu/cdn-cgi/l/email-protection#b5d4d6c1dcc3dcc1d0dcc1d0dbd1dac7c5c6ddc0dcc6dddadad2ddd4d9d0dbf5d2d8d4dcd99bd6dad8",
+  "url": "https://hooghalen.nu/cdn-cgi/l/email-protection#cdacaeb9a4bba4b9a8a4b9a8a3a9a2bfbdbea5b8a4bea5a2a2aaa5aca1a8a38daaa0aca4a1e3aea2a0",
   "waarom": [
    "soort niet uit de titel en niet van de organisator zelf"
   ]
@@ -1056,7 +1056,7 @@
   "title": "Lichtceremonie Platform Religie en Levensbeschouwing",
   "kind": "overig",
   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
-  "url": "https://www.kerkmidwolde.nl/activiteiten?type=sogk&page=2",
+  "url": "https://www.kerkmidwolde.nl/activiteiten",
   "waarom": [
    "soort niet uit de titel en niet van de organisator zelf"
   ]
@@ -1066,7 +1066,7 @@
   "title": "Lichtceremonie Platform Religie en Levensbeschouwing",
   "kind": "overig",
   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
-  "url": "https://www.kerkuithuizen.nl/activiteiten?type=sogk&page=2",
+  "url": "https://www.kerkuithuizen.nl/activiteiten",
   "waarom": [
    "soort niet uit de titel en niet van de organisator zelf"
   ]
@@ -1206,7 +1206,7 @@
   "title": "Organisator",
   "kind": "overig",
   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
-  "url": "https://hooghalen.nu/cdn-cgi/l/email-protection#f784929485928396859e84b796938192999398d9999b",
+  "url": "https://hooghalen.nu/cdn-cgi/l/email-protection#601305031205140112091320010416050e040f4e0e0c",
   "waarom": [
    "soort niet uit de titel en niet van de organisator zelf"
   ]
@@ -1253,7 +1253,7 @@
  },
  {
   "id": "evt_cb405813c61888",
-  "title": "De oorlog in Oekraïne, door professor dr Hans van Koningsbrugge",
+  "title": "De oorlog in Oekraïne, door professor Dr Hans van Koningsbrugge",
   "kind": "theater",
   "reason": "website decolle.nl",
   "url": "https://www.decolle.nl/agenda/de-oorlog-in-oekraine-door-professor-dr-hans-van-koningsbrugge/",
@@ -1923,6 +1923,16 @@
   ]
  },
  {
+  "id": "evt_3f273e3dcf8768",
+  "title": "Expolitie Huisvlijt",
+  "kind": "kunst",
+  "reason": "website houtstad-ijlst.nl",
+  "url": "https://www.houtstad-ijlst.nl/event/expolitie-huisvlijt/2026-12-26/",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
   "id": "evt_876ff720da4f75",
   "title": "Tweede kerstdag opening",
   "kind": "kunst",
@@ -1973,6 +1983,16 @@
   ]
  },
  {
+  "id": "evt_18b8769ce10117",
+  "title": "Expolitie Huisvlijt",
+  "kind": "kunst",
+  "reason": "website houtstad-ijlst.nl",
+  "url": "https://www.houtstad-ijlst.nl/event/expolitie-huisvlijt/2026-12-27/",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
   "id": "evt_0f6ce0edae11ef",
   "title": "Tussen Kryst en Oaljekoeken",
   "kind": "theater",
@@ -2008,6 +2028,36 @@
   "kind": "overig",
   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
   "url": "https://jirnsum.com/event/fustje-legen/",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
+  "id": "evt_0718fc16db23f5",
+  "title": "Top2000-viering op zondag",
+  "kind": "overig",
+  "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
+  "url": "https://dearsum.nl/evenement/top2000-viering-op-zondag-27-december-2026",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
+  "id": "evt_8e3e0511270cf7",
+  "title": "Top2000-viering op zondag",
+  "kind": "overig",
+  "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
+  "url": "https://offingawier.nl/evenement/top2000-viering-op-zondag-27-december-2026",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
+  "id": "evt_e871ecb3b9bdc7",
+  "title": "Top2000-viering op zondag",
+  "kind": "overig",
+  "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
+  "url": "https://gauw.frl/evenement/top2000-viering-op-zondag-27-december-2026",
   "waarom": [
    "soort niet uit de titel en niet van de organisator zelf"
   ]
@@ -2072,6 +2122,17 @@
   "url": "https://app-eu.readspeaker.com/cgi-bin/rsent?customerid=5350&lang=nl_nl&readid=skip-links-content&url=",
   "waarom": [
    "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
+  "id": "evt_a947165a433b6b",
+  "title": "Spring festival",
+  "kind": "overig",
+  "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
+  "url": "https://shop.paylogic.com/0126a62645a44262b6ab32a4f25fb23d",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf",
+   "noemt zich festival, maar zonder bewijs van meerdere podia en artiesten"
   ]
  },
  {
@@ -2296,6 +2357,26 @@
   ]
  },
  {
+  "id": "evt_ca58025210178d",
+  "title": "Expolitie Huisvlijt",
+  "kind": "kunst",
+  "reason": "website houtstad-ijlst.nl",
+  "url": "https://www.houtstad-ijlst.nl/event/expolitie-huisvlijt/2027-01-02/",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
+  "id": "evt_9f96706be1e46b",
+  "title": "Een introductie tot Wes Anderson",
+  "kind": "overig",
+  "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
+  "url": "https://forum.nl/nl/agenda/een-introductie-tot-wes-anderson?date=02-01-2027",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
   "id": "evt_4670b58d9043fc",
   "title": "ODIDO NK SHORTTRACK",
   "kind": "sport",
@@ -2311,6 +2392,16 @@
   "kind": "overig",
   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
   "url": "https://www.dorpsbelangenroderwolde.nl/event-organizer/rowol-op-1/",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
+  "id": "evt_1b65d067aada0a",
+  "title": "Expolitie Huisvlijt",
+  "kind": "kunst",
+  "reason": "website houtstad-ijlst.nl",
+  "url": "https://www.houtstad-ijlst.nl/event/expolitie-huisvlijt/2027-01-03/",
   "waarom": [
    "soort niet uit de titel en niet van de organisator zelf"
   ]
@@ -2397,6 +2488,16 @@
   ]
  },
  {
+  "id": "evt_a240044c2df3e1",
+  "title": "Expolitie Huisvlijt",
+  "kind": "kunst",
+  "reason": "website houtstad-ijlst.nl",
+  "url": "https://www.houtstad-ijlst.nl/event/expolitie-huisvlijt/2027-01-09/",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
   "id": "evt_742c3dd2e251e6",
   "title": "Ossefest",
   "kind": "muziek",
@@ -2417,11 +2518,31 @@
   ]
  },
  {
+  "id": "evt_fdbdb796f61447",
+  "title": "Nijjoarsveziede",
+  "kind": "overig",
+  "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
+  "url": "https://pieterzijl.net/event/nijjoarsveziede/",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
   "id": "evt_e1d3ae22fa7cb0",
   "title": "Master Pullz Assen",
   "kind": "overig",
   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
   "url": "https://masterpullz.com/beurs/mp-assen",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
+  "id": "evt_654841f367fe0e",
+  "title": "Expolitie Huisvlijt",
+  "kind": "kunst",
+  "reason": "website houtstad-ijlst.nl",
+  "url": "https://www.houtstad-ijlst.nl/event/expolitie-huisvlijt/2027-01-10/",
   "waarom": [
    "soort niet uit de titel en niet van de organisator zelf"
   ]
@@ -2497,6 +2618,16 @@
   ]
  },
  {
+  "id": "evt_5314674b4fbfd0",
+  "title": "Expolitie Huisvlijt",
+  "kind": "kunst",
+  "reason": "website houtstad-ijlst.nl",
+  "url": "https://www.houtstad-ijlst.nl/event/expolitie-huisvlijt/2027-01-16/",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
   "id": "evt_435a13b8cbd32f",
   "title": "Pubkwis",
   "kind": "overig",
@@ -2532,6 +2663,16 @@
   "kind": "sport",
   "reason": "website elfstedenhal.frl",
   "url": "https://elfstedenhal.frl/agenda/winterfiets-elfstedentocht/",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
+  "id": "evt_518e3af1e76865",
+  "title": "Expolitie Huisvlijt",
+  "kind": "kunst",
+  "reason": "website houtstad-ijlst.nl",
+  "url": "https://www.houtstad-ijlst.nl/event/expolitie-huisvlijt/2027-01-17/",
   "waarom": [
    "soort niet uit de titel en niet van de organisator zelf"
   ]
@@ -2637,6 +2778,16 @@
   ]
  },
  {
+  "id": "evt_f28fab3679ed36",
+  "title": "Expolitie Huisvlijt",
+  "kind": "kunst",
+  "reason": "website houtstad-ijlst.nl",
+  "url": "https://www.houtstad-ijlst.nl/event/expolitie-huisvlijt/2027-01-23/",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
   "id": "evt_1409761d0d2895",
   "title": "Erwin de Vries",
   "kind": "overig",
@@ -2662,6 +2813,16 @@
   "kind": "overig",
   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
   "url": "https://pieterzijl.net/event/braand/",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
+  "id": "evt_831e5f54eb8f8e",
+  "title": "Expolitie Huisvlijt",
+  "kind": "kunst",
+  "reason": "website houtstad-ijlst.nl",
+  "url": "https://www.houtstad-ijlst.nl/event/expolitie-huisvlijt/2027-01-24/",
   "waarom": [
    "soort niet uit de titel en niet van de organisator zelf"
   ]
@@ -2777,6 +2938,16 @@
   ]
  },
  {
+  "id": "evt_8d9d80379acf09",
+  "title": "Expolitie Huisvlijt",
+  "kind": "kunst",
+  "reason": "website houtstad-ijlst.nl",
+  "url": "https://www.houtstad-ijlst.nl/event/expolitie-huisvlijt/2027-01-30/",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
   "id": "evt_ebda265b5cdcf1",
   "title": "Steendammer uurtje",
   "kind": "overig",
@@ -2822,6 +2993,16 @@
   "kind": "theater",
   "reason": "website kielzog.nl",
   "url": "https://www.kielzog.nl/evenementen/lustrum-kielzog-surinaams-javaans",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
+  "id": "evt_617a44f1ef8edf",
+  "title": "Expolitie Huisvlijt",
+  "kind": "kunst",
+  "reason": "website houtstad-ijlst.nl",
+  "url": "https://www.houtstad-ijlst.nl/event/expolitie-huisvlijt/2027-01-31/",
   "waarom": [
    "soort niet uit de titel en niet van de organisator zelf"
   ]
@@ -2967,6 +3148,16 @@
   ]
  },
  {
+  "id": "evt_f411ff190d4234",
+  "title": "Expolitie Huisvlijt",
+  "kind": "kunst",
+  "reason": "website houtstad-ijlst.nl",
+  "url": "https://www.houtstad-ijlst.nl/event/expolitie-huisvlijt/2027-02-06/",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
   "id": "evt_f5bdba90256121",
   "title": "Balgendag",
   "kind": "overig",
@@ -2992,6 +3183,26 @@
   "kind": "overig",
   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
   "url": "https://www.it-geahus.nl/evenement/scrum-bij-buorman-en-buorman/",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
+  "id": "evt_feb354d43108c6",
+  "title": "Expolitie Huisvlijt",
+  "kind": "kunst",
+  "reason": "website houtstad-ijlst.nl",
+  "url": "https://www.houtstad-ijlst.nl/event/expolitie-huisvlijt/2027-02-07/",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
+  "id": "evt_d7b37845db6631",
+  "title": "Tee-ice & Friends",
+  "kind": "overig",
+  "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
+  "url": "https://cafedelijst.avayo.nl/transactions/new/110431-tee-ice-friends",
   "waarom": [
    "soort niet uit de titel en niet van de organisator zelf"
   ]
@@ -3117,6 +3328,16 @@
   ]
  },
  {
+  "id": "evt_3015531a145d02",
+  "title": "Expolitie Huisvlijt",
+  "kind": "kunst",
+  "reason": "website houtstad-ijlst.nl",
+  "url": "https://www.houtstad-ijlst.nl/event/expolitie-huisvlijt/2027-02-13/",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
   "id": "evt_fde98fb9dbee5e",
   "title": "Valentijn Hemelse liefde",
   "kind": "kunst",
@@ -3162,6 +3383,16 @@
   "kind": "overig",
   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
   "url": "https://www.eextinfo.nl/event/otr-eext-2027/",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
+  "id": "evt_88666ca7ab0bd5",
+  "title": "Expolitie Huisvlijt",
+  "kind": "kunst",
+  "reason": "website houtstad-ijlst.nl",
+  "url": "https://www.houtstad-ijlst.nl/event/expolitie-huisvlijt/2027-02-14/",
   "waarom": [
    "soort niet uit de titel en niet van de organisator zelf"
   ]
@@ -3257,6 +3488,26 @@
   ]
  },
  {
+  "id": "evt_a29df4bafbab19",
+  "title": "Expolitie Huisvlijt",
+  "kind": "kunst",
+  "reason": "website houtstad-ijlst.nl",
+  "url": "https://www.houtstad-ijlst.nl/event/expolitie-huisvlijt/2027-02-20/",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
+  "id": "evt_96ab6a36803294",
+  "title": "Expolitie Huisvlijt",
+  "kind": "kunst",
+  "reason": "website houtstad-ijlst.nl",
+  "url": "https://www.houtstad-ijlst.nl/event/expolitie-huisvlijt/2027-02-21/",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
   "id": "hylper-taaldictie-pubkwis-2027-02-21",
   "title": "Hylper taaldictie & pubkwis",
   "kind": "lezing",
@@ -3337,6 +3588,16 @@
   ]
  },
  {
+  "id": "evt_430e7e296e5ea9",
+  "title": "Regioselecties Klassiek Concours Regio Noord",
+  "kind": "overig",
+  "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
+  "url": "https://tumultgroningen.nl/agenda/regioselecties-klassiek-concours-regio-noord",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
   "id": "evt_ff5c5c0fa4e04d",
   "title": "Harry de Jong: De duivel ligt op de loer",
   "kind": "overig",
@@ -3352,6 +3613,16 @@
   "kind": "overig",
   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
   "url": "https://jubbega-hoornsterzwaag.nl/activiteiten/k-o-m-winterfest-2/",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
+  "id": "evt_bb4040ae13b3c4",
+  "title": "Expolitie Huisvlijt",
+  "kind": "kunst",
+  "reason": "website houtstad-ijlst.nl",
+  "url": "https://www.houtstad-ijlst.nl/event/expolitie-huisvlijt/2027-02-27/",
   "waarom": [
    "soort niet uit de titel en niet van de organisator zelf"
   ]
@@ -3412,6 +3683,16 @@
   "kind": "overig",
   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
   "url": "https://boeddhawierde.nl/triratna/wie-zijn-wij/#uagb-tabs__tab2",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
+  "id": "evt_5abeff0abcd766",
+  "title": "Expolitie Huisvlijt",
+  "kind": "kunst",
+  "reason": "website houtstad-ijlst.nl",
+  "url": "https://www.houtstad-ijlst.nl/event/expolitie-huisvlijt/2027-02-28/",
   "waarom": [
    "soort niet uit de titel en niet van de organisator zelf"
   ]
@@ -3482,6 +3763,16 @@
   "kind": "overig",
   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
   "url": "https://lippenhuizen.frl/evenement/violen-mfa",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
+  "id": "evt_0d06699697cf27",
+  "title": "Expolitie Huisvlijt",
+  "kind": "kunst",
+  "reason": "website houtstad-ijlst.nl",
+  "url": "https://www.houtstad-ijlst.nl/event/expolitie-huisvlijt/2027-03-06/",
   "waarom": [
    "soort niet uit de titel en niet van de organisator zelf"
   ]
@@ -3558,6 +3849,16 @@
   ]
  },
  {
+  "id": "evt_e41fda06336594",
+  "title": "Expolitie Huisvlijt",
+  "kind": "kunst",
+  "reason": "website houtstad-ijlst.nl",
+  "url": "https://www.houtstad-ijlst.nl/event/expolitie-huisvlijt/2027-03-07/",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
   "id": "evt_57a488fa8b88e9",
   "title": "Houtmeesters seizoen 2026/ 2027",
   "kind": "kunst",
@@ -3598,6 +3899,16 @@
   ]
  },
  {
+  "id": "evt_d6730115737636",
+  "title": "Expolitie Huisvlijt",
+  "kind": "kunst",
+  "reason": "website houtstad-ijlst.nl",
+  "url": "https://www.houtstad-ijlst.nl/event/expolitie-huisvlijt/2027-03-13/",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
   "id": "evt_7f4339e5ca0b54",
   "title": "De betoverde klas",
   "kind": "theater",
@@ -3623,6 +3934,16 @@
   "kind": "sport",
   "reason": "website elfstedenhal.frl",
   "url": "https://elfstedenhal.frl/agenda/nk-shorttrack-junioren-4/",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
+  "id": "evt_5b7966a6900e40",
+  "title": "Expolitie Huisvlijt",
+  "kind": "kunst",
+  "reason": "website houtstad-ijlst.nl",
+  "url": "https://www.houtstad-ijlst.nl/event/expolitie-huisvlijt/2027-03-14/",
   "waarom": [
    "soort niet uit de titel en niet van de organisator zelf"
   ]
@@ -3668,6 +3989,16 @@
   ]
  },
  {
+  "id": "evt_2b9234ab7f57ce",
+  "title": "Expolitie Huisvlijt",
+  "kind": "kunst",
+  "reason": "website houtstad-ijlst.nl",
+  "url": "https://www.houtstad-ijlst.nl/event/expolitie-huisvlijt/2027-03-20/",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
   "id": "evt_aa4345264062ad",
   "title": "WereldWerkfestival",
   "kind": "overig",
@@ -3694,6 +4025,16 @@
   "kind": "muziek",
   "reason": "oude categorie 'muziek'",
   "url": "https://vlechttheater.nl/product/69b0211801f5e/",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
+  "id": "evt_cd6c5ad82fae74",
+  "title": "Expolitie Huisvlijt",
+  "kind": "kunst",
+  "reason": "website houtstad-ijlst.nl",
+  "url": "https://www.houtstad-ijlst.nl/event/expolitie-huisvlijt/2027-03-21/",
   "waarom": [
    "soort niet uit de titel en niet van de organisator zelf"
   ]
@@ -3790,6 +4131,16 @@
   ]
  },
  {
+  "id": "evt_02fc7a8797e4ad",
+  "title": "Expolitie Huisvlijt",
+  "kind": "kunst",
+  "reason": "website houtstad-ijlst.nl",
+  "url": "https://www.houtstad-ijlst.nl/event/expolitie-huisvlijt/2027-03-27/",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
   "id": "evt_87fb9690d2607b",
   "title": "Familie Fundag #4",
   "kind": "sport",
@@ -3805,6 +4156,16 @@
   "kind": "muziek",
   "reason": "website neushoorn.nl",
   "url": "https://www.neushoorn.nl/events/physical-graffiti",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
+  "id": "evt_10e129844ee320",
+  "title": "Expolitie Huisvlijt",
+  "kind": "kunst",
+  "reason": "website houtstad-ijlst.nl",
+  "url": "https://www.houtstad-ijlst.nl/event/expolitie-huisvlijt/2027-03-28/",
   "waarom": [
    "soort niet uit de titel en niet van de organisator zelf"
   ]
@@ -3906,6 +4267,16 @@
   "kind": "theater",
   "reason": "website lawei.nl",
   "url": "https://www.lawei.nl/agenda/opvoeden-hoe-dan-rr4v",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
+  "id": "evt_43826867ee084f",
+  "title": "Collect 'O Fest 2027",
+  "kind": "overig",
+  "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
+  "url": "https://www.martiniplaza.nl/nl/agenda/collect-o-fest-2027",
   "waarom": [
    "soort niet uit de titel en niet van de organisator zelf"
   ]
@@ -4108,6 +4479,16 @@
   "kind": "overig",
   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
   "url": "https://groningerdorpen.nl/agenda/week-van-het-dorpshuis-2027-nederland-ontmoet/",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
+  "id": "evt_852e017b6990cb",
+  "title": "Wrest",
+  "kind": "muziek",
+  "reason": "website neushoorn.nl",
+  "url": "https://www.neushoorn.nl/events/wrest",
   "waarom": [
    "soort niet uit de titel en niet van de organisator zelf"
   ]
