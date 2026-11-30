@@ -954,3 +954,14 @@ def test_dagcontrole_29_november_zeehonden():
         assert classify(_event(titel), OVERRIDES)["kind"] == "natuur", titel
     for titel in ("NGK de Arke Lezing", "NGK de Arke Tentoonstelling", "CGK de Ark Orgelspel", "NGK de Arke Gospelnight"):
         assert not not_an_outing(_event(titel)), titel
+
+
+# Dagcontrole 30 november 2026: workshops voor kinderen met een leeftijd; een kerknaam met plaats als titel.
+def test_dagcontrole_30_november_kinderworkshops():
+    for titel in ("Workshop Koken (8-12 jaar)", "Workshop Klinkie knutselen (4-7 jaar)", "Workshop Chocolade (5-7 jaar)", "Workshop De Toverschool (9-12 jaar)"):
+        assert classify(_event(titel))["kind"] == "kinderen", titel
+    for titel in ("Lezing voor volwassenen (18-99 jaar)", "Cursus Nederlands (18-65 jaar)", "Kookworkshop (16-25 jaar)", "Wandeling (12-80 jaar)",
+                  "Proeverij (18-99 jaar)"):
+        assert classify(_event(titel))["kind"] != "kinderen", titel
+    for titel in ("Workshop Koken", "Lezing over het levenstestament", "Concert (12-18 jaar)"):
+        assert classify(_event(titel))["kind"] != "kinderen", titel

@@ -603,6 +603,10 @@ def classify(event: dict, overrides: dict | None = None,
     if (section and section[0] == "film" and found and set(found) <= {"kinderen", "feest"}
             and not re.search(r"feest|\bfest\b|disco|party|sinterklaas|kerst|halloween|workshop|knutsel", normalize(title))):
         return result("film", "organisator", f"de organisator zet het in de rubriek '{section[1]}'", 0.7)
+    # Een workshop met een leeftijd erbij ('Workshop Koken (8-12 jaar)', 'Klinkie knutselen (4-7 jaar)') is voor kinderen,
+    # geen lezing (Kinderbieb Winschoten, dagcontrole 30 november 2026).
+    if found and set(found) <= {"lezing", "kinderen", "eten", "kunst", "natuur"} and re.search(r"\((?:\d|1[0-2]) ?- ?(?:[4-9]|1[0-7]) ?(?:jaar|jr)\)", title):
+        return result("kinderen", "trefwoord", "workshop voor kinderen (leeftijd in de titel)", 0.8)
     # 2c. Wandelingen en excursies zijn natuur, behalve bij een echte wedstrijd
     if "natuur" in found and race:
         return result("sport", "trefwoord", f"wedstrijd ({found['sport'][0]}) in de natuur", 0.85)
