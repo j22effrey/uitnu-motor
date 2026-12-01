@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "policy": {
     "goal": "Eigen first-party crawl-laag zodat UITNU niet afhankelijk is van een externe zoek- of toerisme-API.",
     "rules": [
@@ -17594,6 +17594,22 @@
         "lon": 6.6625438
       },
       "policyReviewedAt": "2026-11-30"
+    },
+    {
+      "id": "duinenzathe-nl-web",
+      "name": "Duinen Zathe",
+      "rootUrl": "https://duinenzathe.nl/",
+      "role": "venue",
+      "enabled": true,
+      "maxPages": 40,
+      "maxDepth": 3,
+      "minDelaySeconds": 0.5,
+      "extractorHint": "html_agenda_dutch",
+      "extractorConfig": {
+        "agendaUrl": "https://www.duinenzathe.nl/"
+      },
+      "activatedFromCandidate": "duinenzathe.nl",
+      "policyReviewedAt": "2026-12-01"
     }
   ]
 }
