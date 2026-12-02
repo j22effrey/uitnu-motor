@@ -972,5 +972,5 @@ def test_dagcontrole_2_december_dorpsmededelingen():
     for titel in ("Bezorging Dorpsblad De Dreijer later dan normaal", "Controle brandblussers Ewald / Smeding", "inleveren snoeihout voor Paasvuur",
                   "Denk mee over de toekomst van warmte op Terschelling"):
         assert not_an_outing(_event(titel)), titel
-    for titel in ("Paasvuur", "Brandweer open dag: brandblussers uitproberen", "Denk mee: workshop toekomst van het dorp", "Dorpsblad presentatie concert"):
+    for titel in ("Paasvuur", "Brandweer open dag: brandblussers uitproberen", "Denk mee over de toekomst: avond vol muziek", "Inleveren snoeihout, daarna Paasvuur", "Brandblussers demonstratie", "Dorpsblad presentatie concert"):
         assert not not_an_outing(_event(titel)), titel
