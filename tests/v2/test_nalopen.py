@@ -970,13 +970,14 @@ def test_dagcontrole_30_november_kinderworkshops():
 # Dagcontrole 4 december 2026: 'Home' (menu), nieuwsrubriek, oproep voor ideeen, en een zoekopdracht als link.
 def test_dagcontrole_4_december():
     from pipeline.v2.convert import _web_link
-    for titel in ("Home", "Heb jij een initiatief, project of een goed idee voor Pride Groningen?"):
+    for titel in ("Home", "Heb jij een initiatief, project of een goed idee voor Pride Groningen 2027? Dan horen we graag van je!"):
         assert not_an_outing(_event(titel)), titel
-    for titel in ("Home sweet home concert", "Heb jij talent? Open podium", "Heb jij een goed idee? Workshop ideeen"):
+    for titel in ("Home sweet home concert", "Heb jij talent? Open podium", "Heb jij een goed idee? Workshop ideeen", "Heb jij een project? Open dag", "Heb jij een initiatief? Pitchavond", "Heb jij een project? Dan is dit je kans: Startersdag Pride"):
         assert not not_an_outing(_event(titel)), titel
     nieuws = _event("Metamorfose: Artist-in-Residence geeft onze gevel een nieuwe look")
     nieuws["url"] = "https://podiumzuidhaege.nl/nieuws-categorie/update/"
     assert not_an_outing(nieuws)
     assert _web_link("https://www.bing.com/search?q=zwemmen+met+zinja") is None
     assert _web_link("https://www.google.com/search?q=iets") is None
+    assert _web_link("https://www.google.com/maps/place/x")
     assert _web_link("https://www.sportcentrumdehullen.nl/") == "https://www.sportcentrumdehullen.nl/"
