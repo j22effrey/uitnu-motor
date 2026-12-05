@@ -411,7 +411,7 @@ SENIORS_PUBLIC = re.compile(r"festival|beurs|toerno(?:o|a)i|concert|markt|voorst
 SHOPS_ONLY = re.compile(r"\bkoop(?:zondag|avond)\b")
 # De rubriek in de link zegt het ook: een kerkdienst ('/dienst/arend-kroes/', '?categorie=Kerkdienst') of
 # de activiteiten voor de ouderen van het dorp ('/activiteiten-en-verenigingen/welzijn-ouderen').
-SERVICE_PATH = re.compile(r"/(?:dienst|diensten|kerkdiensten?|vieringen|preekrooster)(?:/|$)|kerkdienst", re.IGNORECASE)
+SERVICE_PATH = re.compile(r"/(?:dienst|diensten|kerkdiensten?|vieringen|preekrooster|erediensten)(?:/|$)|kerkdienst", re.IGNORECASE)
 SENIORS_PATH = re.compile(r"/[\w-]*(?:ouderen|senioren|55-?plus|50-?plus)[\w-]*(?:/|$)", re.IGNORECASE)
 # De pagina van een zaal met de naam van die zaal als titel: dat is de zaal, geen uitje.
 # (Een uitje mét eigen naam dat naar de zaal linkt, blijft gewoon staan.)
@@ -624,7 +624,7 @@ def classify(event: dict, overrides: dict | None = None,
     # (cabaretiers in Winsum, dagcontrole 18 november 2026).
     if section and section[0] == "theater" and page.get("soort") == "lezing":
         return result("theater", "organisator", f"de organisator zet het in de rubriek '{section[1]}' (gaat voor trefwoord '{page.get('woord')}')", 0.65)
-    if page.get("soort") in KINDS and page.get("soort") != "festival":
+    if page.get("soort") in KINDS and page.get("soort") != "festival" and page.get("woord") != "informatie":
         return result(page["soort"], "organisator", f"trefwoord '{page.get('woord')}' op de pagina van de organisator", 0.65)
     if section:
         return result(section[0], "organisator", f"de organisator zet het in de rubriek '{section[1]}'", 0.6)
@@ -683,7 +683,7 @@ def page_hints(text: str) -> dict:
 
 # Gevonden bij het nalopen van de hele agenda (20 oktober 2026, 3.024 uitjes): menukopjes en knoppen,
 # aanbiedingen, mededelingen, werkgroepen en vrijwilligerswerk, vaste dorps- en clubavonden, computerhulp.
-SWEEP_HEADING = re.compile(r"^\W*(?://\s*\w+|\d+ excursies|alle datums|event info|event gegevens|inbreng [a-z]*dag(?: \d{4})?|(?:(?:zater|zon)dag )?(?:thuis|uit)wedstrijden? [\w .'’-]+: [\w .'’-]+ \d{1,2} tegen [\w .'’-]+ \d{1,2}|alvast (?:iets|wat) ondernemen|links|klus(?:ochtend|dag|middag)|start (?:winter|zomer)seizoen(?: [\d/]+)?|hanze ?hogeschool|waarme h[uú]skeamer|inloopcaf[eé]|open kerk|gft|nieuws(?:berichten)?|dag \d{1,2}|programma \(onder voorbehoud\)|(?:witte donderdag|stille zaterdag|goede vrijdag|eerste paasdag|tweede paasdag|pasen|hemelvaart|pinksteren|gedachteniszondag|bijbelgesprekskring|moderamenbijeenkomst)(?:\W+\d{1,2} (?:januari|februari|maart|april|mei|juni|juli|augustus|september|oktober|november|december)(?: \d{4})?)?|ontdek alle \w+|nu te zien|leste nijs"
+SWEEP_HEADING = re.compile(r"^\W*(?://\s*\w+|(?:ook )?binnenkort (?:in|op) de agenda|upcoming events|kosten en aanmelden|aankondiging|leden: .*niet-leden: .*|\d+ excursies|alle datums|event info|event gegevens|inbreng [a-z]*dag(?: \d{4})?|(?:(?:zater|zon)dag )?(?:thuis|uit)wedstrijden? [\w .'’-]+: [\w .'’-]+ \d{1,2} tegen [\w .'’-]+ \d{1,2}|alvast (?:iets|wat) ondernemen|links|klus(?:ochtend|dag|middag)|start (?:winter|zomer)seizoen(?: [\d/]+)?|hanze ?hogeschool|waarme h[uú]skeamer|inloopcaf[eé]|open kerk|gft|nieuws(?:berichten)?|dag \d{1,2}|programma \(onder voorbehoud\)|(?:witte donderdag|stille zaterdag|goede vrijdag|eerste paasdag|tweede paasdag|pasen|hemelvaart|pinksteren|gedachteniszondag|bijbelgesprekskring|moderamenbijeenkomst)(?:\W+\d{1,2} (?:januari|februari|maart|april|mei|juni|juli|augustus|september|oktober|november|december)(?: \d{4})?)?|ontdek alle \w+|nu te zien|leste nijs"
                            r"|maandelijkse weergave|tickets en info|uitgevoerde activiteiten|programma ?overzicht(?: \d{4})?"
                            r"|\w+ jaaragenda(?: \d{4})?|(?:\w+ )?(?:dorps?|dorpskracht|activiteiten|evenementen|agenda)\s?kalender (?:\w+/)?(?:januari|februari|maart|april|mei|juni|juli|augustus|september|oktober|november|december)(?:/\w+)?(?: \d{4})?|museum open|save the date|wordt verwacht\W*"
                            r"|in [\w ]+ is altijd wat te doen|agenda \d{1,2} [a-z]+(?: \d{4})?|bestel de serie|doors open .*|\w+ datum|thema: .{1,12}"

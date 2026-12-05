@@ -965,3 +965,22 @@ def test_dagcontrole_30_november_kinderworkshops():
         assert classify(_event(titel))["kind"] != "kinderen", titel
     for titel in ("Workshop Koken", "Lezing over het levenstestament", "Concert (12-18 jaar)"):
         assert classify(_event(titel))["kind"] != "kinderen", titel
+
+
+# Dagcontrole 5 december 2026: kopjes van een agenda, een kerkdienst-pagina met alleen een plaatsnaam, en 'informatie' als hint.
+def test_dagcontrole_5_december():
+    for titel in ("Ook binnenkort in de agenda", "Binnenkort op de agenda", "Upcoming Events", "Kosten en aanmelden", "AANKONDIGING",
+                  "Leden: Gratis Niet-leden: \u20ac6,00 p.p."):
+        assert not_an_outing(_event(titel)), titel
+    for titel in ("Aankondiging nieuw seizoen concert", "Binnenkort op de agenda: Kerstconcert", "Kosten en aanmelden workshop"):
+        assert not not_an_outing(_event(titel)), titel
+    kerk = _event("Enumatil")
+    kerk["url"] = "https://www.ngkgrijpskerk.nl/erediensten/"
+    assert not_an_outing(kerk)
+    kerk["title"] = "Kerstconcert"
+    assert not not_an_outing(kerk)
+    cafe = _event("Hopper")
+    cafe["pageHints"] = {"soort": "lezing", "woord": "informatie"}
+    assert classify(cafe)["kind"] != "lezing"
+    cafe["pageHints"] = {"soort": "lezing", "woord": "cursus"}
+    assert classify(cafe)["kind"] == "lezing"
