@@ -1786,55 +1786,6 @@
   }
  },
  {
-  "id": "evt_ada4401723e208",
-  "slug": "code-s-t-o-r-m-hondsrug-drouwen-2026-12-05",
-  "title": "Code S.T.O.R.M. - Hondsrug",
-  "occurrences": [
-   {
-    "date": "2026-12-05",
-    "endDate": null,
-    "startTime": null,
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "Buitencentrum Boomkroonpad",
-   "city": "Drouwen",
-   "lat": 52.949836,
-   "lon": 6.745159
-  },
-  "price": "Zie organisator",
-  "url": "https://www.staatsbosbeheer.nl/activiteiten/hondsrug/code-storm-hondsrug",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://www.staatsbosbeheer.nl/activiteiten/hondsrug/code-storm-hondsrug",
-    "host": "staatsbosbeheer.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "natuur",
-  "kindLabel": "Natuur en buiten",
-  "tags": [
-   "buiten"
-  ],
-  "classification": {
-   "method": "organisator",
-   "reason": "trefwoord 'natuur' op de pagina van de organisator",
-   "confidence": 0.65
-  },
-  "hash": "90f55524f93d",
-  "image": {
-   "url": "https://www.staatsbosbeheer.nl/-/media/hondsrug/hondsrug-code-storm.jpg",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Code S.T.O.R.M. - Hondsrug",
-   "credit": "Foto: Staatsbosbeheer",
-   "sourceUrl": "https://www.staatsbosbeheer.nl/activiteiten/hondsrug/code-storm-hondsrug"
-  }
- },
- {
   "id": "evt_bca4cae2e9ed97",
   "slug": "de-morra-wandeltocht-koudum-2026-12-05",
   "title": "De Morra-wandeltocht",
@@ -2906,53 +2857,6 @@
   }
  },
  {
-  "id": "evt_3d9396d097e943",
-  "slug": "platenbeurs-xxl-groningen-2026-12-05",
-  "title": "Platenbeurs XXL",
-  "occurrences": [
-   {
-    "date": "2026-12-05",
-    "endDate": null,
-    "startTime": null,
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "MartiniPlaza",
-   "city": "Groningen",
-   "lat": 53.22222947,
-   "lon": 6.56334263
-  },
-  "price": "Zie organisator",
-  "url": "https://www.martiniplaza.nl/nl/agenda/platenbeurs-xxl-26",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://www.martiniplaza.nl/nl/agenda/platenbeurs-xxl-26",
-    "host": "martiniplaza.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "markt",
-  "kindLabel": "Markt en beurs",
-  "tags": [],
-  "classification": {
-   "method": "trefwoord",
-   "reason": "trefwoord 'beurs'",
-   "confidence": 0.8
-  },
-  "hash": "4a1ec8fe5a99",
-  "image": {
-   "url": "https://static.martiniplaza.nl/cache/platenbeurs-xxl.9535/platenbeurs-xxl-s1920x1080.jpg",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Platenbeurs XXL",
-   "credit": "Foto: Martiniplaza",
-   "sourceUrl": "https://www.martiniplaza.nl/nl/agenda/platenbeurs-xxl-26"
-  }
- },
- {
   "id": "evt_9d00927b82bd03",
   "slug": "remy-van-kesteren-threads-sneek-2026-12-05",
   "title": "Remy van Kesteren – THREADS",
@@ -3387,6 +3291,46 @@
    "credit": "Foto: Slieker Film",
    "sourceUrl": "https://sliekerfilm.nl/film/time-and-water/"
   }
+ },
+ {
+  "id": "evt_12ead10dccb959",
+  "slug": "traditionele-banketstaafuitreiking-door-carnavalsvereniging-elk-en-ain-ommelande",
+  "title": "Traditionele Banketstaafuitreiking door Carnavalsvereniging ELK EN AIN",
+  "occurrences": [
+   {
+    "date": "2026-12-05",
+    "endDate": null,
+    "startTime": null,
+    "endTime": null
+   }
+  ],
+  "venue": {
+   "name": "Ommelanderwijk",
+   "city": "Ommelanderwijk",
+   "lat": 53.0908,
+   "lon": 6.9017
+  },
+  "price": "Zie organisator",
+  "url": "https://www.ommelanderwijk.com/author/admin/",
+  "status": "bevestigd door de organisator",
+  "sources": [
+   {
+    "type": "organisator",
+    "url": "https://www.ommelanderwijk.com/author/admin/",
+    "host": "ommelanderwijk.com",
+    "seenAt": "2026-12-05"
+   }
+  ],
+  "kind": "feest",
+  "kindLabel": "Feest en kermis",
+  "tags": [],
+  "classification": {
+   "method": "trefwoord",
+   "reason": "trefwoord 'carnaval'",
+   "confidence": 0.8
+  },
+  "hash": "cc04ecd40b42",
+  "image": null
  },
  {
   "id": "evt_b645eef6144e1e",
@@ -4178,386 +4122,6 @@
   }
  },
  {
-  "id": "evt_e3ed6463506097",
-  "slug": "docs-whispers-in-may-groningen-2026-12-05",
-  "title": "Docs: Whispers in May",
-  "occurrences": [
-   {
-    "date": "2026-12-05",
-    "endDate": null,
-    "startTime": "12:00",
-    "endTime": "13:45"
-   }
-  ],
-  "venue": {
-   "name": "Forum Groningen",
-   "city": "Groningen",
-   "lat": 53.2187,
-   "lon": 6.5701
-  },
-  "price": "Zie organisator",
-  "url": "https://forum.nl/nl/agenda/docs-whispers-in-may?date=05-12-2026",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://forum.nl/nl/agenda/docs-whispers-in-may?date=05-12-2026",
-    "host": "forum.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "film",
-  "kindLabel": "Film",
-  "tags": [],
-  "classification": {
-   "method": "trefwoord",
-   "reason": "trefwoord 'docs:'",
-   "confidence": 0.8
-  },
-  "hash": "9d998a7a9d57",
-  "image": {
-   "url": "https://static.forum.nl/cache/28712.28712/28712.jpg",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Docs: Whispers in May",
-   "credit": "Foto: Forum Groningen",
-   "sourceUrl": "https://forum.nl/nl/agenda/docs-whispers-in-may?date=05-12-2026"
-  }
- },
- {
-  "id": "evt_d26be3d58cf17a",
-  "slug": "ramayana-groningen-2026-12-05",
-  "title": "Ramayana",
-  "occurrences": [
-   {
-    "date": "2026-12-05",
-    "endDate": null,
-    "startTime": "12:10",
-    "endTime": "15:50"
-   }
-  ],
-  "venue": {
-   "name": "Forum Groningen",
-   "city": "Groningen",
-   "lat": 53.2187,
-   "lon": 6.5701
-  },
-  "price": "Zie organisator",
-  "url": "https://forum.nl/nl/agenda/film/ramayana?date=05-12-2026",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://forum.nl/nl/agenda/film/ramayana?date=05-12-2026",
-    "host": "forum.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "film",
-  "kindLabel": "Film",
-  "tags": [],
-  "classification": {
-   "method": "organisator",
-   "reason": "de organisator noemt het een ScreeningEvent",
-   "confidence": 0.75
-  },
-  "hash": "e51e930fe7ce",
-  "image": {
-   "url": "https://static.forum.nl/cache/28552.28552/28552.jpg",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Ramayana",
-   "credit": "Foto: Forum Groningen",
-   "sourceUrl": "https://forum.nl/nl/agenda/film/ramayana?date=05-12-2026"
-  }
- },
- {
-  "id": "evt_dd896c24e03e15_348ec233b70c",
-  "slug": "de-club-van-sinterklaas-film-paniek-in-het-pietendorp-assen-2026-12-05",
-  "title": "De Club van Sinterklaas film: Paniek in het Pietendorp",
-  "occurrences": [
-   {
-    "date": "2026-12-05",
-    "endDate": null,
-    "startTime": "12:45",
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "De Nieuwe Kolk",
-   "city": "Assen",
-   "lat": 52.994304,
-   "lon": 6.5586416
-  },
-  "price": "Zie organisator",
-  "url": "https://denieuwekolk.nl/bios/agenda/de-club-van-sinterklaas-film-paniek-in-het-pietendorp",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://denieuwekolk.nl/bios/agenda/de-club-van-sinterklaas-film-paniek-in-het-pietendorp",
-    "host": "denieuwekolk.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "film",
-  "kindLabel": "Film",
-  "tags": [
-   "kinderen"
-  ],
-  "classification": {
-   "method": "trefwoord",
-   "reason": "trefwoord 'film'",
-   "confidence": 0.8
-  },
-  "hash": "4dc1079189fd",
-  "image": {
-   "url": "https://media.denieuwekolk.nl/bd67c10e-0724-dd3d-d31a-8fa28c2ab543/de-club-van-sinterklaas-film-paniek-in-het-pietendorp-ps-1-jpg-sd-high?crop=2100%2C1260%2C0%2C870&scale=1920&optimizer=image",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij De Club van Sinterklaas film: Paniek in het Pietendorp",
-   "credit": "Foto: De Nieuwe Kolk (bios)",
-   "sourceUrl": "https://denieuwekolk.nl/bios/agenda/de-club-van-sinterklaas-film-paniek-in-het-pietendorp"
-  }
- },
- {
-  "id": "evt_c80e24ec043e3b_348ec233b70c",
-  "slug": "disney-s-hexed-nl-assen-2026-12-05",
-  "title": "Disney's Hexed NL",
-  "occurrences": [
-   {
-    "date": "2026-12-05",
-    "endDate": null,
-    "startTime": "12:45",
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "De Nieuwe Kolk",
-   "city": "Assen",
-   "lat": 52.994304,
-   "lon": 6.5586416
-  },
-  "price": "Zie organisator",
-  "url": "https://denieuwekolk.nl/bios/agenda/disneys-hexed-nl",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://denieuwekolk.nl/bios/agenda/disneys-hexed-nl",
-    "host": "denieuwekolk.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "film",
-  "kindLabel": "Film",
-  "tags": [],
-  "classification": {
-   "method": "organisator",
-   "reason": "de organisator zet het in de rubriek 'bios'",
-   "confidence": 0.7
-  },
-  "hash": "b25370891110",
-  "image": {
-   "url": "https://media.denieuwekolk.nl/c22b0709-2c26-5c9a-228e-2e8ae1d7176d/disneys-hexed-nl?crop=2688%2C1613%2C0%2C1113&scale=1920&optimizer=image",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Disney's Hexed NL",
-   "credit": "Foto: De Nieuwe Kolk (bios)",
-   "sourceUrl": "https://denieuwekolk.nl/bios/agenda/disneys-hexed-nl"
-  }
- },
- {
-  "id": "evt_e50c5568ee3f16",
-  "slug": "the-cat-in-the-hat-nl-assen-2026-12-05",
-  "title": "The Cat in the Hat NL",
-  "occurrences": [
-   {
-    "date": "2026-12-05",
-    "endDate": null,
-    "startTime": "12:50",
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "De Nieuwe Kolk",
-   "city": "Assen",
-   "lat": 52.994304,
-   "lon": 6.5586416
-  },
-  "price": "Zie organisator",
-  "url": "https://denieuwekolk.nl/bios/agenda/the-cat-in-the-hat-nl",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://denieuwekolk.nl/bios/agenda/the-cat-in-the-hat-nl",
-    "host": "denieuwekolk.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "film",
-  "kindLabel": "Film",
-  "tags": [],
-  "classification": {
-   "method": "organisator",
-   "reason": "de organisator zet het in de rubriek 'bios'",
-   "confidence": 0.7
-  },
-  "hash": "b9613bcf045d",
-  "image": {
-   "url": "https://media.denieuwekolk.nl/0921efad-79a3-8bd5-215f-e1122e17bfcf/the-cat-in-the-hat-ov-ps-1-jpg-sd-high?crop=2592%2C1555%2C0%2C1142&scale=1920&optimizer=image",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij The Cat in the Hat NL",
-   "credit": "Foto: De Nieuwe Kolk (bios)",
-   "sourceUrl": "https://denieuwekolk.nl/bios/agenda/the-cat-in-the-hat-nl"
-  }
- },
- {
-  "id": "evt_b54137738433be_358c869868c0",
-  "slug": "behemoth-groningen-2026-12-05",
-  "title": "Behemoth!",
-  "occurrences": [
-   {
-    "date": "2026-12-05",
-    "endDate": null,
-    "startTime": "13:00",
-    "endTime": "15:16"
-   }
-  ],
-  "venue": {
-   "name": "Forum Groningen",
-   "city": "Groningen",
-   "lat": 53.2187,
-   "lon": 6.5701
-  },
-  "price": "Zie organisator",
-  "url": "https://forum.nl/nl/agenda/film/behemoth?date=05-12-2026",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://forum.nl/nl/agenda/film/behemoth?date=05-12-2026",
-    "host": "forum.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "film",
-  "kindLabel": "Film",
-  "tags": [],
-  "classification": {
-   "method": "organisator",
-   "reason": "de organisator noemt het een ScreeningEvent",
-   "confidence": 0.75
-  },
-  "hash": "fd5962725b79",
-  "image": {
-   "url": "https://static.forum.nl/cache/28945.28945/28945.jpg",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Behemoth!",
-   "credit": "Foto: Forum Groningen",
-   "sourceUrl": "https://forum.nl/nl/agenda/film/behemoth?date=05-12-2026"
-  }
- },
- {
-  "id": "evt_c77db5fa4fc924_ddf34cc47c11",
-  "slug": "de-grote-sinterklaasfilm-en-de-vliegende-pieten-assen-2026-12-05",
-  "title": "De Grote Sinterklaasfilm en de Vliegende Pieten",
-  "occurrences": [
-   {
-    "date": "2026-12-05",
-    "endDate": null,
-    "startTime": "13:00",
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "De Nieuwe Kolk",
-   "city": "Assen",
-   "lat": 52.994304,
-   "lon": 6.5586416
-  },
-  "price": "Zie organisator",
-  "url": "https://denieuwekolk.nl/bios/agenda/de-grote-sinterklaasfilm-en-de-vliegende-pieten",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://denieuwekolk.nl/bios/agenda/de-grote-sinterklaasfilm-en-de-vliegende-pieten",
-    "host": "denieuwekolk.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "kinderen",
-  "kindLabel": "Kinderen en familie",
-  "tags": [
-   "kinderen"
-  ],
-  "classification": {
-   "method": "trefwoord",
-   "reason": "trefwoord 'pieten'",
-   "confidence": 0.8
-  },
-  "hash": "0f17f839a8e8",
-  "image": {
-   "url": "https://media.denieuwekolk.nl/62a94b14-f0be-2a34-6f03-290741de6fd9/de-grote-sinterklaasfilm-en-de-vliegende-pieten-ps-1-jpg-sd-high?crop=2688%2C1613%2C0%2C1113&scale=1920&optimizer=image",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij De Grote Sinterklaasfilm en de Vliegende Pieten",
-   "credit": "Foto: De Nieuwe Kolk (bios)",
-   "sourceUrl": "https://denieuwekolk.nl/bios/agenda/de-grote-sinterklaasfilm-en-de-vliegende-pieten"
-  }
- },
- {
-  "id": "evt_6790504abb995f_358c869868c0",
-  "slug": "fatherland-groningen-2026-12-05",
-  "title": "Fatherland",
-  "occurrences": [
-   {
-    "date": "2026-12-05",
-    "endDate": null,
-    "startTime": "13:00",
-    "endTime": "14:32"
-   }
-  ],
-  "venue": {
-   "name": "Forum Groningen",
-   "city": "Groningen",
-   "lat": 53.2187,
-   "lon": 6.5701
-  },
-  "price": "Zie organisator",
-  "url": "https://forum.nl/nl/agenda/film/fatherland?date=05-12-2026",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://forum.nl/nl/agenda/film/fatherland?date=05-12-2026",
-    "host": "forum.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "film",
-  "kindLabel": "Film",
-  "tags": [],
-  "classification": {
-   "method": "organisator",
-   "reason": "de organisator noemt het een ScreeningEvent",
-   "confidence": 0.75
-  },
-  "hash": "080279599eab",
-  "image": {
-   "url": "https://static.forum.nl/cache/28125.28125/28125.jpg",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Fatherland",
-   "credit": "Foto: Forum Groningen",
-   "sourceUrl": "https://forum.nl/nl/agenda/film/fatherland?date=05-12-2026"
-  }
- },
- {
   "id": "evt_50eb537f1af928",
   "slug": "weihnachtsmarkt-in-greetsiel-krummhorn-2026-12-05",
   "title": "Weihnachtsmarkt in Greetsiel",
@@ -4708,100 +4272,6 @@
   }
  },
  {
-  "id": "evt_1bc23e71fcdf31",
-  "slug": "feestelijk-plezier-met-peppa-assen-2026-12-05",
-  "title": "Feestelijk plezier met Peppa",
-  "occurrences": [
-   {
-    "date": "2026-12-05",
-    "endDate": null,
-    "startTime": "13:10",
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "De Nieuwe Kolk",
-   "city": "Assen",
-   "lat": 52.994304,
-   "lon": 6.5586416
-  },
-  "price": "Zie organisator",
-  "url": "https://denieuwekolk.nl/bios/agenda/feestelijk-plezier-met-peppa-pig",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://denieuwekolk.nl/bios/agenda/feestelijk-plezier-met-peppa-pig",
-    "host": "denieuwekolk.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "feest",
-  "kindLabel": "Feest en kermis",
-  "tags": [],
-  "classification": {
-   "method": "trefwoord",
-   "reason": "trefwoord 'feest'",
-   "confidence": 0.8
-  },
-  "hash": "53fbb5a39ffb",
-  "image": {
-   "url": "https://media.denieuwekolk.nl/01a1c020-c9f2-7aa6-af66-e0cc173d7812/peppa-os-27x40-dutch?crop=2592%2C1555%2C0%2C1142&scale=1920&optimizer=image",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Feestelijk plezier met Peppa",
-   "credit": "Foto: De Nieuwe Kolk (bios)",
-   "sourceUrl": "https://denieuwekolk.nl/bios/agenda/feestelijk-plezier-met-peppa-pig"
-  }
- },
- {
-  "id": "evt_cbde8bfbd0318f",
-  "slug": "classics-rocky-50th-anniversary-groningen-2026-12-05",
-  "title": "Classics: Rocky - 50th Anniversary",
-  "occurrences": [
-   {
-    "date": "2026-12-05",
-    "endDate": null,
-    "startTime": "13:30",
-    "endTime": "15:39"
-   }
-  ],
-  "venue": {
-   "name": "Forum Groningen",
-   "city": "Groningen",
-   "lat": 53.2187,
-   "lon": 6.5701
-  },
-  "price": "Zie organisator",
-  "url": "https://forum.nl/nl/agenda/film/classics-rocky-50th-anniversary?date=05-12-2026",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://forum.nl/nl/agenda/film/classics-rocky-50th-anniversary?date=05-12-2026",
-    "host": "forum.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "film",
-  "kindLabel": "Film",
-  "tags": [],
-  "classification": {
-   "method": "trefwoord",
-   "reason": "trefwoord 'classics:'",
-   "confidence": 0.8
-  },
-  "hash": "23b309488044",
-  "image": {
-   "url": "https://static.forum.nl/cache/28411.28411/28411.jpg",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Classics: Rocky - 50th Anniversary",
-   "credit": "Foto: Forum Groningen",
-   "sourceUrl": "https://forum.nl/nl/agenda/film/classics-rocky-50th-anniversary?date=05-12-2026"
-  }
- },
- {
   "id": "evt_8e53d2968bd2a7",
   "slug": "sinterklaasfeest-gaastmeer-2026-12-05",
   "title": "Sinterklaasfeest",
@@ -4848,387 +4318,6 @@
    "alt": "Foto bij Sinterklaasfeest",
    "credit": "Foto: De Gaastmar",
    "sourceUrl": "https://www.degaastmar.nl/evenement/sinterklaasfeest/"
-  }
- },
- {
-  "id": "evt_5369a6a12c5414",
-  "slug": "disney-s-hexed-nl-6-groningen-2026-12-05",
-  "title": "Disney's Hexed (NL) (6+)",
-  "occurrences": [
-   {
-    "date": "2026-12-05",
-    "endDate": null,
-    "startTime": "13:50",
-    "endTime": "15:56"
-   }
-  ],
-  "venue": {
-   "name": "Forum Groningen",
-   "city": "Groningen",
-   "lat": 53.2187,
-   "lon": 6.5701
-  },
-  "price": "Zie organisator",
-  "url": "https://forum.nl/nl/agenda/disneys-hexed-nl?date=05-12-2026",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://forum.nl/nl/agenda/disneys-hexed-nl?date=05-12-2026",
-    "host": "forum.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "film",
-  "kindLabel": "Film",
-  "tags": [
-   "kinderen"
-  ],
-  "classification": {
-   "method": "organisator",
-   "reason": "de organisator noemt het een ScreeningEvent",
-   "confidence": 0.75
-  },
-  "hash": "47aabfb605b1",
-  "image": {
-   "url": "https://static.forum.nl/cache/disneys-hexed-nl-6.28881/disneys-hexed-nl-6-s1920x1080.jpg",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Disney's Hexed (NL) (6+)",
-   "credit": "Foto: Forum Groningen",
-   "sourceUrl": "https://forum.nl/nl/agenda/disneys-hexed-nl?date=05-12-2026"
-  }
- },
- {
-  "id": "evt_189ffc4505e23c_a5d93b9b69bf",
-  "slug": "the-only-living-pickpocket-in-new-york-groningen-2026-12-05",
-  "title": "The Only Living Pickpocket in New York",
-  "occurrences": [
-   {
-    "date": "2026-12-05",
-    "endDate": null,
-    "startTime": "14:00",
-    "endTime": "15:38"
-   }
-  ],
-  "venue": {
-   "name": "Forum Groningen",
-   "city": "Groningen",
-   "lat": 53.2187,
-   "lon": 6.5701
-  },
-  "price": "Zie organisator",
-  "url": "https://forum.nl/nl/agenda/film/the-only-living-pickpocket-in-new-york?date=05-12-2026",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://forum.nl/nl/agenda/film/the-only-living-pickpocket-in-new-york?date=05-12-2026",
-    "host": "forum.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "film",
-  "kindLabel": "Film",
-  "tags": [],
-  "classification": {
-   "method": "organisator",
-   "reason": "de organisator noemt het een ScreeningEvent",
-   "confidence": 0.75
-  },
-  "hash": "1e5615b862fb",
-  "image": {
-   "url": "https://static.forum.nl/cache/28680.28680/28680.jpg",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij The Only Living Pickpocket in New York",
-   "credit": "Foto: Forum Groningen",
-   "sourceUrl": "https://forum.nl/nl/agenda/film/the-only-living-pickpocket-in-new-york?date=05-12-2026"
-  }
- },
- {
-  "id": "evt_e69a236f56c310_3f7b4dccd363",
-  "slug": "the-hunger-games-sunrise-on-the-reaping-assen-2026-12-05",
-  "title": "The Hunger Games: Sunrise on the Reaping",
-  "occurrences": [
-   {
-    "date": "2026-12-05",
-    "endDate": null,
-    "startTime": "14:50",
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "De Nieuwe Kolk",
-   "city": "Assen",
-   "lat": 52.994304,
-   "lon": 6.5586416
-  },
-  "price": "Zie organisator",
-  "url": "https://denieuwekolk.nl/bios/agenda/the-hunger-games-sunrise-on-the-reaping",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://denieuwekolk.nl/bios/agenda/the-hunger-games-sunrise-on-the-reaping",
-    "host": "denieuwekolk.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "film",
-  "kindLabel": "Film",
-  "tags": [],
-  "classification": {
-   "method": "organisator",
-   "reason": "de organisator zet het in de rubriek 'bios'",
-   "confidence": 0.7
-  },
-  "hash": "10fdbf61131c",
-  "image": {
-   "url": "https://media.denieuwekolk.nl/01a154a2-b1fa-7666-9e83-6a699cc00ce0/the-hunger-games-sunrise-on-the-reaping-ps-1-jpg-sd-high?crop=1984%2C1190%2C0%2C822&scale=1920&optimizer=image",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij The Hunger Games: Sunrise on the Reaping",
-   "credit": "Foto: De Nieuwe Kolk (bios)",
-   "sourceUrl": "https://denieuwekolk.nl/bios/agenda/the-hunger-games-sunrise-on-the-reaping"
-  }
- },
- {
-  "id": "evt_8f93fca30b3c77",
-  "slug": "groningse-nieuwe-151-vaderland-in-het-spoor-van-ede-staal-groningen-2026-12-05",
-  "title": "Groningse Nieuwe #151: Vaderland, in het spoor van Ede Staal",
-  "occurrences": [
-   {
-    "date": "2026-12-05",
-    "endDate": null,
-    "startTime": "15:00",
-    "endTime": "15:45"
-   }
-  ],
-  "venue": {
-   "name": "Forum Groningen",
-   "city": "Groningen",
-   "lat": 53.2187,
-   "lon": 6.5701
-  },
-  "price": "Zie organisator",
-  "url": "https://forum.nl/nl/agenda/groningse-nieuwe-151-vaderland-in-het-spoor-van-ede-staal?date=05-12-2026",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://forum.nl/nl/agenda/groningse-nieuwe-151-vaderland-in-het-spoor-van-ede-staal?date=05-12-2026",
-    "host": "forum.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "film",
-  "kindLabel": "Film",
-  "tags": [],
-  "classification": {
-   "method": "correctie",
-   "reason": "Soortenronde 27 oktober 2026 (Groningse Nieuwe #151: Vaderland, in het spoor van Ede Staal): Groningse Nieuwe is een filmvertoning (zelfde titel elders film)",
-   "confidence": 1.0
-  },
-  "hash": "6187393be8dc",
-  "image": {
-   "url": "https://static.forum.nl/cache/28267.28267/28267.jpg",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Groningse Nieuwe #151: Vaderland, in het spoor van Ede Staal",
-   "credit": "Foto: Forum Groningen",
-   "sourceUrl": "https://forum.nl/nl/agenda/groningse-nieuwe-151-vaderland-in-het-spoor-van-ede-staal?date=05-12-2026"
-  }
- },
- {
-  "id": "evt_ab869a6dbd98a8",
-  "slug": "amarga-navidad-assen-2026-12-05",
-  "title": "Amarga Navidad",
-  "occurrences": [
-   {
-    "date": "2026-12-05",
-    "endDate": null,
-    "startTime": "15:30",
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "De Nieuwe Kolk",
-   "city": "Assen",
-   "lat": 52.994304,
-   "lon": 6.5586416
-  },
-  "price": "Zie organisator",
-  "url": "https://denieuwekolk.nl/bios/agenda/filmliga-amarga-navidad",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://denieuwekolk.nl/bios/agenda/filmliga-amarga-navidad",
-    "host": "denieuwekolk.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "film",
-  "kindLabel": "Film",
-  "tags": [],
-  "classification": {
-   "method": "organisator",
-   "reason": "de organisator zet het in de rubriek 'bios'",
-   "confidence": 0.7
-  },
-  "hash": "c217035b0d74",
-  "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/DNK_Assen_2021.jpg/1280px-DNK_Assen_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "type": "wikimedia",
-   "match": "plek",
-   "alt": "De Nieuwe Kolk",
-   "credit": "Foto: Richard Broekhuijzen · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Richard Broekhuijzen",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:DNK_Assen_2021.jpg"
-  }
- },
- {
-  "id": "evt_f4f98ed8170ea7_6e643fd858a4",
-  "slug": "minotaur-groningen-2026-12-05",
-  "title": "Minotaur",
-  "occurrences": [
-   {
-    "date": "2026-12-05",
-    "endDate": null,
-    "startTime": "15:40",
-    "endTime": "18:12"
-   }
-  ],
-  "venue": {
-   "name": "Forum Groningen",
-   "city": "Groningen",
-   "lat": 53.2187,
-   "lon": 6.5701
-  },
-  "price": "Zie organisator",
-  "url": "https://forum.nl/nl/agenda/film/minotaur?date=05-12-2026",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://forum.nl/nl/agenda/film/minotaur?date=05-12-2026",
-    "host": "forum.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "film",
-  "kindLabel": "Film",
-  "tags": [],
-  "classification": {
-   "method": "organisator",
-   "reason": "de organisator noemt het een ScreeningEvent",
-   "confidence": 0.75
-  },
-  "hash": "8eba8a2e52a2",
-  "image": {
-   "url": "https://static.forum.nl/cache/28373.28373/28373.jpg",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Minotaur",
-   "credit": "Foto: Forum Groningen",
-   "sourceUrl": "https://forum.nl/nl/agenda/film/minotaur?date=05-12-2026"
-  }
- },
- {
-  "id": "evt_53a2c228dd491e_6144fc413f87",
-  "slug": "club-kid-groningen-2026-12-05",
-  "title": "Club Kid",
-  "occurrences": [
-   {
-    "date": "2026-12-05",
-    "endDate": null,
-    "startTime": "15:50",
-    "endTime": "18:06"
-   }
-  ],
-  "venue": {
-   "name": "Forum Groningen",
-   "city": "Groningen",
-   "lat": 53.2187,
-   "lon": 6.5701
-  },
-  "price": "Zie organisator",
-  "url": "https://forum.nl/nl/agenda/film/club-kid?date=05-12-2026",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://forum.nl/nl/agenda/film/club-kid?date=05-12-2026",
-    "host": "forum.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "film",
-  "kindLabel": "Film",
-  "tags": [],
-  "classification": {
-   "method": "organisator",
-   "reason": "de organisator zet het in de rubriek 'film'",
-   "confidence": 0.7
-  },
-  "hash": "ffe39be38160",
-  "image": {
-   "url": "https://static.forum.nl/cache/28123.28123/28123.jpg",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Club Kid",
-   "credit": "Foto: Forum Groningen",
-   "sourceUrl": "https://forum.nl/nl/agenda/film/club-kid?date=05-12-2026"
-  }
- },
- {
-  "id": "evt_c557721c7f780b",
-  "slug": "spinoza-groningen-2026-12-05",
-  "title": "Spinoza",
-  "occurrences": [
-   {
-    "date": "2026-12-05",
-    "endDate": null,
-    "startTime": "16:00",
-    "endTime": "17:28"
-   }
-  ],
-  "venue": {
-   "name": "Forum Groningen",
-   "city": "Groningen",
-   "lat": 53.2187,
-   "lon": 6.5701
-  },
-  "price": "Zie organisator",
-  "url": "https://forum.nl/nl/agenda/film/spinoza?date=05-12-2026",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://forum.nl/nl/agenda/film/spinoza?date=05-12-2026",
-    "host": "forum.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "film",
-  "kindLabel": "Film",
-  "tags": [],
-  "classification": {
-   "method": "organisator",
-   "reason": "de organisator noemt het een ScreeningEvent",
-   "confidence": 0.75
-  },
-  "hash": "417cacd9b04d",
-  "image": {
-   "url": "https://static.forum.nl/cache/28900.28900/28900.jpg",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Spinoza",
-   "credit": "Foto: Forum Groningen",
-   "sourceUrl": "https://forum.nl/nl/agenda/film/spinoza?date=05-12-2026"
   }
  },
  {
@@ -5282,100 +4371,6 @@
   }
  },
  {
-  "id": "evt_e33708f3369b2d_643ddaed0ad9",
-  "slug": "fjord-groningen-2026-12-05",
-  "title": "Fjord",
-  "occurrences": [
-   {
-    "date": "2026-12-05",
-    "endDate": null,
-    "startTime": "16:10",
-    "endTime": "18:46"
-   }
-  ],
-  "venue": {
-   "name": "Forum Groningen",
-   "city": "Groningen",
-   "lat": 53.2187,
-   "lon": 6.5701
-  },
-  "price": "Zie organisator",
-  "url": "https://forum.nl/nl/agenda/film/fjord?date=05-12-2026",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://forum.nl/nl/agenda/film/fjord?date=05-12-2026",
-    "host": "forum.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "film",
-  "kindLabel": "Film",
-  "tags": [],
-  "classification": {
-   "method": "organisator",
-   "reason": "de organisator noemt het een ScreeningEvent",
-   "confidence": 0.75
-  },
-  "hash": "d9df11244b60",
-  "image": {
-   "url": "https://static.forum.nl/cache/28332.28332/28332.jpg",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Fjord",
-   "credit": "Foto: Forum Groningen",
-   "sourceUrl": "https://forum.nl/nl/agenda/film/fjord?date=05-12-2026"
-  }
- },
- {
-  "id": "evt_3a7263c6877131_643ddaed0ad9",
-  "slug": "wild-horse-nine-groningen-2026-12-05",
-  "title": "Wild Horse Nine",
-  "occurrences": [
-   {
-    "date": "2026-12-05",
-    "endDate": null,
-    "startTime": "16:10",
-    "endTime": "18:16"
-   }
-  ],
-  "venue": {
-   "name": "Forum Groningen",
-   "city": "Groningen",
-   "lat": 53.2187,
-   "lon": 6.5701
-  },
-  "price": "Zie organisator",
-  "url": "https://forum.nl/nl/agenda/film/wild-horse-nine?date=05-12-2026",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://forum.nl/nl/agenda/film/wild-horse-nine?date=05-12-2026",
-    "host": "forum.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "film",
-  "kindLabel": "Film",
-  "tags": [],
-  "classification": {
-   "method": "organisator",
-   "reason": "de organisator noemt het een ScreeningEvent",
-   "confidence": 0.75
-  },
-  "hash": "08580c567b82",
-  "image": {
-   "url": "https://static.forum.nl/cache/28133.28133/28133.jpg",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Wild Horse Nine",
-   "credit": "Foto: Forum Groningen",
-   "sourceUrl": "https://forum.nl/nl/agenda/film/wild-horse-nine?date=05-12-2026"
-  }
- },
- {
   "id": "evt_ed7e29b7937700",
   "slug": "dot-food-sinterkaasfondue-groningen-2026-12-05",
   "title": "DOT Food: SinterKaasfondue",
@@ -5423,338 +4418,6 @@
    "license": "CC BY 2.0",
    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Graffiti_Langestraat_Groningen_(8087124757).jpg"
-  }
- },
- {
-  "id": "evt_1a691f671836a6",
-  "slug": "wen-er-maar-aan-assen-2026-12-05",
-  "title": "Wen Er Maar Aan",
-  "occurrences": [
-   {
-    "date": "2026-12-05",
-    "endDate": null,
-    "startTime": "18:45",
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "De Nieuwe Kolk",
-   "city": "Assen",
-   "lat": 52.994304,
-   "lon": 6.5586416
-  },
-  "price": "Zie organisator",
-  "url": "https://denieuwekolk.nl/bios/agenda/wen-er-maar-aan",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://denieuwekolk.nl/bios/agenda/wen-er-maar-aan",
-    "host": "denieuwekolk.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "film",
-  "kindLabel": "Film",
-  "tags": [],
-  "classification": {
-   "method": "organisator",
-   "reason": "de organisator zet het in de rubriek 'bios'",
-   "confidence": 0.7
-  },
-  "hash": "df435d6a011a",
-  "image": {
-   "url": "https://media.denieuwekolk.nl/cfc2527d-4295-fdbb-ed30-7614abfd17ab/wen-er-maar-aan-ps-1-jpg-sd-high?crop=2100%2C1260%2C0%2C870&scale=1920&optimizer=image",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Wen Er Maar Aan",
-   "credit": "Foto: De Nieuwe Kolk (bios)",
-   "sourceUrl": "https://denieuwekolk.nl/bios/agenda/wen-er-maar-aan"
-  }
- },
- {
-  "id": "evt_7570ee4877b4ee",
-  "slug": "meet-the-parents-focker-in-law-assen-2026-12-05",
-  "title": "Meet the Parents: Focker In-Law",
-  "occurrences": [
-   {
-    "date": "2026-12-05",
-    "endDate": null,
-    "startTime": "19:00",
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "De Nieuwe Kolk",
-   "city": "Assen",
-   "lat": 52.994304,
-   "lon": 6.5586416
-  },
-  "price": "Zie organisator",
-  "url": "https://denieuwekolk.nl/bios/agenda/meet-the-parents-focker-in-law",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://denieuwekolk.nl/bios/agenda/meet-the-parents-focker-in-law",
-    "host": "denieuwekolk.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "film",
-  "kindLabel": "Film",
-  "tags": [],
-  "classification": {
-   "method": "organisator",
-   "reason": "de organisator zet het in de rubriek 'bios'",
-   "confidence": 0.7
-  },
-  "hash": "bbb8e1597e51",
-  "image": {
-   "url": "https://media.denieuwekolk.nl/518e8a83-80a8-feaa-1a43-fb7b42b495c9/meet-the-parents-focker-in-law?crop=2688%2C1613%2C0%2C1113&scale=1920&optimizer=image",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Meet the Parents: Focker In-Law",
-   "credit": "Foto: De Nieuwe Kolk (bios)",
-   "sourceUrl": "https://denieuwekolk.nl/bios/agenda/meet-the-parents-focker-in-law"
-  }
- },
- {
-  "id": "evt_1e13d5d1330310",
-  "slug": "docs-a-little-gray-wolf-will-come-groningen-2026-12-05",
-  "title": "Docs: A Little Gray Wolf Will Come",
-  "occurrences": [
-   {
-    "date": "2026-12-05",
-    "endDate": null,
-    "startTime": "19:05",
-    "endTime": "20:45"
-   }
-  ],
-  "venue": {
-   "name": "Forum Groningen",
-   "city": "Groningen",
-   "lat": 53.2187,
-   "lon": 6.5701
-  },
-  "price": "Zie organisator",
-  "url": "https://forum.nl/nl/agenda/film/docs-a-little-gray-wolf-will-come?date=05-12-2026",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://forum.nl/nl/agenda/film/docs-a-little-gray-wolf-will-come?date=05-12-2026",
-    "host": "forum.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "film",
-  "kindLabel": "Film",
-  "tags": [],
-  "classification": {
-   "method": "trefwoord",
-   "reason": "trefwoord 'docs:'",
-   "confidence": 0.8
-  },
-  "hash": "3465d052b0d9",
-  "image": {
-   "url": "https://static.forum.nl/cache/28949.28949/28949.jpg",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Docs: A Little Gray Wolf Will Come",
-   "credit": "Foto: Forum Groningen",
-   "sourceUrl": "https://forum.nl/nl/agenda/film/docs-a-little-gray-wolf-will-come?date=05-12-2026"
-  }
- },
- {
-  "id": "evt_230fe9f3d24006",
-  "slug": "ebenezer-a-christmas-carol-assen-2026-12-05",
-  "title": "Ebenezer: A Christmas Carol",
-  "occurrences": [
-   {
-    "date": "2026-12-05",
-    "endDate": null,
-    "startTime": "19:05",
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "De Nieuwe Kolk",
-   "city": "Assen",
-   "lat": 52.994304,
-   "lon": 6.5586416
-  },
-  "price": "Zie organisator",
-  "url": "https://denieuwekolk.nl/bios/agenda/ebenezer-a-christmas-carol",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://denieuwekolk.nl/bios/agenda/ebenezer-a-christmas-carol",
-    "host": "denieuwekolk.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "muziek",
-  "kindLabel": "Muziek",
-  "tags": [],
-  "classification": {
-   "method": "trefwoord",
-   "reason": "trefwoord 'carol'",
-   "confidence": 0.8
-  },
-  "hash": "b8a11d824945",
-  "image": {
-   "url": "https://media.denieuwekolk.nl/c6925412-56c5-8c23-67a1-c91776fa8a01/ebenezer-a-christmas-carol?crop=2025%2C1215%2C0%2C892&scale=1920&optimizer=image",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Ebenezer: A Christmas Carol",
-   "credit": "Foto: De Nieuwe Kolk (bios)",
-   "sourceUrl": "https://denieuwekolk.nl/bios/agenda/ebenezer-a-christmas-carol"
-  }
- },
- {
-  "id": "evt_16ed4c038dbd4d",
-  "slug": "foret-ivre-groningen-2026-12-05",
-  "title": "Forêt ivre",
-  "occurrences": [
-   {
-    "date": "2026-12-05",
-    "endDate": null,
-    "startTime": "19:15",
-    "endTime": "21:07"
-   }
-  ],
-  "venue": {
-   "name": "Forum Groningen",
-   "city": "Groningen",
-   "lat": 53.2187,
-   "lon": 6.5701
-  },
-  "price": "Zie organisator",
-  "url": "https://forum.nl/nl/agenda/film/foret-ivre?date=05-12-2026",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://forum.nl/nl/agenda/film/foret-ivre?date=05-12-2026",
-    "host": "forum.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "film",
-  "kindLabel": "Film",
-  "tags": [],
-  "classification": {
-   "method": "organisator",
-   "reason": "de organisator noemt het een ScreeningEvent",
-   "confidence": 0.75
-  },
-  "hash": "9b7bdb2d0836",
-  "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Groninger_Forum.jpg/1280px-Groninger_Forum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "type": "wikimedia",
-   "match": "plek",
-   "alt": "Forum Groningen",
-   "credit": "Foto: Rob Koster · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Rob Koster",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Groninger_Forum.jpg"
-  }
- },
- {
-  "id": "evt_f6e318de62994d",
-  "slug": "lotr-the-two-towers-extended-assen-2026-12-05",
-  "title": "LOTR: The Two Towers (Extended)",
-  "occurrences": [
-   {
-    "date": "2026-12-05",
-    "endDate": null,
-    "startTime": "19:30",
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "De Nieuwe Kolk",
-   "city": "Assen",
-   "lat": 52.994304,
-   "lon": 6.5586416
-  },
-  "price": "Zie organisator",
-  "url": "https://denieuwekolk.nl/bios/agenda/lotr-the-two-towers-extended",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://denieuwekolk.nl/bios/agenda/lotr-the-two-towers-extended",
-    "host": "denieuwekolk.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "film",
-  "kindLabel": "Film",
-  "tags": [],
-  "classification": {
-   "method": "organisator",
-   "reason": "de organisator zet het in de rubriek 'bios'",
-   "confidence": 0.7
-  },
-  "hash": "bb8e485d5229",
-  "image": {
-   "url": "https://media.denieuwekolk.nl/01a1b0da-b193-7e1d-a28c-c0405e777947/classics-lotr-twotowers-web-post?crop=2592%2C1555%2C0%2C1142&scale=1920&optimizer=image",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij LOTR: The Two Towers (Extended)",
-   "credit": "Foto: De Nieuwe Kolk (bios)",
-   "sourceUrl": "https://denieuwekolk.nl/bios/agenda/lotr-the-two-towers-extended"
-  }
- },
- {
-  "id": "evt_a100a512e2d636",
-  "slug": "film-wen-er-maar-aan-winschoten-2026-12-05",
-  "title": "Film: Wen er maar aan",
-  "occurrences": [
-   {
-    "date": "2026-12-05",
-    "endDate": null,
-    "startTime": "20:00",
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "Cultuurhuis De Klinker",
-   "city": "Winschoten",
-   "lat": 53.1474,
-   "lon": 7.0338
-  },
-  "price": "Zie organisator",
-  "url": "https://www.indeklinker.nl/theater/film-wen-er-maar-aan-fszj",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://www.indeklinker.nl/theater/film-wen-er-maar-aan-fszj",
-    "host": "indeklinker.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "film",
-  "kindLabel": "Film",
-  "tags": [],
-  "classification": {
-   "method": "trefwoord",
-   "reason": "trefwoord 'film'",
-   "confidence": 0.8
-  },
-  "hash": "552a5b7fe283",
-  "image": {
-   "url": "https://img.indeklinker.nl/lV7bMdZWMEwbumF9VY_fkOOU8xyk2KRevrAevFns0sc/c:1525:800:fp:0.5:0.33/s:1200:630:1/format:png/aHR0cHM6Ly93d3cuaW5kZWtsaW5rZXIubmwvL2Ntc19maWxlcy9zeXN0ZW0vaW1hZ2VzL2ltZzI1Nzg4X29yaWcucG5n",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Film: Wen er maar aan",
-   "credit": "Foto: Cultuurhuis De Klinker",
-   "sourceUrl": "https://www.indeklinker.nl/theater/film-wen-er-maar-aan-fszj"
   }
  },
  {
@@ -6043,53 +4706,6 @@
   }
  },
  {
-  "id": "evt_e3d11790ea092d",
-  "slug": "waylon-winschoten-2026-12-05",
-  "title": "Waylon",
-  "occurrences": [
-   {
-    "date": "2026-12-05",
-    "endDate": null,
-    "startTime": "20:15",
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "Cultuurhuis De Klinker",
-   "city": "Winschoten",
-   "lat": 53.1474,
-   "lon": 7.0338
-  },
-  "price": "Zie organisator",
-  "url": "https://www.indeklinker.nl/theater/waylon-rgl9",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://www.indeklinker.nl/theater/waylon-rgl9",
-    "host": "indeklinker.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "muziek",
-  "kindLabel": "Muziek",
-  "tags": [],
-  "classification": {
-   "method": "organisator",
-   "reason": "de organisator noemt het een MusicEvent",
-   "confidence": 0.75
-  },
-  "hash": "518157b5bdff",
-  "image": {
-   "url": "https://img.indeklinker.nl/eWOh1uX4mVaKFwrB_zI9yAD5ZdsKag64yH2QR1HVTY0/c:3555:1866:fp:0.5:0.33/s:1200:630:1/aHR0cHM6Ly93d3cuaW5kZWtsaW5rZXIubmwvL2Ntc19maWxlcy9zeXN0ZW0vaW1hZ2VzL2ltZzI1MTg2X29yaWcuanBn",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Waylon",
-   "credit": "Foto: Cultuurhuis De Klinker",
-   "sourceUrl": "https://www.indeklinker.nl/theater/waylon-rgl9"
-  }
- },
- {
   "id": "evt_6b500b52173ae3",
   "slug": "jumbo-flyers-heerenveen-eindhoven-kemphanen-heerenveen-2026-12-05",
   "title": "Jumbo Flyers Heerenveen – Eindhoven Kemphanen",
@@ -6137,53 +4753,6 @@
    "license": "CC BY 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thialf_05.JPG"
-  }
- },
- {
-  "id": "evt_665235f5455e78",
-  "slug": "queen-at-sea-groningen-2026-12-05",
-  "title": "Queen at Sea",
-  "occurrences": [
-   {
-    "date": "2026-12-05",
-    "endDate": null,
-    "startTime": "20:30",
-    "endTime": "22:41"
-   }
-  ],
-  "venue": {
-   "name": "Forum Groningen",
-   "city": "Groningen",
-   "lat": 53.2187,
-   "lon": 6.5701
-  },
-  "price": "Zie organisator",
-  "url": "https://forum.nl/nl/agenda/film/queen-at-sea?date=05-12-2026",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://forum.nl/nl/agenda/film/queen-at-sea?date=05-12-2026",
-    "host": "forum.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "film",
-  "kindLabel": "Film",
-  "tags": [],
-  "classification": {
-   "method": "organisator",
-   "reason": "de organisator noemt het een ScreeningEvent",
-   "confidence": 0.75
-  },
-  "hash": "6d5180b42d68",
-  "image": {
-   "url": "https://static.forum.nl/cache/27957.27957/27957.png",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Queen at Sea",
-   "credit": "Foto: Forum Groningen",
-   "sourceUrl": "https://forum.nl/nl/agenda/film/queen-at-sea?date=05-12-2026"
   }
  },
  {
@@ -6278,194 +4847,6 @@
    "alt": "Foto bij Emo Night Mainland",
    "credit": "Foto: SPOT Groningen (De Oosterpoort en Stadsschouwburg)",
    "sourceUrl": "https://www.spotgroningen.nl/programma/emo-night-mainland-6/"
-  }
- },
- {
-  "id": "evt_ec70deaeaac173",
-  "slug": "paper-tiger-groningen-2026-12-05",
-  "title": "Paper Tiger",
-  "occurrences": [
-   {
-    "date": "2026-12-05",
-    "endDate": null,
-    "startTime": "21:20",
-    "endTime": "23:25"
-   }
-  ],
-  "venue": {
-   "name": "Forum Groningen",
-   "city": "Groningen",
-   "lat": 53.2187,
-   "lon": 6.5701
-  },
-  "price": "Zie organisator",
-  "url": "https://forum.nl/nl/agenda/film/paper-tiger?date=05-12-2026",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://forum.nl/nl/agenda/film/paper-tiger?date=05-12-2026",
-    "host": "forum.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "film",
-  "kindLabel": "Film",
-  "tags": [],
-  "classification": {
-   "method": "organisator",
-   "reason": "de organisator noemt het een ScreeningEvent",
-   "confidence": 0.75
-  },
-  "hash": "66e8e1830afd",
-  "image": {
-   "url": "https://static.forum.nl/cache/28241.28241/28241.png",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Paper Tiger",
-   "credit": "Foto: Forum Groningen",
-   "sourceUrl": "https://forum.nl/nl/agenda/film/paper-tiger?date=05-12-2026"
-  }
- },
- {
-  "id": "evt_9b8f6cadf00572",
-  "slug": "carnaval-assen-2026-12-05",
-  "title": "Carnaval",
-  "occurrences": [
-   {
-    "date": "2026-12-05",
-    "endDate": null,
-    "startTime": "21:30",
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "De Nieuwe Kolk",
-   "city": "Assen",
-   "lat": 52.994304,
-   "lon": 6.5586416
-  },
-  "price": "Zie organisator",
-  "url": "https://denieuwekolk.nl/bios/agenda/carnaval",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://denieuwekolk.nl/bios/agenda/carnaval",
-    "host": "denieuwekolk.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "film",
-  "kindLabel": "Film",
-  "tags": [],
-  "classification": {
-   "method": "organisator",
-   "reason": "de organisator zet het in de rubriek 'bios'",
-   "confidence": 0.7
-  },
-  "hash": "78c71a9968a3",
-  "image": {
-   "url": "https://media.denieuwekolk.nl/4e86b855-79f2-2d0d-0889-94a0c2b4981d/carnaval-ps-1-jpg-sd-high?crop=2105%2C1263%2C0%2C868&scale=1920&optimizer=image",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Carnaval",
-   "credit": "Foto: De Nieuwe Kolk (bios)",
-   "sourceUrl": "https://denieuwekolk.nl/bios/agenda/carnaval"
-  }
- },
- {
-  "id": "evt_ebf1d5e311924c",
-  "slug": "classics-donnie-darko-25th-anniversary-groningen-2026-12-05",
-  "title": "Classics: Donnie Darko - 25th Anniversary",
-  "occurrences": [
-   {
-    "date": "2026-12-05",
-    "endDate": null,
-    "startTime": "21:35",
-    "endTime": "23:38"
-   }
-  ],
-  "venue": {
-   "name": "Forum Groningen",
-   "city": "Groningen",
-   "lat": 53.2187,
-   "lon": 6.5701
-  },
-  "price": "Zie organisator",
-  "url": "https://forum.nl/nl/agenda/classics-donnie-darko-25th-anniversary?date=05-12-2026",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://forum.nl/nl/agenda/classics-donnie-darko-25th-anniversary?date=05-12-2026",
-    "host": "forum.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "film",
-  "kindLabel": "Film",
-  "tags": [],
-  "classification": {
-   "method": "trefwoord",
-   "reason": "trefwoord 'classics:'",
-   "confidence": 0.8
-  },
-  "hash": "9383a99914a3",
-  "image": {
-   "url": "https://static.forum.nl/cache/27922.27922/27922.jpg",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Classics: Donnie Darko - 25th Anniversary",
-   "credit": "Foto: Forum Groningen",
-   "sourceUrl": "https://forum.nl/nl/agenda/classics-donnie-darko-25th-anniversary?date=05-12-2026"
-  }
- },
- {
-  "id": "evt_1f787963ac8a64",
-  "slug": "violent-night-2-16-jr-assen-2026-12-05",
-  "title": "Violent Night 2 (16 jr.)",
-  "occurrences": [
-   {
-    "date": "2026-12-05",
-    "endDate": null,
-    "startTime": "21:50",
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "De Nieuwe Kolk",
-   "city": "Assen",
-   "lat": 52.994304,
-   "lon": 6.5586416
-  },
-  "price": "Zie organisator",
-  "url": "https://denieuwekolk.nl/bios/agenda/violent-night-2",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://denieuwekolk.nl/bios/agenda/violent-night-2",
-    "host": "denieuwekolk.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "film",
-  "kindLabel": "Film",
-  "tags": [],
-  "classification": {
-   "method": "organisator",
-   "reason": "de organisator zet het in de rubriek 'bios'",
-   "confidence": 0.7
-  },
-  "hash": "fbda2686757a",
-  "image": {
-   "url": "https://media.denieuwekolk.nl/f9fd49e2-f79a-dd61-ac5d-4cfb9c802c34/violent-night-2?crop=2425%2C1455%2C0%2C1192&scale=1920&optimizer=image",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Violent Night 2 (16 jr.)",
-   "credit": "Foto: De Nieuwe Kolk (bios)",
-   "sourceUrl": "https://denieuwekolk.nl/bios/agenda/violent-night-2"
   }
  },
  {
@@ -6912,6 +5293,55 @@
   }
  },
  {
+  "id": "evt_1f88e54835ce40",
+  "slug": "code-s-t-o-r-m-hondsrug-drouwen-2026-12-06",
+  "title": "Code S.T.O.R.M. - Hondsrug",
+  "occurrences": [
+   {
+    "date": "2026-12-06",
+    "endDate": null,
+    "startTime": null,
+    "endTime": null
+   }
+  ],
+  "venue": {
+   "name": "Buitencentrum Boomkroonpad",
+   "city": "Drouwen",
+   "lat": 52.949836,
+   "lon": 6.745159
+  },
+  "price": "Zie organisator",
+  "url": "https://www.staatsbosbeheer.nl/activiteiten/hondsrug/code-storm-hondsrug",
+  "status": "bevestigd door de organisator",
+  "sources": [
+   {
+    "type": "organisator",
+    "url": "https://www.staatsbosbeheer.nl/activiteiten/hondsrug/code-storm-hondsrug",
+    "host": "staatsbosbeheer.nl",
+    "seenAt": "2026-12-05"
+   }
+  ],
+  "kind": "natuur",
+  "kindLabel": "Natuur en buiten",
+  "tags": [
+   "buiten"
+  ],
+  "classification": {
+   "method": "organisator",
+   "reason": "trefwoord 'natuur' op de pagina van de organisator",
+   "confidence": 0.65
+  },
+  "hash": "1120be1d7cda",
+  "image": {
+   "url": "https://www.staatsbosbeheer.nl/-/media/hondsrug/hondsrug-code-storm.jpg",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij Code S.T.O.R.M. - Hondsrug",
+   "credit": "Foto: Staatsbosbeheer",
+   "sourceUrl": "https://www.staatsbosbeheer.nl/activiteiten/hondsrug/code-storm-hondsrug"
+  }
+ },
+ {
   "id": "evt_cd23ae5ac4b199",
   "slug": "de-das-in-het-midwolderbos-midwolda-2026-12-06",
   "title": "De das in het Midwolderbos",
@@ -7058,6 +5488,55 @@
    "alt": "Foto bij Dutch Classical Talent",
    "credit": "Foto: Stadsschouwburg de Harmonie",
    "sourceUrl": "https://harmonie.nl/agenda/dutch-classical-talent/52689"
+  }
+ },
+ {
+  "id": "evt_30e7b951d483fc",
+  "slug": "een-warme-winterwandeling-leeuwarden-2026-12-06",
+  "title": "Een warme winterwandeling",
+  "occurrences": [
+   {
+    "date": "2026-12-06",
+    "endDate": null,
+    "startTime": null,
+    "endTime": null
+   }
+  ],
+  "venue": {
+   "name": "Leeuwarden",
+   "city": "Leeuwarden",
+   "lat": 53.2051977,
+   "lon": 5.7934442
+  },
+  "price": "Zie organisator",
+  "url": "https://historischcentrumleeuwarden.nl/actueel/activiteiten/zaterdag-6-december-een-warme-winterwandeling",
+  "status": "bevestigd door de organisator",
+  "sources": [
+   {
+    "type": "organisator",
+    "url": "https://historischcentrumleeuwarden.nl/actueel/activiteiten/zaterdag-6-december-een-warme-winterwandeling",
+    "host": "historischcentrumleeuwarden.nl",
+    "seenAt": "2026-12-05"
+   }
+  ],
+  "kind": "natuur",
+  "kindLabel": "Natuur en buiten",
+  "tags": [
+   "buiten"
+  ],
+  "classification": {
+   "method": "trefwoord",
+   "reason": "trefwoord 'wandel'",
+   "confidence": 0.8
+  },
+  "hash": "5186c5fa7f71",
+  "image": {
+   "url": "https://historischcentrumleeuwarden.nl/images/Activiteiten/Winterwandeling.jpg",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij Een warme winterwandeling",
+   "credit": "Foto: Pier Pander Museum",
+   "sourceUrl": "https://historischcentrumleeuwarden.nl/actueel/activiteiten/zaterdag-6-december-een-warme-winterwandeling"
   }
  },
  {
@@ -7788,56 +6267,6 @@
   }
  },
  {
-  "id": "evt_899f9bb100b9d9",
-  "slug": "ngk-de-arke-drachten-drachten-2026-12-06",
-  "title": "NGK De Arke Drachten",
-  "occurrences": [
-   {
-    "date": "2026-12-06",
-    "endDate": null,
-    "startTime": null,
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "Drachten",
-   "city": "Drachten",
-   "lat": 53.10655219,
-   "lon": 6.09336216
-  },
-  "price": "Zie organisator",
-  "url": "https://www.arkedrachten.nl/onze-gemeente/",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://www.arkedrachten.nl/onze-gemeente/",
-    "host": "arkedrachten.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "overig",
-  "kindLabel": "Overig",
-  "tags": [],
-  "classification": {
-   "method": "geen",
-   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
-   "confidence": 0.2
-  },
-  "hash": "321330ae04be",
-  "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Drachten_041.JPG/1280px-Drachten_041.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "type": "wikimedia",
-   "match": "plaats",
-   "alt": "Drachten",
-   "credit": "Foto: Arch · Public domain · Wikimedia Commons",
-   "author": "Arch",
-   "license": "Public domain",
-   "licenseUrl": null,
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Drachten_041.JPG"
-  }
- },
- {
   "id": "evt_69f3bc2e5a05ad",
   "slug": "onk-pokerkampioenschap-westerlee-westerlee-2026-12-06",
   "title": "ONK Pokerkampioenschap Westerlee",
@@ -8511,9 +6940,9 @@
   }
  },
  {
-  "id": "evt_c6f3bae95efd88",
-  "slug": "wk-line-dance-assen-2026-12-06",
-  "title": "WK Line Dance",
+  "id": "evt_13dc08dfb88ee7",
+  "slug": "wc-line-dance-assen-2026-12-06",
+  "title": "WC Line Dance",
   "occurrences": [
    {
     "date": "2026-12-06",
@@ -8529,12 +6958,12 @@
    "lon": 6.5428525
   },
   "price": "Zie organisator",
-  "url": "https://www.debontewever.nl/nl/events/wk-line-dance",
+  "url": "https://www.debontewever.nl/en/business/conferences-and-events/wc-line-dance",
   "status": "bevestigd door de organisator",
   "sources": [
    {
     "type": "organisator",
-    "url": "https://www.debontewever.nl/nl/events/wk-line-dance",
+    "url": "https://www.debontewever.nl/en/business/conferences-and-events/wc-line-dance",
     "host": "debontewever.nl",
     "seenAt": "2026-12-05"
    }
@@ -8547,7 +6976,7 @@
    "reason": "trefwoord 'line dance'",
    "confidence": 0.8
   },
-  "hash": "1419a9912d54",
+  "hash": "9969e49de314",
   "image": {
    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Bonte_Wever.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "type": "wikimedia",
@@ -10749,15 +9178,15 @@
   },
   "hash": "37b97fa8d2cd",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Forum_Groningen_main_hall_with_crossing_escalators.jpg/1280px-Forum_Groningen_main_hall_with_crossing_escalators.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Groninger_Forum.jpg/1280px-Groninger_Forum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plek",
    "alt": "Forum Groningen",
-   "credit": "Foto: TravelPhotosNL · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "TravelPhotosNL",
+   "credit": "Foto: Rob Koster · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Rob Koster",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forum_Groningen_main_hall_with_crossing_escalators.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Groninger_Forum.jpg"
   }
  },
  {
@@ -15484,6 +13913,56 @@
   }
  },
  {
+  "id": "evt_7c9fccaad172e5",
+  "slug": "emder-wochenmarkt-krummhorn-2026-12-08",
+  "title": "Emder Wochenmarkt",
+  "occurrences": [
+   {
+    "date": "2026-12-08",
+    "endDate": null,
+    "startTime": "08:00",
+    "endTime": "13:00"
+   }
+  ],
+  "venue": {
+   "name": "Campener Leuchtturm",
+   "city": "Krummhörn",
+   "lat": 53.4057184,
+   "lon": 7.0155746
+  },
+  "price": "Zie organisator",
+  "url": "https://www.greetsiel.de/erlebnisse/veranstaltungskalender",
+  "status": "bevestigd door de organisator",
+  "sources": [
+   {
+    "type": "organisator",
+    "url": "https://www.greetsiel.de/erlebnisse/veranstaltungskalender",
+    "host": "greetsiel.de",
+    "seenAt": "2026-12-05"
+   }
+  ],
+  "kind": "markt",
+  "kindLabel": "Markt en beurs",
+  "tags": [],
+  "classification": {
+   "method": "trefwoord",
+   "reason": "trefwoord 'markt'",
+   "confidence": 0.8
+  },
+  "hash": "a8a21c6c4ecb",
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Das_Dorf_Hauen_bei_Greetsiel%2C_Gemeinde_Krummh%C3%B6rn%2C_Hauener_Ring.jpg/1280px-Das_Dorf_Hauen_bei_Greetsiel%2C_Gemeinde_Krummh%C3%B6rn%2C_Hauener_Ring.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "type": "wikimedia",
+   "match": "plaats",
+   "alt": "Krummhörn",
+   "credit": "Foto: Tremomini · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Tremomini",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Das_Dorf_Hauen_bei_Greetsiel,_Gemeinde_Krummh%C3%B6rn,_Hauener_Ring.jpg"
+  }
+ },
+ {
   "id": "evt_5dceb783774a8d",
   "slug": "bijbelverhalen-als-literatuur-emmen-2026-12-08",
   "title": "Bijbelverhalen als literatuur",
@@ -16108,15 +14587,15 @@
   },
   "hash": "981d03530536",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Forum_Groningen_tijdens_bouw.jpg/1280px-Forum_Groningen_tijdens_bouw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Forum_Groningen_main_hall_with_crossing_escalators.jpg/1280px-Forum_Groningen_main_hall_with_crossing_escalators.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plek",
    "alt": "Forum Groningen",
-   "credit": "Foto: Grunn050 · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Grunn050",
+   "credit": "Foto: TravelPhotosNL · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "TravelPhotosNL",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forum_Groningen_tijdens_bouw.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forum_Groningen_main_hall_with_crossing_escalators.jpg"
   }
  },
  {
@@ -16777,7 +15256,7 @@
   },
   "hash": "3df103b0c37c",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Forum_Groningen%2C_22_Augustus_2022_-_02.jpg/1280px-Forum_Groningen%2C_22_Augustus_2022_-_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Forum_Groningen%2C_22_Augustus_2022_-_01.jpg/1280px-Forum_Groningen%2C_22_Augustus_2022_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plek",
    "alt": "Forum Groningen",
@@ -16785,7 +15264,7 @@
    "author": "OlafJanssen",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forum_Groningen,_22_Augustus_2022_-_02.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forum_Groningen,_22_Augustus_2022_-_01.jpg"
   }
  },
  {
@@ -16926,15 +15405,15 @@
   },
   "hash": "f9f8b1700b85",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Forum_Groningen%2C_22_Augustus_2022_-_01.jpg/1280px-Forum_Groningen%2C_22_Augustus_2022_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Forum_Groningen_tijdens_bouw.jpg/1280px-Forum_Groningen_tijdens_bouw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plek",
    "alt": "Forum Groningen",
-   "credit": "Foto: OlafJanssen · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "OlafJanssen",
+   "credit": "Foto: Grunn050 · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Grunn050",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forum_Groningen,_22_Augustus_2022_-_01.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forum_Groningen_tijdens_bouw.jpg"
   }
  },
  {
@@ -20112,7 +18591,7 @@
   },
   "hash": "0757db9eb717",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Forum_Groningen%2C_22_Augustus_2022_-_03.jpg/1280px-Forum_Groningen%2C_22_Augustus_2022_-_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Forum_Groningen%2C_22_Augustus_2022_-_02.jpg/1280px-Forum_Groningen%2C_22_Augustus_2022_-_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plek",
    "alt": "Forum Groningen",
@@ -20120,7 +18599,7 @@
    "author": "OlafJanssen",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forum_Groningen,_22_Augustus_2022_-_03.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forum_Groningen,_22_Augustus_2022_-_02.jpg"
   }
  },
  {
@@ -21319,15 +19798,15 @@
   },
   "hash": "fc3825bafd2e",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Das_Dorf_Hauen_bei_Greetsiel%2C_Gemeinde_Krummh%C3%B6rn%2C_Hauener_Ring.jpg/1280px-Das_Dorf_Hauen_bei_Greetsiel%2C_Gemeinde_Krummh%C3%B6rn%2C_Hauener_Ring.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Sch%C3%B6pfwerk_Greetsiel.JPG/1280px-Sch%C3%B6pfwerk_Greetsiel.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Krummhörn",
-   "credit": "Foto: Tremomini · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Tremomini",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Das_Dorf_Hauen_bei_Greetsiel,_Gemeinde_Krummh%C3%B6rn,_Hauener_Ring.jpg"
+   "credit": "Foto: Pe-sa · CC BY-SA 3.0 · Wikimedia Commons",
+   "author": "Pe-sa",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sch%C3%B6pfwerk_Greetsiel.JPG"
   }
  },
  {
@@ -24108,15 +22587,15 @@
   },
   "hash": "de3a93b9992a",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Sch%C3%B6pfwerk_Greetsiel.JPG/1280px-Sch%C3%B6pfwerk_Greetsiel.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Stra%C3%9Fe_Richtung_Nordsee_20200911_DSC3504.jpg/1280px-Stra%C3%9Fe_Richtung_Nordsee_20200911_DSC3504.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Krummhörn",
-   "credit": "Foto: Pe-sa · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "Pe-sa",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sch%C3%B6pfwerk_Greetsiel.JPG"
+   "credit": "Foto: PantheraLeo1359531 · CC BY 4.0 · Wikimedia Commons",
+   "author": "PantheraLeo1359531",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stra%C3%9Fe_Richtung_Nordsee_20200911_DSC3504.jpg"
   }
  },
  {
@@ -27535,7 +26014,7 @@
     "type": "organisator",
     "url": "https://marrumonline.nl/evenement/kerstmarkt-op-station-marrum/",
     "host": "marrumonline.nl",
-    "seenAt": "2026-11-30"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "markt",
@@ -28764,6 +27243,53 @@
   }
  },
  {
+  "id": "evt_9007847c0af54d",
+  "slug": "workshop-borrelplank-pimpen-gramsbergen-2026-12-11",
+  "title": "Workshop Borrelplank Pimpen",
+  "occurrences": [
+   {
+    "date": "2026-12-11",
+    "endDate": null,
+    "startTime": null,
+    "endTime": null
+   }
+  ],
+  "venue": {
+   "name": "Gramsbergen",
+   "city": "Gramsbergen",
+   "lat": 52.6103,
+   "lon": 6.6728
+  },
+  "price": "Zie organisator",
+  "url": "https://www.gramsbergen.nl/event/workshop-borrelplank-pimpen/",
+  "status": "bevestigd door de organisator",
+  "sources": [
+   {
+    "type": "organisator",
+    "url": "https://www.gramsbergen.nl/event/workshop-borrelplank-pimpen/",
+    "host": "gramsbergen.nl",
+    "seenAt": "2026-12-05"
+   }
+  ],
+  "kind": "lezing",
+  "kindLabel": "Lezing en workshop",
+  "tags": [],
+  "classification": {
+   "method": "trefwoord",
+   "reason": "trefwoord 'workshop'",
+   "confidence": 0.8
+  },
+  "hash": "ba250d82a730",
+  "image": {
+   "url": "https://www.gramsbergen.nl/wp-content/uploads/2026/12/Scherm­afbeelding-2026-12-02-om-15.29.44.jpg",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij Workshop Borrelplank Pimpen",
+   "credit": "Foto: Gramsbergen",
+   "sourceUrl": "https://www.gramsbergen.nl/event/workshop-borrelplank-pimpen/"
+  }
+ },
+ {
   "id": "evt_49c8bb8a69c280",
   "slug": "workshop-punch-needling-workum-2026-12-11",
   "title": "Workshop Punch Needling",
@@ -29723,12 +28249,12 @@
    "lon": 6.5367
   },
   "price": "Zie organisator",
-  "url": "https://hooghalen.nu/cdn-cgi/l/email-protection#8aebe9fee3fce3feefe3feefe4eee5f8faf9e2ffe3f9e2e5e5ede2ebe6efe4caede7ebe3e6a4e9e5e7",
+  "url": "https://hooghalen.nu/cdn-cgi/l/email-protection#accdcfd8c5dac5d8c9c5d8c9c2c8c3dedcdfc4d9c5dfc4c3c3cbc4cdc0c9c2eccbc1cdc5c082cfc3c1",
   "status": "bevestigd door de organisator",
   "sources": [
    {
     "type": "organisator",
-    "url": "https://hooghalen.nu/cdn-cgi/l/email-protection#8aebe9fee3fce3feefe3feefe4eee5f8faf9e2ffe3f9e2e5e5ede2ebe6efe4caede7ebe3e6a4e9e5e7",
+    "url": "https://hooghalen.nu/cdn-cgi/l/email-protection#accdcfd8c5dac5d8c9c5d8c9c2c8c3dedcdfc4d9c5dfc4c3c3cbc4cdc0c9c2eccbc1cdc5c082cfc3c1",
     "host": "hooghalen.nu",
     "seenAt": "2026-12-05"
    }
@@ -29741,7 +28267,7 @@
    "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
    "confidence": 0.2
   },
-  "hash": "856867ed50f2",
+  "hash": "e7da7960a3d9",
   "image": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Dennerode.JPG/1280px-Dennerode.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
@@ -30053,6 +28579,53 @@
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fraeylemaborg_-_Slochteren_21.JPG"
+  }
+ },
+ {
+  "id": "evt_d89e936c7d15ed",
+  "slug": "benefiet-kerstlichtjestocht-stay-pray-suwald-2026-12-11",
+  "title": "Benefiet Kerstlichtjestocht - Stay & Pray",
+  "occurrences": [
+   {
+    "date": "2026-12-11",
+    "endDate": null,
+    "startTime": "18:00",
+    "endTime": "20:00"
+   }
+  ],
+  "venue": {
+   "name": "Suwâld",
+   "city": "Suwâld",
+   "lat": 53.1781,
+   "lon": 5.9269
+  },
+  "price": "Zie organisator",
+  "url": "https://suwald.nl/evenement/benefiet-kerstlichtjestocht-stay-pray",
+  "status": "bevestigd door de organisator",
+  "sources": [
+   {
+    "type": "organisator",
+    "url": "https://suwald.nl/evenement/benefiet-kerstlichtjestocht-stay-pray",
+    "host": "suwald.nl",
+    "seenAt": "2026-12-05"
+   }
+  ],
+  "kind": "feest",
+  "kindLabel": "Feest en kermis",
+  "tags": [],
+  "classification": {
+   "method": "trefwoord",
+   "reason": "trefwoord 'lichtjes'",
+   "confidence": 0.8
+  },
+  "hash": "727f58a81849",
+  "image": {
+   "url": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/suwald/library/variants/dHq8cMazcYh2gt7zQQ1hm6yELRZaPL5Et139sQAl-l.webp",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij Benefiet Kerstlichtjestocht - Stay & Pray",
+   "credit": "Foto: Suwâld",
+   "sourceUrl": "https://suwald.nl/evenement/benefiet-kerstlichtjestocht-stay-pray"
   }
  },
  {
@@ -30523,7 +29096,7 @@
     "type": "organisator",
     "url": "https://marrumonline.nl/evenement/kerstkaartknutselavond/",
     "host": "marrumonline.nl",
-    "seenAt": "2026-11-30"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "kinderen",
@@ -31957,8 +30530,9 @@
   "venue": {
    "name": "Kultuerhús Klameare",
    "city": "Workum",
-   "lat": 52.97476196,
-   "lon": 5.40091456
+   "lat": 52.9775,
+   "lon": 5.445,
+   "pin": "plaats"
   },
   "price": "Zie organisator",
   "url": "https://klameare-workum.nl/event/the-diamond-baritones-wonderland/",
@@ -31985,7 +30559,7 @@
    "reason": "trefwoord 'feest' op de pagina van de organisator",
    "confidence": 0.65
   },
-  "hash": "c4255844008a",
+  "hash": "d2d61f373499",
   "image": {
    "url": "https://klameare-workum.nl/wp-content/uploads/2026/09/19.12.2026__The_Diamond_Baritones_-_Wonderland_5-5215aa38.png",
    "type": "organisator",
@@ -44002,15 +42576,15 @@
   },
   "hash": "d4dd4f794423",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Stra%C3%9Fe_Richtung_Nordsee_20200911_DSC3504.jpg/1280px-Stra%C3%9Fe_Richtung_Nordsee_20200911_DSC3504.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Beningaburg37.JPG/1280px-Beningaburg37.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Krummhörn",
-   "credit": "Foto: PantheraLeo1359531 · CC BY 4.0 · Wikimedia Commons",
-   "author": "PantheraLeo1359531",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stra%C3%9Fe_Richtung_Nordsee_20200911_DSC3504.jpg"
+   "credit": "Foto: User:Matthias Süßen · CC BY 3.0 · Wikimedia Commons",
+   "author": "User:Matthias Süßen",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beningaburg37.JPG"
   }
  },
  {
@@ -44335,7 +42909,7 @@
     "type": "organisator",
     "url": "https://historischcentrumleeuwarden.nl/actueel/activiteiten/zondag-13-december-redbad-visser-over-game-of-thrones-in-friesland",
     "host": "historischcentrumleeuwarden.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "lezing",
@@ -45678,7 +44252,7 @@
   }
  },
  {
-  "id": "evt_642f879a5ab293_646f190f980d",
+  "id": "evt_642f879a5ab293",
   "slug": "andre-rieu-s-2026-christmas-concert-let-it-snow-assen-2026-12-13",
   "title": "André Rieu's 2026 Christmas Concert: Let It Snow",
   "occurrences": [
@@ -46880,7 +45454,7 @@
     "type": "organisator",
     "url": "https://marrumonline.nl/evenement/kerstconcert-joy-for-people/",
     "host": "marrumonline.nl",
-    "seenAt": "2026-11-30"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "muziek",
@@ -47629,6 +46203,56 @@
   }
  },
  {
+  "id": "evt_2b027c6abd353d",
+  "slug": "andre-rieu-s-2026-christmas-concert-let-it-snow-assen-2026-12-14",
+  "title": "André Rieu's 2026 Christmas Concert: Let It Snow",
+  "occurrences": [
+   {
+    "date": "2026-12-14",
+    "endDate": null,
+    "startTime": "14:00",
+    "endTime": null
+   }
+  ],
+  "venue": {
+   "name": "De Nieuwe Kolk",
+   "city": "Assen",
+   "lat": 52.994304,
+   "lon": 6.5586416
+  },
+  "price": "Zie organisator",
+  "url": "https://denieuwekolk.nl/bios/agenda/andre-rieus-2026-christmas-concert-let-it-snow",
+  "status": "bevestigd door de organisator",
+  "sources": [
+   {
+    "type": "organisator",
+    "url": "https://denieuwekolk.nl/bios/agenda/andre-rieus-2026-christmas-concert-let-it-snow",
+    "host": "denieuwekolk.nl",
+    "seenAt": "2026-12-05"
+   }
+  ],
+  "kind": "muziek",
+  "kindLabel": "Muziek",
+  "tags": [],
+  "classification": {
+   "method": "trefwoord",
+   "reason": "trefwoord 'concert'",
+   "confidence": 0.8
+  },
+  "hash": "616de906bf60",
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/DNK_Assen_2021.jpg/1280px-DNK_Assen_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "type": "wikimedia",
+   "match": "plek",
+   "alt": "De Nieuwe Kolk",
+   "credit": "Foto: Richard Broekhuijzen · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Richard Broekhuijzen",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:DNK_Assen_2021.jpg"
+  }
+ },
+ {
   "id": "evt_d9480be11335c2",
   "slug": "kerst-in-de-klinker-winschoten-2026-12-14",
   "title": "Kerst in de Klinker",
@@ -47728,56 +46352,6 @@
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Avondmaalsbeker_en_drinkkan,_in_bezit_van_Mevrouw_de_Weduwe_Schuizinga_-_Zuidhorn_-_20225488_-_RCE.jpg"
-  }
- },
- {
-  "id": "evt_665b26e5ad3916",
-  "slug": "laatbloeier-assen-2026-12-14",
-  "title": "Laatbloeier",
-  "occurrences": [
-   {
-    "date": "2026-12-14",
-    "endDate": null,
-    "startTime": "14:00",
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "De Nieuwe Kolk",
-   "city": "Assen",
-   "lat": 52.994304,
-   "lon": 6.5586416
-  },
-  "price": "Zie organisator",
-  "url": "https://denieuwekolk.nl/bios/agenda/laatbloeier",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://denieuwekolk.nl/bios/agenda/laatbloeier",
-    "host": "denieuwekolk.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "film",
-  "kindLabel": "Film",
-  "tags": [],
-  "classification": {
-   "method": "organisator",
-   "reason": "de organisator zet het in de rubriek 'bios'",
-   "confidence": 0.7
-  },
-  "hash": "9d6f4f41341d",
-  "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/DNK_Assen_2021.jpg/1280px-DNK_Assen_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "type": "wikimedia",
-   "match": "plek",
-   "alt": "De Nieuwe Kolk",
-   "credit": "Foto: Richard Broekhuijzen · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Richard Broekhuijzen",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:DNK_Assen_2021.jpg"
   }
  },
  {
@@ -49935,12 +48509,12 @@
    "lon": 6.5367
   },
   "price": "Zie organisator",
-  "url": "https://hooghalen.nu/cdn-cgi/l/email-protection#ddaeb8beafb8a9bcafb4ae9dbcb9abb8b3b9b2f3b3b1",
+  "url": "https://hooghalen.nu/cdn-cgi/l/email-protection#5625333524332237243f25163732203338323978383a",
   "status": "bevestigd door de organisator",
   "sources": [
    {
     "type": "organisator",
-    "url": "https://hooghalen.nu/cdn-cgi/l/email-protection#ddaeb8beafb8a9bcafb4ae9dbcb9abb8b3b9b2f3b3b1",
+    "url": "https://hooghalen.nu/cdn-cgi/l/email-protection#5625333524332237243f25163732203338323978383a",
     "host": "hooghalen.nu",
     "seenAt": "2026-12-05"
    }
@@ -49953,7 +48527,7 @@
    "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
    "confidence": 0.2
   },
-  "hash": "28c048e6fbf7",
+  "hash": "41b71ea0a163",
   "image": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/20220412_De_bosvlinder_Hooghalen.jpg/1280px-20220412_De_bosvlinder_Hooghalen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
@@ -52962,15 +51536,15 @@
   },
   "hash": "24cc74ca1760",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Groninger_Forum.jpg/1280px-Groninger_Forum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Forum_Groningen%2C_22_Augustus_2022_-_03.jpg/1280px-Forum_Groningen%2C_22_Augustus_2022_-_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plek",
    "alt": "Forum Groningen",
-   "credit": "Foto: Rob Koster · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Rob Koster",
+   "credit": "Foto: OlafJanssen · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "OlafJanssen",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Groninger_Forum.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forum_Groningen,_22_Augustus_2022_-_03.jpg"
   }
  },
  {
@@ -54524,7 +53098,7 @@
     "type": "organisator",
     "url": "https://marrumonline.nl/evenement/krystkuier-skoalle-en-tsjerke-%f0%9f%ab%8f/",
     "host": "marrumonline.nl",
-    "seenAt": "2026-11-30"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "natuur",
@@ -71425,6 +69999,53 @@
   }
  },
  {
+  "id": "evt_cebc14fda3fb4c",
+  "slug": "kerst-sing-in-de-eendracht-marrum-2026-12-20",
+  "title": "Kerst sing-in De Eendracht",
+  "occurrences": [
+   {
+    "date": "2026-12-20",
+    "endDate": null,
+    "startTime": "16:00",
+    "endTime": "17:00"
+   }
+  ],
+  "venue": {
+   "name": "Godeharduskerk",
+   "city": "Marrum",
+   "lat": 53.3222,
+   "lon": 5.8014
+  },
+  "price": "Zie organisator",
+  "url": "https://marrumonline.nl/evenement/kerst-sing-in-de-eendracht/",
+  "status": "bevestigd door de organisator",
+  "sources": [
+   {
+    "type": "organisator",
+    "url": "https://marrumonline.nl/evenement/kerst-sing-in-de-eendracht/",
+    "host": "marrumonline.nl",
+    "seenAt": "2026-12-05"
+   }
+  ],
+  "kind": "overig",
+  "kindLabel": "Overig",
+  "tags": [],
+  "classification": {
+   "method": "geen",
+   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
+   "confidence": 0.2
+  },
+  "hash": "9eef541e0928",
+  "image": {
+   "url": "https://marrumonline.nl/wp-content/uploads/2026/12/26396285-0c92-4514-aa2b-847eb911f93e.jpeg",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij Kerst sing-in De Eendracht",
+   "credit": "Foto: Marrum Online",
+   "sourceUrl": "https://marrumonline.nl/evenement/kerst-sing-in-de-eendracht/"
+  }
+ },
+ {
   "id": "evt_879197c593fea7",
   "slug": "krystbarren-in-us-doarpshus-terwispel-2026-12-20",
   "title": "Krystbarren in Us Doarpshûs",
@@ -71536,8 +70157,9 @@
   "venue": {
    "name": "Kultuerhús Klameare",
    "city": "Workum",
-   "lat": 52.97476196,
-   "lon": 5.40091456
+   "lat": 52.9775,
+   "lon": 5.445,
+   "pin": "plaats"
   },
   "price": "Zie organisator",
   "url": "https://klameare-workum.nl/event/we-try-john-mayer-2/",
@@ -71558,7 +70180,7 @@
    "reason": "trefwoord 'band' op de pagina van de organisator",
    "confidence": 0.65
   },
-  "hash": "6a83bc06bdbf",
+  "hash": "8d1dbde82542",
   "image": {
    "url": "https://klameare-workum.nl/wp-content/uploads/2026/06/we-try-johnn.jpg",
    "type": "organisator",
@@ -75944,7 +74566,7 @@
     "type": "organisator",
     "url": "https://marrumonline.nl/evenement/darttoernooi-vv-marrum-jeugdleden/",
     "host": "marrumonline.nl",
-    "seenAt": "2026-11-30"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "sport",
@@ -81281,8 +79903,9 @@
   "venue": {
    "name": "Kultuerhús Klameare",
    "city": "Workum",
-   "lat": 52.97476196,
-   "lon": 5.40091456
+   "lat": 52.9775,
+   "lon": 5.445,
+   "pin": "plaats"
   },
   "price": "Zie organisator",
   "url": "https://klameare-workum.nl/event/kerstklappers-kerstavond-2026/",
@@ -81303,7 +79926,7 @@
    "reason": "website klameare-workum.nl",
    "confidence": 0.6
   },
-  "hash": "64dd4784b94d",
+  "hash": "c1ddcb4db0c2",
   "image": {
    "url": "https://klameare-workum.nl/wp-content/uploads/2026/07/IMG_6378.jpeg",
    "type": "organisator",
@@ -82191,9 +80814,9 @@
   }
  },
  {
-  "id": "evt_2845345c8cd3ba",
-  "slug": "spring-festival-assen-2026-12-25",
-  "title": "Spring festival",
+  "id": "evt_48499d4b553f83",
+  "slug": "springfestijn-assen-2026-12-25",
+  "title": "Springfestijn",
   "occurrences": [
    {
     "date": "2026-12-25",
@@ -82209,35 +80832,39 @@
    "lon": 6.56056,
    "pin": "plaats"
   },
-  "price": "Zie organisator",
-  "url": "https://www.debontewever.nl/en/business/conferences-and-events/spring-festival",
+  "price": "EUR 7.45",
+  "url": "https://www.debontewever.nl/nl/events/springfestijn",
   "status": "bevestigd door de organisator",
   "sources": [
    {
     "type": "organisator",
-    "url": "https://www.debontewever.nl/en/business/conferences-and-events/spring-festival",
+    "url": "https://www.debontewever.nl/nl/events/springfestijn",
     "host": "debontewever.nl",
     "seenAt": "2026-12-05"
    }
   ],
-  "kind": "sport",
-  "kindLabel": "Sport",
+  "kind": "kinderen",
+  "kindLabel": "Kinderen en familie",
   "tags": [
+   "kinderen",
    "meerdaags"
   ],
   "classification": {
    "method": "organisator",
-   "reason": "trefwoord 'obstacle' op de pagina van de organisator",
+   "reason": "trefwoord 'springkussen' op de pagina van de organisator",
    "confidence": 0.65
   },
-  "hash": "ff6234c51936",
+  "hash": "a1cf240a65f0",
   "image": {
-   "url": "https://s3.eu-central-1.amazonaws.com/media.2025.debontewever.nl/media/12206/20251227_134924.jpg",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Spring festival",
-   "credit": "Foto: De Bonte Wever",
-   "sourceUrl": "https://www.debontewever.nl/en/business/conferences-and-events/spring-festival"
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Bonte_Wever.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "type": "wikimedia",
+   "match": "plek",
+   "alt": "De Bonte Wever",
+   "credit": "Foto: Ronn · Public domain · Wikimedia Commons",
+   "author": "Ronn",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bonte_Wever.jpg"
   }
  },
  {
@@ -82355,8 +80982,9 @@
   "venue": {
    "name": "Kerkgebouw",
    "city": "Winschoten",
-   "lat": 53.14063765,
-   "lon": 7.03498977
+   "lat": 53.15,
+   "lon": 7.03333,
+   "pin": "plaats"
   },
   "price": "Zie organisator",
   "url": "https://www.baptisten-winschoten.nl/item/kerstviering-4/",
@@ -82383,7 +81011,7 @@
    "reason": "trefwoord 'koffie' op de pagina van de organisator",
    "confidence": 0.65
   },
-  "hash": "d9f0c4560640",
+  "hash": "6bf6ec989162",
   "image": {
    "url": "https://www.bantega.net/media/pages/agenda/kerstviering-2026/38326af347-1791535737/kerstviering-900x600-crop.jpg",
    "type": "organisator",
@@ -84050,7 +82678,7 @@
     "type": "organisator",
     "url": "https://historischcentrumleeuwarden.nl/actueel/activiteiten/zaterdag-26-december-filmvertoning-winter-in-leeuwarden-met-toelichting-door-ad-fahner",
     "host": "historischcentrumleeuwarden.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "film",
@@ -85371,7 +83999,7 @@
     "type": "organisator",
     "url": "https://historischcentrumleeuwarden.nl/actueel/activiteiten/zondag-27-december-winterwandeling-door-bearn-bilker",
     "host": "historischcentrumleeuwarden.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "natuur",
@@ -86143,6 +84771,55 @@
    "license": "CC0",
    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
    "sourceUrl": "https://commons.wikimedia.org/wiki/File:20160923_Sculptuur2_Hoofdweg_bij_PI_Veenhuizen.jpg"
+  }
+ },
+ {
+  "id": "evt_850ade41027fd9",
+  "slug": "winterwandeling-de-duikelaar-staat-stil-bij-de-hongerwinter-nieuwlande-2026-12-2",
+  "title": "Winterwandeling: De Duikelaar staat stil bij de Hongerwinter",
+  "occurrences": [
+   {
+    "date": "2026-12-27",
+    "endDate": null,
+    "startTime": "14:00",
+    "endTime": "15:00"
+   }
+  ],
+  "venue": {
+   "name": "Onderduikersmuseum de Duikelaar",
+   "city": "Nieuwlande",
+   "lat": 52.69223317,
+   "lon": 6.6176985
+  },
+  "price": "Zie organisator",
+  "url": "https://museumnieuwlande.nl/activiteit/winterwandeling-de-duikelaar-staat-stil-bij-de-hongerwinter/",
+  "status": "bevestigd door de organisator",
+  "sources": [
+   {
+    "type": "organisator",
+    "url": "https://museumnieuwlande.nl/activiteit/winterwandeling-de-duikelaar-staat-stil-bij-de-hongerwinter/",
+    "host": "museumnieuwlande.nl",
+    "seenAt": "2026-12-05"
+   }
+  ],
+  "kind": "natuur",
+  "kindLabel": "Natuur en buiten",
+  "tags": [
+   "buiten"
+  ],
+  "classification": {
+   "method": "trefwoord",
+   "reason": "trefwoord 'wandel'",
+   "confidence": 0.8
+  },
+  "hash": "f9f6d2155356",
+  "image": {
+   "url": "https://museumnieuwlande.nl/wp-content/uploads/2026/07/Wandeling-met-gids.jpg",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij Winterwandeling: De Duikelaar staat stil bij de Hongerwinter",
+   "credit": "Foto: Onderduikersmuseum de Duikelaar",
+   "sourceUrl": "https://museumnieuwlande.nl/activiteit/winterwandeling-de-duikelaar-staat-stil-bij-de-hongerwinter/"
   }
  },
  {
@@ -87589,15 +86266,15 @@
   },
   "hash": "57d07d891f1e",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Forum_Groningen%2C_22_Augustus_2022_-_01.jpg/1280px-Forum_Groningen%2C_22_Augustus_2022_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Forum_Groningen_tijdens_bouw.jpg/1280px-Forum_Groningen_tijdens_bouw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plek",
    "alt": "Forum Groningen",
-   "credit": "Foto: OlafJanssen · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "OlafJanssen",
+   "credit": "Foto: Grunn050 · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Grunn050",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forum_Groningen,_22_Augustus_2022_-_01.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forum_Groningen_tijdens_bouw.jpg"
   }
  },
  {
@@ -87839,15 +86516,15 @@
   },
   "hash": "cce55b737400",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Forum_Groningen_main_hall_with_crossing_escalators.jpg/1280px-Forum_Groningen_main_hall_with_crossing_escalators.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Groninger_Forum.jpg/1280px-Groninger_Forum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plek",
    "alt": "Forum Groningen",
-   "credit": "Foto: TravelPhotosNL · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "TravelPhotosNL",
+   "credit": "Foto: Rob Koster · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Rob Koster",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forum_Groningen_main_hall_with_crossing_escalators.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Groninger_Forum.jpg"
   }
  },
  {
@@ -88036,15 +86713,15 @@
   },
   "hash": "7ce42292936a",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Forum_Groningen_tijdens_bouw.jpg/1280px-Forum_Groningen_tijdens_bouw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Forum_Groningen_main_hall_with_crossing_escalators.jpg/1280px-Forum_Groningen_main_hall_with_crossing_escalators.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plek",
    "alt": "Forum Groningen",
-   "credit": "Foto: Grunn050 · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Grunn050",
+   "credit": "Foto: TravelPhotosNL · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "TravelPhotosNL",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forum_Groningen_tijdens_bouw.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forum_Groningen_main_hall_with_crossing_escalators.jpg"
   }
  },
  {
@@ -89065,7 +87742,7 @@
     "type": "organisator",
     "url": "https://historischcentrumleeuwarden.nl/actueel/activiteiten/dinsdag-29-december-winterwandeling-door-bearn-bilker",
     "host": "historischcentrumleeuwarden.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "natuur",
@@ -89326,7 +88003,7 @@
   },
   "hash": "56d07a397f5f",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Forum_Groningen%2C_22_Augustus_2022_-_03.jpg/1280px-Forum_Groningen%2C_22_Augustus_2022_-_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Forum_Groningen%2C_22_Augustus_2022_-_02.jpg/1280px-Forum_Groningen%2C_22_Augustus_2022_-_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plek",
    "alt": "Forum Groningen",
@@ -89334,7 +88011,7 @@
    "author": "OlafJanssen",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forum_Groningen,_22_Augustus_2022_-_03.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forum_Groningen,_22_Augustus_2022_-_02.jpg"
   }
  },
  {
@@ -89575,7 +88252,7 @@
   },
   "hash": "c65770fce87d",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Forum_Groningen%2C_22_Augustus_2022_-_02.jpg/1280px-Forum_Groningen%2C_22_Augustus_2022_-_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Forum_Groningen%2C_22_Augustus_2022_-_01.jpg/1280px-Forum_Groningen%2C_22_Augustus_2022_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plek",
    "alt": "Forum Groningen",
@@ -89583,7 +88260,7 @@
    "author": "OlafJanssen",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forum_Groningen,_22_Augustus_2022_-_02.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forum_Groningen,_22_Augustus_2022_-_01.jpg"
   }
  },
  {
@@ -89973,15 +88650,15 @@
   },
   "hash": "f2400ea91367",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Groninger_Forum.jpg/1280px-Groninger_Forum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Forum_Groningen%2C_22_Augustus_2022_-_03.jpg/1280px-Forum_Groningen%2C_22_Augustus_2022_-_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plek",
    "alt": "Forum Groningen",
-   "credit": "Foto: Rob Koster · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Rob Koster",
+   "credit": "Foto: OlafJanssen · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "OlafJanssen",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Groninger_Forum.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forum_Groningen,_22_Augustus_2022_-_03.jpg"
   }
  },
  {
@@ -91175,32 +89852,85 @@
    "lon": 6.5428525
   },
   "price": "Zie organisator",
-  "url": "https://www.debontewever.nl/en/business/conferences-and-events/spring-festival",
+  "url": "https://shop.paylogic.com/0126a62645a44262b6ab32a4f25fb23d",
   "status": "bevestigd door de organisator",
   "sources": [
    {
     "type": "organisator",
-    "url": "https://www.debontewever.nl/en/business/conferences-and-events/spring-festival",
-    "host": "debontewever.nl",
+    "url": "https://shop.paylogic.com/0126a62645a44262b6ab32a4f25fb23d",
+    "host": "shop.paylogic.com",
     "seenAt": "2026-12-05"
    }
   ],
-  "kind": "sport",
-  "kindLabel": "Sport",
+  "kind": "overig",
+  "kindLabel": "Overig",
   "tags": [],
   "classification": {
-   "method": "organisator",
-   "reason": "trefwoord 'obstacle' op de pagina van de organisator",
-   "confidence": 0.65
+   "method": "geen",
+   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
+   "confidence": 0.2
   },
-  "hash": "21f2d49380fb",
+  "hash": "bf1f7a1e33f8",
   "image": {
-   "url": "https://s3.eu-central-1.amazonaws.com/media.2025.debontewever.nl/media/12206/20251227_134924.jpg",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Spring festival",
-   "credit": "Foto: De Bonte Wever",
-   "sourceUrl": "https://www.debontewever.nl/en/business/conferences-and-events/spring-festival"
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Bonte_Wever.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "type": "wikimedia",
+   "match": "plek",
+   "alt": "De Bonte Wever",
+   "credit": "Foto: Ronn · Public domain · Wikimedia Commons",
+   "author": "Ronn",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bonte_Wever.jpg"
+  }
+ },
+ {
+  "id": "evt_786e08f5988b66",
+  "slug": "springfestijn-assen-2026-12-30",
+  "title": "Springfestijn",
+  "occurrences": [
+   {
+    "date": "2026-12-30",
+    "endDate": null,
+    "startTime": null,
+    "endTime": null
+   }
+  ],
+  "venue": {
+   "name": "De Bonte Wever",
+   "city": "Assen",
+   "lat": 52.9840952,
+   "lon": 6.5428525
+  },
+  "price": "Zie organisator",
+  "url": "https://shop.paylogic.com/0126a62645a44262b6ab32a4f25fb23d",
+  "status": "bevestigd door de organisator",
+  "sources": [
+   {
+    "type": "organisator",
+    "url": "https://shop.paylogic.com/0126a62645a44262b6ab32a4f25fb23d",
+    "host": "shop.paylogic.com",
+    "seenAt": "2026-12-05"
+   }
+  ],
+  "kind": "overig",
+  "kindLabel": "Overig",
+  "tags": [],
+  "classification": {
+   "method": "geen",
+   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
+   "confidence": 0.2
+  },
+  "hash": "51c751c66e70",
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Bonte_Wever.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "type": "wikimedia",
+   "match": "plek",
+   "alt": "De Bonte Wever",
+   "credit": "Foto: Ronn · Public domain · Wikimedia Commons",
+   "author": "Ronn",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bonte_Wever.jpg"
   }
  },
  {
@@ -91586,15 +90316,15 @@
   },
   "hash": "96404daf8b99",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Forum_Groningen%2C_22_Augustus_2022_-_01.jpg/1280px-Forum_Groningen%2C_22_Augustus_2022_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Forum_Groningen_tijdens_bouw.jpg/1280px-Forum_Groningen_tijdens_bouw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plek",
    "alt": "Forum Groningen",
-   "credit": "Foto: OlafJanssen · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "OlafJanssen",
+   "credit": "Foto: Grunn050 · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Grunn050",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forum_Groningen,_22_Augustus_2022_-_01.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forum_Groningen_tijdens_bouw.jpg"
   }
  },
  {
@@ -91940,15 +90670,15 @@
   },
   "hash": "ce7f0413948a",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Forum_Groningen_main_hall_with_crossing_escalators.jpg/1280px-Forum_Groningen_main_hall_with_crossing_escalators.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Groninger_Forum.jpg/1280px-Groninger_Forum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plek",
    "alt": "Forum Groningen",
-   "credit": "Foto: TravelPhotosNL · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "TravelPhotosNL",
+   "credit": "Foto: Rob Koster · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Rob Koster",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forum_Groningen_main_hall_with_crossing_escalators.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Groninger_Forum.jpg"
   }
  },
  {
@@ -92090,15 +90820,15 @@
   },
   "hash": "4ba305e5d0d4",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Forum_Groningen_tijdens_bouw.jpg/1280px-Forum_Groningen_tijdens_bouw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Forum_Groningen_main_hall_with_crossing_escalators.jpg/1280px-Forum_Groningen_main_hall_with_crossing_escalators.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plek",
    "alt": "Forum Groningen",
-   "credit": "Foto: Grunn050 · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Grunn050",
+   "credit": "Foto: TravelPhotosNL · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "TravelPhotosNL",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forum_Groningen_tijdens_bouw.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forum_Groningen_main_hall_with_crossing_escalators.jpg"
   }
  },
  {
@@ -94265,15 +92995,15 @@
   },
   "hash": "5ef4219d170f",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Beningaburg37.JPG/1280px-Beningaburg37.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Bienenst%C3%B6cke_%28Magazinbeuten%29_Rapsfeld_Krummh%C3%B6rn_%282023%29.jpg/1280px-Bienenst%C3%B6cke_%28Magazinbeuten%29_Rapsfeld_Krummh%C3%B6rn_%282023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Krummhörn",
-   "credit": "Foto: User:Matthias Süßen · CC BY 3.0 · Wikimedia Commons",
-   "author": "User:Matthias Süßen",
-   "license": "CC BY 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beningaburg37.JPG"
+   "credit": "Foto: JoachimKohler-HB · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "JoachimKohler-HB",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bienenst%C3%B6cke_(Magazinbeuten)_Rapsfeld_Krummh%C3%B6rn_(2023).jpg"
   }
  },
  {
@@ -94606,7 +93336,7 @@
   },
   "hash": "e34f806d6768",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Forum_Groningen%2C_22_Augustus_2022_-_02.jpg/1280px-Forum_Groningen%2C_22_Augustus_2022_-_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Forum_Groningen%2C_22_Augustus_2022_-_01.jpg/1280px-Forum_Groningen%2C_22_Augustus_2022_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plek",
    "alt": "Forum Groningen",
@@ -94614,7 +93344,7 @@
    "author": "OlafJanssen",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forum_Groningen,_22_Augustus_2022_-_02.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forum_Groningen,_22_Augustus_2022_-_01.jpg"
   }
  },
  {
@@ -95614,7 +94344,7 @@
   },
   "hash": "ee25f0ea8777",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Forum_Groningen%2C_22_Augustus_2022_-_03.jpg/1280px-Forum_Groningen%2C_22_Augustus_2022_-_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Forum_Groningen%2C_22_Augustus_2022_-_02.jpg/1280px-Forum_Groningen%2C_22_Augustus_2022_-_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plek",
    "alt": "Forum Groningen",
@@ -95622,7 +94352,7 @@
    "author": "OlafJanssen",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forum_Groningen,_22_Augustus_2022_-_03.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forum_Groningen,_22_Augustus_2022_-_02.jpg"
   }
  },
  {
@@ -96497,15 +95227,15 @@
   },
   "hash": "70ee10b8aa7d",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Bienenst%C3%B6cke_%28Magazinbeuten%29_Rapsfeld_Krummh%C3%B6rn_%282023%29.jpg/1280px-Bienenst%C3%B6cke_%28Magazinbeuten%29_Rapsfeld_Krummh%C3%B6rn_%282023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Blick_auf_Leuchtturm_vom_Deich_bei_Krummh%C3%B6rn_%28Zollweg%29_-_panoramio.jpg/1280px-Blick_auf_Leuchtturm_vom_Deich_bei_Krummh%C3%B6rn_%28Zollweg%29_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Krummhörn",
-   "credit": "Foto: JoachimKohler-HB · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "JoachimKohler-HB",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bienenst%C3%B6cke_(Magazinbeuten)_Rapsfeld_Krummh%C3%B6rn_(2023).jpg"
+   "credit": "Foto: Thotti22 · CC BY 3.0 · Wikimedia Commons",
+   "author": "Thotti22",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blick_auf_Leuchtturm_vom_Deich_bei_Krummh%C3%B6rn_(Zollweg)_-_panoramio.jpg"
   }
  },
  {
@@ -96698,15 +95428,15 @@
   },
   "hash": "4d46714efafc",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Groninger_Forum.jpg/1280px-Groninger_Forum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Forum_Groningen%2C_22_Augustus_2022_-_03.jpg/1280px-Forum_Groningen%2C_22_Augustus_2022_-_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plek",
    "alt": "Forum Groningen",
-   "credit": "Foto: Rob Koster · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Rob Koster",
+   "credit": "Foto: OlafJanssen · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "OlafJanssen",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Groninger_Forum.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forum_Groningen,_22_Augustus_2022_-_03.jpg"
   }
  },
  {
@@ -98993,15 +97723,15 @@
   },
   "hash": "c87fc38a0c73",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Forum_Groningen_main_hall_with_crossing_escalators.jpg/1280px-Forum_Groningen_main_hall_with_crossing_escalators.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Groninger_Forum.jpg/1280px-Groninger_Forum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plek",
    "alt": "Forum Groningen",
-   "credit": "Foto: TravelPhotosNL · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "TravelPhotosNL",
+   "credit": "Foto: Rob Koster · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Rob Koster",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forum_Groningen_main_hall_with_crossing_escalators.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Groninger_Forum.jpg"
   }
  },
  {
@@ -111516,56 +110246,6 @@
   }
  },
  {
-  "id": "evt_e7fbfa7aae4d02",
-  "slug": "toneelvereniging-roke-toneelstuk-een-lot-uit-de-loterij-gramsbergen-2027-01-16",
-  "title": "Toneelvereniging Roke: Toneelstuk “Een lot uit de loterij.”",
-  "occurrences": [
-   {
-    "date": "2027-01-16",
-    "endDate": null,
-    "startTime": null,
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "Gramsbergen",
-   "city": "Gramsbergen",
-   "lat": 52.6103,
-   "lon": 6.6728
-  },
-  "price": "Zie organisator",
-  "url": "https://www.gramsbergen.nl/event/toneelvereniging-roke-toneelstuk-een-lot-uit-de-loterij/",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://www.gramsbergen.nl/event/toneelvereniging-roke-toneelstuk-een-lot-uit-de-loterij/",
-    "host": "gramsbergen.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "theater",
-  "kindLabel": "Theater en comedy",
-  "tags": [],
-  "classification": {
-   "method": "trefwoord",
-   "reason": "trefwoord 'toneel'",
-   "confidence": 0.8
-  },
-  "hash": "ec29e7f265dd",
-  "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/7783_Gramsbergen%2C_Netherlands_-_panoramio_%281%29.jpg/1280px-7783_Gramsbergen%2C_Netherlands_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "type": "wikimedia",
-   "match": "plaats",
-   "alt": "Gramsbergen",
-   "credit": "Foto: Rieks Hamberg · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "Rieks Hamberg",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:7783_Gramsbergen,_Netherlands_-_panoramio_(1).jpg"
-  }
- },
- {
   "id": "evt_67aec617f2951c",
   "slug": "uurtje-cultuurtje-het-europees-asiel-en-migratiepact-door-prof-heinrich-winter-g",
   "title": "Uurtje Cultuurtje: Het Europees Asiel- en Migratiepact door prof. Heinrich Winter",
@@ -112764,8 +111444,9 @@
   "venue": {
    "name": "Kultuerhús Klameare",
    "city": "Workum",
-   "lat": 52.97476196,
-   "lon": 5.40091456
+   "lat": 52.9775,
+   "lon": 5.445,
+   "pin": "plaats"
   },
   "price": "Zie organisator",
   "url": "https://klameare-workum.nl/event/jan-arendz-marijke-geertsma-hulde/",
@@ -112786,7 +111467,7 @@
    "reason": "website klameare-workum.nl",
    "confidence": 0.6
   },
-  "hash": "f94550656a19",
+  "hash": "e55a3037ebf1",
   "image": {
    "url": "https://klameare-workum.nl/wp-content/uploads/2026/09/Hulde-e1787087873886.webp",
    "type": "organisator",
@@ -114242,7 +112923,7 @@
     "type": "organisator",
     "url": "https://www.aedlevwerd.nl/",
     "host": "aedlevwerd.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "lezing",
@@ -119089,56 +117770,6 @@
   }
  },
  {
-  "id": "evt_5010ef429a5195",
-  "slug": "toneelvereniging-roke-toneelstuk-een-lot-uit-de-loterij-gramsbergen-2027-01-22",
-  "title": "Toneelvereniging Roke: Toneelstuk “Een lot uit de loterij.”",
-  "occurrences": [
-   {
-    "date": "2027-01-22",
-    "endDate": null,
-    "startTime": null,
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "Gramsbergen",
-   "city": "Gramsbergen",
-   "lat": 52.6103,
-   "lon": 6.6728
-  },
-  "price": "Zie organisator",
-  "url": "https://www.gramsbergen.nl/event/toneelvereniging-roke-toneelstuk-een-lot-uit-de-loterij-8/",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://www.gramsbergen.nl/event/toneelvereniging-roke-toneelstuk-een-lot-uit-de-loterij-8/",
-    "host": "gramsbergen.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "theater",
-  "kindLabel": "Theater en comedy",
-  "tags": [],
-  "classification": {
-   "method": "trefwoord",
-   "reason": "trefwoord 'toneel'",
-   "confidence": 0.8
-  },
-  "hash": "e7e32ae9c2b4",
-  "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/7783_Gramsbergen%2C_Netherlands_-_panoramio_%282%29.jpg/1280px-7783_Gramsbergen%2C_Netherlands_-_panoramio_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "type": "wikimedia",
-   "match": "plaats",
-   "alt": "Gramsbergen",
-   "credit": "Foto: Rieks Hamberg · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "Rieks Hamberg",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:7783_Gramsbergen,_Netherlands_-_panoramio_(2).jpg"
-  }
- },
- {
   "id": "evt_d69f3da2402d27",
   "slug": "velvet-groningen-2027-01-22",
   "title": "VELVET",
@@ -120482,53 +119113,6 @@
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette2_Sneek.jpg"
-  }
- },
- {
-  "id": "evt_5979a6a08400fe",
-  "slug": "acrowedstrijden-gramsbergen-2027-01-23",
-  "title": "Acrowedstrijden",
-  "occurrences": [
-   {
-    "date": "2027-01-23",
-    "endDate": null,
-    "startTime": null,
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "Gramsbergen",
-   "city": "Gramsbergen",
-   "lat": 52.6103,
-   "lon": 6.6728
-  },
-  "price": "Zie organisator",
-  "url": "https://www.gramsbergen.nl/event/acrowedstrijden/",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://www.gramsbergen.nl/event/acrowedstrijden/",
-    "host": "gramsbergen.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "sport",
-  "kindLabel": "Sport",
-  "tags": [],
-  "classification": {
-   "method": "trefwoord",
-   "reason": "trefwoord 'wedstrijd'",
-   "confidence": 0.8
-  },
-  "hash": "7c5c67f9ce38",
-  "image": {
-   "url": "https://www.gramsbergen.nl/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-27-at-19.20.55.jpeg",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Acrowedstrijden",
-   "credit": "Foto: Gramsbergen",
-   "sourceUrl": "https://www.gramsbergen.nl/event/acrowedstrijden/"
   }
  },
  {
@@ -122062,7 +120646,7 @@
     "type": "organisator",
     "url": "https://marrumonline.nl/evenement/darttoernooi-vv-marrum/",
     "host": "marrumonline.nl",
-    "seenAt": "2026-11-30"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "sport",
@@ -125004,8 +123588,9 @@
   "venue": {
    "name": "Kultuerhús Klameare",
    "city": "Workum",
-   "lat": 52.97476196,
-   "lon": 5.40091456
+   "lat": 52.9775,
+   "lon": 5.445,
+   "pin": "plaats"
   },
   "price": "Zie organisator",
   "url": "https://klameare-workum.nl/event/marcel-smit/",
@@ -125026,7 +123611,7 @@
    "reason": "website klameare-workum.nl",
    "confidence": 0.6
   },
-  "hash": "899a59784fe0",
+  "hash": "ebd6377dd106",
   "image": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Schleuse_Workum_2.jpg/1280px-Schleuse_Workum_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
@@ -132633,7 +131218,7 @@
     "type": "organisator",
     "url": "https://marrumonline.nl/evenement/playbackshow/",
     "host": "marrumonline.nl",
-    "seenAt": "2026-11-30"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "feest",
@@ -138496,15 +137081,15 @@
   },
   "hash": "cf11acff33fe",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Blick_auf_Leuchtturm_vom_Deich_bei_Krummh%C3%B6rn_%28Zollweg%29_-_panoramio.jpg/1280px-Blick_auf_Leuchtturm_vom_Deich_bei_Krummh%C3%B6rn_%28Zollweg%29_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Das_Dorf_Hauen_bei_Greetsiel%2C_Gemeinde_Krummh%C3%B6rn%2C_Hauener_Ring.jpg/1280px-Das_Dorf_Hauen_bei_Greetsiel%2C_Gemeinde_Krummh%C3%B6rn%2C_Hauener_Ring.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Krummhörn",
-   "credit": "Foto: Thotti22 · CC BY 3.0 · Wikimedia Commons",
-   "author": "Thotti22",
-   "license": "CC BY 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blick_auf_Leuchtturm_vom_Deich_bei_Krummh%C3%B6rn_(Zollweg)_-_panoramio.jpg"
+   "credit": "Foto: Tremomini · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Tremomini",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Das_Dorf_Hauen_bei_Greetsiel,_Gemeinde_Krummh%C3%B6rn,_Hauener_Ring.jpg"
   }
  },
  {
@@ -147879,7 +146464,7 @@
     "date": "2027-02-11",
     "endDate": null,
     "startTime": "20:30",
-    "endTime": "23:30"
+    "endTime": "22:30"
    }
   ],
   "venue": {
@@ -147907,7 +146492,7 @@
    "reason": "trefwoord 'band' op de pagina van de organisator",
    "confidence": 0.65
   },
-  "hash": "6f07f3dd51d2",
+  "hash": "bf93f571b3a7",
   "image": {
    "url": "https://a-theater.nl/wp-content/uploads/2026/12/2025yellofox-fotograafsharideboer-1.jpg",
    "type": "organisator",
@@ -154377,8 +152962,9 @@
   "venue": {
    "name": "Kultuerhús Klameare",
    "city": "Workum",
-   "lat": 52.97476196,
-   "lon": 5.40091456
+   "lat": 52.9775,
+   "lon": 5.445,
+   "pin": "plaats"
   },
   "price": "Zie organisator",
   "url": "https://klameare-workum.nl/event/winterreis-op-muziek-van-rixt-van-der-kooij-en-franz-schubert/",
@@ -154399,7 +152985,7 @@
    "reason": "trefwoord 'muziek'",
    "confidence": 0.8
   },
-  "hash": "7eb87b042335",
+  "hash": "64cb2a846809",
   "image": {
    "url": "https://klameare-workum.nl/wp-content/uploads/2026/09/Winterreise-Rixt-vd-Kooij.jpg",
    "type": "organisator",
@@ -157971,7 +156557,7 @@
  {
   "id": "evt_58cdb22cf9530e",
   "slug": "toneelstuk-hulde-minnertsga-2027-02-19",
-  "title": "Toneelstuk Hulde",
+  "title": "Toneelstuk Hulde!",
   "occurrences": [
    {
     "date": "2027-02-19",
@@ -158005,7 +156591,7 @@
    "reason": "trefwoord 'toneel'",
    "confidence": 0.8
   },
-  "hash": "3001c1b9340b",
+  "hash": "b914581d85e6",
   "image": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/2023_Minnertsgea%2C_Meinardswei_mei_de_PKN-tsjerke.jpg/1280px-2023_Minnertsgea%2C_Meinardswei_mei_de_PKN-tsjerke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
@@ -158401,6 +156987,53 @@
    "alt": "Foto bij Bettina Holwerda",
    "credit": "Foto: Cultuurhuis De Klinker",
    "sourceUrl": "https://www.indeklinker.nl/theater/bettina-holwerda-1ljk"
+  }
+ },
+ {
+  "id": "evt_d53836ca233c0b",
+  "slug": "ensemble-4-seasons-veendam-2027-02-19",
+  "title": "Ensemble 4 Seasons",
+  "occurrences": [
+   {
+    "date": "2027-02-19",
+    "endDate": null,
+    "startTime": "20:15",
+    "endTime": null
+   }
+  ],
+  "venue": {
+   "name": "Theater vanBeresteyn",
+   "city": "Veendam",
+   "lat": 53.1076013,
+   "lon": 6.8760208
+  },
+  "price": "Zie organisator",
+  "url": "https://www.vanberesteyn.nl/programma/ensemble-4-seasons/",
+  "status": "bevestigd door de organisator",
+  "sources": [
+   {
+    "type": "organisator",
+    "url": "https://www.vanberesteyn.nl/programma/ensemble-4-seasons/",
+    "host": "vanberesteyn.nl",
+    "seenAt": "2026-12-05"
+   }
+  ],
+  "kind": "muziek",
+  "kindLabel": "Muziek",
+  "tags": [],
+  "classification": {
+   "method": "trefwoord",
+   "reason": "trefwoord 'ensemble'",
+   "confidence": 0.8
+  },
+  "hash": "59789984c004",
+  "image": {
+   "url": "https://www.vanberesteyn.nl/wp-content/uploads/2026/02/Afbeelding-personeel-ontbreekt-scaled.jpg",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij Ensemble 4 Seasons",
+   "credit": "Foto: Filmhuis vanBeresteyn",
+   "sourceUrl": "https://www.vanberesteyn.nl/programma/ensemble-4-seasons/"
   }
  },
  {
@@ -161031,6 +159664,53 @@
   }
  },
  {
+  "id": "evt_2967432c8d1df3",
+  "slug": "brucetime-workum-2027-02-21",
+  "title": "BruceTime",
+  "occurrences": [
+   {
+    "date": "2027-02-21",
+    "endDate": null,
+    "startTime": null,
+    "endTime": null
+   }
+  ],
+  "venue": {
+   "name": "Kultuerhús Klameare",
+   "city": "Workum",
+   "lat": 52.9797,
+   "lon": 5.4484
+  },
+  "price": "Zie organisator",
+  "url": "https://klameare-workum.nl/event/brucetime/",
+  "status": "bevestigd door de organisator",
+  "sources": [
+   {
+    "type": "organisator",
+    "url": "https://klameare-workum.nl/event/brucetime/",
+    "host": "klameare-workum.nl",
+    "seenAt": "2026-12-05"
+   }
+  ],
+  "kind": "muziek",
+  "kindLabel": "Muziek",
+  "tags": [],
+  "classification": {
+   "method": "correctie",
+   "reason": "Soortenronde 27 oktober 2026 (BruceTime): tribute Springsteen",
+   "confidence": 1.0
+  },
+  "hash": "5a7a8b223c5e",
+  "image": {
+   "url": "https://klameare-workum.nl/wp-content/uploads/2026/06/bruce.jpg",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij BruceTime",
+   "credit": "Foto: Kultuerhús Klameare",
+   "sourceUrl": "https://klameare-workum.nl/event/brucetime/"
+  }
+ },
+ {
   "id": "evt_1d97dea34b034b",
   "slug": "de-proeverij-junior-6-leeuwarden-2027-02-21",
   "title": "De Proeverij Junior (6+)",
@@ -162131,53 +160811,6 @@
    "license": "CC BY 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thialf_05.JPG"
-  }
- },
- {
-  "id": "evt_2967432c8d1df3",
-  "slug": "brucetime-workum-2027-02-21",
-  "title": "BruceTime",
-  "occurrences": [
-   {
-    "date": "2027-02-21",
-    "endDate": null,
-    "startTime": "16:00",
-    "endTime": "18:00"
-   }
-  ],
-  "venue": {
-   "name": "Kultuerhús Klameare",
-   "city": "Workum",
-   "lat": 52.97476196,
-   "lon": 5.40091456
-  },
-  "price": "Zie organisator",
-  "url": "https://klameare-workum.nl/event/brucetime/",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://klameare-workum.nl/event/brucetime/",
-    "host": "klameare-workum.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "muziek",
-  "kindLabel": "Muziek",
-  "tags": [],
-  "classification": {
-   "method": "correctie",
-   "reason": "Soortenronde 27 oktober 2026 (BruceTime): tribute Springsteen",
-   "confidence": 1.0
-  },
-  "hash": "b86d067d43fa",
-  "image": {
-   "url": "https://klameare-workum.nl/wp-content/uploads/2026/06/bruce.jpg",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij BruceTime",
-   "credit": "Foto: Kultuerhús Klameare",
-   "sourceUrl": "https://klameare-workum.nl/event/brucetime/"
   }
  },
  {
@@ -165022,12 +163655,12 @@
    "pin": "plaats"
   },
   "price": "EUR 9.00",
-  "url": "https://www.debontewever.nl/nl/events/dutch-open-darts-2027",
+  "url": "https://www.debontewever.nl/en/business/conferences-and-events/dutch-open-darts-2027",
   "status": "bevestigd door de organisator",
   "sources": [
    {
     "type": "organisator",
-    "url": "https://www.debontewever.nl/nl/events/dutch-open-darts-2027",
+    "url": "https://www.debontewever.nl/en/business/conferences-and-events/dutch-open-darts-2027",
     "host": "debontewever.nl",
     "seenAt": "2026-12-05"
    }
@@ -165042,7 +163675,7 @@
    "reason": "trefwoord 'dart'",
    "confidence": 0.8
   },
-  "hash": "ff98ff13abcc",
+  "hash": "6ea3595928d2",
   "image": {
    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Bonte_Wever.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "type": "wikimedia",
@@ -177568,6 +176201,53 @@
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diever_Feb_2020_-_31.jpg"
+  }
+ },
+ {
+  "id": "evt_4675cd56766399",
+  "slug": "orea-parera-tribute-aan-dimitris-mitropanos-haris-alexiou-groningen-2027-03-06",
+  "title": "OREA PARERA: Tribute aan Dimitris Mitropanos & Haris Alexiou",
+  "occurrences": [
+   {
+    "date": "2027-03-06",
+    "endDate": null,
+    "startTime": "20:00",
+    "endTime": "23:00"
+   }
+  ],
+  "venue": {
+   "name": "A-Theater",
+   "city": "Groningen",
+   "lat": 53.22222947,
+   "lon": 6.56334263
+  },
+  "price": "€28,50",
+  "url": "https://a-theater.nl/show/orea-parera-tribute-aan-dimitris-mitropanos-haris-alexiou/",
+  "status": "bevestigd door de organisator",
+  "sources": [
+   {
+    "type": "organisator",
+    "url": "https://a-theater.nl/show/orea-parera-tribute-aan-dimitris-mitropanos-haris-alexiou/",
+    "host": "a-theater.nl",
+    "seenAt": "2026-12-05"
+   }
+  ],
+  "kind": "muziek",
+  "kindLabel": "Muziek",
+  "tags": [],
+  "classification": {
+   "method": "trefwoord",
+   "reason": "trefwoord 'tribute'",
+   "confidence": 0.8
+  },
+  "hash": "e6ce385debfd",
+  "image": {
+   "url": "https://a-theater.nl/wp-content/uploads/2026/12/Orea-Parea.png",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij OREA PARERA: Tribute aan Dimitris Mitropanos & Haris Alexiou",
+   "credit": "Foto: A-Theater",
+   "sourceUrl": "https://a-theater.nl/show/orea-parera-tribute-aan-dimitris-mitropanos-haris-alexiou/"
   }
  },
  {
@@ -193100,12 +191780,12 @@
    "lon": 6.5428525
   },
   "price": "EUR 29.50",
-  "url": "https://www.debontewever.nl/nl/events/stones-beatles",
+  "url": "https://www.debontewever.nl/en/business/conferences-and-events/stones-beatles",
   "status": "bevestigd door de organisator",
   "sources": [
    {
     "type": "organisator",
-    "url": "https://www.debontewever.nl/nl/events/stones-beatles",
+    "url": "https://www.debontewever.nl/en/business/conferences-and-events/stones-beatles",
     "host": "debontewever.nl",
     "seenAt": "2026-12-05"
    }
@@ -193118,14 +191798,17 @@
    "reason": "Soortenronde 27 oktober 2026 (Stones & Beatles): concert/tribute, geen 'overig'",
    "confidence": 1.0
   },
-  "hash": "72ea54aadfb6",
+  "hash": "539eb94a0f9a",
   "image": {
-   "url": "https://s3.eu-central-1.amazonaws.com/media.2025.debontewever.nl/media/3313/Stones-Beatles.jpg",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Stones & Beatles",
-   "credit": "Foto: De Bonte Wever",
-   "sourceUrl": "https://www.debontewever.nl/nl/events/stones-beatles"
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Bonte_Wever.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "type": "wikimedia",
+   "match": "plek",
+   "alt": "De Bonte Wever",
+   "credit": "Foto: Ronn · Public domain · Wikimedia Commons",
+   "author": "Ronn",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bonte_Wever.jpg"
   }
  },
  {
@@ -194489,56 +193172,6 @@
   }
  },
  {
-  "id": "evt_0cfb878ca9c730",
-  "slug": "sgt-pepper-stones-sessions-assen-2027-03-20",
-  "title": "Sgt. Pepper & Stones Sessions",
-  "occurrences": [
-   {
-    "date": "2027-03-20",
-    "endDate": null,
-    "startTime": "20:15",
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "De Bonte Wever",
-   "city": "Assen",
-   "lat": 52.9840952,
-   "lon": 6.5428525
-  },
-  "price": "Zie organisator",
-  "url": "https://debontewever.avayo.nl/bestel/tickets/106208?p_id=503432",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://debontewever.avayo.nl/bestel/tickets/106208?p_id=503432",
-    "host": "debontewever.avayo.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "muziek",
-  "kindLabel": "Muziek",
-  "tags": [],
-  "classification": {
-   "method": "correctie",
-   "reason": "Soortenronde 27 oktober 2026 (Sgt. Pepper & Stones Sessions): concert/tribute, geen 'overig'",
-   "confidence": 1.0
-  },
-  "hash": "8875f145c224",
-  "image": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Bonte_Wever.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "type": "wikimedia",
-   "match": "plek",
-   "alt": "De Bonte Wever",
-   "credit": "Foto: Ronn · Public domain · Wikimedia Commons",
-   "author": "Ronn",
-   "license": "Public domain",
-   "licenseUrl": null,
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bonte_Wever.jpg"
-  }
- },
- {
   "id": "evt_46a2d76f4a2e3f",
   "slug": "retourtje-parijs-door-gertjan-piek-winsum-2027-03-20",
   "title": "“Retourtje Parijs” door Gertjan Piek",
@@ -194871,6 +193504,53 @@
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sneek-waterpoort-1.JPG"
+  }
+ },
+ {
+  "id": "evt_8b9392647cd7bd",
+  "slug": "buter-brea-bluesband-workum-2027-03-21",
+  "title": "Bûter Brea Bluesband",
+  "occurrences": [
+   {
+    "date": "2027-03-21",
+    "endDate": null,
+    "startTime": null,
+    "endTime": null
+   }
+  ],
+  "venue": {
+   "name": "Kultuerhús Klameare",
+   "city": "Workum",
+   "lat": 52.9797,
+   "lon": 5.4484
+  },
+  "price": "Zie organisator",
+  "url": "https://klameare-workum.nl/event/buter-bear-bluesband/",
+  "status": "bevestigd door de organisator",
+  "sources": [
+   {
+    "type": "organisator",
+    "url": "https://klameare-workum.nl/event/buter-bear-bluesband/",
+    "host": "klameare-workum.nl",
+    "seenAt": "2026-12-05"
+   }
+  ],
+  "kind": "muziek",
+  "kindLabel": "Muziek",
+  "tags": [],
+  "classification": {
+   "method": "trefwoord",
+   "reason": "trefwoord 'band'",
+   "confidence": 0.8
+  },
+  "hash": "08e2170d4829",
+  "image": {
+   "url": "https://klameare-workum.nl/wp-content/uploads/2026/06/Band.jpg",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij Bûter Brea Bluesband",
+   "credit": "Foto: Kultuerhús Klameare",
+   "sourceUrl": "https://klameare-workum.nl/event/buter-bear-bluesband/"
   }
  },
  {
@@ -196151,53 +194831,6 @@
    "license": "CC0",
    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jacobskerk_Sint-Jacobiparochie.jpg"
-  }
- },
- {
-  "id": "evt_a1372c8f567eee",
-  "slug": "buter-bear-bluesband-workum-2027-03-21",
-  "title": "BÛTER BEAR BLUESBAND",
-  "occurrences": [
-   {
-    "date": "2027-03-21",
-    "endDate": null,
-    "startTime": "16:00",
-    "endTime": "18:00"
-   }
-  ],
-  "venue": {
-   "name": "Kultuerhús Klameare",
-   "city": "Workum",
-   "lat": 52.97476196,
-   "lon": 5.40091456
-  },
-  "price": "Zie organisator",
-  "url": "https://klameare-workum.nl/event/buter-bear-bluesband/",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://klameare-workum.nl/event/buter-bear-bluesband/",
-    "host": "klameare-workum.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "muziek",
-  "kindLabel": "Muziek",
-  "tags": [],
-  "classification": {
-   "method": "trefwoord",
-   "reason": "trefwoord 'band'",
-   "confidence": 0.8
-  },
-  "hash": "699672bae399",
-  "image": {
-   "url": "https://klameare-workum.nl/wp-content/uploads/2026/06/Band.jpg",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij BÛTER BEAR BLUESBAND",
-   "credit": "Foto: Kultuerhús Klameare",
-   "sourceUrl": "https://klameare-workum.nl/event/buter-bear-bluesband/"
   }
  },
  {
@@ -200199,7 +198832,7 @@
    }
   ],
   "venue": {
-   "name": "Ravenswoud",
+   "name": "Biljartzaal",
    "city": "Ravenswoud",
    "lat": 52.9644,
    "lon": 6.3803
@@ -200223,7 +198856,7 @@
    "reason": "trefwoord 'paasei'",
    "confidence": 0.8
   },
-  "hash": "ef8762fa2f43",
+  "hash": "3eba736e5935",
   "image": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bruggetje_bij_Ravenswoud_-_panoramio.jpg/1280px-Bruggetje_bij_Ravenswoud_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
@@ -205983,12 +204616,15 @@
   },
   "hash": "1ea380728e62",
   "image": {
-   "url": "https://www.karstenhoeve.nl/wp-content/uploads/2022/05/Boeldag-2015-scaled-1.jpeg",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Veiling",
-   "credit": "Foto: Museumboerderij De Karstenhoeve",
-   "sourceUrl": "https://www.karstenhoeve.nl/evenement/veiling-3/"
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Kerk_te_Ruinerwold.JPG/1280px-Kerk_te_Ruinerwold.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "type": "wikimedia",
+   "match": "plaats",
+   "alt": "Ruinerwold",
+   "credit": "Foto: Kiwi91 · CC BY-SA 3.0 · Wikimedia Commons",
+   "author": "Kiwi91",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kerk_te_Ruinerwold.JPG"
   }
  },
  {
@@ -206055,8 +204691,9 @@
   "venue": {
    "name": "Baptistengemeente Groningen – De Cirkel",
    "city": "Groningen",
-   "lat": 53.22222947,
-   "lon": 6.56334263
+   "lat": 53.21889,
+   "lon": 6.5675,
+   "pin": "plaats"
   },
   "price": "Gratis – €15,00",
   "url": "https://www.baptistengemeente.info/activiteit/preach-by-wrapfest-x-cme/",
@@ -206079,7 +204716,7 @@
    "reason": "trefwoord 'concert' op de pagina van de organisator",
    "confidence": 0.65
   },
-  "hash": "8f99d01787e8",
+  "hash": "6303f87fdcdb",
   "image": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Groningen_Hoge_der_A_Gracht.jpg/1280px-Groningen_Hoge_der_A_Gracht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
@@ -207908,6 +206545,53 @@
    "alt": "Foto bij Muziektheatervoorstelling: Mijn Hemel Blauw",
    "credit": "Foto: Theaterkerk Nes",
    "sourceUrl": "https://theaterkerknes.nl/evenement/mijn-hemel-blauw/"
+  }
+ },
+ {
+  "id": "evt_32dee5553f507e",
+  "slug": "nirvana-unplugged-veendam-2027-04-04",
+  "title": "Nirvana Unplugged",
+  "occurrences": [
+   {
+    "date": "2027-04-04",
+    "endDate": null,
+    "startTime": "15:00",
+    "endTime": null
+   }
+  ],
+  "venue": {
+   "name": "Theater vanBeresteyn",
+   "city": "Veendam",
+   "lat": 53.1076013,
+   "lon": 6.8760208
+  },
+  "price": "Zie organisator",
+  "url": "https://www.vanberesteyn.nl/programma/captainalbatross/",
+  "status": "bevestigd door de organisator",
+  "sources": [
+   {
+    "type": "organisator",
+    "url": "https://www.vanberesteyn.nl/programma/captainalbatross/",
+    "host": "vanberesteyn.nl",
+    "seenAt": "2026-12-05"
+   }
+  ],
+  "kind": "muziek",
+  "kindLabel": "Muziek",
+  "tags": [],
+  "classification": {
+   "method": "trefwoord",
+   "reason": "trefwoord 'unplugged'",
+   "confidence": 0.8
+  },
+  "hash": "3cd7828d0c3a",
+  "image": {
+   "url": "https://www.vanberesteyn.nl/wp-content/uploads/2026/04/Staand-scaled.jpg",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij Nirvana Unplugged",
+   "credit": "Foto: Filmhuis vanBeresteyn",
+   "sourceUrl": "https://www.vanberesteyn.nl/programma/captainalbatross/"
   }
  },
  {
@@ -225786,6 +224470,53 @@
    "alt": "Foto bij Noord Nederlands Orkest – Beethoven 9",
    "credit": "Foto: SPOT Groningen (De Oosterpoort en Stadsschouwburg)",
    "sourceUrl": "https://www.spotgroningen.nl/programma/noord-nederlands-orkest-241/"
+  }
+ },
+ {
+  "id": "evt_7512cd9a5b8fa4",
+  "slug": "rock4-veendam-2027-04-24",
+  "title": "Rock4",
+  "occurrences": [
+   {
+    "date": "2027-04-24",
+    "endDate": null,
+    "startTime": "20:15",
+    "endTime": null
+   }
+  ],
+  "venue": {
+   "name": "Theater vanBeresteyn",
+   "city": "Veendam",
+   "lat": 53.1076013,
+   "lon": 6.8760208
+  },
+  "price": "Zie organisator",
+  "url": "https://www.vanberesteyn.nl/programma/rock4/",
+  "status": "bevestigd door de organisator",
+  "sources": [
+   {
+    "type": "organisator",
+    "url": "https://www.vanberesteyn.nl/programma/rock4/",
+    "host": "vanberesteyn.nl",
+    "seenAt": "2026-12-05"
+   }
+  ],
+  "kind": "muziek",
+  "kindLabel": "Muziek",
+  "tags": [],
+  "classification": {
+   "method": "trefwoord",
+   "reason": "trefwoord 'rock'",
+   "confidence": 0.8
+  },
+  "hash": "fd167e2e4e34",
+  "image": {
+   "url": "https://www.vanberesteyn.nl/wp-content/uploads/2026/04/Rock4-A-Vocal-Journey-Peter-Mullenberg-3_RGB-72-dpi.jpg",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij Rock4",
+   "credit": "Foto: Filmhuis vanBeresteyn",
+   "sourceUrl": "https://www.vanberesteyn.nl/programma/rock4/"
   }
  },
  {
@@ -250366,7 +249097,7 @@
     "type": "organisator",
     "url": "https://marrumonline.nl/evenement/dorpsfeest-marrum-2027/",
     "host": "marrumonline.nl",
-    "seenAt": "2026-11-30"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "feest",
@@ -253882,7 +252613,7 @@
     "type": "organisator",
     "url": "https://marrumonline.nl/evenement/start-tsjerkepaad/",
     "host": "marrumonline.nl",
-    "seenAt": "2026-11-30"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "overig",
@@ -253929,7 +252660,7 @@
     "type": "organisator",
     "url": "https://marrumonline.nl/evenement/ei-gooien-2027/",
     "host": "marrumonline.nl",
-    "seenAt": "2026-11-30"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "feest",
@@ -259342,25 +258073,22 @@
     "seenAt": "2026-12-05"
    }
   ],
-  "kind": "kunst",
-  "kindLabel": "Kunst en erfgoed",
+  "kind": "theater",
+  "kindLabel": "Theater en comedy",
   "tags": [],
   "classification": {
-   "method": "locatie",
-   "reason": "website karstenhoeve.nl",
-   "confidence": 0.6
+   "method": "organisator",
+   "reason": "trefwoord 'toneel' op de pagina van de organisator",
+   "confidence": 0.65
   },
-  "hash": "b4fb24285e10",
+  "hash": "39291368c154",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Kerk_te_Ruinerwold.JPG/1280px-Kerk_te_Ruinerwold.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "type": "wikimedia",
-   "match": "plaats",
-   "alt": "Ruinerwold",
-   "credit": "Foto: Kiwi91 · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "Kiwi91",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kerk_te_Ruinerwold.JPG"
+   "url": "https://www.karstenhoeve.nl/wp-content/uploads/2022/05/IMG_0004-scaled.jpeg",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij Boerendrokte",
+   "credit": "Foto: Museumboerderij De Karstenhoeve",
+   "sourceUrl": "https://www.karstenhoeve.nl/evenement/boerendrokte/"
   }
  },
  {
@@ -262257,15 +260985,12 @@
   },
   "hash": "4d9cf55aee02",
   "image": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Oudemirdum_steen_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "type": "wikimedia",
-   "match": "plaats",
-   "alt": "Oudemirdum",
-   "credit": "Foto: TUFOWKTM · CC BY 3.0 · Wikimedia Commons",
-   "author": "TUFOWKTM",
-   "license": "CC BY 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oudemirdum_steen_02.JPG"
+   "url": "https://nationaallandschap.frl/wp-content/uploads/2026/10/cover_snot_keuteltsje_kak_sop_lr.jpg",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij Expositie prenten ‘Snot-keuteltsje-kak-sop’",
+   "credit": "Foto: Nationaal Landschap Zuidwest Fryslân / Bezoekerscentrum Mar en Klif",
+   "sourceUrl": "https://nationaallandschap.frl/evenementen/expositie-prenten-snot-keuteltsje-kak-sop/"
   }
  },
  {
@@ -262506,15 +261231,12 @@
   },
   "hash": "da4ba7a2b178",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Aanzicht_-_Ruinerwold_-_20193677_-_RCE.jpg/1280px-Aanzicht_-_Ruinerwold_-_20193677_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "type": "wikimedia",
-   "match": "plaats",
-   "alt": "Ruinerwold",
-   "credit": "Foto: Gerard Dukker · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gerard Dukker",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aanzicht_-_Ruinerwold_-_20193677_-_RCE.jpg"
+   "url": "https://www.karstenhoeve.nl/wp-content/uploads/2022/05/kraampjes1.jpeg",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij Stoofperenfeest",
+   "credit": "Foto: Museumboerderij De Karstenhoeve",
+   "sourceUrl": "https://www.karstenhoeve.nl/evenement/stoofperenfeest/"
   }
  },
  {
@@ -263457,15 +262179,12 @@
   },
   "hash": "c843f05d3222",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/De_Jeugd_van_Tegenwoordig_performing_at_De_Oosterpoort%2C_Groningen_%282018%29_02.jpg/1280px-De_Jeugd_van_Tegenwoordig_performing_at_De_Oosterpoort%2C_Groningen_%282018%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "type": "wikimedia",
-   "match": "plek",
-   "alt": "De Oosterpoort",
-   "credit": "Foto: Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons . ( Want to use this image? ) · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons . ( Want to use this image? )",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Jeugd_van_Tegenwoordig_performing_at_De_Oosterpoort,_Groningen_(2018)_02.jpg"
+   "url": "https://www.spotgroningen.nl/wp-content/uploads/2026/11/dublin-legends-1280x720.jpg",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij The Dublin Legends",
+   "credit": "Foto: SPOT Groningen (De Oosterpoort en Stadsschouwburg)",
+   "sourceUrl": "https://www.spotgroningen.nl/programma/the-dublin-legends-6/"
   }
  },
  {
@@ -263944,25 +262663,22 @@
     "seenAt": "2026-12-04"
    }
   ],
-  "kind": "kunst",
-  "kindLabel": "Kunst en erfgoed",
+  "kind": "eten",
+  "kindLabel": "Eten en drinken",
   "tags": [],
   "classification": {
-   "method": "locatie",
-   "reason": "website dekruidhof.nl",
-   "confidence": 0.6
+   "method": "organisator",
+   "reason": "trefwoord 'proeverij' op de pagina van de organisator",
+   "confidence": 0.65
   },
-  "hash": "89681eb0f6cc",
+  "hash": "9e79b139d25b",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/De_Kruidhof_Buitenpost_rosarium.jpg/1280px-De_Kruidhof_Buitenpost_rosarium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "type": "wikimedia",
-   "match": "plek",
-   "alt": "Botanische Tuin De Kruidhof",
-   "credit": "Foto: De Kruidhof / Christien van der Veen · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "De Kruidhof / Christien van der Veen",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Kruidhof_Buitenpost_rosarium.jpg"
+   "url": "https://www.dekruidhof.nl/wp-content/uploads/2020/12/20261009-De-Kruidhof-Kas-13-scaled-e1793701583143.jpg",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij Oogstdag en Afsluiting seizoen",
+   "credit": "Foto: Botanische Tuin De Kruidhof",
+   "sourceUrl": "https://www.dekruidhof.nl/agenda/oogstdag-2026/"
   }
  },
  {
@@ -263998,21 +262714,21 @@
   "kindLabel": "Kunst en erfgoed",
   "tags": [],
   "classification": {
-   "method": "locatie",
-   "reason": "website karstenhoeve.nl",
-   "confidence": 0.6
+   "method": "organisator",
+   "reason": "trefwoord 'museum' op de pagina van de organisator",
+   "confidence": 0.65
   },
   "hash": "740083ff23ef",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Aanzicht_gemoderniseerd_huis_-_Ruinerwold_-_20193655_-_RCE.jpg/1280px-Aanzicht_gemoderniseerd_huis_-_Ruinerwold_-_20193655_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Aanzicht_-_Ruinerwold_-_20193677_-_RCE.jpg/1280px-Aanzicht_-_Ruinerwold_-_20193677_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Ruinerwold",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
+   "credit": "Foto: Gerard Dukker · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Gerard Dukker",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aanzicht_gemoderniseerd_huis_-_Ruinerwold_-_20193655_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aanzicht_-_Ruinerwold_-_20193677_-_RCE.jpg"
   }
  },
  {
@@ -265537,67 +264253,15 @@
   },
   "hash": "0d8cc3567cf5",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Maria_Mena_Oosterpoort.jpg/1280px-Maria_Mena_Oosterpoort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/De_Jeugd_van_Tegenwoordig_performing_at_De_Oosterpoort%2C_Groningen_%282018%29_02.jpg/1280px-De_Jeugd_van_Tegenwoordig_performing_at_De_Oosterpoort%2C_Groningen_%282018%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plek",
    "alt": "De Oosterpoort",
-   "credit": "Foto: Stefanuzz at Dutch Wikipedia · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "Stefanuzz at Dutch Wikipedia",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maria_Mena_Oosterpoort.jpg"
-  }
- },
- {
-  "id": "evt_cbc05187ea0cbc",
-  "slug": "block-2-usquert-2027-11-14",
-  "title": "Block 2",
-  "occurrences": [
-   {
-    "date": "2027-11-14",
-    "endDate": "2027-11-21",
-    "startTime": null,
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "Boeddha Wierde Retraitecentrum",
-   "city": "Usquert",
-   "lat": 53.4024363,
-   "lon": 6.6113082
-  },
-  "price": "Zie organisator",
-  "url": "https://boeddhawierde.nl/en/triratna-buddhist-community/events/autumn-retreat-the-monastic-life/",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://boeddhawierde.nl/en/triratna-buddhist-community/events/autumn-retreat-the-monastic-life/",
-    "host": "boeddhawierde.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "overig",
-  "kindLabel": "Overig",
-  "tags": [
-   "meerdaags"
-  ],
-  "classification": {
-   "method": "geen",
-   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
-   "confidence": 0.2
-  },
-  "hash": "4b7b989e52ca",
-  "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Linker_zijgevel_-_Usquert_-_20212130_-_RCE.jpg/1280px-Linker_zijgevel_-_Usquert_-_20212130_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "type": "wikimedia",
-   "match": "plaats",
-   "alt": "Usquert",
-   "credit": "Foto: Paul van Galen · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Paul van Galen",
+   "credit": "Foto: Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons . ( Want to use this image? ) · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons . ( Want to use this image? )",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Linker_zijgevel_-_Usquert_-_20212130_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Jeugd_van_Tegenwoordig_performing_at_De_Oosterpoort,_Groningen_(2018)_02.jpg"
   }
  },
  {
@@ -266043,58 +264707,6 @@
   }
  },
  {
-  "id": "evt_bfe71f2c18a30e",
-  "slug": "block-3-usquert-2027-11-21",
-  "title": "Block 3",
-  "occurrences": [
-   {
-    "date": "2027-11-21",
-    "endDate": "2027-11-28",
-    "startTime": null,
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "Boeddha Wierde Retraitecentrum",
-   "city": "Usquert",
-   "lat": 53.4024363,
-   "lon": 6.6113082
-  },
-  "price": "Zie organisator",
-  "url": "https://boeddhawierde.nl/en/triratna-buddhist-community/events/autumn-retreat-the-monastic-life/",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://boeddhawierde.nl/en/triratna-buddhist-community/events/autumn-retreat-the-monastic-life/",
-    "host": "boeddhawierde.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "overig",
-  "kindLabel": "Overig",
-  "tags": [
-   "meerdaags"
-  ],
-  "classification": {
-   "method": "geen",
-   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
-   "confidence": 0.2
-  },
-  "hash": "48619c630461",
-  "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Exterieur_NOORDWEST_GEVEL_-_Usquert_-_20309875_-_RCE.jpg/1280px-Exterieur_NOORDWEST_GEVEL_-_Usquert_-_20309875_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "type": "wikimedia",
-   "match": "plaats",
-   "alt": "Usquert",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Exterieur_NOORDWEST_GEVEL_-_Usquert_-_20309875_-_RCE.jpg"
-  }
- },
- {
   "id": "evt_80aff3ff806362",
   "slug": "wereldpremiere-boeren-burgers-en-buitenlui-3-shortfilms-wolvega-2027-11-21",
   "title": "Wereldpremiere: Boeren Burgers en Buitenlui (3 shortfilms)",
@@ -266427,15 +265039,15 @@
   },
   "hash": "836efd2dcb5a",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Brug_over_Usquerdermaar.jpg/1280px-Brug_over_Usquerdermaar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Linker_zijgevel_-_Usquert_-_20212130_-_RCE.jpg/1280px-Linker_zijgevel_-_Usquert_-_20212130_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Usquert",
-   "credit": "Foto: Gouwenaar · CC0 · Wikimedia Commons",
-   "author": "Gouwenaar",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brug_over_Usquerdermaar.jpg"
+   "credit": "Foto: Paul van Galen · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Paul van Galen",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Linker_zijgevel_-_Usquert_-_20212130_-_RCE.jpg"
   }
  },
  {
@@ -267264,15 +265876,15 @@
   },
   "hash": "f4ee20769af3",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/NNJO-Oosterpoort.jpg/1280px-NNJO-Oosterpoort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Maria_Mena_Oosterpoort.jpg/1280px-Maria_Mena_Oosterpoort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plek",
    "alt": "De Oosterpoort",
-   "credit": "Foto: MrFlokkert · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "MrFlokkert",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:NNJO-Oosterpoort.jpg"
+   "credit": "Foto: Stefanuzz at Dutch Wikipedia · CC BY-SA 3.0 · Wikimedia Commons",
+   "author": "Stefanuzz at Dutch Wikipedia",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maria_Mena_Oosterpoort.jpg"
   }
  },
  {
@@ -267514,15 +266126,15 @@
   },
   "hash": "9ba29941dece",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/De_Oosterpoort_Groningen.jpg/1280px-De_Oosterpoort_Groningen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/NNJO-Oosterpoort.jpg/1280px-NNJO-Oosterpoort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plek",
    "alt": "De Oosterpoort",
-   "credit": "Foto: ZanderZ · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "ZanderZ",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Oosterpoort_Groningen.jpg"
+   "credit": "Foto: MrFlokkert · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "MrFlokkert",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:NNJO-Oosterpoort.jpg"
   }
  },
  {
@@ -267691,7 +266303,7 @@
     "type": "organisator",
     "url": "https://marrumonline.nl/evenement/playbackshow-2/",
     "host": "marrumonline.nl",
-    "seenAt": "2026-11-30"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "feest",
