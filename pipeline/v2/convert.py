@@ -76,6 +76,9 @@ def _web_link(value) -> str | None:
         link = doubled.group(2)
     if not canonical_url(link) or TICKET_HOSTS.search(_host(link) or ""):
         return None
+    # Een zoekopdracht in een zoekmachine is geen website van de organisator (Dagcontrole 4 december 2026: een Bing-link).
+    if re.search(r"^(?:www\.)?(?:bing\.com|duckduckgo\.com|ecosia\.org)$", _host(link) or "") or re.search(r"^https?://(?:www\.)?google\.[a-z.]+/search", link):
+        return None
     return link
 
 
