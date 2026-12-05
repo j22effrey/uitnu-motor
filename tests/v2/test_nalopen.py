@@ -3,7 +3,7 @@ Vier hulpagenten lazen alle 3.024 uitjes; wat geen uitje was, werd een algemene 
 import json
 from pathlib import Path
 
-from pipeline.v2.classify import classify, not_an_outing
+from pipeline.v2.classify import classify, not_an_outing, page_hints
 from pipeline.v2.convert import clean_title
 
 OVERRIDES = json.loads((Path(__file__).parents[2] / "pipeline" / "v2" / "overrides.json").read_text(encoding="utf-8"))
@@ -984,3 +984,5 @@ def test_dagcontrole_5_december():
     assert classify(cafe)["kind"] != "lezing"
     cafe["pageHints"] = {"soort": "lezing", "woord": "cursus"}
     assert classify(cafe)["kind"] == "lezing"
+    assert page_hints("Informatie: voorlichting over zonnepanelen")["woord"] != "informatie"
+    assert not not_an_outing(_event("Leden: gratis Niet-leden: 6 euro concert"))
