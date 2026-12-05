@@ -1616,7 +1616,7 @@
     "type": "organisator",
     "url": "https://sliekerfilm.nl/film/a-little-gray-wolf-will-come/",
     "host": "sliekerfilm.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "film",
@@ -2259,7 +2259,7 @@
     "type": "organisator",
     "url": "https://sliekerfilm.nl/film/fatherland/",
     "host": "sliekerfilm.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "film",
@@ -2306,7 +2306,7 @@
     "type": "organisator",
     "url": "https://sliekerfilm.nl/film/fjord/",
     "host": "sliekerfilm.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "film",
@@ -2353,7 +2353,7 @@
     "type": "organisator",
     "url": "https://sliekerfilm.nl/film/foret-ivre/",
     "host": "sliekerfilm.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "film",
@@ -2595,7 +2595,7 @@
     "type": "organisator",
     "url": "https://sliekerfilm.nl/film/killer-of-sheep-1978/",
     "host": "sliekerfilm.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "film",
@@ -2739,7 +2739,7 @@
     "type": "organisator",
     "url": "https://sliekerfilm.nl/film/minotaur/",
     "host": "sliekerfilm.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "film",
@@ -2758,6 +2758,53 @@
    "alt": "Foto bij Minotaur",
    "credit": "Foto: Slieker Film",
    "sourceUrl": "https://sliekerfilm.nl/film/minotaur/"
+  }
+ },
+ {
+  "id": "evt_26f0fcfdba3627",
+  "slug": "nog-1-team-gezocht-voor-het-dorpsvolleybaltoernooi-oldeberkoop-2026-12-05",
+  "title": "Nog 1 team gezocht voor het dorpsvolleybaltoernooi",
+  "occurrences": [
+   {
+    "date": "2026-12-05",
+    "endDate": null,
+    "startTime": null,
+    "endTime": null
+   }
+  ],
+  "venue": {
+   "name": "Oldeberkoop",
+   "city": "Oldeberkoop",
+   "lat": 52.9381,
+   "lon": 6.1339
+  },
+  "price": "Zie organisator",
+  "url": "https://oldeberkoop.frl/nog-1-team-gezocht-voor-het-dorpsvolleybaltoernooi",
+  "status": "bevestigd door de organisator",
+  "sources": [
+   {
+    "type": "organisator",
+    "url": "https://oldeberkoop.frl/nog-1-team-gezocht-voor-het-dorpsvolleybaltoernooi",
+    "host": "oldeberkoop.frl",
+    "seenAt": "2026-12-05"
+   }
+  ],
+  "kind": "sport",
+  "kindLabel": "Sport",
+  "tags": [],
+  "classification": {
+   "method": "trefwoord",
+   "reason": "trefwoord 'toernooi'",
+   "confidence": 0.8
+  },
+  "hash": "776a635082ab",
+  "image": {
+   "url": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/oldeberkoop/featured/variants/cWMmmWCFcFHg2LBxv5cmK1TWKzLqNUEJJ5BEKvOY-s.webp",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij Nog 1 team gezocht voor het dorpsvolleybaltoernooi",
+   "credit": "Foto: Oldeberkoop",
+   "sourceUrl": "https://oldeberkoop.frl/nog-1-team-gezocht-voor-het-dorpsvolleybaltoernooi"
   }
  },
  {
@@ -3273,7 +3320,7 @@
     "type": "organisator",
     "url": "https://sliekerfilm.nl/film/the-cycle-of-love/",
     "host": "sliekerfilm.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "film",
@@ -3320,7 +3367,7 @@
     "type": "organisator",
     "url": "https://sliekerfilm.nl/film/time-and-water/",
     "host": "sliekerfilm.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "film",
@@ -3468,7 +3515,7 @@
     "type": "organisator",
     "url": "https://sliekerfilm.nl/film/wild-horse-nine/",
     "host": "sliekerfilm.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "film",
@@ -3881,103 +3928,6 @@
   }
  },
  {
-  "id": "evt_bff33759c589a2",
-  "slug": "heirhuys-visvliet-2026-12-05",
-  "title": "Heirhuys",
-  "occurrences": [
-   {
-    "date": "2026-12-05",
-    "endDate": null,
-    "startTime": "10:00",
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "Visvliet",
-   "city": "Visvliet",
-   "lat": 53.26556,
-   "lon": 6.25194
-  },
-  "price": "Zie organisator",
-  "url": "https://visvliet.com/",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://visvliet.com/",
-    "host": "visvliet.com",
-    "seenAt": "2026-12-04"
-   }
-  ],
-  "kind": "overig",
-  "kindLabel": "Overig",
-  "tags": [],
-  "classification": {
-   "method": "geen",
-   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
-   "confidence": 0.2
-  },
-  "hash": "0cea9b803d4d",
-  "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Visvliet_-_Heirweg_%281%29.jpg/1280px-Visvliet_-_Heirweg_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "type": "wikimedia",
-   "match": "plaats",
-   "alt": "Visvliet",
-   "credit": "Foto: Hardscarf · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "Hardscarf",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Visvliet_-_Heirweg_(1).jpg"
-  }
- },
- {
-  "id": "evt_0320a6e6d0aebf",
-  "slug": "hen-groningen-2026-12-05",
-  "title": "Hen",
-  "occurrences": [
-   {
-    "date": "2026-12-05",
-    "endDate": null,
-    "startTime": "10:00",
-    "endTime": "11:47"
-   }
-  ],
-  "venue": {
-   "name": "Forum Groningen",
-   "city": "Groningen",
-   "lat": 53.2187,
-   "lon": 6.5701
-  },
-  "price": "Zie organisator",
-  "url": "https://forum.nl/nl/agenda/film/hen?date=05-12-2026",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://forum.nl/nl/agenda/film/hen?date=05-12-2026",
-    "host": "forum.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "film",
-  "kindLabel": "Film",
-  "tags": [],
-  "classification": {
-   "method": "organisator",
-   "reason": "de organisator noemt het een ScreeningEvent",
-   "confidence": 0.75
-  },
-  "hash": "cc704a246d75",
-  "image": {
-   "url": "https://static.forum.nl/cache/28555.28555/28555.jpg",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Hen",
-   "credit": "Foto: Forum Groningen",
-   "sourceUrl": "https://forum.nl/nl/agenda/film/hen?date=05-12-2026"
-  }
- },
- {
   "id": "evt_649d54bd6271f8",
   "slug": "stadswandeling-slavernijverleden-groningen-groningen-2026-12-05",
   "title": "Stadswandeling Slavernijverleden Groningen",
@@ -4075,149 +4025,6 @@
    "alt": "Foto bij XL-vaartocht door Nationaal Park De Alde Feanen",
    "credit": "Foto: Delleboersterheide",
    "sourceUrl": "https://www.itfryskegea.nl/activiteiten/xl-vaartocht-door-nationaal-park-de-alde-feanen-4/"
-  }
- },
- {
-  "id": "evt_cd0bfadbba30b7",
-  "slug": "docs-time-and-water-groningen-2026-12-05",
-  "title": "Docs: Time and Water",
-  "occurrences": [
-   {
-    "date": "2026-12-05",
-    "endDate": null,
-    "startTime": "10:10",
-    "endTime": "11:52"
-   }
-  ],
-  "venue": {
-   "name": "Forum Groningen",
-   "city": "Groningen",
-   "lat": 53.2187,
-   "lon": 6.5701
-  },
-  "price": "Zie organisator",
-  "url": "https://forum.nl/nl/agenda/docs-time-and-water?date=05-12-2026",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://forum.nl/nl/agenda/docs-time-and-water?date=05-12-2026",
-    "host": "forum.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "film",
-  "kindLabel": "Film",
-  "tags": [],
-  "classification": {
-   "method": "trefwoord",
-   "reason": "trefwoord 'docs:'",
-   "confidence": 0.8
-  },
-  "hash": "76a0e19deb27",
-  "image": {
-   "url": "https://static.forum.nl/cache/28690.28690/28690.png",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Docs: Time and Water",
-   "credit": "Foto: Forum Groningen",
-   "sourceUrl": "https://forum.nl/nl/agenda/docs-time-and-water?date=05-12-2026"
-  }
- },
- {
-  "id": "evt_665235f5455e78_d5d8beed4edf",
-  "slug": "queen-at-sea-groningen-2026-12-05",
-  "title": "Queen at Sea",
-  "occurrences": [
-   {
-    "date": "2026-12-05",
-    "endDate": null,
-    "startTime": "10:20",
-    "endTime": "12:31"
-   }
-  ],
-  "venue": {
-   "name": "Forum Groningen",
-   "city": "Groningen",
-   "lat": 53.2187,
-   "lon": 6.5701
-  },
-  "price": "Zie organisator",
-  "url": "https://forum.nl/nl/agenda/film/queen-at-sea?date=05-12-2026",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://forum.nl/nl/agenda/film/queen-at-sea?date=05-12-2026",
-    "host": "forum.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "film",
-  "kindLabel": "Film",
-  "tags": [],
-  "classification": {
-   "method": "organisator",
-   "reason": "de organisator noemt het een ScreeningEvent",
-   "confidence": 0.75
-  },
-  "hash": "193a8982447a",
-  "image": {
-   "url": "https://static.forum.nl/cache/27957.27957/27957.png",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Queen at Sea",
-   "credit": "Foto: Forum Groningen",
-   "sourceUrl": "https://forum.nl/nl/agenda/film/queen-at-sea?date=05-12-2026"
-  }
- },
- {
-  "id": "evt_d8562b8b7d35d6",
-  "slug": "verhalen-uit-de-magische-tuin-6-groningen-2026-12-05",
-  "title": "Verhalen uit de Magische tuin (6+)",
-  "occurrences": [
-   {
-    "date": "2026-12-05",
-    "endDate": null,
-    "startTime": "10:50",
-    "endTime": "12:18"
-   }
-  ],
-  "venue": {
-   "name": "Forum Groningen",
-   "city": "Groningen",
-   "lat": 53.2187,
-   "lon": 6.5701
-  },
-  "price": "Zie organisator",
-  "url": "https://forum.nl/nl/agenda/film/verhalen-uit-de-magische-tuin?date=05-12-2026",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://forum.nl/nl/agenda/film/verhalen-uit-de-magische-tuin?date=05-12-2026",
-    "host": "forum.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "film",
-  "kindLabel": "Film",
-  "tags": [
-   "kinderen"
-  ],
-  "classification": {
-   "method": "organisator",
-   "reason": "de organisator noemt het een ScreeningEvent (gaat voor trefwoord 'verhalen')",
-   "confidence": 0.75
-  },
-  "hash": "c42a29da7390",
-  "image": {
-   "url": "https://static.forum.nl/cache/27918.27918/27918.jpg",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Verhalen uit de Magische tuin (6+)",
-   "credit": "Foto: Forum Groningen",
-   "sourceUrl": "https://forum.nl/nl/agenda/film/verhalen-uit-de-magische-tuin?date=05-12-2026"
   }
  },
  {
@@ -4321,53 +4128,6 @@
   }
  },
  {
-  "id": "evt_016b82f9d01729",
-  "slug": "nagi-notes-groningen-2026-12-05",
-  "title": "Nagi Notes",
-  "occurrences": [
-   {
-    "date": "2026-12-05",
-    "endDate": null,
-    "startTime": "11:00",
-    "endTime": "13:00"
-   }
-  ],
-  "venue": {
-   "name": "Forum Groningen",
-   "city": "Groningen",
-   "lat": 53.2187,
-   "lon": 6.5701
-  },
-  "price": "Zie organisator",
-  "url": "https://forum.nl/nl/agenda/film/nagi-notes?date=05-12-2026",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://forum.nl/nl/agenda/film/nagi-notes?date=05-12-2026",
-    "host": "forum.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "film",
-  "kindLabel": "Film",
-  "tags": [],
-  "classification": {
-   "method": "organisator",
-   "reason": "de organisator noemt het een ScreeningEvent",
-   "confidence": 0.75
-  },
-  "hash": "ec561902398d",
-  "image": {
-   "url": "https://static.forum.nl/cache/29221.29221/29221.jpg",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Nagi Notes",
-   "credit": "Foto: Forum Groningen",
-   "sourceUrl": "https://forum.nl/nl/agenda/film/nagi-notes?date=05-12-2026"
-  }
- },
- {
   "id": "evt_db82fca1037048",
   "slug": "vintage-island-groningen-2026-12-05",
   "title": "Vintage Island",
@@ -4415,53 +4175,6 @@
    "license": "Public domain",
    "licenseUrl": null,
    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Der_Aa-kerk_Groningen.jpg"
-  }
- },
- {
-  "id": "evt_ec70deaeaac173_f6d6f5c4eacf",
-  "slug": "paper-tiger-groningen-2026-12-05",
-  "title": "Paper Tiger",
-  "occurrences": [
-   {
-    "date": "2026-12-05",
-    "endDate": null,
-    "startTime": "11:15",
-    "endTime": "13:20"
-   }
-  ],
-  "venue": {
-   "name": "Forum Groningen",
-   "city": "Groningen",
-   "lat": 53.2187,
-   "lon": 6.5701
-  },
-  "price": "Zie organisator",
-  "url": "https://forum.nl/nl/agenda/film/paper-tiger?date=05-12-2026",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://forum.nl/nl/agenda/film/paper-tiger?date=05-12-2026",
-    "host": "forum.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "film",
-  "kindLabel": "Film",
-  "tags": [],
-  "classification": {
-   "method": "organisator",
-   "reason": "de organisator noemt het een ScreeningEvent",
-   "confidence": 0.75
-  },
-  "hash": "2f3206854624",
-  "image": {
-   "url": "https://static.forum.nl/cache/28241.28241/28241.png",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Paper Tiger",
-   "credit": "Foto: Forum Groningen",
-   "sourceUrl": "https://forum.nl/nl/agenda/film/paper-tiger?date=05-12-2026"
   }
  },
  {
@@ -6427,6 +6140,53 @@
   }
  },
  {
+  "id": "evt_665235f5455e78",
+  "slug": "queen-at-sea-groningen-2026-12-05",
+  "title": "Queen at Sea",
+  "occurrences": [
+   {
+    "date": "2026-12-05",
+    "endDate": null,
+    "startTime": "20:30",
+    "endTime": "22:41"
+   }
+  ],
+  "venue": {
+   "name": "Forum Groningen",
+   "city": "Groningen",
+   "lat": 53.2187,
+   "lon": 6.5701
+  },
+  "price": "Zie organisator",
+  "url": "https://forum.nl/nl/agenda/film/queen-at-sea?date=05-12-2026",
+  "status": "bevestigd door de organisator",
+  "sources": [
+   {
+    "type": "organisator",
+    "url": "https://forum.nl/nl/agenda/film/queen-at-sea?date=05-12-2026",
+    "host": "forum.nl",
+    "seenAt": "2026-12-05"
+   }
+  ],
+  "kind": "film",
+  "kindLabel": "Film",
+  "tags": [],
+  "classification": {
+   "method": "organisator",
+   "reason": "de organisator noemt het een ScreeningEvent",
+   "confidence": 0.75
+  },
+  "hash": "6d5180b42d68",
+  "image": {
+   "url": "https://static.forum.nl/cache/27957.27957/27957.png",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij Queen at Sea",
+   "credit": "Foto: Forum Groningen",
+   "sourceUrl": "https://forum.nl/nl/agenda/film/queen-at-sea?date=05-12-2026"
+  }
+ },
+ {
   "id": "evt_d642675ae0c12d",
   "slug": "storm-toneelschuur-producties-venus-adonis-agnes-laura-kumpin-drachten-2026-12-0",
   "title": "storm: Toneelschuur Producties – Venus & Adonis | Agnes Laura Kumpin",
@@ -6518,6 +6278,53 @@
    "alt": "Foto bij Emo Night Mainland",
    "credit": "Foto: SPOT Groningen (De Oosterpoort en Stadsschouwburg)",
    "sourceUrl": "https://www.spotgroningen.nl/programma/emo-night-mainland-6/"
+  }
+ },
+ {
+  "id": "evt_ec70deaeaac173",
+  "slug": "paper-tiger-groningen-2026-12-05",
+  "title": "Paper Tiger",
+  "occurrences": [
+   {
+    "date": "2026-12-05",
+    "endDate": null,
+    "startTime": "21:20",
+    "endTime": "23:25"
+   }
+  ],
+  "venue": {
+   "name": "Forum Groningen",
+   "city": "Groningen",
+   "lat": 53.2187,
+   "lon": 6.5701
+  },
+  "price": "Zie organisator",
+  "url": "https://forum.nl/nl/agenda/film/paper-tiger?date=05-12-2026",
+  "status": "bevestigd door de organisator",
+  "sources": [
+   {
+    "type": "organisator",
+    "url": "https://forum.nl/nl/agenda/film/paper-tiger?date=05-12-2026",
+    "host": "forum.nl",
+    "seenAt": "2026-12-05"
+   }
+  ],
+  "kind": "film",
+  "kindLabel": "Film",
+  "tags": [],
+  "classification": {
+   "method": "organisator",
+   "reason": "de organisator noemt het een ScreeningEvent",
+   "confidence": 0.75
+  },
+  "hash": "66e8e1830afd",
+  "image": {
+   "url": "https://static.forum.nl/cache/28241.28241/28241.png",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij Paper Tiger",
+   "credit": "Foto: Forum Groningen",
+   "sourceUrl": "https://forum.nl/nl/agenda/film/paper-tiger?date=05-12-2026"
   }
  },
  {
@@ -6932,7 +6739,7 @@
     "type": "organisator",
     "url": "https://sliekerfilm.nl/film/a-little-gray-wolf-will-come/",
     "host": "sliekerfilm.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "film",
@@ -7379,7 +7186,7 @@
     "type": "organisator",
     "url": "https://sliekerfilm.nl/film/fatherland/",
     "host": "sliekerfilm.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "film",
@@ -7473,7 +7280,7 @@
     "type": "organisator",
     "url": "https://sliekerfilm.nl/film/fjord/",
     "host": "sliekerfilm.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "film",
@@ -7520,7 +7327,7 @@
     "type": "organisator",
     "url": "https://sliekerfilm.nl/film/foret-ivre/",
     "host": "sliekerfilm.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "film",
@@ -7712,7 +7519,7 @@
     "type": "organisator",
     "url": "https://sliekerfilm.nl/film/killer-of-sheep-1978/",
     "host": "sliekerfilm.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "film",
@@ -7862,7 +7669,7 @@
     "type": "organisator",
     "url": "https://sliekerfilm.nl/film/marie-antoinette/",
     "host": "sliekerfilm.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "film",
@@ -7959,7 +7766,7 @@
     "type": "organisator",
     "url": "https://sliekerfilm.nl/film/minotaur/",
     "host": "sliekerfilm.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "film",
@@ -7978,6 +7785,56 @@
    "alt": "Foto bij Minotaur",
    "credit": "Foto: Slieker Film",
    "sourceUrl": "https://sliekerfilm.nl/film/minotaur/"
+  }
+ },
+ {
+  "id": "evt_899f9bb100b9d9",
+  "slug": "ngk-de-arke-drachten-drachten-2026-12-06",
+  "title": "NGK De Arke Drachten",
+  "occurrences": [
+   {
+    "date": "2026-12-06",
+    "endDate": null,
+    "startTime": null,
+    "endTime": null
+   }
+  ],
+  "venue": {
+   "name": "Drachten",
+   "city": "Drachten",
+   "lat": 53.10655219,
+   "lon": 6.09336216
+  },
+  "price": "Zie organisator",
+  "url": "https://www.arkedrachten.nl/onze-gemeente/",
+  "status": "bevestigd door de organisator",
+  "sources": [
+   {
+    "type": "organisator",
+    "url": "https://www.arkedrachten.nl/onze-gemeente/",
+    "host": "arkedrachten.nl",
+    "seenAt": "2026-12-05"
+   }
+  ],
+  "kind": "overig",
+  "kindLabel": "Overig",
+  "tags": [],
+  "classification": {
+   "method": "geen",
+   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
+   "confidence": 0.2
+  },
+  "hash": "321330ae04be",
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Drachten_041.JPG/1280px-Drachten_041.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "type": "wikimedia",
+   "match": "plaats",
+   "alt": "Drachten",
+   "credit": "Foto: Arch · Public domain · Wikimedia Commons",
+   "author": "Arch",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Drachten_041.JPG"
   }
  },
  {
@@ -8150,7 +8007,7 @@
     "type": "organisator",
     "url": "https://sliekerfilm.nl/film/queen-at-sea/",
     "host": "sliekerfilm.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "film",
@@ -8388,7 +8245,7 @@
     "type": "organisator",
     "url": "https://sliekerfilm.nl/film/the-cycle-of-love/",
     "host": "sliekerfilm.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "film",
@@ -8435,7 +8292,7 @@
     "type": "organisator",
     "url": "https://sliekerfilm.nl/programma/default",
     "host": "sliekerfilm.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "film",
@@ -8485,7 +8342,7 @@
     "type": "organisator",
     "url": "https://sliekerfilm.nl/film/the-last-waltz-50th-anniversary/",
     "host": "sliekerfilm.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "film",
@@ -8654,9 +8511,9 @@
   }
  },
  {
-  "id": "evt_13dc08dfb88ee7",
-  "slug": "wc-line-dance-assen-2026-12-06",
-  "title": "WC Line Dance",
+  "id": "evt_c6f3bae95efd88",
+  "slug": "wk-line-dance-assen-2026-12-06",
+  "title": "WK Line Dance",
   "occurrences": [
    {
     "date": "2026-12-06",
@@ -8672,12 +8529,12 @@
    "lon": 6.5428525
   },
   "price": "Zie organisator",
-  "url": "https://www.debontewever.nl/en/business/conferences-and-events/wc-line-dance",
+  "url": "https://www.debontewever.nl/nl/events/wk-line-dance",
   "status": "bevestigd door de organisator",
   "sources": [
    {
     "type": "organisator",
-    "url": "https://www.debontewever.nl/en/business/conferences-and-events/wc-line-dance",
+    "url": "https://www.debontewever.nl/nl/events/wk-line-dance",
     "host": "debontewever.nl",
     "seenAt": "2026-12-05"
    }
@@ -8690,7 +8547,7 @@
    "reason": "trefwoord 'line dance'",
    "confidence": 0.8
   },
-  "hash": "9969e49de314",
+  "hash": "1419a9912d54",
   "image": {
    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Bonte_Wever.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "type": "wikimedia",
@@ -8729,7 +8586,7 @@
     "type": "organisator",
     "url": "https://sliekerfilm.nl/film/wild-horse-nine/",
     "host": "sliekerfilm.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "film",
@@ -12220,7 +12077,7 @@
     "type": "organisator",
     "url": "https://sliekerfilm.nl/film/a-little-gray-wolf-will-come/",
     "host": "sliekerfilm.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "film",
@@ -12267,7 +12124,7 @@
     "type": "organisator",
     "url": "https://www.eeserveen.info/",
     "host": "eeserveen.info",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "overig",
@@ -12357,7 +12214,7 @@
     "type": "organisator",
     "url": "https://sliekerfilm.nl/film/fatherland/",
     "host": "sliekerfilm.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "film",
@@ -12404,7 +12261,7 @@
     "type": "organisator",
     "url": "https://sliekerfilm.nl/film/fjord/",
     "host": "sliekerfilm.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "film",
@@ -12451,7 +12308,7 @@
     "type": "organisator",
     "url": "https://www.eeserveen.info/",
     "host": "eeserveen.info",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "theater",
@@ -12541,7 +12398,7 @@
     "type": "organisator",
     "url": "https://sliekerfilm.nl/film/minotaur/",
     "host": "sliekerfilm.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "film",
@@ -12588,7 +12445,7 @@
     "type": "organisator",
     "url": "https://sliekerfilm.nl/film/queen-at-sea/",
     "host": "sliekerfilm.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "film",
@@ -12781,7 +12638,7 @@
     "type": "organisator",
     "url": "https://sliekerfilm.nl/film/time-and-water/",
     "host": "sliekerfilm.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "film",
@@ -15027,7 +14884,7 @@
     "type": "organisator",
     "url": "https://sliekerfilm.nl/film/all-of-a-sudden/",
     "host": "sliekerfilm.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "film",
@@ -15221,7 +15078,7 @@
     "type": "organisator",
     "url": "https://sliekerfilm.nl/film/fatherland/",
     "host": "sliekerfilm.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "film",
@@ -15268,7 +15125,7 @@
     "type": "organisator",
     "url": "https://sliekerfilm.nl/film/fjord/",
     "host": "sliekerfilm.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "film",
@@ -15315,7 +15172,7 @@
     "type": "organisator",
     "url": "https://sliekerfilm.nl/film/foret-ivre/",
     "host": "sliekerfilm.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "film",
@@ -15459,7 +15316,7 @@
     "type": "organisator",
     "url": "https://sliekerfilm.nl/film/minotaur/",
     "host": "sliekerfilm.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "film",
@@ -15605,7 +15462,7 @@
     "type": "organisator",
     "url": "https://sliekerfilm.nl/film/wild-horse-nine/",
     "host": "sliekerfilm.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "film",
@@ -16288,7 +16145,7 @@
     "type": "organisator",
     "url": "https://www.spijk.net/event/microscopiemiddag/",
     "host": "spijk.net",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "lezing",
@@ -18642,7 +18499,7 @@
     "type": "organisator",
     "url": "https://sliekerfilm.nl/film/a-little-gray-wolf-will-come/",
     "host": "sliekerfilm.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "film",
@@ -18880,7 +18737,7 @@
     "type": "organisator",
     "url": "https://sliekerfilm.nl/film/fatherland/",
     "host": "sliekerfilm.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "film",
@@ -18927,7 +18784,7 @@
     "type": "organisator",
     "url": "https://sliekerfilm.nl/film/fjord/",
     "host": "sliekerfilm.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "film",
@@ -18974,7 +18831,7 @@
     "type": "organisator",
     "url": "https://sliekerfilm.nl/film/hoe-lees-ik-een-film-persona/",
     "host": "sliekerfilm.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "film",
@@ -19316,7 +19173,7 @@
     "type": "organisator",
     "url": "https://adorp.com/category/algemeen-nieuws/",
     "host": "adorp.com",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "lezing",
@@ -19416,7 +19273,7 @@
     "type": "organisator",
     "url": "https://sliekerfilm.nl/film/minotaur/",
     "host": "sliekerfilm.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "film",
@@ -19607,7 +19464,7 @@
     "type": "organisator",
     "url": "https://sliekerfilm.nl/film/the-last-waltz-50th-anniversary/",
     "host": "sliekerfilm.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "film",
@@ -20314,46 +20171,6 @@
   }
  },
  {
-  "id": "evt_cf163bc43bc613",
-  "slug": "workshop-annemieke-koersbal-terherne-2026-12-09",
-  "title": "Workshop Annemieke Koersbal",
-  "occurrences": [
-   {
-    "date": "2026-12-09",
-    "endDate": null,
-    "startTime": "13:30",
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "De Buorkerij",
-   "city": "Terherne",
-   "lat": 53.0398686,
-   "lon": 5.7821893
-  },
-  "price": "Zie organisator",
-  "url": "https://debuorkerij-terherne.nl/agenda/",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://debuorkerij-terherne.nl/agenda/",
-    "host": "debuorkerij-terherne.nl",
-    "seenAt": "2026-12-04"
-   }
-  ],
-  "kind": "sport",
-  "kindLabel": "Sport",
-  "tags": [],
-  "classification": {
-   "method": "trefwoord",
-   "reason": "trefwoord 'koersbal'",
-   "confidence": 0.8
-  },
-  "hash": "2fddc901f9f9",
-  "image": null
- },
- {
   "id": "evt_cf02962d1c9892",
   "slug": "ut-thus-nij-beets-2026-12-09",
   "title": "Út & Thús",
@@ -20642,6 +20459,53 @@
    "alt": "Foto bij Docs: A Little Gray Wolf Will Come",
    "credit": "Foto: Forum Groningen",
    "sourceUrl": "https://forum.nl/nl/agenda/film/docs-a-little-gray-wolf-will-come?date=09-12-2026"
+  }
+ },
+ {
+  "id": "evt_54c7534a17de75",
+  "slug": "hallumer-doarpskeamer-workshop-cupcakes-hallum-2026-12-09",
+  "title": "Hallumer Doarpskeamer Workshop cupcakes",
+  "occurrences": [
+   {
+    "date": "2026-12-09",
+    "endDate": null,
+    "startTime": "14:30",
+    "endTime": "17:00"
+   }
+  ],
+  "venue": {
+   "name": "Hallum",
+   "city": "Hallum",
+   "lat": 53.3064,
+   "lon": 5.7856
+  },
+  "price": "Zie organisator",
+  "url": "https://www.hallumonline.nl/voorzieningen-en-verenigingen/412/doarpsomtinkers",
+  "status": "bevestigd door de organisator",
+  "sources": [
+   {
+    "type": "organisator",
+    "url": "https://www.hallumonline.nl/voorzieningen-en-verenigingen/412/doarpsomtinkers",
+    "host": "hallumonline.nl",
+    "seenAt": "2026-12-05"
+   }
+  ],
+  "kind": "lezing",
+  "kindLabel": "Lezing en workshop",
+  "tags": [],
+  "classification": {
+   "method": "trefwoord",
+   "reason": "trefwoord 'workshop'",
+   "confidence": 0.8
+  },
+  "hash": "ae5ae073de87",
+  "image": {
+   "url": "https://www.hallumonline.nl/previews/2023/3/10/asset_988_508_w900_h473.jpg",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij Hallumer Doarpskeamer Workshop cupcakes",
+   "credit": "Foto: Hallum Online",
+   "sourceUrl": "https://www.hallumonline.nl/voorzieningen-en-verenigingen/412/doarpsomtinkers"
   }
  },
  {
@@ -23940,7 +23804,7 @@
     "type": "organisator",
     "url": "https://sliekerfilm.nl/film/the-debut/",
     "host": "sliekerfilm.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "film",
@@ -23987,7 +23851,7 @@
     "type": "organisator",
     "url": "https://sliekerfilm.nl/film/the-diary-of-a-chambermaid/",
     "host": "sliekerfilm.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "film",
@@ -24181,7 +24045,7 @@
     "type": "organisator",
     "url": "https://sliekerfilm.nl/programma/default",
     "host": "sliekerfilm.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "film",
@@ -24798,6 +24662,53 @@
   }
  },
  {
+  "id": "evt_93a7813ba37713",
+  "slug": "kwyk-mids-de-marren-middag-gaastmeer-2026-12-10",
+  "title": "Kwyk Mids de Marren middag",
+  "occurrences": [
+   {
+    "date": "2026-12-10",
+    "endDate": null,
+    "startTime": "14:00",
+    "endTime": "17:00"
+   }
+  ],
+  "venue": {
+   "name": "Us Doarpshûs",
+   "city": "Gaastmeer",
+   "lat": 52.96817588,
+   "lon": 5.52666901
+  },
+  "price": "consumpties voor eigen rekening",
+  "url": "https://www.degaastmar.nl/evenement/kwyk-mids-de-marren-middag-2/",
+  "status": "bevestigd door de organisator",
+  "sources": [
+   {
+    "type": "organisator",
+    "url": "https://www.degaastmar.nl/evenement/kwyk-mids-de-marren-middag-2/",
+    "host": "degaastmar.nl",
+    "seenAt": "2026-12-05"
+   }
+  ],
+  "kind": "sport",
+  "kindLabel": "Sport",
+  "tags": [],
+  "classification": {
+   "method": "organisator",
+   "reason": "trefwoord 'biljart' op de pagina van de organisator",
+   "confidence": 0.65
+  },
+  "hash": "a14df120e63c",
+  "image": {
+   "url": "https://www.degaastmar.nl/wp-content/uploads/2025/02/Kwyk-middag.jpg",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij Kwyk Mids de Marren middag",
+   "credit": "Foto: De Gaastmar",
+   "sourceUrl": "https://www.degaastmar.nl/evenement/kwyk-mids-de-marren-middag-2/"
+  }
+ },
+ {
   "id": "evt_136fe26c6d093e",
   "slug": "write-for-rights-winschoten-2026-12-10",
   "title": "Write for Rights",
@@ -25402,7 +25313,7 @@
     "type": "organisator",
     "url": "https://www.fochteloo.nl/agenda/kerststukje-2/",
     "host": "fochteloo.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "lezing",
@@ -28708,53 +28619,6 @@
   }
  },
  {
-  "id": "evt_5df73cf180683a",
-  "slug": "winterbuffet-bij-t-koepelbos-55-jaar-feest-oldeberkoop-2026-12-11",
-  "title": "Winterbuffet bij 't Koepelbos: 55 jaar feest",
-  "occurrences": [
-   {
-    "date": "2026-12-11",
-    "endDate": null,
-    "startTime": null,
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "Oldeberkoop",
-   "city": "Oldeberkoop",
-   "lat": 52.9381,
-   "lon": 6.1339
-  },
-  "price": "Zie organisator",
-  "url": "https://oldeberkoop.frl/evenement/winterbuffet-bij-t-koepelbos-55-jaar-feest",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://oldeberkoop.frl/evenement/winterbuffet-bij-t-koepelbos-55-jaar-feest",
-    "host": "oldeberkoop.frl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "eten",
-  "kindLabel": "Eten en drinken",
-  "tags": [],
-  "classification": {
-   "method": "trefwoord",
-   "reason": "trefwoord 'buffet'",
-   "confidence": 0.8
-  },
-  "hash": "be67e167041a",
-  "image": {
-   "url": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/oldeberkoop/library/variants/UehXoSODjR7C8e0BrK3Ipo6owFM3ehVeDshG9DUd-m.webp",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Winterbuffet bij 't Koepelbos: 55 jaar feest",
-   "credit": "Foto: Oldeberkoop",
-   "sourceUrl": "https://oldeberkoop.frl/evenement/winterbuffet-bij-t-koepelbos-55-jaar-feest"
-  }
- },
- {
   "id": "evt_505e103a9acb47",
   "slug": "winterfair-en-streekmarkt-2026-harkema-2026-12-11",
   "title": "Winterfair en Streekmarkt 2026",
@@ -29146,46 +29010,6 @@
    "licenseUrl": null,
    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Overstromingen,_SFA022813843.jpg"
   }
- },
- {
-  "id": "evt_7a4fbfbbbdae5f",
-  "slug": "laitsje-meitsje-biljarttoernooi-terherne-2026-12-11",
-  "title": "Laitsje & Meitsje Biljarttoernooi",
-  "occurrences": [
-   {
-    "date": "2026-12-11",
-    "endDate": null,
-    "startTime": "10:00",
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "De Buorkerij",
-   "city": "Terherne",
-   "lat": 53.0398686,
-   "lon": 5.7821893
-  },
-  "price": "Zie organisator",
-  "url": "https://debuorkerij-terherne.nl/agenda/",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://debuorkerij-terherne.nl/agenda/",
-    "host": "debuorkerij-terherne.nl",
-    "seenAt": "2026-12-04"
-   }
-  ],
-  "kind": "sport",
-  "kindLabel": "Sport",
-  "tags": [],
-  "classification": {
-   "method": "trefwoord",
-   "reason": "trefwoord 'toernooi'",
-   "confidence": 0.8
-  },
-  "hash": "fd7b662e2965",
-  "image": null
  },
  {
   "id": "evt_84604069521a2c",
@@ -29899,12 +29723,12 @@
    "lon": 6.5367
   },
   "price": "Zie organisator",
-  "url": "https://hooghalen.nu/cdn-cgi/l/email-protection#1071736479667964757964757e747f62606378657963787f7f7778717c757e50777d71797c3e737f7d",
+  "url": "https://hooghalen.nu/cdn-cgi/l/email-protection#8aebe9fee3fce3feefe3feefe4eee5f8faf9e2ffe3f9e2e5e5ede2ebe6efe4caede7ebe3e6a4e9e5e7",
   "status": "bevestigd door de organisator",
   "sources": [
    {
     "type": "organisator",
-    "url": "https://hooghalen.nu/cdn-cgi/l/email-protection#1071736479667964757964757e747f62606378657963787f7f7778717c757e50777d71797c3e737f7d",
+    "url": "https://hooghalen.nu/cdn-cgi/l/email-protection#8aebe9fee3fce3feefe3feefe4eee5f8faf9e2ffe3f9e2e5e5ede2ebe6efe4caede7ebe3e6a4e9e5e7",
     "host": "hooghalen.nu",
     "seenAt": "2026-12-05"
    }
@@ -29917,7 +29741,7 @@
    "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
    "confidence": 0.2
   },
-  "hash": "02168bd26200",
+  "hash": "856867ed50f2",
   "image": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Dennerode.JPG/1280px-Dennerode.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
@@ -30258,7 +30082,7 @@
     "type": "organisator",
     "url": "https://www.harmoniedokkum.nl/index.php/event/muzikale-medewerking-bij-dickensfair-dokkum/",
     "host": "harmoniedokkum.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "markt",
@@ -30932,7 +30756,7 @@
     "type": "organisator",
     "url": "https://www.buinerveen.info/event/jeugdsoos-t-hok-afsluiting-2026-gala-avond/",
     "host": "buinerveen.info",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "kinderen",
@@ -32706,12 +32530,12 @@
    "lon": 5.9736
   },
   "price": "Zie organisator",
-  "url": "https://oldemarkt.info/agenda/",
+  "url": "https://oldemarkt.info/evenement/15-e-kerstrondje-in-oldemarkt/",
   "status": "bevestigd door de organisator",
   "sources": [
    {
     "type": "organisator",
-    "url": "https://oldemarkt.info/agenda/",
+    "url": "https://oldemarkt.info/evenement/15-e-kerstrondje-in-oldemarkt/",
     "host": "oldemarkt.info",
     "seenAt": "2026-12-05"
    }
@@ -32724,17 +32548,14 @@
    "reason": "trefwoord 'markt'",
    "confidence": 0.8
   },
-  "hash": "9036dd2e7b85",
+  "hash": "5af2d604c3ec",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/De_botterkopers_door_Carla_Wiersma_Oldemarkt.jpg/1280px-De_botterkopers_door_Carla_Wiersma_Oldemarkt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "type": "wikimedia",
-   "match": "plaats",
-   "alt": "Oldemarkt",
-   "credit": "Foto: Gouwenaar · Public domain · Wikimedia Commons",
-   "author": "Gouwenaar",
-   "license": "Public domain",
-   "licenseUrl": null,
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_botterkopers_door_Carla_Wiersma_Oldemarkt.jpg"
+   "url": "https://oldemarkt.info/wp-content/uploads/2026/08/Kerstrondje.jpg",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij 15 e kerstrondje in Oldemarkt",
+   "credit": "Foto: Plaatselijk Belang Oldemarkt",
+   "sourceUrl": "https://oldemarkt.info/evenement/15-e-kerstrondje-in-oldemarkt/"
   }
  },
  {
@@ -32863,7 +32684,7 @@
     "type": "organisator",
     "url": "https://podiumzuidhaege.nl/a/arowaks-toy-store/",
     "host": "podiumzuidhaege.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "feest",
@@ -34340,6 +34161,53 @@
   }
  },
  {
+  "id": "evt_d68c7777fa7a7c",
+  "slug": "lost-in-translation-interview-mitra-nazar-leeuwarden-2026-12-12",
+  "title": "Lost in Translation + interview Mitra Nazar",
+  "occurrences": [
+   {
+    "date": "2026-12-12",
+    "endDate": null,
+    "startTime": null,
+    "endTime": null
+   }
+  ],
+  "venue": {
+   "name": "Slieker Film",
+   "city": "Leeuwarden",
+   "lat": 53.1996715,
+   "lon": 5.7945135
+  },
+  "price": "Zie organisator",
+  "url": "https://sliekerfilm.nl/film/beeldspraak-mitra-nazar/",
+  "status": "bevestigd door de organisator",
+  "sources": [
+   {
+    "type": "organisator",
+    "url": "https://sliekerfilm.nl/film/beeldspraak-mitra-nazar/",
+    "host": "sliekerfilm.nl",
+    "seenAt": "2026-12-05"
+   }
+  ],
+  "kind": "film",
+  "kindLabel": "Film",
+  "tags": [],
+  "classification": {
+   "method": "organisator",
+   "reason": "de organisator zet het in de rubriek 'film'",
+   "confidence": 0.7
+  },
+  "hash": "0654b86c6f97",
+  "image": {
+   "url": "https://sliekerfilm.nl/app/uploads/2026/11/Poster_2.0_2025-kopie-scaled.jpg",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij Lost in Translation + interview Mitra Nazar",
+   "credit": "Foto: Slieker Film",
+   "sourceUrl": "https://sliekerfilm.nl/film/beeldspraak-mitra-nazar/"
+  }
+ },
+ {
   "id": "evt_8b3e912bfd6f55",
   "slug": "mannen-van-naam-terug-naar-ierland-delfzijl-2026-12-12",
   "title": "Mannen van Naam – Terug naar Ierland",
@@ -34558,7 +34426,7 @@
     "type": "organisator",
     "url": "https://dorpshuiszeerijp.nl/",
     "host": "dorpshuiszeerijp.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "overig",
@@ -35609,46 +35477,6 @@
   }
  },
  {
-  "id": "evt_2cdbe3cd2f76ea",
-  "slug": "biljarttoernooi-terherne-2026-12-12",
-  "title": "Biljarttoernooi",
-  "occurrences": [
-   {
-    "date": "2026-12-12",
-    "endDate": null,
-    "startTime": "09:00",
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "De Buorkerij",
-   "city": "Terherne",
-   "lat": 53.0398686,
-   "lon": 5.7821893
-  },
-  "price": "Zie organisator",
-  "url": "https://debuorkerij-terherne.nl/agenda/",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://debuorkerij-terherne.nl/agenda/",
-    "host": "debuorkerij-terherne.nl",
-    "seenAt": "2026-12-04"
-   }
-  ],
-  "kind": "sport",
-  "kindLabel": "Sport",
-  "tags": [],
-  "classification": {
-   "method": "trefwoord",
-   "reason": "trefwoord 'toernooi'",
-   "confidence": 0.8
-  },
-  "hash": "ceebe56e4af3",
-  "image": null
- },
- {
   "id": "evt_b25e4215aa285f",
   "slug": "biologische-boerenmarkt-vledder-appelscha-2026-12-12",
   "title": "Biologische boerenmarkt Vledder",
@@ -36041,56 +35869,6 @@
    "license": "CC BY-SA 2.5 nl",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/nl/deed.en",
    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rolde_church.jpg"
-  }
- },
- {
-  "id": "evt_b0a9e05f4aa023_405edf8c705c",
-  "slug": "midwinter-in-middelstum-appingedam-2026-12-12",
-  "title": "Midwinter in Middelstum",
-  "occurrences": [
-   {
-    "date": "2026-12-12",
-    "endDate": null,
-    "startTime": "10:00",
-    "endTime": "16:00"
-   }
-  ],
-  "venue": {
-   "name": "naamloze plek",
-   "city": "Appingedam",
-   "lat": 53.3064892,
-   "lon": 6.465294
-  },
-  "price": "Zie organisator",
-  "url": "https://www.kerkfeerwerd.nl/activiteiten",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://www.kerkfeerwerd.nl/activiteiten",
-    "host": "kerkfeerwerd.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "theater",
-  "kindLabel": "Theater en comedy",
-  "tags": [],
-  "classification": {
-   "method": "locatie",
-   "reason": "website kerkfeerwerd.nl",
-   "confidence": 0.6
-  },
-  "hash": "3d5abb3de72f",
-  "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Achtergevels_v.brug_Oude_Kerkstraat_-_Appingedam_-_20024058_-_RCE.jpg/1280px-Achtergevels_v.brug_Oude_Kerkstraat_-_Appingedam_-_20024058_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "type": "wikimedia",
-   "match": "plaats",
-   "alt": "Appingedam",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Achtergevels_v.brug_Oude_Kerkstraat_-_Appingedam_-_20024058_-_RCE.jpg"
   }
  },
  {
@@ -37980,7 +37758,7 @@
     "type": "organisator",
     "url": "https://www.margarethakerknorg.nl/agenda/",
     "host": "margarethakerknorg.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "muziek",
@@ -38005,7 +37783,7 @@
   }
  },
  {
-  "id": "evt_b0a9e05f4aa023_221181e3b33e",
+  "id": "evt_545fbdb78f4473_dbb2bc0bb5f9",
   "slug": "midwinter-in-middelstum-middelstum-2026-12-12",
   "title": "Midwinter in Middelstum",
   "occurrences": [
@@ -38017,10 +37795,10 @@
    }
   ],
   "venue": {
-   "name": "naamloze plek",
+   "name": "Middelstum",
    "city": "Middelstum",
-   "lat": 53.3064892,
-   "lon": 6.465294
+   "lat": 53.33860267,
+   "lon": 6.63826842
   },
   "price": "Zie organisator",
   "url": "https://kerkalspodium.nl/nl/activiteiten/midwinter-in-middelstum/13859/-/-/-/-/0",
@@ -38047,7 +37825,7 @@
    "reason": "website kerkalspodium.nl",
    "confidence": 0.6
   },
-  "hash": "2f57a27eb5a5",
+  "hash": "830dec29a955",
   "image": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/%22Noort%22%2C_huis_-_Middelstum_-_20158791_-_RCE.jpg/1280px-%22Noort%22%2C_huis_-_Middelstum_-_20158791_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
@@ -38058,6 +37836,56 @@
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%22Noort%22,_huis_-_Middelstum_-_20158791_-_RCE.jpg"
+  }
+ },
+ {
+  "id": "evt_b0a9e05f4aa023_221181e3b33e",
+  "slug": "midwinter-in-middelstum-feerwerd-2026-12-12",
+  "title": "Midwinter in Middelstum",
+  "occurrences": [
+   {
+    "date": "2026-12-12",
+    "endDate": null,
+    "startTime": "16:00",
+    "endTime": "21:00"
+   }
+  ],
+  "venue": {
+   "name": "naamloze plek",
+   "city": "Feerwerd",
+   "lat": 53.3064892,
+   "lon": 6.465294
+  },
+  "price": "Zie organisator",
+  "url": "https://www.kerkfeerwerd.nl/activiteiten",
+  "status": "bevestigd door de organisator",
+  "sources": [
+   {
+    "type": "organisator",
+    "url": "https://www.kerkfeerwerd.nl/activiteiten",
+    "host": "kerkfeerwerd.nl",
+    "seenAt": "2026-12-05"
+   }
+  ],
+  "kind": "theater",
+  "kindLabel": "Theater en comedy",
+  "tags": [],
+  "classification": {
+   "method": "locatie",
+   "reason": "website kerkfeerwerd.nl",
+   "confidence": 0.6
+  },
+  "hash": "939514bead41",
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Kerk_van_Feerwerd.jpg/1280px-Kerk_van_Feerwerd.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "type": "wikimedia",
+   "match": "plaats",
+   "alt": "Feerwerd",
+   "credit": "Foto: Hardscarf · CC BY-SA 3.0 · Wikimedia Commons",
+   "author": "Hardscarf",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kerk_van_Feerwerd.jpg"
   }
  },
  {
@@ -38425,14 +38253,14 @@
    "lon": 6.25194
   },
   "price": "Zie organisator",
-  "url": "https://visvliet.com/agenda/",
+  "url": "https://visvliet.com/",
   "status": "bevestigd door de organisator",
   "sources": [
    {
     "type": "organisator",
-    "url": "https://visvliet.com/agenda/",
+    "url": "https://visvliet.com/",
     "host": "visvliet.com",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "feest",
@@ -38443,17 +38271,17 @@
    "reason": "trefwoord 'feest'",
    "confidence": 0.8
   },
-  "hash": "f8074a1e7c65",
+  "hash": "f35020a90c51",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Eise_Eisingastraat_Visvliet.JPG/1280px-Eise_Eisingastraat_Visvliet.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Visvliet_-_Heirweg_%281%29.jpg/1280px-Visvliet_-_Heirweg_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Visvliet",
-   "credit": "Foto: Baykedevries · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "Baykedevries",
+   "credit": "Foto: Hardscarf · CC BY-SA 3.0 · Wikimedia Commons",
+   "author": "Hardscarf",
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eise_Eisingastraat_Visvliet.JPG"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Visvliet_-_Heirweg_(1).jpg"
   }
  },
  {
@@ -38584,7 +38412,7 @@
     "type": "organisator",
     "url": "https://visvliet.com/agenda/optreden-peter-van-dekken/",
     "host": "visvliet.com",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "muziek",
@@ -38597,7 +38425,7 @@
   },
   "hash": "b00209dded84",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Gezicht_op_De_Lauwers.JPG/1280px-Gezicht_op_De_Lauwers.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Eise_Eisingastraat_Visvliet.JPG/1280px-Eise_Eisingastraat_Visvliet.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Visvliet",
@@ -38605,7 +38433,7 @@
    "author": "Baykedevries",
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gezicht_op_De_Lauwers.JPG"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eise_Eisingastraat_Visvliet.JPG"
   }
  },
  {
@@ -42131,6 +41959,93 @@
   }
  },
  {
+  "id": "evt_22e1489a5905ba",
+  "slug": "kerstconcert-it-ljocht-fan-kryst-bolsward-2026-12-13",
+  "title": "Kerstconcert ‘It Ljocht fan Kryst’",
+  "occurrences": [
+   {
+    "date": "2026-12-13",
+    "endDate": null,
+    "startTime": null,
+    "endTime": null
+   }
+  ],
+  "venue": {
+   "name": "Bolsward",
+   "city": "Bolsward",
+   "lat": 53.0618,
+   "lon": 5.5214
+  },
+  "price": "Zie organisator",
+  "url": "https://www.bolsward.nl/agenda/kerstconcert-it-ljocht-fan-kryst/",
+  "status": "bevestigd door de organisator",
+  "sources": [
+   {
+    "type": "organisator",
+    "url": "https://www.bolsward.nl/agenda/kerstconcert-it-ljocht-fan-kryst/",
+    "host": "bolsward.nl",
+    "seenAt": "2026-12-05"
+   }
+  ],
+  "kind": "muziek",
+  "kindLabel": "Muziek",
+  "tags": [],
+  "classification": {
+   "method": "trefwoord",
+   "reason": "trefwoord 'concert'",
+   "confidence": 0.8
+  },
+  "hash": "dea32e939227",
+  "image": {
+   "url": "https://www.bolsward.nl/wp-content/uploads/2026/10/Kerstconcert-It-Ljocht-fan-Kryst-Poster-724x1024.png",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij Kerstconcert ‘It Ljocht fan Kryst’",
+   "credit": "Foto: Bolsward",
+   "sourceUrl": "https://www.bolsward.nl/agenda/kerstconcert-it-ljocht-fan-kryst/"
+  }
+ },
+ {
+  "id": "evt_28b4d392b19707",
+  "slug": "kerstmarkt-ommelanderwijk-2026-12-13",
+  "title": "Kerstmarkt",
+  "occurrences": [
+   {
+    "date": "2026-12-13",
+    "endDate": null,
+    "startTime": null,
+    "endTime": null
+   }
+  ],
+  "venue": {
+   "name": "De Stainkroeg",
+   "city": "Ommelanderwijk",
+   "lat": 53.34806,
+   "lon": 6.76167
+  },
+  "price": "Zie organisator",
+  "url": "https://dorpshuiszeerijp.nl/",
+  "status": "bevestigd door de organisator",
+  "sources": [
+   {
+    "type": "organisator",
+    "url": "https://dorpshuiszeerijp.nl/",
+    "host": "dorpshuiszeerijp.nl",
+    "seenAt": "2026-12-05"
+   }
+  ],
+  "kind": "markt",
+  "kindLabel": "Markt en beurs",
+  "tags": [],
+  "classification": {
+   "method": "trefwoord",
+   "reason": "trefwoord 'markt'",
+   "confidence": 0.8
+  },
+  "hash": "b9e53946f829",
+  "image": null
+ },
+ {
   "id": "kerstmarkt-noordbroek-2026",
   "slug": "kerstmarkt-noordbroek-noordbroek-2026-12-13",
   "title": "Kerstmarkt Noordbroek",
@@ -42328,6 +42243,56 @@
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gedenksteen_in_Roordahuizum,_23-03-2026._(actm.)_01.jpg"
+  }
+ },
+ {
+  "id": "evt_45f8145e9a5993",
+  "slug": "lichtceremonie-groningen-2026-12-13",
+  "title": "Lichtceremonie",
+  "occurrences": [
+   {
+    "date": "2026-12-13",
+    "endDate": null,
+    "startTime": null,
+    "endTime": null
+   }
+  ],
+  "venue": {
+   "name": "Doopsgezinde Kerk Groningen",
+   "city": "Groningen",
+   "lat": 53.2198968,
+   "lon": 6.5643539
+  },
+  "price": "Zie organisator",
+  "url": "https://doopsgezindengroningen.nl/",
+  "status": "bevestigd door de organisator",
+  "sources": [
+   {
+    "type": "organisator",
+    "url": "https://doopsgezindengroningen.nl/",
+    "host": "doopsgezindengroningen.nl",
+    "seenAt": "2026-12-05"
+   }
+  ],
+  "kind": "overig",
+  "kindLabel": "Overig",
+  "tags": [],
+  "classification": {
+   "method": "geen",
+   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
+   "confidence": 0.2
+  },
+  "hash": "9e1d704890ae",
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Groningen_Hoge_der_A_Gracht.jpg/1280px-Groningen_Hoge_der_A_Gracht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "type": "wikimedia",
+   "match": "plaats",
+   "alt": "Groningen",
+   "credit": "Foto: Roger Veringmeier · CC BY 4.0 · Wikimedia Commons",
+   "author": "Roger Veringmeier",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Groningen_Hoge_der_A_Gracht.jpg"
   }
  },
  {
@@ -43114,46 +43079,6 @@
   }
  },
  {
-  "id": "evt_8b8534026e5d57",
-  "slug": "biljarttoernooi-terherne-2026-12-13",
-  "title": "Biljarttoernooi",
-  "occurrences": [
-   {
-    "date": "2026-12-13",
-    "endDate": null,
-    "startTime": "09:00",
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "De Buorkerij",
-   "city": "Terherne",
-   "lat": 53.0398686,
-   "lon": 5.7821893
-  },
-  "price": "Zie organisator",
-  "url": "https://debuorkerij-terherne.nl/agenda/",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://debuorkerij-terherne.nl/agenda/",
-    "host": "debuorkerij-terherne.nl",
-    "seenAt": "2026-12-04"
-   }
-  ],
-  "kind": "sport",
-  "kindLabel": "Sport",
-  "tags": [],
-  "classification": {
-   "method": "trefwoord",
-   "reason": "trefwoord 'toernooi'",
-   "confidence": 0.8
-  },
-  "hash": "0d17b824ab25",
-  "image": null
- },
- {
   "id": "evt_b31d43f4e92e74",
   "slug": "haydn-op-zondag-groningen-groningen-2026-12-13",
   "title": "Haydn op zondag Groningen",
@@ -43763,7 +43688,7 @@
     "type": "organisator",
     "url": "https://ticketteam.friesmuseum.nl/#/tickets/entrance-tickets",
     "host": "ticketteam.friesmuseum.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "lezing",
@@ -44506,7 +44431,7 @@
     "type": "organisator",
     "url": "http://www.cultureleraadnorg.nl",
     "host": "cultureleraadnorg.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "muziek",
@@ -44800,7 +44725,7 @@
     "type": "organisator",
     "url": "https://podiumzuidhaege.nl/a/vertelcafe-koekje-van-eigen-deeg/",
     "host": "podiumzuidhaege.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "lezing",
@@ -44997,7 +44922,7 @@
     "type": "organisator",
     "url": "https://podiumzuidhaege.nl/a/concert-muziekkamer-nikola-meeuwsen/",
     "host": "podiumzuidhaege.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "muziek",
@@ -45195,7 +45120,7 @@
     "type": "organisator",
     "url": "https://doopsgezindengroningen.nl/agenda_cat/activiteiten/",
     "host": "doopsgezindengroningen.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "feest",
@@ -45358,54 +45283,6 @@
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Wier,_Jehannes_de_Dopertsjerke_(Te%C3%A4tertsjerke)_(4).jpg"
-  }
- },
- {
-  "id": "evt_c7261ffa5270db",
-  "slug": "kerstmarkt-ommelanderwijk-2026-12-13",
-  "title": "Kerstmarkt",
-  "occurrences": [
-   {
-    "date": "2026-12-13",
-    "endDate": null,
-    "startTime": "15:00",
-    "endTime": "20:00"
-   }
-  ],
-  "venue": {
-   "name": "De Stainkroeg",
-   "city": "Ommelanderwijk",
-   "lat": 53.0908,
-   "lon": 6.9017,
-   "pin": "plaats"
-  },
-  "price": "Zie organisator",
-  "url": "https://jubbega-hoornsterzwaag.nl/activiteiten/kerstmarkt-hoornsterzwaag/",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://jubbega-hoornsterzwaag.nl/activiteiten/kerstmarkt-hoornsterzwaag/",
-    "host": "jubbega-hoornsterzwaag.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "markt",
-  "kindLabel": "Markt en beurs",
-  "tags": [],
-  "classification": {
-   "method": "trefwoord",
-   "reason": "trefwoord 'markt'",
-   "confidence": 0.8
-  },
-  "hash": "f0279e33ffea",
-  "image": {
-   "url": "https://jubbega-hoornsterzwaag.nl/wp-content/uploads/2026/11/907485523_1677966190699805_2815135051968613070_n-1014x1024.jpg",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Kerstmarkt",
-   "credit": "Foto: Jubbega Hoornsterzwaag (dorpssite)",
-   "sourceUrl": "https://jubbega-hoornsterzwaag.nl/activiteiten/kerstmarkt-hoornsterzwaag/"
   }
  },
  {
@@ -46169,7 +46046,7 @@
     "type": "organisator",
     "url": "https://www.pg-harlingen.nl/actueel/kerst-samenzang-michaelkerk/",
     "host": "pg-harlingen.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "muziek",
@@ -46191,57 +46068,6 @@
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sint-Michaeltsjerke,_Harns.jpg"
-  }
- },
- {
-  "id": "evt_45f8145e9a5993",
-  "slug": "lichtceremonie-groningen-2026-12-13",
-  "title": "Lichtceremonie",
-  "occurrences": [
-   {
-    "date": "2026-12-13",
-    "endDate": null,
-    "startTime": "16:00",
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "Synagoge Groningen",
-   "city": "Groningen",
-   "lat": 53.21889,
-   "lon": 6.5675,
-   "pin": "plaats"
-  },
-  "price": "Zie organisator",
-  "url": "https://www.synagogegroningen.nl/agenda",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://www.synagogegroningen.nl/agenda",
-    "host": "synagogegroningen.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "overig",
-  "kindLabel": "Overig",
-  "tags": [],
-  "classification": {
-   "method": "geen",
-   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
-   "confidence": 0.2
-  },
-  "hash": "519553506311",
-  "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Groningen_Hoge_der_A_Gracht.jpg/1280px-Groningen_Hoge_der_A_Gracht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "type": "wikimedia",
-   "match": "plaats",
-   "alt": "Groningen",
-   "credit": "Foto: Roger Veringmeier · CC BY 4.0 · Wikimedia Commons",
-   "author": "Roger Veringmeier",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Groningen_Hoge_der_A_Gracht.jpg"
   }
  },
  {
@@ -46283,7 +46109,7 @@
   },
   "hash": "3c7a3334ac5c",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Achtergevels_vanuit_Gouden_Pand_-_Appingedam_-_20024057_-_RCE.jpg/1280px-Achtergevels_vanuit_Gouden_Pand_-_Appingedam_-_20024057_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Achtergevels_v.brug_Oude_Kerkstraat_-_Appingedam_-_20024058_-_RCE.jpg/1280px-Achtergevels_v.brug_Oude_Kerkstraat_-_Appingedam_-_20024058_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Appingedam",
@@ -46291,7 +46117,7 @@
    "author": "A. J. van der Wal",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Achtergevels_vanuit_Gouden_Pand_-_Appingedam_-_20024057_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Achtergevels_v.brug_Oude_Kerkstraat_-_Appingedam_-_20024058_-_RCE.jpg"
   }
  },
  {
@@ -48529,7 +48355,7 @@
     "type": "organisator",
     "url": "https://pieterzijl.net/event/kerst-workshop/",
     "host": "pieterzijl.net",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "lezing",
@@ -48817,7 +48643,7 @@
     "type": "organisator",
     "url": "https://dorpshuislutten.nl/index.php/agenda/68-boekstart-lutten/2026-12-15-10-30.html",
     "host": "dorpshuislutten.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "kinderen",
@@ -50109,12 +49935,12 @@
    "lon": 6.5367
   },
   "price": "Zie organisator",
-  "url": "https://hooghalen.nu/cdn-cgi/l/email-protection#483b2d2b3a2d3c293a213b08292c3e2d262c27662624",
+  "url": "https://hooghalen.nu/cdn-cgi/l/email-protection#ddaeb8beafb8a9bcafb4ae9dbcb9abb8b3b9b2f3b3b1",
   "status": "bevestigd door de organisator",
   "sources": [
    {
     "type": "organisator",
-    "url": "https://hooghalen.nu/cdn-cgi/l/email-protection#483b2d2b3a2d3c293a213b08292c3e2d262c27662624",
+    "url": "https://hooghalen.nu/cdn-cgi/l/email-protection#ddaeb8beafb8a9bcafb4ae9dbcb9abb8b3b9b2f3b3b1",
     "host": "hooghalen.nu",
     "seenAt": "2026-12-05"
    }
@@ -50127,7 +49953,7 @@
    "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
    "confidence": 0.2
   },
-  "hash": "b67272fd6671",
+  "hash": "28c048e6fbf7",
   "image": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/20220412_De_bosvlinder_Hooghalen.jpg/1280px-20220412_De_bosvlinder_Hooghalen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
@@ -51885,7 +51711,7 @@
     "type": "organisator",
     "url": "https://www.spijk.net/event/adventsviering/",
     "host": "spijk.net",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "overig",
@@ -55626,7 +55452,7 @@
     "type": "organisator",
     "url": "https://luthersbachensemble.nl/event/lbe-messiah-appingedam-nicolaikerk-17-december-2026-aanvang-19-30-uur-eerste-rang-zaal-open-45-minuten-voor-aanvang-concert/",
     "host": "luthersbachensemble.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "muziek",
@@ -55639,7 +55465,7 @@
   },
   "hash": "5206f832746d",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Achtergevels_vanuit_Kattendiep_-_Appingedam_-_20024130_-_RCE.jpg/1280px-Achtergevels_vanuit_Kattendiep_-_Appingedam_-_20024130_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Achtergevels_vanuit_Gouden_Pand_-_Appingedam_-_20024057_-_RCE.jpg/1280px-Achtergevels_vanuit_Gouden_Pand_-_Appingedam_-_20024057_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Appingedam",
@@ -55647,7 +55473,7 @@
    "author": "A. J. van der Wal",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Achtergevels_vanuit_Kattendiep_-_Appingedam_-_20024130_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Achtergevels_vanuit_Gouden_Pand_-_Appingedam_-_20024057_-_RCE.jpg"
   }
  },
  {
@@ -56303,7 +56129,7 @@
     "type": "organisator",
     "url": "https://podium34.nl/events/70-80-90s-party/",
     "host": "podium34.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "muziek",
@@ -58431,46 +58257,6 @@
   }
  },
  {
-  "id": "evt_aa48d77205dd5c",
-  "slug": "laitsje-meitsje-terherne-2026-12-18",
-  "title": "Laitsje & Meitsje",
-  "occurrences": [
-   {
-    "date": "2026-12-18",
-    "endDate": null,
-    "startTime": "10:00",
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "De Buorkerij",
-   "city": "Terherne",
-   "lat": 53.0398686,
-   "lon": 5.7821893
-  },
-  "price": "Zie organisator",
-  "url": "https://debuorkerij-terherne.nl/agenda/",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://debuorkerij-terherne.nl/agenda/",
-    "host": "debuorkerij-terherne.nl",
-    "seenAt": "2026-12-04"
-   }
-  ],
-  "kind": "overig",
-  "kindLabel": "Overig",
-  "tags": [],
-  "classification": {
-   "method": "geen",
-   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
-   "confidence": 0.2
-  },
-  "hash": "c5fe163705cd",
-  "image": null
- },
- {
   "id": "evt_91ea5618276560",
   "slug": "margemiddag-quintusschool-glimmen-2026-12-18",
   "title": "Margemiddag Quintusschool",
@@ -59198,7 +58984,7 @@
     "type": "organisator",
     "url": "https://podiumzuidhaege.nl/a/developpe-dance-intensive-de-notenkraker/",
     "host": "podiumzuidhaege.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "theater",
@@ -62634,7 +62420,7 @@
     "type": "organisator",
     "url": "https://podiumzuidhaege.nl/a/moonlight-big-band-top-2000-cafe/",
     "host": "podiumzuidhaege.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "muziek",
@@ -62777,7 +62563,7 @@
     "type": "organisator",
     "url": "https://podium34.nl/events/pluk-dan-geestdrift/",
     "host": "podium34.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "muziek",
@@ -65709,13 +65495,13 @@
     "type": "organisator",
     "url": "https://luthersbachensemble.nl/event/lbe-messiah-doesburg-martinikerk-19-december-2026-aanvang-19-30-uur-eerste-rang-zaal-open-45-minuten-voor-aanvang-concert/",
     "host": "luthersbachensemble.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    },
    {
     "type": "organisator",
     "url": "https://luthersbachensemble.nl/event/lbe-messiah-doesburg-martinikerk-19-december-2026-aanvang-19-30-uur-reguliere-ticket-zaal-open-45-minuten-voor-aanvang-concert/",
     "host": "luthersbachensemble.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "muziek",
@@ -65862,7 +65648,7 @@
     "type": "organisator",
     "url": "https://visvliet.com/agenda/",
     "host": "visvliet.com",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "feest",
@@ -65875,7 +65661,7 @@
   },
   "hash": "5612a3550040",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Het_Koetshuis.JPG/1280px-Het_Koetshuis.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Gezicht_op_De_Lauwers.JPG/1280px-Gezicht_op_De_Lauwers.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Visvliet",
@@ -65883,7 +65669,7 @@
    "author": "Baykedevries",
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Het_Koetshuis.JPG"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gezicht_op_De_Lauwers.JPG"
   }
  },
  {
@@ -66151,7 +65937,7 @@
     "type": "organisator",
     "url": "https://www.spijk.net/event/kerstconcert/",
     "host": "spijk.net",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "muziek",
@@ -66445,7 +66231,7 @@
     "type": "organisator",
     "url": "https://pieterzijl.net/event/top-2000-quiz/",
     "host": "pieterzijl.net",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "feest",
@@ -67435,15 +67221,15 @@
   },
   "hash": "9bfbae85d684",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Kerk_van_Feerwerd.jpg/1280px-Kerk_van_Feerwerd.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/6264.Ezinge.Suttum.MentaWeg.Feerwerd_Kerk_van_Feerwerd.jpg/1280px-6264.Ezinge.Suttum.MentaWeg.Feerwerd_Kerk_van_Feerwerd.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Feerwerd",
-   "credit": "Foto: Hardscarf · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "Hardscarf",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kerk_van_Feerwerd.jpg"
+   "credit": "Foto: Andre Hosper · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Andre Hosper",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:6264.Ezinge.Suttum.MentaWeg.Feerwerd_Kerk_van_Feerwerd.jpg"
   }
  },
  {
@@ -67785,6 +67571,56 @@
    "alt": "Foto bij John Mayer tribute",
    "credit": "Foto: Workum.nl (stadswebsite, agenda)",
    "sourceUrl": "https://workum.nl/agenda/john-mayer-tribute/"
+  }
+ },
+ {
+  "id": "evt_7ae0a6905a65c2",
+  "slug": "kerstconcert-gieterveen-2026-12-20",
+  "title": "Kerstconcert",
+  "occurrences": [
+   {
+    "date": "2026-12-20",
+    "endDate": null,
+    "startTime": null,
+    "endTime": null
+   }
+  ],
+  "venue": {
+   "name": "'t Kleine Kerkje",
+   "city": "Gieterveen",
+   "lat": 53.0249709,
+   "lon": 6.8340759
+  },
+  "price": "Zie organisator",
+  "url": "https://scheepsjoagers.nl/agenda/kerstconcert-2/",
+  "status": "bevestigd door de organisator",
+  "sources": [
+   {
+    "type": "organisator",
+    "url": "https://scheepsjoagers.nl/agenda/kerstconcert-2/",
+    "host": "scheepsjoagers.nl",
+    "seenAt": "2026-12-05"
+   }
+  ],
+  "kind": "muziek",
+  "kindLabel": "Muziek",
+  "tags": [],
+  "classification": {
+   "method": "trefwoord",
+   "reason": "trefwoord 'concert'",
+   "confidence": 0.8
+  },
+  "hash": "6b9f20a3bffd",
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/De_Beek_Gieterveen_Eendracht.jpg/1280px-De_Beek_Gieterveen_Eendracht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "type": "wikimedia",
+   "match": "plaats",
+   "alt": "Gieterveen",
+   "credit": "Foto: Gouwenaar · Public domain · Wikimedia Commons",
+   "author": "Gouwenaar",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Beek_Gieterveen_Eendracht.jpg"
   }
  },
  {
@@ -68861,57 +68697,6 @@
    "license": "CC BY 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Franeker_Voorstraat.jpg"
-  }
- },
- {
-  "id": "evt_656eda5e3750f7",
-  "slug": "kerstconcert-muntendam-2026-12-20",
-  "title": "Kerstconcert",
-  "occurrences": [
-   {
-    "date": "2026-12-20",
-    "endDate": null,
-    "startTime": "09:30",
-    "endTime": "13:00"
-   }
-  ],
-  "venue": {
-   "name": "De Menterne",
-   "city": "Muntendam",
-   "lat": 53.1336,
-   "lon": 6.8686,
-   "pin": "plaats"
-  },
-  "price": "Zie organisator",
-  "url": "https://scheepsjoagers.nl/agenda/kerstconcert-2/",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://scheepsjoagers.nl/agenda/kerstconcert-2/",
-    "host": "scheepsjoagers.nl",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "muziek",
-  "kindLabel": "Muziek",
-  "tags": [],
-  "classification": {
-   "method": "trefwoord",
-   "reason": "trefwoord 'concert'",
-   "confidence": 0.8
-  },
-  "hash": "06bf385402f8",
-  "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Muntendam_vacuumpijp_Hyperloop.jpeg/1280px-Muntendam_vacuumpijp_Hyperloop.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "type": "wikimedia",
-   "match": "plaats",
-   "alt": "Muntendam",
-   "credit": "Foto: JakobHosp · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "JakobHosp",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Muntendam_vacuumpijp_Hyperloop.jpeg"
   }
  },
  {
@@ -70388,7 +70173,7 @@
   },
   "hash": "a43eeebd0749",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Achterzijde_vanuit_Kattendiep_-_Appingedam_-_20024090_-_RCE.jpg/1280px-Achterzijde_vanuit_Kattendiep_-_Appingedam_-_20024090_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Achtergevels_vanuit_Kattendiep_-_Appingedam_-_20024130_-_RCE.jpg/1280px-Achtergevels_vanuit_Kattendiep_-_Appingedam_-_20024130_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Appingedam",
@@ -70396,7 +70181,7 @@
    "author": "A. J. van der Wal",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Achterzijde_vanuit_Kattendiep_-_Appingedam_-_20024090_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Achtergevels_vanuit_Kattendiep_-_Appingedam_-_20024130_-_RCE.jpg"
   }
  },
  {
@@ -70525,7 +70310,7 @@
     "type": "organisator",
     "url": "https://doopsgezindengroningen.nl/agenda/",
     "host": "doopsgezindengroningen.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "overig",
@@ -70625,7 +70410,7 @@
     "type": "organisator",
     "url": "https://www.margarethakerknorg.nl/",
     "host": "margarethakerknorg.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "muziek",
@@ -72577,6 +72362,58 @@
   }
  },
  {
+  "id": "evt_4c41d307a9ec3c",
+  "slug": "leuke-activiteiten-voor-kinderen-in-de-kerstvakantie-oldemarkt-2026-12-21",
+  "title": "Leuke activiteiten voor kinderen in de kerstvakantie",
+  "occurrences": [
+   {
+    "date": "2026-12-21",
+    "endDate": null,
+    "startTime": null,
+    "endTime": null
+   }
+  ],
+  "venue": {
+   "name": "Oldemarkt",
+   "city": "Oldemarkt",
+   "lat": 52.82,
+   "lon": 5.9736
+  },
+  "price": "Zie organisator",
+  "url": "https://oldemarkt.info/agenda/",
+  "status": "bevestigd door de organisator",
+  "sources": [
+   {
+    "type": "organisator",
+    "url": "https://oldemarkt.info/agenda/",
+    "host": "oldemarkt.info",
+    "seenAt": "2026-12-05"
+   }
+  ],
+  "kind": "kinderen",
+  "kindLabel": "Kinderen en familie",
+  "tags": [
+   "kinderen"
+  ],
+  "classification": {
+   "method": "bronhint",
+   "reason": "oude categorie 'familie'",
+   "confidence": 0.5
+  },
+  "hash": "3ea5f8353e30",
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/De_botterkopers_door_Carla_Wiersma_Oldemarkt.jpg/1280px-De_botterkopers_door_Carla_Wiersma_Oldemarkt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "type": "wikimedia",
+   "match": "plaats",
+   "alt": "Oldemarkt",
+   "credit": "Foto: Gouwenaar · Public domain · Wikimedia Commons",
+   "author": "Gouwenaar",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_botterkopers_door_Carla_Wiersma_Oldemarkt.jpg"
+  }
+ },
+ {
   "id": "evt_d30d35e94486cf",
   "slug": "zonnewendewandeling-door-het-drents-friese-wold-appelscha-2026-12-21",
   "title": "Zonnewendewandeling door het Drents-Friese Wold",
@@ -72995,7 +72832,7 @@
     "type": "organisator",
     "url": "https://www.spijk.net/event/kinderactiviteit/",
     "host": "spijk.net",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "kinderen",
@@ -73416,46 +73253,6 @@
    "credit": "Foto: Uutgaon.nl (activiteitenkalender gemeente Ooststellingwerf)",
    "sourceUrl": "https://www.uutgaon.nl/agenda/156042/2026-12-21/holiday-games-kerst-peuters-kleuters-2"
   }
- },
- {
-  "id": "evt_031266f5bc1315",
-  "slug": "brei-haakles-terherne-2026-12-21",
-  "title": "Brei/haakles",
-  "occurrences": [
-   {
-    "date": "2026-12-21",
-    "endDate": null,
-    "startTime": "14:30",
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "De Buorkerij",
-   "city": "Terherne",
-   "lat": 53.0398686,
-   "lon": 5.7821893
-  },
-  "price": "Zie organisator",
-  "url": "https://debuorkerij-terherne.nl/agenda/",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://debuorkerij-terherne.nl/agenda/",
-    "host": "debuorkerij-terherne.nl",
-    "seenAt": "2026-12-04"
-   }
-  ],
-  "kind": "lezing",
-  "kindLabel": "Lezing en workshop",
-  "tags": [],
-  "classification": {
-   "method": "trefwoord",
-   "reason": "trefwoord 'haak'",
-   "confidence": 0.8
-  },
-  "hash": "92aff5e3d0a3",
-  "image": null
  },
  {
   "id": "evt_d3a99e90dc7a3a",
@@ -75377,7 +75174,7 @@
     "type": "organisator",
     "url": "https://www.friesmuseum.nl/activiteiten/kerstvakantie-midwinterwalhalla",
     "host": "friesmuseum.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "lezing",
@@ -76584,7 +76381,7 @@
     "type": "organisator",
     "url": "https://luthersbachensemble.nl/event/lbe-messiah-groningen-martinikerk-22-december-2026-aanvang-19-30-uur-eerste-rang-zaal-open-45-minuten-voor-aanvang-concert/",
     "host": "luthersbachensemble.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "muziek",
@@ -77677,6 +77474,58 @@
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette2_Sneek.jpg"
+  }
+ },
+ {
+  "id": "evt_749710a5a793cd",
+  "slug": "leuke-activiteiten-voor-kinderen-in-de-kerstvakantie-oldemarkt-2026-12-23",
+  "title": "Leuke activiteiten voor kinderen in de kerstvakantie",
+  "occurrences": [
+   {
+    "date": "2026-12-23",
+    "endDate": null,
+    "startTime": null,
+    "endTime": null
+   }
+  ],
+  "venue": {
+   "name": "Oldemarkt",
+   "city": "Oldemarkt",
+   "lat": 52.82,
+   "lon": 5.9736
+  },
+  "price": "Zie organisator",
+  "url": "https://www.actiefsteenwijkerland.nl/",
+  "status": "bevestigd door de organisator",
+  "sources": [
+   {
+    "type": "organisator",
+    "url": "https://www.actiefsteenwijkerland.nl/",
+    "host": "actiefsteenwijkerland.nl",
+    "seenAt": "2026-12-05"
+   }
+  ],
+  "kind": "kinderen",
+  "kindLabel": "Kinderen en familie",
+  "tags": [
+   "kinderen"
+  ],
+  "classification": {
+   "method": "bronhint",
+   "reason": "oude categorie 'familie'",
+   "confidence": 0.5
+  },
+  "hash": "335c1a8548d5",
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Oldemarkt_-_Kon._Julianaweg_1.jpg/1280px-Oldemarkt_-_Kon._Julianaweg_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "type": "wikimedia",
+   "match": "plaats",
+   "alt": "Oldemarkt",
+   "credit": "Foto: Hardscarf · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Hardscarf",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oldemarkt_-_Kon._Julianaweg_1.jpg"
   }
  },
  {
@@ -79326,7 +79175,7 @@
     "type": "organisator",
     "url": "https://dorpshuiszeerijp.nl/",
     "host": "dorpshuiszeerijp.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "feest",
@@ -80944,7 +80793,7 @@
     "type": "organisator",
     "url": "https://doopsgezindsurhuisterveen.nl/",
     "host": "doopsgezindsurhuisterveen.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "kinderen",
@@ -81143,7 +80992,7 @@
     "type": "organisator",
     "url": "https://visvliet.com/agenda/",
     "host": "visvliet.com",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "overig",
@@ -81156,15 +81005,15 @@
   },
   "hash": "25f39ad5d58c",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Station_Visvliet_%282010%29.jpg/1280px-Station_Visvliet_%282010%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Het_Koetshuis.JPG/1280px-Het_Koetshuis.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Visvliet",
-   "credit": "Foto: Hardscarf · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "Hardscarf",
+   "credit": "Foto: Baykedevries · CC BY-SA 3.0 · Wikimedia Commons",
+   "author": "Baykedevries",
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Station_Visvliet_(2010).jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Het_Koetshuis.JPG"
   }
  },
  {
@@ -81681,7 +81530,7 @@
     "type": "organisator",
     "url": "https://visvliet.com/agenda/",
     "host": "visvliet.com",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "overig",
@@ -81694,7 +81543,7 @@
   },
   "hash": "5e8b3e62e3a9",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Visvliet_-_Eise_Eisingastraat_%281%29.jpg/1280px-Visvliet_-_Eise_Eisingastraat_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Station_Visvliet_%282010%29.jpg/1280px-Station_Visvliet_%282010%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Visvliet",
@@ -81702,7 +81551,7 @@
    "author": "Hardscarf",
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Visvliet_-_Eise_Eisingastraat_(1).jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Station_Visvliet_(2010).jpg"
   }
  },
  {
@@ -81731,7 +81580,7 @@
     "type": "organisator",
     "url": "https://visvliet.com/agenda/kerst-nachtdienst-2/",
     "host": "visvliet.com",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "overig",
@@ -81744,7 +81593,7 @@
   },
   "hash": "50af4b0188c3",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Visvliet_-_Heirweg_%281%29.jpg/1280px-Visvliet_-_Heirweg_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Visvliet_-_Eise_Eisingastraat_%281%29.jpg/1280px-Visvliet_-_Eise_Eisingastraat_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Visvliet",
@@ -81752,7 +81601,7 @@
    "author": "Hardscarf",
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Visvliet_-_Heirweg_(1).jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Visvliet_-_Eise_Eisingastraat_(1).jpg"
   }
  },
  {
@@ -82296,7 +82145,7 @@
  },
  {
   "id": "evt_ed2ba0e0d2a899",
-  "slug": "kerstviering-winschoten-2026-12-25",
+  "slug": "kerstviering-bantega-2026-12-25",
   "title": "Kerstviering",
   "occurrences": [
    {
@@ -82307,8 +82156,8 @@
    }
   ],
   "venue": {
-   "name": "Kerkgebouw",
-   "city": "Winschoten",
+   "name": "Bantega",
+   "city": "Bantega",
    "lat": 52.8422,
    "lon": 5.7964
   },
@@ -82331,7 +82180,7 @@
    "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
    "confidence": 0.2
   },
-  "hash": "355a2896fbb5",
+  "hash": "0ece627ce579",
   "image": {
    "url": "https://www.bantega.net/media/pages/agenda/kerstviering-2026/38326af347-1791535737/kerstviering-900x600-crop.jpg",
    "type": "organisator",
@@ -82342,9 +82191,9 @@
   }
  },
  {
-  "id": "evt_48499d4b553f83",
-  "slug": "springfestijn-assen-2026-12-25",
-  "title": "Springfestijn",
+  "id": "evt_2845345c8cd3ba",
+  "slug": "spring-festival-assen-2026-12-25",
+  "title": "Spring festival",
   "occurrences": [
    {
     "date": "2026-12-25",
@@ -82360,39 +82209,35 @@
    "lon": 6.56056,
    "pin": "plaats"
   },
-  "price": "EUR 7.45",
-  "url": "https://www.debontewever.nl/nl/events/springfestijn",
+  "price": "Zie organisator",
+  "url": "https://www.debontewever.nl/en/business/conferences-and-events/spring-festival",
   "status": "bevestigd door de organisator",
   "sources": [
    {
     "type": "organisator",
-    "url": "https://www.debontewever.nl/nl/events/springfestijn",
+    "url": "https://www.debontewever.nl/en/business/conferences-and-events/spring-festival",
     "host": "debontewever.nl",
     "seenAt": "2026-12-05"
    }
   ],
-  "kind": "kinderen",
-  "kindLabel": "Kinderen en familie",
+  "kind": "sport",
+  "kindLabel": "Sport",
   "tags": [
-   "kinderen",
    "meerdaags"
   ],
   "classification": {
    "method": "organisator",
-   "reason": "trefwoord 'springkussen' op de pagina van de organisator",
+   "reason": "trefwoord 'obstacle' op de pagina van de organisator",
    "confidence": 0.65
   },
-  "hash": "a1cf240a65f0",
+  "hash": "ff6234c51936",
   "image": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Bonte_Wever.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "type": "wikimedia",
-   "match": "plek",
-   "alt": "De Bonte Wever",
-   "credit": "Foto: Ronn · Public domain · Wikimedia Commons",
-   "author": "Ronn",
-   "license": "Public domain",
-   "licenseUrl": null,
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bonte_Wever.jpg"
+   "url": "https://s3.eu-central-1.amazonaws.com/media.2025.debontewever.nl/media/12206/20251227_134924.jpg",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij Spring festival",
+   "credit": "Foto: De Bonte Wever",
+   "sourceUrl": "https://www.debontewever.nl/en/business/conferences-and-events/spring-festival"
   }
  },
  {
@@ -82493,6 +82338,59 @@
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "sourceUrl": "https://commons.wikimedia.org/wiki/File:9151_Holwerd,_Netherlands_-_panoramio_(1).jpg"
+  }
+ },
+ {
+  "id": "evt_dfd533672f8975",
+  "slug": "kerstviering-winschoten-2026-12-25",
+  "title": "Kerstviering",
+  "occurrences": [
+   {
+    "date": "2026-12-25",
+    "endDate": null,
+    "startTime": "09:30",
+    "endTime": "11:00"
+   }
+  ],
+  "venue": {
+   "name": "Kerkgebouw",
+   "city": "Winschoten",
+   "lat": 53.14063765,
+   "lon": 7.03498977
+  },
+  "price": "Zie organisator",
+  "url": "https://www.baptisten-winschoten.nl/item/kerstviering-4/",
+  "status": "bevestigd door de organisator",
+  "sources": [
+   {
+    "type": "organisator",
+    "url": "https://www.baptisten-winschoten.nl/item/kerstviering-4/",
+    "host": "baptisten-winschoten.nl",
+    "seenAt": "2026-12-05"
+   },
+   {
+    "type": "organisator",
+    "url": "https://www.bantega.net/agenda/kerstviering-2026",
+    "host": "bantega.net",
+    "seenAt": "2026-12-05"
+   }
+  ],
+  "kind": "eten",
+  "kindLabel": "Eten en drinken",
+  "tags": [],
+  "classification": {
+   "method": "organisator",
+   "reason": "trefwoord 'koffie' op de pagina van de organisator",
+   "confidence": 0.65
+  },
+  "hash": "d9f0c4560640",
+  "image": {
+   "url": "https://www.bantega.net/media/pages/agenda/kerstviering-2026/38326af347-1791535737/kerstviering-900x600-crop.jpg",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij Kerstviering",
+   "credit": "Foto: Bantega",
+   "sourceUrl": "https://www.bantega.net/agenda/kerstviering-2026"
   }
  },
  {
@@ -83212,7 +83110,7 @@
     "type": "organisator",
     "url": "https://debrinkpub.nl/events/kerstwandeling/",
     "host": "debrinkpub.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "natuur",
@@ -83464,7 +83362,7 @@
     "type": "organisator",
     "url": "https://debrinkpub.nl/events/top-2000-cafe/",
     "host": "debrinkpub.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "overig",
@@ -87442,7 +87340,7 @@
     "type": "organisator",
     "url": "https://debrinkpub.nl/events/top-2000-pubquiz-open-inschrijving/",
     "host": "debrinkpub.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "feest",
@@ -91277,85 +91175,32 @@
    "lon": 6.5428525
   },
   "price": "Zie organisator",
-  "url": "https://shop.paylogic.com/0126a62645a44262b6ab32a4f25fb23d",
+  "url": "https://www.debontewever.nl/en/business/conferences-and-events/spring-festival",
   "status": "bevestigd door de organisator",
   "sources": [
    {
     "type": "organisator",
-    "url": "https://shop.paylogic.com/0126a62645a44262b6ab32a4f25fb23d",
-    "host": "shop.paylogic.com",
+    "url": "https://www.debontewever.nl/en/business/conferences-and-events/spring-festival",
+    "host": "debontewever.nl",
     "seenAt": "2026-12-05"
    }
   ],
-  "kind": "overig",
-  "kindLabel": "Overig",
+  "kind": "sport",
+  "kindLabel": "Sport",
   "tags": [],
   "classification": {
-   "method": "geen",
-   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
-   "confidence": 0.2
+   "method": "organisator",
+   "reason": "trefwoord 'obstacle' op de pagina van de organisator",
+   "confidence": 0.65
   },
-  "hash": "bf1f7a1e33f8",
+  "hash": "21f2d49380fb",
   "image": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Bonte_Wever.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "type": "wikimedia",
-   "match": "plek",
-   "alt": "De Bonte Wever",
-   "credit": "Foto: Ronn · Public domain · Wikimedia Commons",
-   "author": "Ronn",
-   "license": "Public domain",
-   "licenseUrl": null,
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bonte_Wever.jpg"
-  }
- },
- {
-  "id": "evt_813fdf55273fac",
-  "slug": "springfestijn-25-assen-2026-12-30",
-  "title": "Springfestijn 25",
-  "occurrences": [
-   {
-    "date": "2026-12-30",
-    "endDate": null,
-    "startTime": null,
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "De Bonte Wever",
-   "city": "Assen",
-   "lat": 52.9840952,
-   "lon": 6.5428525
-  },
-  "price": "Zie organisator",
-  "url": "https://shop.paylogic.com/0126a62645a44262b6ab32a4f25fb23d",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://shop.paylogic.com/0126a62645a44262b6ab32a4f25fb23d",
-    "host": "shop.paylogic.com",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "overig",
-  "kindLabel": "Overig",
-  "tags": [],
-  "classification": {
-   "method": "geen",
-   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
-   "confidence": 0.2
-  },
-  "hash": "5a249e5f647c",
-  "image": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Bonte_Wever.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "type": "wikimedia",
-   "match": "plek",
-   "alt": "De Bonte Wever",
-   "credit": "Foto: Ronn · Public domain · Wikimedia Commons",
-   "author": "Ronn",
-   "license": "Public domain",
-   "licenseUrl": null,
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bonte_Wever.jpg"
+   "url": "https://s3.eu-central-1.amazonaws.com/media.2025.debontewever.nl/media/12206/20251227_134924.jpg",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij Spring festival",
+   "credit": "Foto: De Bonte Wever",
+   "sourceUrl": "https://www.debontewever.nl/en/business/conferences-and-events/spring-festival"
   }
  },
  {
@@ -93228,7 +93073,7 @@
     "type": "organisator",
     "url": "https://dorpshuislutten.nl/index.php/agenda/69-top-2000-van-lutten.html",
     "host": "dorpshuislutten.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "overig",
@@ -94310,7 +94155,7 @@
     "type": "organisator",
     "url": "https://visvliet.com/agenda/categorie/dorp/",
     "host": "visvliet.com",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "overig",
@@ -94323,15 +94168,15 @@
   },
   "hash": "a490a986c022",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Eise_Eisingastraat_Visvliet.JPG/1280px-Eise_Eisingastraat_Visvliet.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Visvliet_-_Heirweg_%281%29.jpg/1280px-Visvliet_-_Heirweg_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Visvliet",
-   "credit": "Foto: Baykedevries · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "Baykedevries",
+   "credit": "Foto: Hardscarf · CC BY-SA 3.0 · Wikimedia Commons",
+   "author": "Hardscarf",
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eise_Eisingastraat_Visvliet.JPG"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Visvliet_-_Heirweg_(1).jpg"
   }
  },
  {
@@ -94648,7 +94493,7 @@
     "type": "organisator",
     "url": "https://pieterzijl.net/event/carbidschieten-oliebollen-bakken/",
     "host": "pieterzijl.net",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "overig",
@@ -101521,46 +101366,6 @@
   }
  },
  {
-  "id": "evt_2c5f0602c55a98",
-  "slug": "laitsje-meitsje-linedance-terherne-2027-01-08",
-  "title": "Laitsje & Meitsje Linedance",
-  "occurrences": [
-   {
-    "date": "2027-01-08",
-    "endDate": null,
-    "startTime": "10:00",
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "De Buorkerij",
-   "city": "Terherne",
-   "lat": 53.0398686,
-   "lon": 5.7821893
-  },
-  "price": "Zie organisator",
-  "url": "https://debuorkerij-terherne.nl/agenda/",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://debuorkerij-terherne.nl/agenda/",
-    "host": "debuorkerij-terherne.nl",
-    "seenAt": "2026-12-04"
-   }
-  ],
-  "kind": "feest",
-  "kindLabel": "Feest en kermis",
-  "tags": [],
-  "classification": {
-   "method": "trefwoord",
-   "reason": "trefwoord 'linedance'",
-   "confidence": 0.8
-  },
-  "hash": "2de1b654b2c2",
-  "image": null
- },
- {
   "id": "evt_3158c6582ebff3",
   "slug": "beats-pizza-oosterwolde-2027-01-08",
   "title": "Beats & Pizza",
@@ -102699,7 +102504,7 @@
     "type": "organisator",
     "url": "https://podium34.nl/events/eurosonic-preview-3/",
     "host": "podium34.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "festival",
@@ -103348,7 +103153,7 @@
     "type": "organisator",
     "url": "https://podiumzuidhaege.nl/a/jeugddag-van-het-drents-jeugdorkest/",
     "host": "podiumzuidhaege.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "muziek",
@@ -104193,7 +103998,7 @@
     "type": "organisator",
     "url": "https://pieterzijl.net/event/nijjoarsveziede/",
     "host": "pieterzijl.net",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "overig",
@@ -105811,7 +105616,7 @@
     "type": "organisator",
     "url": "https://schoonloo.com/het-dorp/boerhoorn/columns/biodiversiteit-wat-je-niet-hoort",
     "host": "schoonloo.com",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "overig",
@@ -108921,7 +108726,7 @@
     "type": "organisator",
     "url": "https://www.doarpshuswergea.nl/?tribe_events=kopie-van-filmochtend-oude-films-wergea",
     "host": "doarpshuswergea.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "film",
@@ -111592,7 +111397,7 @@
     "type": "organisator",
     "url": "https://www.margarethakerknorg.nl/agenda/",
     "host": "margarethakerknorg.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "overig",
@@ -112373,7 +112178,7 @@
     "type": "organisator",
     "url": "https://dorpshuiszeerijp.nl/",
     "host": "dorpshuiszeerijp.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "overig",
@@ -113500,7 +113305,7 @@
     "type": "organisator",
     "url": "https://www.hetkleinekerkje.nl/clairhlin-17-januari/",
     "host": "hetkleinekerkje.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "overig",
@@ -113513,15 +113318,15 @@
   },
   "hash": "5928919b6cb5",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/De_Beek_Gieterveen_Eendracht.jpg/1280px-De_Beek_Gieterveen_Eendracht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/20141026_Restanten_keersluis_Hunze1.jpg/1280px-20141026_Restanten_keersluis_Hunze1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Gieterveen",
-   "credit": "Foto: Gouwenaar · Public domain · Wikimedia Commons",
+   "credit": "Foto: Gouwenaar · CC0 · Wikimedia Commons",
    "author": "Gouwenaar",
-   "license": "Public domain",
-   "licenseUrl": null,
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Beek_Gieterveen_Eendracht.jpg"
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20141026_Restanten_keersluis_Hunze1.jpg"
   }
  },
  {
@@ -114879,7 +114684,7 @@
     "type": "organisator",
     "url": "https://podiumzuidhaege.nl/a/concert-muziekkamer-nieuwjaarsconcert/",
     "host": "podiumzuidhaege.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "muziek",
@@ -114926,7 +114731,7 @@
     "type": "organisator",
     "url": "https://www.cultureleraadnorg.nl/",
     "host": "cultureleraadnorg.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "muziek",
@@ -116626,7 +116431,7 @@
     "type": "organisator",
     "url": "https://dorpshuislutten.nl/index.php/agenda/68-boekstart-lutten/2027-01-20-10-30.html",
     "host": "dorpshuislutten.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "kinderen",
@@ -123253,7 +123058,7 @@
     "type": "organisator",
     "url": "https://pieterzijl.net/event/braand/",
     "host": "pieterzijl.net",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "overig",
@@ -124507,7 +124312,7 @@
     "type": "organisator",
     "url": "https://doopsgezindengroningen.nl/agenda/",
     "host": "doopsgezindengroningen.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "overig",
@@ -124908,7 +124713,7 @@
     "type": "organisator",
     "url": "https://www.fochteloo.nl/agenda/blues-en-rockband-williamstown-inc/",
     "host": "fochteloo.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "muziek",
@@ -125463,7 +125268,7 @@
     "type": "organisator",
     "url": "https://doopsgezindengroningen.nl/agenda/",
     "host": "doopsgezindengroningen.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "overig",
@@ -131404,7 +131209,7 @@
     "type": "organisator",
     "url": "https://doopsgezindengroningen.nl/agenda_cat/activiteiten/",
     "host": "doopsgezindengroningen.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "film",
@@ -132199,15 +132004,15 @@
   },
   "hash": "e5fdb44ef77a",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/The_hanging_kitchens_of_Appingedam_De_hangende_keukens_van_Appingedam_%286172038068%29.jpg/1280px-The_hanging_kitchens_of_Appingedam_De_hangende_keukens_van_Appingedam_%286172038068%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Achterzijde_vanuit_Kattendiep_-_Appingedam_-_20024090_-_RCE.jpg/1280px-Achterzijde_vanuit_Kattendiep_-_Appingedam_-_20024090_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Appingedam",
-   "credit": "Foto: Bert Kaufmann from Roermond, Netherlands · CC BY-SA 2.0 · Wikimedia Commons",
-   "author": "Bert Kaufmann from Roermond, Netherlands",
-   "license": "CC BY-SA 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_hanging_kitchens_of_Appingedam_De_hangende_keukens_van_Appingedam_(6172038068).jpg"
+   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "A. J. van der Wal",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Achterzijde_vanuit_Kattendiep_-_Appingedam_-_20024090_-_RCE.jpg"
   }
  },
  {
@@ -138728,7 +138533,7 @@
     "type": "organisator",
     "url": "https://www.spijk.net/event/filmmiddag-spijk/",
     "host": "spijk.net",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "film",
@@ -139026,7 +138831,7 @@
     "type": "organisator",
     "url": "https://podiumzuidhaege.nl/a/wat-blijft-er-van-ons-over-2/",
     "host": "podiumzuidhaege.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "lezing",
@@ -141479,7 +141284,7 @@
     "type": "organisator",
     "url": "https://dorpshuiszeerijp.nl/",
     "host": "dorpshuiszeerijp.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "feest",
@@ -142650,7 +142455,7 @@
     "type": "organisator",
     "url": "https://www.harmoniedokkum.nl/index.php/event/deelname-aan-het-frysk-harmony-festival-heerenveen/",
     "host": "harmoniedokkum.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "muziek",
@@ -144596,7 +144401,7 @@
     "type": "organisator",
     "url": "https://www.friesmuseum.nl/te-zien-en-te-doen/tentoonstellingen/redbad",
     "host": "friesmuseum.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "kunst",
@@ -145573,7 +145378,7 @@
     "type": "organisator",
     "url": "https://roonstaal.com/",
     "host": "roonstaal.com",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "muziek",
@@ -150223,7 +150028,7 @@
     "type": "organisator",
     "url": "https://www.buinerveen.info/event/kindercarnaval/",
     "host": "buinerveen.info",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "feest",
@@ -153016,7 +152821,7 @@
     "type": "organisator",
     "url": "https://www.margarethakerknorg.nl/agenda/page/2/",
     "host": "margarethakerknorg.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "muziek",
@@ -155781,7 +155586,7 @@
     "type": "organisator",
     "url": "https://dorpshuislutten.nl/index.php/agenda/68-boekstart-lutten/2027-02-17-10-30.html",
     "host": "dorpshuislutten.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "kinderen",
@@ -160178,7 +159983,7 @@
     "type": "organisator",
     "url": "https://dorpshuislutten.nl/index.php/agenda/70-pieles-platenmarkt.html",
     "host": "dorpshuislutten.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "markt",
@@ -161347,7 +161152,7 @@
     "type": "organisator",
     "url": "https://www.hetkleinekerkje.nl/god-van-de-slachting-21-februari/",
     "host": "hetkleinekerkje.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "overig",
@@ -161360,15 +161165,15 @@
   },
   "hash": "2e8b87dedc8d",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/20141026_Restanten_keersluis_Hunze1.jpg/1280px-20141026_Restanten_keersluis_Hunze1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Gieterveen_1905.jpg/1280px-Gieterveen_1905.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Gieterveen",
-   "credit": "Foto: Gouwenaar · CC0 · Wikimedia Commons",
-   "author": "Gouwenaar",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20141026_Restanten_keersluis_Hunze1.jpg"
+   "credit": "Foto: Unknown author Unknown author · Public domain · Wikimedia Commons",
+   "author": "Unknown author Unknown author",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gieterveen_1905.jpg"
   }
  },
  {
@@ -164594,7 +164399,7 @@
     "type": "organisator",
     "url": "https://luthersbachensemble.nl/event/lbe-familie-mattheus-passie-edwin-rutten-brengt-de-matthaus-passion-tot-leven-voor-jong-en-oud-nunspeet-driestwegkerk-24-februari-2027-aanvang-15-00-uur-jongeren-t-m-27-j/",
     "host": "luthersbachensemble.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "muziek",
@@ -165899,7 +165704,7 @@
     "type": "organisator",
     "url": "https://luthersbachensemble.nl/event/lbe-familie-mattheus-passie-edwin-rutten-brengt-de-matthaus-passion-tot-leven-voor-jong-en-oud-groningen-akerk-25-februari-2027-aanvang-19-00-uur-kinderen-en-jongeren-t-m-18-jaar/",
     "host": "luthersbachensemble.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "muziek",
@@ -169196,7 +169001,7 @@
     "type": "organisator",
     "url": "https://www.margarethakerknorg.nl/agenda/page/2/",
     "host": "margarethakerknorg.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "muziek",
@@ -172414,7 +172219,7 @@
     "type": "organisator",
     "url": "https://luthersbachensemble.nl/event/lbe-matthaus-passion-bwv-244-johann-sebastian-bach-semi-scenisch-sneek-martinikerk-4-maart-2027-aanvang-1930-uur-eerste-rang-ticket-zaal-open-45-minuten-voor-aanva/",
     "host": "luthersbachensemble.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "muziek",
@@ -173231,7 +173036,7 @@
     "type": "organisator",
     "url": "https://luthersbachensemble.nl/event/lbe-matthaus-passion-bwv-244-johann-sebastian-bach-semi-scenisch-harderwijk-grote-kerk-3-maart-2027-aanvang-1930-uur-eerste-rang-ticket-zaal-open-45-minuten-voor-aanvang-c/",
     "host": "luthersbachensemble.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "muziek",
@@ -174521,7 +174326,7 @@
     "type": "organisator",
     "url": "https://luthersbachensemble.nl/event/lbe-matthaus-passion-bwv-244-johann-sebastian-bach-semi-scenisch-groningen-martinikerk-5-maart-2027-aanvang-1930-uur-eerste-rang-ticket-zaal-open-45-minuten-voor-a/",
     "host": "luthersbachensemble.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "muziek",
@@ -175671,7 +175476,7 @@
     "type": "organisator",
     "url": "https://www.buinerveen.info/event/apres-ski-party/",
     "host": "buinerveen.info",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "muziek",
@@ -177361,7 +177166,7 @@
     "type": "organisator",
     "url": "https://www.harmoniedokkum.nl/index.php/event/deelname-aan-federatiefestival-noardeast-fryslan-west-holwert/",
     "host": "harmoniedokkum.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "overig",
@@ -177591,7 +177396,7 @@
     "type": "organisator",
     "url": "https://luthersbachensemble.nl/event/lbe-matthaus-passion-bwv-244-johann-sebastian-bach-semi-scenisch-doesburg-martinikerk-6-maart-2027-aanvang-1930-uur-eerste-rang-ticket-zaal-open-45-minuten-voor-aa/",
     "host": "luthersbachensemble.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "muziek",
@@ -179706,14 +179511,14 @@
    "lon": 6.5653609
   },
   "price": "Zie organisator",
-  "url": "https://podiumzuidhaege.nl/programma/page/2/",
+  "url": "https://podiumzuidhaege.nl/a/concert-muziekkamer-senico-ensemble/",
   "status": "bevestigd door de organisator",
   "sources": [
    {
     "type": "organisator",
-    "url": "https://podiumzuidhaege.nl/programma/page/2/",
+    "url": "https://podiumzuidhaege.nl/a/concert-muziekkamer-senico-ensemble/",
     "host": "podiumzuidhaege.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "muziek",
@@ -179724,17 +179529,14 @@
    "reason": "trefwoord 'concert'",
    "confidence": 0.8
   },
-  "hash": "3f1777109c87",
+  "hash": "a1d501a27191",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Kanaaldijk_-_Assen_-_2009_-_panoramio_%281%29.jpg/1280px-Kanaaldijk_-_Assen_-_2009_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "type": "wikimedia",
-   "match": "plaats",
-   "alt": "Assen",
-   "credit": "Foto: StevenL · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "StevenL",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kanaaldijk_-_Assen_-_2009_-_panoramio_(1).jpg"
+   "url": "https://podiumzuidhaege.nl/wp-content/uploads/2026/05/2027-03-07-SONICO-Rovira-@Griet-De-Cort-1080x721.jpg",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij Concert Muziekkamer: Sonico Ensemble",
+   "credit": "Foto: Podium Zuidhaege",
+   "sourceUrl": "https://podiumzuidhaege.nl/a/concert-muziekkamer-senico-ensemble/"
   }
  },
  {
@@ -180996,7 +180798,7 @@
     "type": "organisator",
     "url": "https://luthersbachensemble.nl/event/lbe-matthaus-passion-bwv-244-johann-sebastian-bach-semi-scenisch-antwerpen-sint-carolus-borromeuskerk-9-maart-2027-aanvang-1900-uur-eerste-rang-ticket-zaal/",
     "host": "luthersbachensemble.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "muziek",
@@ -182336,7 +182138,7 @@
     "type": "organisator",
     "url": "https://www.fochteloo.nl/agenda/geschiedenis-wat-is-er-nog-terug-te-vinden-van-het-boerendorp-dat-fochteloo-eens-was-henk-wieland-neemt-ons-mee/",
     "host": "fochteloo.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "lezing",
@@ -187208,7 +187010,7 @@
     "type": "organisator",
     "url": "https://www.margarethakerknorg.nl/agenda/page/2/",
     "host": "margarethakerknorg.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "muziek",
@@ -188438,7 +188240,7 @@
     "type": "organisator",
     "url": "https://www.fochteloo.nl/agenda/puzzelkampioenschap/",
     "host": "fochteloo.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "sport",
@@ -188739,7 +188541,7 @@
   },
   "hash": "42af17dcd132",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Kanaaldijk_-_Assen_-_2009_-_panoramio.jpg/1280px-Kanaaldijk_-_Assen_-_2009_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Kanaaldijk_-_Assen_-_2009_-_panoramio_%281%29.jpg/1280px-Kanaaldijk_-_Assen_-_2009_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Assen",
@@ -188747,7 +188549,7 @@
    "author": "StevenL",
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kanaaldijk_-_Assen_-_2009_-_panoramio.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kanaaldijk_-_Assen_-_2009_-_panoramio_(1).jpg"
   }
  },
  {
@@ -189204,7 +189006,7 @@
     "type": "organisator",
     "url": "https://dorpshuislutten.nl/index.php/agenda/68-boekstart-lutten/2027-03-17-10-30.html",
     "host": "dorpshuislutten.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "kinderen",
@@ -192997,56 +192799,6 @@
   }
  },
  {
-  "id": "evt_473812a94f6916",
-  "slug": "goud-van-oud-in-jsdb-onstwedde-2027-03-20",
-  "title": "Goud van Oud in JSDB",
-  "occurrences": [
-   {
-    "date": "2027-03-20",
-    "endDate": null,
-    "startTime": null,
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "Onstwedde",
-   "city": "Onstwedde",
-   "lat": 53.02204747,
-   "lon": 7.04296025
-  },
-  "price": "Zie organisator",
-  "url": "https://onstwedde.info/agenda/artikel/goud-van-oud-in-jsdb",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://onstwedde.info/agenda/artikel/goud-van-oud-in-jsdb",
-    "host": "onstwedde.info",
-    "seenAt": "2026-12-05"
-   }
-  ],
-  "kind": "overig",
-  "kindLabel": "Overig",
-  "tags": [],
-  "classification": {
-   "method": "geen",
-   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
-   "confidence": 0.2
-  },
-  "hash": "7e2df560bb3c",
-  "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/20190827_Nicolaaskerk1_Onstwedde.jpg/1280px-20190827_Nicolaaskerk1_Onstwedde.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "type": "wikimedia",
-   "match": "plaats",
-   "alt": "Onstwedde",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gouwenaar",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190827_Nicolaaskerk1_Onstwedde.jpg"
-  }
- },
- {
   "id": "evt_04865ae39ede63",
   "slug": "lezing-marica-van-der-meer-workum-2027-03-20",
   "title": "Lezing Marica van der Meer",
@@ -193599,7 +193351,7 @@
     "type": "organisator",
     "url": "https://doopsgezindengroningen.nl/agenda/",
     "host": "doopsgezindengroningen.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "overig",
@@ -195631,7 +195383,7 @@
     "type": "organisator",
     "url": "https://doopsgezindengroningen.nl/agenda/",
     "host": "doopsgezindengroningen.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "overig",
@@ -196819,7 +196571,7 @@
     "type": "organisator",
     "url": "https://www.spijk.net/event/voorjaarsworkshop/",
     "host": "spijk.net",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "lezing",
@@ -197978,7 +197730,7 @@
     "type": "organisator",
     "url": "https://www.spijk.net/event/neutn-schaitn/",
     "host": "spijk.net",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "feest",
@@ -198679,56 +198431,6 @@
   }
  },
  {
-  "id": "evt_15d35928aed55e",
-  "slug": "guido-spek-voor-spek-en-bonen-assen-2027-03-26",
-  "title": "Guido Spek: ‘Voor Spek en Bonen’",
-  "occurrences": [
-   {
-    "date": "2027-03-26",
-    "endDate": null,
-    "startTime": null,
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "Podium Zuidhaege",
-   "city": "Assen",
-   "lat": 52.9915944,
-   "lon": 6.5653609
-  },
-  "price": "Zie organisator",
-  "url": "https://podiumzuidhaege.nl/programma/van-ons/?ac=gast-programmering",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://podiumzuidhaege.nl/programma/van-ons/?ac=gast-programmering",
-    "host": "podiumzuidhaege.nl",
-    "seenAt": "2026-12-04"
-   }
-  ],
-  "kind": "theater",
-  "kindLabel": "Theater en comedy",
-  "tags": [],
-  "classification": {
-   "method": "organisator",
-   "reason": "trefwoord 'voorstelling' op de pagina van de organisator",
-   "confidence": 0.65
-  },
-  "hash": "76b0d8cf4ca0",
-  "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Kloosterveen_vanaf_de_bult_in_het_Arboretum_-_panoramio.jpg/1280px-Kloosterveen_vanaf_de_bult_in_het_Arboretum_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "type": "wikimedia",
-   "match": "plaats",
-   "alt": "Assen",
-   "credit": "Foto: Marco Roepers · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "Marco Roepers",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kloosterveen_vanaf_de_bult_in_het_Arboretum_-_panoramio.jpg"
-  }
- },
- {
   "id": "evt_54b8d33b9c2106",
   "slug": "hyperpoezie-protect-me-from-what-i-want-leeuwarden-2027-03-26",
   "title": "HYPERPOËZIE – PROTECT ME FROM WHAT I WANT",
@@ -199120,6 +198822,53 @@
    "alt": "Foto bij Koolhovens Keuze",
    "credit": "Foto: Forum Groningen",
    "sourceUrl": "https://forum.nl/nl/agenda/koolhovens-keuze?date=26-03-2027"
+  }
+ },
+ {
+  "id": "evt_15d35928aed55e",
+  "slug": "guido-spek-voor-spek-en-bonen-assen-2027-03-26",
+  "title": "Guido Spek: ‘Voor Spek en Bonen’",
+  "occurrences": [
+   {
+    "date": "2027-03-26",
+    "endDate": null,
+    "startTime": "20:00",
+    "endTime": null
+   }
+  ],
+  "venue": {
+   "name": "Podium Zuidhaege",
+   "city": "Assen",
+   "lat": 52.9915944,
+   "lon": 6.5653609
+  },
+  "price": "Zie organisator",
+  "url": "https://podiumzuidhaege.nl/a/guido-spek-voor-spek-en-bonen/",
+  "status": "bevestigd door de organisator",
+  "sources": [
+   {
+    "type": "organisator",
+    "url": "https://podiumzuidhaege.nl/a/guido-spek-voor-spek-en-bonen/",
+    "host": "podiumzuidhaege.nl",
+    "seenAt": "2026-12-05"
+   }
+  ],
+  "kind": "sport",
+  "kindLabel": "Sport",
+  "tags": [],
+  "classification": {
+   "method": "organisator",
+   "reason": "trefwoord 'loop' op de pagina van de organisator",
+   "confidence": 0.65
+  },
+  "hash": "e1ba215f9097",
+  "image": {
+   "url": "https://podiumzuidhaege.nl/wp-content/uploads/2026/04/3nOCQMRP.jpeg",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij Guido Spek: ‘Voor Spek en Bonen’",
+   "credit": "Foto: Podium Zuidhaege",
+   "sourceUrl": "https://podiumzuidhaege.nl/a/guido-spek-voor-spek-en-bonen/"
   }
  },
  {
@@ -206317,7 +206066,7 @@
     "type": "organisator",
     "url": "https://www.baptistengemeente.info/activiteit/preach-by-wrapfest-x-cme/",
     "host": "baptistengemeente.info",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "muziek",
@@ -213914,7 +213663,7 @@
     "type": "organisator",
     "url": "https://rigpa.nl/evenement/boefeningsdag-lojong-11042027/",
     "host": "rigpa.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "overig",
@@ -214819,15 +214568,15 @@
   },
   "hash": "d3eff8458615",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/AssenMarkt.JPG/1280px-AssenMarkt.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Kanaaldijk_-_Assen_-_2009_-_panoramio.jpg/1280px-Kanaaldijk_-_Assen_-_2009_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Assen",
-   "credit": "Foto: Niels Elgaard Larsen · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "Niels Elgaard Larsen",
+   "credit": "Foto: StevenL · CC BY-SA 3.0 · Wikimedia Commons",
+   "author": "StevenL",
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:AssenMarkt.JPG"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kanaaldijk_-_Assen_-_2009_-_panoramio.jpg"
   }
  },
  {
@@ -216350,7 +216099,7 @@
     "type": "organisator",
     "url": "https://www.spijk.net/event/reisverhalen/",
     "host": "spijk.net",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "lezing",
@@ -221804,7 +221553,7 @@
     "type": "organisator",
     "url": "https://dorpshuislutten.nl/index.php/agenda/68-boekstart-lutten/2027-04-21-10-30.html",
     "host": "dorpshuislutten.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "kinderen",
@@ -229668,15 +229417,12 @@
   },
   "hash": "4595638400d0",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/De_Kruidhof_Buitenpost_rosarium.jpg/1280px-De_Kruidhof_Buitenpost_rosarium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "type": "wikimedia",
-   "match": "plek",
-   "alt": "Botanische Tuin De Kruidhof",
-   "credit": "Foto: De Kruidhof / Christien van der Veen · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "De Kruidhof / Christien van der Veen",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Kruidhof_Buitenpost_rosarium.jpg"
+   "url": "https://www.dekruidhof.nl/wp-content/uploads/2021/01/20260508-De-Kruidhof-Tuinen-Vlindertuin-5-scaled-e1793699975654.jpg",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij Voorjaarsmarkt",
+   "credit": "Foto: Botanische Tuin De Kruidhof",
+   "sourceUrl": "https://www.dekruidhof.nl/agenda/voorjaarsmarkt/"
   }
  },
  {
@@ -230847,7 +230593,7 @@
     "type": "organisator",
     "url": "https://www.margarethakerknorg.nl/agenda/page/2/",
     "host": "margarethakerknorg.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "overig",
@@ -232548,7 +232294,7 @@
     "type": "organisator",
     "url": "https://www.verkuno.nl/",
     "host": "verkuno.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "kunst",
@@ -234118,15 +233864,15 @@
   },
   "hash": "9005b20357b2",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Assen%2C_Netherlands_-_panoramio_%285%29.jpg/1280px-Assen%2C_Netherlands_-_panoramio_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Kloosterveen_vanaf_de_bult_in_het_Arboretum_-_panoramio.jpg/1280px-Kloosterveen_vanaf_de_bult_in_het_Arboretum_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Assen",
-   "credit": "Foto: jhut1995 · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "jhut1995",
+   "credit": "Foto: Marco Roepers · CC BY-SA 3.0 · Wikimedia Commons",
+   "author": "Marco Roepers",
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Assen,_Netherlands_-_panoramio_(5).jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kloosterveen_vanaf_de_bult_in_het_Arboretum_-_panoramio.jpg"
   }
  },
  {
@@ -238482,7 +238228,7 @@
     "type": "organisator",
     "url": "https://doopsgezindengroningen.nl/agenda/",
     "host": "doopsgezindengroningen.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "overig",
@@ -238934,7 +238680,7 @@
     "type": "organisator",
     "url": "https://dorpshuislutten.nl/index.php/agenda/68-boekstart-lutten/2027-05-19-10-30.html",
     "host": "dorpshuislutten.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "kinderen",
@@ -242062,7 +241808,7 @@
     "type": "organisator",
     "url": "https://www.margarethakerknorg.nl/agenda/page/2/",
     "host": "margarethakerknorg.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "muziek",
@@ -248551,15 +248297,15 @@
   },
   "hash": "dd4494dc9e10",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Assen%2C_Netherlands_-_panoramio_%286%29.jpg/1280px-Assen%2C_Netherlands_-_panoramio_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/AssenMarkt.JPG/1280px-AssenMarkt.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Assen",
-   "credit": "Foto: jhut1995 · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "jhut1995",
+   "credit": "Foto: Niels Elgaard Larsen · CC BY-SA 3.0 · Wikimedia Commons",
+   "author": "Niels Elgaard Larsen",
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Assen,_Netherlands_-_panoramio_(6).jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:AssenMarkt.JPG"
   }
  },
  {
@@ -250054,7 +249800,7 @@
     "type": "organisator",
     "url": "https://doopsgezindengroningen.nl/agenda/",
     "host": "doopsgezindengroningen.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "lezing",
@@ -250339,7 +250085,7 @@
     "type": "organisator",
     "url": "https://dorpshuislutten.nl/index.php/agenda/68-boekstart-lutten/2027-06-16-10-30.html",
     "host": "dorpshuislutten.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "kinderen",
@@ -252770,15 +252516,12 @@
   },
   "hash": "49a0c2519838",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Bontebok_Schoterlandse_Compagnonsvaart.jpg/1280px-Bontebok_Schoterlandse_Compagnonsvaart.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "type": "wikimedia",
-   "match": "plaats",
-   "alt": "Bontebok",
-   "credit": "Foto: Condor3d · CC BY 4.0 · Wikimedia Commons",
-   "author": "Condor3d",
-   "license": "CC BY 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bontebok_Schoterlandse_Compagnonsvaart.jpg"
+   "url": "https://www.bontebok.frl/wp-content/uploads/2026/11/uitgelichte-afbeelding-de-ienpitter.jpg",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij Brommer toertocht",
+   "credit": "Foto: Bontebok",
+   "sourceUrl": "https://www.bontebok.frl/agenda/brommer-toertocht/"
   }
  },
  {
@@ -253454,15 +253197,15 @@
   },
   "hash": "6dcb770cf25c",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Kanaaldijk_-_Assen_-_2009_-_panoramio_%281%29.jpg/1280px-Kanaaldijk_-_Assen_-_2009_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Assen%2C_Netherlands_-_panoramio_%285%29.jpg/1280px-Assen%2C_Netherlands_-_panoramio_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Assen",
-   "credit": "Foto: StevenL · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "StevenL",
+   "credit": "Foto: jhut1995 · CC BY-SA 3.0 · Wikimedia Commons",
+   "author": "jhut1995",
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kanaaldijk_-_Assen_-_2009_-_panoramio_(1).jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Assen,_Netherlands_-_panoramio_(5).jpg"
   }
  },
  {
@@ -254642,15 +254385,12 @@
   },
   "hash": "62a56dbf3070",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Anemone_%27Honorine_Jobert%27_%28actm%29_02.jpg/1280px-Anemone_%27Honorine_Jobert%27_%28actm%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "type": "wikimedia",
-   "match": "plek",
-   "alt": "Botanische Tuin De Kruidhof",
-   "credit": "Foto: Agnes Monkelbaan · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Agnes Monkelbaan",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anemone_%27Honorine_Jobert%27_(actm)_02.jpg"
+   "url": "https://www.dekruidhof.nl/wp-content/uploads/2019/06/20250425_De-Kruidhof_Tuinen_Varenhof-Muziektuin-2-scaled-e1793702919675.jpg",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij Imkerijdag",
+   "credit": "Foto: Botanische Tuin De Kruidhof",
+   "sourceUrl": "https://www.dekruidhof.nl/agenda/imkerijdag/"
   }
  },
  {
@@ -254839,15 +254579,12 @@
   },
   "hash": "815dc418348e",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Artisjok_Cynara_scolymus._Locatie%2C_De_Kruidhof_Buitenpost_01.jpg/1280px-Artisjok_Cynara_scolymus._Locatie%2C_De_Kruidhof_Buitenpost_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "type": "wikimedia",
-   "match": "plek",
-   "alt": "Botanische Tuin De Kruidhof",
-   "credit": "Foto: Agnes Monkelbaan · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Agnes Monkelbaan",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Artisjok_Cynara_scolymus._Locatie,_De_Kruidhof_Buitenpost_01.jpg"
+   "url": "https://www.dekruidhof.nl/wp-content/uploads/2019/06/20250425_De-Kruidhof_Tuinen_Varenhof-Muziektuin-2-scaled-e1793702919675.jpg",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij Upcoming Events",
+   "credit": "Foto: Botanische Tuin De Kruidhof",
+   "sourceUrl": "https://www.dekruidhof.nl/agenda/imkerijdag/"
   }
  },
  {
@@ -254879,25 +254616,22 @@
     "seenAt": "2026-12-05"
    }
   ],
-  "kind": "kunst",
-  "kindLabel": "Kunst en erfgoed",
+  "kind": "theater",
+  "kindLabel": "Theater en comedy",
   "tags": [],
   "classification": {
-   "method": "locatie",
-   "reason": "website karstenhoeve.nl",
-   "confidence": 0.6
+   "method": "organisator",
+   "reason": "trefwoord 'toneel' op de pagina van de organisator",
+   "confidence": 0.65
   },
-  "hash": "89f60f3e0760",
+  "hash": "cf4c3424443a",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Kerk_te_Ruinerwold.JPG/1280px-Kerk_te_Ruinerwold.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "type": "wikimedia",
-   "match": "plaats",
-   "alt": "Ruinerwold",
-   "credit": "Foto: Kiwi91 · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "Kiwi91",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kerk_te_Ruinerwold.JPG"
+   "url": "https://www.karstenhoeve.nl/wp-content/uploads/2022/05/IMG_8965uitsnede.jpeg",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij Boerendrokte",
+   "credit": "Foto: Museumboerderij De Karstenhoeve",
+   "sourceUrl": "https://www.karstenhoeve.nl/evenement/boerendrokte-2-2/"
   }
  },
  {
@@ -255041,15 +254775,12 @@
   },
   "hash": "abdef123ec05",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/De_Jeugd_van_Tegenwoordig_performing_at_De_Oosterpoort%2C_Groningen_%282018%29_02.jpg/1280px-De_Jeugd_van_Tegenwoordig_performing_at_De_Oosterpoort%2C_Groningen_%282018%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "type": "wikimedia",
-   "match": "plek",
-   "alt": "De Oosterpoort",
-   "credit": "Foto: Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons . ( Want to use this image? ) · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons . ( Want to use this image? )",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Jeugd_van_Tegenwoordig_performing_at_De_Oosterpoort,_Groningen_(2018)_02.jpg"
+   "url": "https://www.spotgroningen.nl/wp-content/uploads/2026/11/Photo-1-Christopher-Cross-Max-Crace-1280x720.jpg",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij Christopher Cross",
+   "credit": "Foto: SPOT Groningen (De Oosterpoort en Stadsschouwburg)",
+   "sourceUrl": "https://www.spotgroningen.nl/programma/christopher-cross-2/"
   }
  },
  {
@@ -256009,15 +255740,15 @@
   },
   "hash": "e8277eda3dcc",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Kanaaldijk_-_Assen_-_2009_-_panoramio.jpg/1280px-Kanaaldijk_-_Assen_-_2009_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Assen%2C_Netherlands_-_panoramio_%286%29.jpg/1280px-Assen%2C_Netherlands_-_panoramio_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Assen",
-   "credit": "Foto: StevenL · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "StevenL",
+   "credit": "Foto: jhut1995 · CC BY-SA 3.0 · Wikimedia Commons",
+   "author": "jhut1995",
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kanaaldijk_-_Assen_-_2009_-_panoramio.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Assen,_Netherlands_-_panoramio_(6).jpg"
   }
  },
  {
@@ -256866,15 +256597,12 @@
   },
   "hash": "a4f61550c3e8",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Artisjok_Cynara_scolymus._Locatie%2C_De_Kruidhof_Buitenpost_02.jpg/1280px-Artisjok_Cynara_scolymus._Locatie%2C_De_Kruidhof_Buitenpost_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "type": "wikimedia",
-   "match": "plek",
-   "alt": "Botanische Tuin De Kruidhof",
-   "credit": "Foto: Agnes Monkelbaan · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Agnes Monkelbaan",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Artisjok_Cynara_scolymus._Locatie,_De_Kruidhof_Buitenpost_02.jpg"
+   "url": "https://www.dekruidhof.nl/wp-content/uploads/2020/12/202610711-De-Kruidhof-Natuurmarkt-scaled-e1793703039110.jpg",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij Natuurmarkt",
+   "credit": "Foto: Botanische Tuin De Kruidhof",
+   "sourceUrl": "https://www.dekruidhof.nl/agenda/natuurmarkt/"
   }
  },
  {
@@ -259219,15 +258947,15 @@
   },
   "hash": "c6e875fdd338",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Kloosterveen_vanaf_de_bult_in_het_Arboretum_-_panoramio.jpg/1280px-Kloosterveen_vanaf_de_bult_in_het_Arboretum_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Kanaaldijk_-_Assen_-_2009_-_panoramio_%281%29.jpg/1280px-Kanaaldijk_-_Assen_-_2009_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Assen",
-   "credit": "Foto: Marco Roepers · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "Marco Roepers",
+   "credit": "Foto: StevenL · CC BY-SA 3.0 · Wikimedia Commons",
+   "author": "StevenL",
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kloosterveen_vanaf_de_bult_in_het_Arboretum_-_panoramio.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kanaaldijk_-_Assen_-_2009_-_panoramio_(1).jpg"
   }
  },
  {
@@ -259624,15 +259352,15 @@
   },
   "hash": "b4fb24285e10",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Aanzicht_-_Ruinerwold_-_20193677_-_RCE.jpg/1280px-Aanzicht_-_Ruinerwold_-_20193677_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Kerk_te_Ruinerwold.JPG/1280px-Kerk_te_Ruinerwold.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Ruinerwold",
-   "credit": "Foto: Gerard Dukker · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gerard Dukker",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aanzicht_-_Ruinerwold_-_20193677_-_RCE.jpg"
+   "credit": "Foto: Kiwi91 · CC BY-SA 3.0 · Wikimedia Commons",
+   "author": "Kiwi91",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kerk_te_Ruinerwold.JPG"
   }
  },
  {
@@ -261050,15 +260778,15 @@
   },
   "hash": "029dfeeef825",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/AssenMarkt.JPG/1280px-AssenMarkt.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Kanaaldijk_-_Assen_-_2009_-_panoramio.jpg/1280px-Kanaaldijk_-_Assen_-_2009_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Assen",
-   "credit": "Foto: Niels Elgaard Larsen · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "Niels Elgaard Larsen",
+   "credit": "Foto: StevenL · CC BY-SA 3.0 · Wikimedia Commons",
+   "author": "StevenL",
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:AssenMarkt.JPG"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kanaaldijk_-_Assen_-_2009_-_panoramio.jpg"
   }
  },
  {
@@ -262778,15 +262506,15 @@
   },
   "hash": "da4ba7a2b178",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Aanzicht_gemoderniseerd_huis_-_Ruinerwold_-_20193655_-_RCE.jpg/1280px-Aanzicht_gemoderniseerd_huis_-_Ruinerwold_-_20193655_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Aanzicht_-_Ruinerwold_-_20193677_-_RCE.jpg/1280px-Aanzicht_-_Ruinerwold_-_20193677_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Ruinerwold",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
+   "credit": "Foto: Gerard Dukker · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Gerard Dukker",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aanzicht_gemoderniseerd_huis_-_Ruinerwold_-_20193655_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aanzicht_-_Ruinerwold_-_20193677_-_RCE.jpg"
   }
  },
  {
@@ -262934,15 +262662,15 @@
   "hash": "3e880652d2eb",
   "groot": "festival: groot terrein of meerdere zalen, meerdere podia",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Assen%2C_Netherlands_-_panoramio_%285%29.jpg/1280px-Assen%2C_Netherlands_-_panoramio_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Kloosterveen_vanaf_de_bult_in_het_Arboretum_-_panoramio.jpg/1280px-Kloosterveen_vanaf_de_bult_in_het_Arboretum_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Assen",
-   "credit": "Foto: jhut1995 · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "jhut1995",
+   "credit": "Foto: Marco Roepers · CC BY-SA 3.0 · Wikimedia Commons",
+   "author": "Marco Roepers",
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Assen,_Netherlands_-_panoramio_(5).jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kloosterveen_vanaf_de_bult_in_het_Arboretum_-_panoramio.jpg"
   }
  },
  {
@@ -263566,7 +263294,7 @@
     "type": "organisator",
     "url": "https://www.margarethakerknorg.nl/agenda/page/3/",
     "host": "margarethakerknorg.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "muziek",
@@ -263679,15 +263407,15 @@
   },
   "hash": "18766a982f5c",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Assen%2C_Netherlands_-_panoramio_%286%29.jpg/1280px-Assen%2C_Netherlands_-_panoramio_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/AssenMarkt.JPG/1280px-AssenMarkt.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Assen",
-   "credit": "Foto: jhut1995 · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "jhut1995",
+   "credit": "Foto: Niels Elgaard Larsen · CC BY-SA 3.0 · Wikimedia Commons",
+   "author": "Niels Elgaard Larsen",
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Assen,_Netherlands_-_panoramio_(6).jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:AssenMarkt.JPG"
   }
  },
  {
@@ -263729,15 +263457,15 @@
   },
   "hash": "c843f05d3222",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Maria_Mena_Oosterpoort.jpg/1280px-Maria_Mena_Oosterpoort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/De_Jeugd_van_Tegenwoordig_performing_at_De_Oosterpoort%2C_Groningen_%282018%29_02.jpg/1280px-De_Jeugd_van_Tegenwoordig_performing_at_De_Oosterpoort%2C_Groningen_%282018%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plek",
    "alt": "De Oosterpoort",
-   "credit": "Foto: Stefanuzz at Dutch Wikipedia · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "Stefanuzz at Dutch Wikipedia",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maria_Mena_Oosterpoort.jpg"
+   "credit": "Foto: Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons . ( Want to use this image? ) · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons . ( Want to use this image? )",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Jeugd_van_Tegenwoordig_performing_at_De_Oosterpoort,_Groningen_(2018)_02.jpg"
   }
  },
  {
@@ -264226,15 +263954,15 @@
   },
   "hash": "89681eb0f6cc",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Borago_officinalis._Locatie%2C_De_Kruidhof.jpg/1280px-Borago_officinalis._Locatie%2C_De_Kruidhof.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/De_Kruidhof_Buitenpost_rosarium.jpg/1280px-De_Kruidhof_Buitenpost_rosarium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plek",
    "alt": "Botanische Tuin De Kruidhof",
-   "credit": "Foto: Dominicus Johannes Bergsma · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Dominicus Johannes Bergsma",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Borago_officinalis._Locatie,_De_Kruidhof.jpg"
+   "credit": "Foto: De Kruidhof / Christien van der Veen · CC BY-SA 3.0 · Wikimedia Commons",
+   "author": "De Kruidhof / Christien van der Veen",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Kruidhof_Buitenpost_rosarium.jpg"
   }
  },
  {
@@ -264276,15 +264004,15 @@
   },
   "hash": "740083ff23ef",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Broekhuizen_9.jpg/1280px-Broekhuizen_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Aanzicht_gemoderniseerd_huis_-_Ruinerwold_-_20193655_-_RCE.jpg/1280px-Aanzicht_gemoderniseerd_huis_-_Ruinerwold_-_20193655_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Ruinerwold",
-   "credit": "Foto: Anthony Ruijtenbeek · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Anthony Ruijtenbeek",
+   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "A. J. van der Wal",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Broekhuizen_9.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aanzicht_gemoderniseerd_huis_-_Ruinerwold_-_20193655_-_RCE.jpg"
   }
  },
  {
@@ -265048,7 +264776,7 @@
     "type": "organisator",
     "url": "https://www.buinerveen.info/event/spokentocht/",
     "host": "buinerveen.info",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "feest",
@@ -265659,15 +265387,15 @@
   },
   "hash": "e5a02a08ee69",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Kanaaldijk_-_Assen_-_2009_-_panoramio_%281%29.jpg/1280px-Kanaaldijk_-_Assen_-_2009_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Assen%2C_Netherlands_-_panoramio_%285%29.jpg/1280px-Assen%2C_Netherlands_-_panoramio_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Assen",
-   "credit": "Foto: StevenL · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "StevenL",
+   "credit": "Foto: jhut1995 · CC BY-SA 3.0 · Wikimedia Commons",
+   "author": "jhut1995",
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kanaaldijk_-_Assen_-_2009_-_panoramio_(1).jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Assen,_Netherlands_-_panoramio_(5).jpg"
   }
  },
  {
@@ -265696,7 +265424,7 @@
     "type": "organisator",
     "url": "https://www.stichtingnobilis.nl/tentoonstellingen-toon-wegner-in-drenthe-2026-2028/",
     "host": "stichtingnobilis.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "kunst",
@@ -265809,15 +265537,67 @@
   },
   "hash": "0d8cc3567cf5",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/NNJO-Oosterpoort.jpg/1280px-NNJO-Oosterpoort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Maria_Mena_Oosterpoort.jpg/1280px-Maria_Mena_Oosterpoort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plek",
    "alt": "De Oosterpoort",
-   "credit": "Foto: MrFlokkert · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "MrFlokkert",
+   "credit": "Foto: Stefanuzz at Dutch Wikipedia · CC BY-SA 3.0 · Wikimedia Commons",
+   "author": "Stefanuzz at Dutch Wikipedia",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maria_Mena_Oosterpoort.jpg"
+  }
+ },
+ {
+  "id": "evt_cbc05187ea0cbc",
+  "slug": "block-2-usquert-2027-11-14",
+  "title": "Block 2",
+  "occurrences": [
+   {
+    "date": "2027-11-14",
+    "endDate": "2027-11-21",
+    "startTime": null,
+    "endTime": null
+   }
+  ],
+  "venue": {
+   "name": "Boeddha Wierde Retraitecentrum",
+   "city": "Usquert",
+   "lat": 53.4024363,
+   "lon": 6.6113082
+  },
+  "price": "Zie organisator",
+  "url": "https://boeddhawierde.nl/en/triratna-buddhist-community/events/autumn-retreat-the-monastic-life/",
+  "status": "bevestigd door de organisator",
+  "sources": [
+   {
+    "type": "organisator",
+    "url": "https://boeddhawierde.nl/en/triratna-buddhist-community/events/autumn-retreat-the-monastic-life/",
+    "host": "boeddhawierde.nl",
+    "seenAt": "2026-12-05"
+   }
+  ],
+  "kind": "overig",
+  "kindLabel": "Overig",
+  "tags": [
+   "meerdaags"
+  ],
+  "classification": {
+   "method": "geen",
+   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
+   "confidence": 0.2
+  },
+  "hash": "4b7b989e52ca",
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Linker_zijgevel_-_Usquert_-_20212130_-_RCE.jpg/1280px-Linker_zijgevel_-_Usquert_-_20212130_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "type": "wikimedia",
+   "match": "plaats",
+   "alt": "Usquert",
+   "credit": "Foto: Paul van Galen · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Paul van Galen",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:NNJO-Oosterpoort.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Linker_zijgevel_-_Usquert_-_20212130_-_RCE.jpg"
   }
  },
  {
@@ -265846,7 +265626,7 @@
     "type": "organisator",
     "url": "https://www.margarethakerknorg.nl/agenda/page/3/",
     "host": "margarethakerknorg.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "muziek",
@@ -266263,6 +266043,58 @@
   }
  },
  {
+  "id": "evt_bfe71f2c18a30e",
+  "slug": "block-3-usquert-2027-11-21",
+  "title": "Block 3",
+  "occurrences": [
+   {
+    "date": "2027-11-21",
+    "endDate": "2027-11-28",
+    "startTime": null,
+    "endTime": null
+   }
+  ],
+  "venue": {
+   "name": "Boeddha Wierde Retraitecentrum",
+   "city": "Usquert",
+   "lat": 53.4024363,
+   "lon": 6.6113082
+  },
+  "price": "Zie organisator",
+  "url": "https://boeddhawierde.nl/en/triratna-buddhist-community/events/autumn-retreat-the-monastic-life/",
+  "status": "bevestigd door de organisator",
+  "sources": [
+   {
+    "type": "organisator",
+    "url": "https://boeddhawierde.nl/en/triratna-buddhist-community/events/autumn-retreat-the-monastic-life/",
+    "host": "boeddhawierde.nl",
+    "seenAt": "2026-12-05"
+   }
+  ],
+  "kind": "overig",
+  "kindLabel": "Overig",
+  "tags": [
+   "meerdaags"
+  ],
+  "classification": {
+   "method": "geen",
+   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
+   "confidence": 0.2
+  },
+  "hash": "48619c630461",
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Exterieur_NOORDWEST_GEVEL_-_Usquert_-_20309875_-_RCE.jpg/1280px-Exterieur_NOORDWEST_GEVEL_-_Usquert_-_20309875_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "type": "wikimedia",
+   "match": "plaats",
+   "alt": "Usquert",
+   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "A. J. van der Wal",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Exterieur_NOORDWEST_GEVEL_-_Usquert_-_20309875_-_RCE.jpg"
+  }
+ },
+ {
   "id": "evt_80aff3ff806362",
   "slug": "wereldpremiere-boeren-burgers-en-buitenlui-3-shortfilms-wolvega-2027-11-21",
   "title": "Wereldpremiere: Boeren Burgers en Buitenlui (3 shortfilms)",
@@ -266595,15 +266427,15 @@
   },
   "hash": "836efd2dcb5a",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Linker_zijgevel_-_Usquert_-_20212130_-_RCE.jpg/1280px-Linker_zijgevel_-_Usquert_-_20212130_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Brug_over_Usquerdermaar.jpg/1280px-Brug_over_Usquerdermaar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Usquert",
-   "credit": "Foto: Paul van Galen · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Paul van Galen",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Linker_zijgevel_-_Usquert_-_20212130_-_RCE.jpg"
+   "credit": "Foto: Gouwenaar · CC0 · Wikimedia Commons",
+   "author": "Gouwenaar",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brug_over_Usquerdermaar.jpg"
   }
  },
  {
@@ -266941,15 +266773,15 @@
   },
   "hash": "983f42c79741",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Kanaaldijk_-_Assen_-_2009_-_panoramio.jpg/1280px-Kanaaldijk_-_Assen_-_2009_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Assen%2C_Netherlands_-_panoramio_%286%29.jpg/1280px-Assen%2C_Netherlands_-_panoramio_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Assen",
-   "credit": "Foto: StevenL · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "StevenL",
+   "credit": "Foto: jhut1995 · CC BY-SA 3.0 · Wikimedia Commons",
+   "author": "jhut1995",
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kanaaldijk_-_Assen_-_2009_-_panoramio.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Assen,_Netherlands_-_panoramio_(6).jpg"
   }
  },
  {
@@ -267222,7 +267054,7 @@
     "type": "organisator",
     "url": "https://www.margarethakerknorg.nl/agenda/page/3/",
     "host": "margarethakerknorg.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "muziek",
@@ -267432,15 +267264,15 @@
   },
   "hash": "f4ee20769af3",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/De_Oosterpoort_Groningen.jpg/1280px-De_Oosterpoort_Groningen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/NNJO-Oosterpoort.jpg/1280px-NNJO-Oosterpoort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plek",
    "alt": "De Oosterpoort",
-   "credit": "Foto: ZanderZ · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "ZanderZ",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Oosterpoort_Groningen.jpg"
+   "credit": "Foto: MrFlokkert · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "MrFlokkert",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:NNJO-Oosterpoort.jpg"
   }
  },
  {
@@ -267469,7 +267301,7 @@
     "type": "organisator",
     "url": "https://www.margarethakerknorg.nl/agenda/page/3/",
     "host": "margarethakerknorg.nl",
-    "seenAt": "2026-12-04"
+    "seenAt": "2026-12-05"
    }
   ],
   "kind": "muziek",
@@ -267582,15 +267414,15 @@
   },
   "hash": "39fde92aaea3",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Kloosterveen_vanaf_de_bult_in_het_Arboretum_-_panoramio.jpg/1280px-Kloosterveen_vanaf_de_bult_in_het_Arboretum_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Kanaaldijk_-_Assen_-_2009_-_panoramio_%281%29.jpg/1280px-Kanaaldijk_-_Assen_-_2009_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Assen",
-   "credit": "Foto: Marco Roepers · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "Marco Roepers",
+   "credit": "Foto: StevenL · CC BY-SA 3.0 · Wikimedia Commons",
+   "author": "StevenL",
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kloosterveen_vanaf_de_bult_in_het_Arboretum_-_panoramio.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kanaaldijk_-_Assen_-_2009_-_panoramio_(1).jpg"
   }
  },
  {
@@ -267682,15 +267514,15 @@
   },
   "hash": "9ba29941dece",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Cultuurcentrum_d%27Oosterpoort_interieur_grote_zaal_tijdens_de_bouw_%E2%80%94_1785_09306.jpg/1280px-Cultuurcentrum_d%27Oosterpoort_interieur_grote_zaal_tijdens_de_bouw_%E2%80%94_1785_09306.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/De_Oosterpoort_Groningen.jpg/1280px-De_Oosterpoort_Groningen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plek",
    "alt": "De Oosterpoort",
-   "credit": "Foto: Persfotobureau D. van der Veen · Attribution · Wikimedia Commons",
-   "author": "Persfotobureau D. van der Veen",
-   "license": "Attribution",
-   "licenseUrl": null,
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cultuurcentrum_d%27Oosterpoort_interieur_grote_zaal_tijdens_de_bouw_%E2%80%94_1785_09306.jpg"
+   "credit": "Foto: ZanderZ · CC BY-SA 3.0 · Wikimedia Commons",
+   "author": "ZanderZ",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Oosterpoort_Groningen.jpg"
   }
  },
  {
