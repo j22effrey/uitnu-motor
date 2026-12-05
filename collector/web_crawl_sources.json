@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-01",
+  "updated": "2026-12-05",
   "policy": {
     "goal": "Eigen first-party crawl-laag zodat UITNU niet afhankelijk is van een externe zoek- of toerisme-API.",
     "rules": [
@@ -17610,6 +17610,22 @@
       },
       "activatedFromCandidate": "duinenzathe.nl",
       "policyReviewedAt": "2026-12-01"
+    },
+    {
+      "id": "glemmerbeach-nl-web",
+      "name": "Glemmer Beach",
+      "rootUrl": "http://www.glemmerbeach.nl/",
+      "role": "organizer",
+      "enabled": true,
+      "maxPages": 40,
+      "maxDepth": 3,
+      "minDelaySeconds": 0.5,
+      "extractorHint": "html_agenda_dutch",
+      "extractorConfig": {
+        "agendaUrl": "https://glemmerbeach.nl/"
+      },
+      "activatedFromCandidate": "glemmerbeach.nl",
+      "policyReviewedAt": "2026-12-05"
     }
   ]
 }
