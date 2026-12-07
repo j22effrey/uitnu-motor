@@ -45,9 +45,66 @@
       "probeVersion": 3,
       "policyReview": {
         "status": "allowed",
-        "reviewedAt": "2026-12-06",
+        "reviewedAt": "2026-12-07",
         "note": "Automatisch goedgekeurd: eigen website van een plek of organisator binnen het werkgebied, met een agenda die de robot kan lezen. Alleen feiten, geen teksten of foto's."
       }
+    },
+    {
+      "id": "dorpsbelangen-oostwold.nl",
+      "host": "dorpsbelangen-oostwold.nl",
+      "url": "https://dorpsbelangen-oostwold.nl/",
+      "score": 45,
+      "firstSeenAt": "2026-10-26T05:09:56Z",
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 275,
+      "activationStatus": "active",
+      "policyStatus": "allowed",
+      "robotsStatus": "allowed",
+      "probeStatus": "supported",
+      "extractor": "html_agenda_dutch",
+      "lastError": null,
+      "evidence": [
+        {
+          "kind": "dorpssite",
+          "sourceId": "dorpssite:Q546429",
+          "fromUrl": "https://www.wikidata.org/wiki/Q546429",
+          "anchorText": "Vereniging Dorpsbelangen Oostwold (dorpssite, Oostwold)",
+          "score": 45,
+          "seenAt": "2026-10-26T05:09:56Z",
+          "lat": 53.2025,
+          "lon": 7.0444
+        }
+      ],
+      "priorityScore": 104,
+      "benchmarkGapCount": 0,
+      "evidenceSourceCount": 1,
+      "areaStatus": "binnen",
+      "distanceKm": 68.5,
+      "extractorsFound": [
+        "html_agenda_dutch"
+      ],
+      "probeDetails": {
+        "robots": "loaded",
+        "html_agenda": {
+          "url": "https://dorpsbelangen-oostwold.nl/",
+          "event_count": 2,
+          "sample_titles": [
+            "Op 15-12-2026 gezellig Koffiedrinken !",
+            "Concert 17-1-2027, Goldhoorn 8 Oostwold"
+          ]
+        }
+      },
+      "probedAt": "2026-12-07",
+      "probeVersion": 3,
+      "policyReview": {
+        "status": "allowed",
+        "reviewedAt": "2026-12-07",
+        "note": "Automatisch goedgekeurd: eigen website van een plek of organisator binnen het werkgebied, met een agenda die de robot kan lezen. Alleen feiten, geen teksten of foto's."
+      },
+      "activatedSourceId": "dorpsbelangen-oostwold-nl-web",
+      "activatedRole": "venue",
+      "activatedName": "Vereniging Dorpsbelangen Oostwold",
+      "activatedAt": "2026-12-07T03:47:41Z"
     },
     {
       "id": "gauw.frl",
@@ -93,7 +150,7 @@
       "probeVersion": 3,
       "policyReview": {
         "status": "allowed",
-        "reviewedAt": "2026-12-06",
+        "reviewedAt": "2026-12-07",
         "note": "Automatisch goedgekeurd: eigen website van een plek of organisator binnen het werkgebied, met een agenda die de robot kan lezen. Alleen feiten, geen teksten of foto's."
       }
     },
@@ -141,7 +198,7 @@
       "probeVersion": 3,
       "policyReview": {
         "status": "allowed",
-        "reviewedAt": "2026-12-06",
+        "reviewedAt": "2026-12-07",
         "note": "Automatisch goedgekeurd: eigen website van een plek of organisator binnen het werkgebied, met een agenda die de robot kan lezen. Alleen feiten, geen teksten of foto's."
       }
     },
@@ -189,7 +246,7 @@
       "probeVersion": 3,
       "policyReview": {
         "status": "allowed",
-        "reviewedAt": "2026-12-06",
+        "reviewedAt": "2026-12-07",
         "note": "Automatisch goedgekeurd: eigen website van een plek of organisator binnen het werkgebied, met een agenda die de robot kan lezen. Alleen feiten, geen teksten of foto's."
       }
     },
@@ -273,6 +330,76 @@
       "distanceKm": 39.8,
       "probedAt": "2026-10-12",
       "probeVersion": 2
+    },
+    {
+      "id": "assen.nu",
+      "host": "assen.nu",
+      "url": "https://assen.nu/",
+      "score": 45,
+      "firstSeenAt": "2026-12-07T03:46:51Z",
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 2,
+      "activationStatus": "active",
+      "policyStatus": "allowed",
+      "robotsStatus": "allowed",
+      "probeStatus": "supported",
+      "extractor": "jsonld_event",
+      "lastError": null,
+      "evidence": [
+        {
+          "kind": "dorpssite",
+          "sourceId": "dorpssite:Q798",
+          "fromUrl": "https://www.wikidata.org/wiki/Q798",
+          "anchorText": "Agenda, wijken en uitjes in Assen (dorpssite, Assen)",
+          "score": 45,
+          "seenAt": "2026-12-07T03:46:51Z",
+          "lat": 52.99528,
+          "lon": 6.56056
+        },
+        {
+          "kind": "dorpssite",
+          "sourceId": "dorpssite:Q49280472",
+          "fromUrl": "https://www.wikidata.org/wiki/Q49280472",
+          "anchorText": "Agenda, wijken en uitjes in Assen (dorpssite, Assen)",
+          "score": 45,
+          "seenAt": "2026-12-07T03:46:51Z",
+          "lat": 52.99667,
+          "lon": 6.5625
+        }
+      ],
+      "priorityScore": 92,
+      "benchmarkGapCount": 0,
+      "evidenceSourceCount": 2,
+      "areaStatus": "binnen",
+      "distanceKm": 36.4,
+      "extractorsFound": [
+        "jsonld_event"
+      ],
+      "probeDetails": {
+        "robots": "loaded",
+        "shallow_site_probe": {
+          "events": 2,
+          "pages": [
+            "https://assen.nu/evenementen/british-superbikes",
+            "https://assen.nu/evenementen/aanhaken-assen-oost-d52a63",
+            "https://assen.nu/evenementen/wandelgroep-kloosterveen-e097f5"
+          ],
+          "blocked": 0,
+          "errors": []
+        },
+        "jsonld_event_count_in_site_sample": 2
+      },
+      "probedAt": "2026-12-07",
+      "probeVersion": 3,
+      "policyReview": {
+        "status": "allowed",
+        "reviewedAt": "2026-12-07",
+        "note": "Automatisch goedgekeurd: eigen website van een plek of organisator binnen het werkgebied, met een agenda die de robot kan lezen. Alleen feiten, geen teksten of foto's."
+      },
+      "activatedSourceId": "assen-nu-web",
+      "activatedRole": "venue",
+      "activatedName": "Agenda, wijken en uitjes in Assen",
+      "activatedAt": "2026-12-07T03:47:41Z"
     },
     {
       "id": "bmf.nl",
@@ -769,7 +896,7 @@
       "probeVersion": 3,
       "policyReview": {
         "status": "allowed",
-        "reviewedAt": "2026-12-06",
+        "reviewedAt": "2026-12-07",
         "note": "Automatisch goedgekeurd: eigen website van een plek of organisator binnen het werkgebied, met een agenda die de robot kan lezen. Alleen feiten, geen teksten of foto's."
       }
     },
@@ -779,8 +906,8 @@
       "url": "https://www.cafekult.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-13T19:13:54Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 400,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 402,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -835,8 +962,8 @@
       "url": "https://www.dorpsbelangnes.nl/agenda/",
       "score": 60,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 606,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 608,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -891,8 +1018,8 @@
       "url": "https://dorpshuishoogkerk.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-11T13:25:14Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 402,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 404,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -947,8 +1074,8 @@
       "url": "https://www.dorpshuiszuidwolde.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-11T13:25:14Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 431,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 433,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -1005,8 +1132,8 @@
       "url": "https://www.dronryp.nl/agenda",
       "score": 60,
       "firstSeenAt": "2026-10-13T15:00:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 667,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 671,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -1061,8 +1188,8 @@
       "url": "https://www.groningsebibliotheken.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-11T13:25:14Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 426,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 428,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -1119,8 +1246,8 @@
       "url": "https://museumaandea.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-11T13:25:14Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 402,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 404,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -1181,8 +1308,8 @@
       "url": "https://museumdrachten.nl/agenda/",
       "score": 60,
       "firstSeenAt": "2026-10-11T13:25:14Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 290,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 292,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -1237,8 +1364,8 @@
       "url": "https://www.oerol.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-11T13:25:14Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 402,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 404,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -1336,7 +1463,7 @@
       "probeVersion": 3,
       "policyReview": {
         "status": "allowed",
-        "reviewedAt": "2026-12-06",
+        "reviewedAt": "2026-12-07",
         "note": "Automatisch goedgekeurd: eigen website van een plek of organisator binnen het werkgebied, met een agenda die de robot kan lezen. Alleen feiten, geen teksten of foto's."
       }
     },
@@ -1454,8 +1581,8 @@
       "url": "https://4mijl.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-13T14:42:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 402,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 404,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -1502,8 +1629,8 @@
       "url": "https://aaipop.frl/",
       "score": 60,
       "firstSeenAt": "2026-10-27T04:56:14Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 266,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 268,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -1548,8 +1675,8 @@
       "url": "https://www.berenloop.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-20T19:23:51Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 328,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 330,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "moved",
@@ -1585,8 +1712,8 @@
       "url": "https://bevrijdingsfestivalgroningen.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-13T14:42:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 402,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 404,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -1633,8 +1760,8 @@
       "url": "https://byleth.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-13T19:13:54Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 400,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 402,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -1681,8 +1808,8 @@
       "url": "https://desmidse.net/",
       "score": 60,
       "firstSeenAt": "2026-10-21T18:09:47Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 316,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 318,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -1727,8 +1854,8 @@
       "url": "https://www.donar.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-16T06:07:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 376,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 378,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -1773,8 +1900,8 @@
       "url": "https://www.dorpskerkharen.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-16T06:07:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 376,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 378,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -1819,8 +1946,8 @@
       "url": "https://www.dorpwierum.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -1867,8 +1994,8 @@
       "url": "https://www.eisinga-planetarium.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-27T04:56:14Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 266,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 268,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -1913,8 +2040,8 @@
       "url": "https://www.elgg.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-16T06:07:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 376,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 378,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -1959,8 +2086,8 @@
       "url": "https://esns.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-13T19:13:54Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 400,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 402,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -2007,8 +2134,8 @@
       "url": "https://www.facet-emmen.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-13T19:13:54Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 400,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 402,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -2101,8 +2228,8 @@
       "url": "https://fiets4daagse.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-13T14:42:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 402,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 404,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -2149,8 +2276,8 @@
       "url": "https://www.fjoertoer.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-20T19:23:51Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 328,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 330,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -2193,8 +2320,8 @@
       "url": "https://freeyourmindfestival.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-16T06:07:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 376,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 378,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -2239,8 +2366,8 @@
       "url": "https://www.giezelbaargbloazers.nl/agenda.php",
       "score": 60,
       "firstSeenAt": "2026-10-21T00:00:26Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 326,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 328,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -2285,8 +2412,8 @@
       "url": "https://www.grasnapolsky.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-16T06:07:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 376,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 378,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -2331,8 +2458,8 @@
       "url": "https://www.groningencityclub.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-16T06:07:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 376,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 378,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -2377,8 +2504,8 @@
       "url": "https://groningensontzet.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-16T06:07:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 376,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 378,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -2423,8 +2550,8 @@
       "url": "https://www.hullabaloofestival.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-16T06:07:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 376,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 378,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -2521,8 +2648,8 @@
       "url": "https://www.intholt1654.nl/theaterzaal/programma",
       "score": 60,
       "firstSeenAt": "2026-10-21T18:09:47Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 316,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 318,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -2567,8 +2694,8 @@
       "url": "https://www.keiweek.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-16T06:07:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 376,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 378,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -2613,8 +2740,8 @@
       "url": "https://www.kingslandfestival.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-16T06:07:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 376,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 378,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -2659,8 +2786,8 @@
       "url": "https://www.kroegvanklaas.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-16T06:07:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 376,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 378,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -2703,8 +2830,8 @@
       "url": "https://www.lustgroningen.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-16T06:07:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 376,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 378,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -2749,8 +2876,8 @@
       "url": "http://www.machinefabriekgroningen.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-13T19:13:54Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 400,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 402,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -2797,8 +2924,8 @@
       "url": "https://meerwijck.com/",
       "score": 60,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -2845,8 +2972,8 @@
       "url": "https://www.mfagrootegast.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-21T18:09:47Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 316,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 318,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -2891,8 +3018,8 @@
       "url": "https://nicolaikerk-appingedam.nl/agenda.html",
       "score": 60,
       "firstSeenAt": "2026-10-21T00:00:26Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 326,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 328,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -2937,8 +3064,8 @@
       "url": "https://www.nienoord.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-13T14:42:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 402,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 404,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -2985,8 +3112,8 @@
       "url": "https://www.nno.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-13T19:13:54Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 400,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 402,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -3031,8 +3158,8 @@
       "url": "https://www.noorderzon.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-13T14:42:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 402,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 404,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -3079,8 +3206,8 @@
       "url": "https://www.oranjeverenigingharen.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-16T06:07:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 376,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 378,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -3171,8 +3298,8 @@
       "url": "https://paradigm050.com/",
       "score": 60,
       "firstSeenAt": "2026-10-16T06:07:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 376,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 378,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -3217,8 +3344,8 @@
       "url": "https://www.pc-franeker.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-13T14:42:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 402,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 404,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -3265,8 +3392,8 @@
       "url": "https://www.schanspop.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-21T18:09:47Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 316,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 318,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -3311,8 +3438,8 @@
       "url": "https://www.siepco.info/activiteiten/",
       "score": 60,
       "firstSeenAt": "2026-10-21T18:09:47Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 316,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 318,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -3357,8 +3484,8 @@
       "url": "https://site.trefpuntbeijum.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-13T19:13:54Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 400,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 402,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -3405,8 +3532,8 @@
       "url": "https://skotsenskeef.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-13T19:13:54Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 400,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 402,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -3451,8 +3578,8 @@
       "url": "https://skrikfestival.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-13T19:13:54Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 400,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 402,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -3500,8 +3627,8 @@
       "url": "https://www.skutsjesilen.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-13T14:42:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 402,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 404,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -3546,8 +3673,8 @@
       "url": "https://www.sneekweek.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-13T14:42:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 402,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 404,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -3598,8 +3725,8 @@
       "url": "https://www.sunnemeerten.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-16T06:07:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 376,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 378,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -3644,8 +3771,8 @@
       "url": "https://www.ttassen.com/",
       "score": 60,
       "firstSeenAt": "2026-10-13T14:42:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 402,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 404,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -3693,8 +3820,8 @@
       "url": "https://ttfestival.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-13T14:42:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 402,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 404,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -3797,8 +3924,8 @@
       "url": "https://www.universiteitsmuseumgroningen.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-16T06:07:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 376,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 378,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -3843,8 +3970,8 @@
       "url": "https://wintergoud.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-16T06:07:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 376,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 378,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -3889,8 +4016,8 @@
       "url": "https://www.winterstadgroningen.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-16T06:07:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 376,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 378,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -3933,8 +4060,8 @@
       "url": "https://winterwelvaart.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-16T06:07:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 376,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 378,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -3983,8 +4110,8 @@
       "url": "https://wolterwolthers.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-16T06:07:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 376,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 378,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -4014,13 +4141,13 @@
           "pages": [
             "https://wolterwolthers.nl/events/wolter-wolthers-festival-2027",
             "https://wolterwolthers.nl/events/wolter-wolthers-disco-festival-2026",
-            "https://wolterwolthers.nl/events/"
+            "https://wolterwolthers.nl/events/wolter-wolthers-doei-26-hallo-27-nye"
           ],
           "blocked": 0,
           "errors": []
         }
       },
-      "probedAt": "2026-11-16",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -4029,8 +4156,8 @@
       "url": "https://www.zeehondencentrum.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-13T14:42:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 402,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 404,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -4083,8 +4210,8 @@
       "url": "https://zieommezijde.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-16T06:07:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 376,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 378,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -4236,8 +4363,8 @@
       "url": "https://gemeente.emmen.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-12T11:20:23Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 506,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 508,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "unavailable",
@@ -4293,7 +4420,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -4302,8 +4429,8 @@
       "url": "https://www.sexbierum-pietersbierum.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T15:00:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 535,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 537,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -4426,7 +4553,7 @@
       "probeVersion": 3,
       "policyReview": {
         "status": "allowed",
-        "reviewedAt": "2026-12-06",
+        "reviewedAt": "2026-12-07",
         "note": "Automatisch goedgekeurd: eigen website van een plek of organisator binnen het werkgebied, met een agenda die de robot kan lezen. Alleen feiten, geen teksten of foto's."
       }
     },
@@ -4480,7 +4607,7 @@
       "probeVersion": 3,
       "policyReview": {
         "status": "allowed",
-        "reviewedAt": "2026-12-06",
+        "reviewedAt": "2026-12-07",
         "note": "Automatisch goedgekeurd: eigen website van een plek of organisator binnen het werkgebied, met een agenda die de robot kan lezen. Alleen feiten, geen teksten of foto's."
       }
     },
@@ -4490,8 +4617,8 @@
       "url": "https://www.aldeleie.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-11T13:25:14Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 440,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 442,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -4556,8 +4683,8 @@
       "url": "http://www.burdaard.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T11:20:23Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 477,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 479,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -4624,8 +4751,8 @@
       "url": "https://www.feinsum.info/",
       "score": 45,
       "firstSeenAt": "2026-10-11T13:25:14Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 451,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 453,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -4692,8 +4819,8 @@
       "url": "https://www.hitzum.com/",
       "score": 45,
       "firstSeenAt": "2026-10-13T15:00:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 445,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 447,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -4760,8 +4887,8 @@
       "url": "https://stavoren.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T19:13:54Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 481,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 483,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -4828,8 +4955,8 @@
       "url": "https://www.warffum.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-11T13:25:14Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 492,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 494,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -4938,7 +5065,7 @@
       "probeVersion": 3,
       "policyReview": {
         "status": "allowed",
-        "reviewedAt": "2026-12-06",
+        "reviewedAt": "2026-12-07",
         "note": "Automatisch goedgekeurd: eigen website van een plek of organisator binnen het werkgebied, met een agenda die de robot kan lezen. Alleen feiten, geen teksten of foto's."
       }
     },
@@ -4948,8 +5075,8 @@
       "url": "https://www.7huizen.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T11:20:23Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 335,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 337,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -5006,8 +5133,8 @@
       "url": "https://aldwald.nl/db/",
       "score": 45,
       "firstSeenAt": "2026-10-12T17:00:34Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 426,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 428,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -5062,8 +5189,8 @@
       "url": "https://www.annerveenschekanaal.com/",
       "score": 45,
       "firstSeenAt": "2026-10-11T13:25:14Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 297,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 299,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -5122,8 +5249,8 @@
       "url": "https://www.bakhuizen.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T19:13:54Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 459,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 461,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -5180,8 +5307,8 @@
       "url": "https://www.binnenbuitenpost.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T11:20:23Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 497,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 499,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -5238,8 +5365,8 @@
       "url": "https://blauhus.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T15:00:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 423,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 425,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -5354,8 +5481,8 @@
       "url": "https://blessum.info/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 427,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 429,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -5418,8 +5545,8 @@
       "url": "https://www.boksum.frl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T19:13:54Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 289,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 291,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -5476,8 +5603,8 @@
       "url": "https://www.borgsweer.net/",
       "score": 45,
       "firstSeenAt": "2026-10-11T13:25:14Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 431,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 433,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -5534,8 +5661,8 @@
       "url": "https://creil.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T19:13:54Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 459,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 461,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -5592,8 +5719,8 @@
       "url": "https://degroeve.net/",
       "score": 45,
       "firstSeenAt": "2026-10-11T13:25:14Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 429,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 431,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -5648,8 +5775,8 @@
       "url": "https://dorpdoezum.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-11T13:25:14Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 431,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 433,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -5706,8 +5833,8 @@
       "url": "https://dorpsbelangennoordhorn.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-11T13:25:14Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 431,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 433,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -5764,8 +5891,8 @@
       "url": "https://dorpsbelangenschipborg.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-11T13:25:14Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 429,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 431,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -5822,8 +5949,8 @@
       "url": "https://dorpshuis-schiermonnikoog.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T07:05:30Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 806,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 810,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -5880,8 +6007,8 @@
       "url": "https://www.dorpshuisezinge.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-11T13:25:14Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 431,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 433,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -5938,8 +6065,8 @@
       "url": "https://dorpshuisgasselte.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-11T13:25:14Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 429,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 431,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -5996,8 +6123,8 @@
       "url": "https://www.dorpshuisgoutum.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-11T13:25:14Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 429,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 431,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -6054,8 +6181,8 @@
       "url": "https://www.dorpshuishooghalen.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-11T13:25:14Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 429,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 431,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -6112,8 +6239,8 @@
       "url": "https://dorpshuisroodeschool.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-11T13:25:14Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 431,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 433,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -6170,8 +6297,8 @@
       "url": "https://dorpshuisruinen.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-11T13:25:14Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 429,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 431,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -6228,8 +6355,8 @@
       "url": "https://dorpshuissmilde.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-11T13:25:14Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 429,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 431,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -6286,8 +6413,8 @@
       "url": "https://dorpshuiswesterlee.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-11T13:25:14Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 299,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 301,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -6342,8 +6469,8 @@
       "url": "https://www.dorpshuiswoudsend.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T19:13:54Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 289,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 291,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -6400,8 +6527,8 @@
       "url": "https://dorpwitteveen.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T07:05:30Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -6458,8 +6585,8 @@
       "url": "https://www.easterwierrum.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T11:20:23Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 463,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 465,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -6518,8 +6645,8 @@
       "url": "https://www.exloo.info/",
       "score": 45,
       "firstSeenAt": "2026-10-12T11:20:23Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 375,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 377,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -6576,8 +6703,8 @@
       "url": "https://www.farmsum.net/",
       "score": 45,
       "firstSeenAt": "2026-10-12T11:20:23Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 497,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 499,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -6634,8 +6761,8 @@
       "url": "https://folsgeare.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T15:00:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 423,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 425,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -6692,8 +6819,8 @@
       "url": "https://www.haulerwijk.com/~home/index.htm",
       "score": 45,
       "firstSeenAt": "2026-10-12T11:20:23Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 397,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 399,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -6748,8 +6875,8 @@
       "url": "https://www.havenlauwersoog.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T11:20:23Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 466,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 468,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -6806,8 +6933,8 @@
       "url": "https://hilaard.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 427,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 429,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -6864,8 +6991,8 @@
       "url": "https://www.hollum.eu/",
       "score": 45,
       "firstSeenAt": "2026-10-13T19:13:54Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 459,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 461,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -6920,8 +7047,8 @@
       "url": "https://www.jistrum.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T11:20:23Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 466,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 468,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -6978,8 +7105,8 @@
       "url": "https://www.kiel-windeweer.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T11:20:23Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 466,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 468,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -7036,8 +7163,8 @@
       "url": "https://lutjegast-online.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T11:20:23Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 225,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 227,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -7094,8 +7221,8 @@
       "url": "https://www.luttelgeest.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T15:00:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 461,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 463,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -7152,8 +7279,8 @@
       "url": "https://www.menaldumdorp.nl/site/index.php",
       "score": 45,
       "firstSeenAt": "2026-10-13T15:00:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 491,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 493,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -7210,8 +7337,8 @@
       "url": "https://mfcaduard.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-11T13:25:14Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 431,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 433,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -7268,8 +7395,8 @@
       "url": "https://mfcengelbert.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-11T13:25:14Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 431,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 433,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -7326,8 +7453,8 @@
       "url": "https://mfcjirnsum.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-11T13:25:14Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 429,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 431,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -7384,8 +7511,8 @@
       "url": "https://mfcsiddeburen.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-11T13:25:14Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 431,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 433,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -7442,8 +7569,8 @@
       "url": "https://www.mfcwillemsoord.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-11T13:25:14Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 407,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 409,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -7498,8 +7625,8 @@
       "url": "https://www.nij-altoenae.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T19:13:54Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 327,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 329,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -7556,8 +7683,8 @@
       "url": "https://www.nijemardum.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T15:00:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 461,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 463,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -7614,8 +7741,8 @@
       "url": "https://www.oudemirdum.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T15:00:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 461,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 463,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -7672,8 +7799,8 @@
       "url": "https://parregea.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T15:00:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 461,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 463,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -7730,8 +7857,8 @@
       "url": "https://www.ried.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T15:00:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 461,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 463,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -7788,8 +7915,8 @@
       "url": "https://www.schiermonnikoog-info.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T07:05:30Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 806,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 810,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -7846,8 +7973,8 @@
       "url": "https://www.surhuisterveen.com/",
       "score": 45,
       "firstSeenAt": "2026-10-12T11:20:23Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 466,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 468,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -7904,8 +8031,8 @@
       "url": "https://www.usquert.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T11:20:23Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 498,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 500,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -7962,8 +8089,8 @@
       "url": "https://www.wachtum.nu/",
       "score": 45,
       "firstSeenAt": "2026-10-11T13:25:14Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 429,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 431,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -8020,8 +8147,8 @@
       "url": "https://warfhuizeninfo.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-11T13:25:14Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 431,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 433,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -8080,8 +8207,8 @@
       "url": "https://winsumfrl.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T15:00:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 461,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 463,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -8199,8 +8326,8 @@
       "url": "https://wytgaard.info/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 427,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 429,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -8374,8 +8501,8 @@
       "url": "https://www.brandarisrace.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-20T19:23:51Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 328,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 330,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "unavailable",
@@ -8401,7 +8528,7 @@
       "probeDetails": {
         "robots": "tls"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -8410,8 +8537,8 @@
       "url": "https://www.grandtheatregroningen.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-13T19:13:54Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 400,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 402,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "unavailable",
@@ -8439,7 +8566,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -8448,8 +8575,8 @@
       "url": "https://aldeboarn.frl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -8496,8 +8623,8 @@
       "url": "https://www.anderen.info/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 274,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 276,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -8542,8 +8669,8 @@
       "url": "http://ballum.eu/",
       "score": 45,
       "firstSeenAt": "2026-10-13T19:24:52Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 399,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 401,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -8590,8 +8717,8 @@
       "url": "https://www.bant.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T15:00:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 401,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 403,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -8638,8 +8765,8 @@
       "url": "https://www.barger-compascuum.com/",
       "score": 45,
       "firstSeenAt": "2026-10-13T19:24:52Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 399,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 401,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -8686,8 +8813,8 @@
       "url": "https://www.beleefnieuwleusen.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T19:24:52Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 399,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 401,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -8734,8 +8861,8 @@
       "url": "https://benneveld.eu/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -8782,8 +8909,8 @@
       "url": "https://www.blauwestad.nu/",
       "score": 45,
       "firstSeenAt": "2026-10-12T17:00:34Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 404,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 406,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -8830,8 +8957,8 @@
       "url": "https://www.blijham.com/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -8878,8 +9005,8 @@
       "url": "https://boerakker.eu/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -8926,8 +9053,8 @@
       "url": "http://brantgum.com/",
       "score": 45,
       "firstSeenAt": "2026-10-13T07:05:30Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 403,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 405,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -8974,8 +9101,8 @@
       "url": "https://buinen.org/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -9022,8 +9149,8 @@
       "url": "https://buitenpost.info/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 274,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 276,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -9070,8 +9197,8 @@
       "url": "https://www.burgum.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -9120,8 +9247,8 @@
       "url": "https://www.burgwerd.info/",
       "score": 45,
       "firstSeenAt": "2026-10-13T15:00:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 401,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 403,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -9168,8 +9295,8 @@
       "url": "https://www.dbvruinerwoldberghuizen.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -9216,8 +9343,8 @@
       "url": "https://de-kunder.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T15:00:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 401,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 403,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -9270,8 +9397,8 @@
       "url": "https://www.debruil.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -9318,8 +9445,8 @@
       "url": "https://dedzjum.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T15:00:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 401,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 403,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -9366,8 +9493,8 @@
       "url": "https://www.deharkema.frl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -9460,8 +9587,8 @@
       "url": "https://www.denandel.nu/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -9508,8 +9635,8 @@
       "url": "https://depol.info/",
       "score": 45,
       "firstSeenAt": "2026-10-27T00:53:21Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 267,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 269,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -9556,8 +9683,8 @@
       "url": "https://www.dewijk.info/",
       "score": 45,
       "firstSeenAt": "2026-10-13T19:24:52Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 399,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 401,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -9604,8 +9731,8 @@
       "url": "https://www.donderen.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -9652,8 +9779,8 @@
       "url": "https://dorpboazum.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -9700,8 +9827,8 @@
       "url": "https://dorpdeblesse.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -9748,8 +9875,8 @@
       "url": "http://www.dorpdehoeve.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-27T00:53:21Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 267,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 269,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -9796,8 +9923,8 @@
       "url": "https://dorpmakkinga.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -9844,8 +9971,8 @@
       "url": "https://www.dorppingjum.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T15:00:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 401,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 403,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -9892,8 +10019,8 @@
       "url": "https://www.dorpsbelang-willemsoord.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -9938,8 +10065,8 @@
       "url": "https://dorpsbelanganjum.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T17:00:34Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 404,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 406,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -9986,8 +10113,8 @@
       "url": "https://dorpsbelangballum.nl/",
       "score": 45,
       "firstSeenAt": "2026-11-10T04:29:37Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 155,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 157,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -10034,8 +10161,8 @@
       "url": "https://dorpsbelangbroeksterwoude.wordpress.com/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -10082,8 +10209,8 @@
       "url": "https://www.dorpsbelangdelemmer.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T15:00:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 401,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 403,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -10130,8 +10257,8 @@
       "url": "https://dorpsbelangen-finsterwolde.nl/blog/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -10178,8 +10305,8 @@
       "url": "https://www.dorpsbelangen-nieuwolda.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -10221,61 +10348,13 @@
       "probeVersion": 3
     },
     {
-      "id": "dorpsbelangen-oostwold.nl",
-      "host": "dorpsbelangen-oostwold.nl",
-      "url": "https://dorpsbelangen-oostwold.nl/",
-      "score": 45,
-      "firstSeenAt": "2026-10-26T05:09:56Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 273,
-      "activationStatus": "candidate",
-      "policyStatus": "review",
-      "robotsStatus": "allowed",
-      "probeStatus": "no_supported_extractor",
-      "extractor": null,
-      "lastError": null,
-      "evidence": [
-        {
-          "kind": "dorpssite",
-          "sourceId": "dorpssite:Q546429",
-          "fromUrl": "https://www.wikidata.org/wiki/Q546429",
-          "anchorText": "Vereniging Dorpsbelangen Oostwold (dorpssite, Oostwold)",
-          "score": 45,
-          "seenAt": "2026-10-26T05:09:56Z",
-          "lat": 53.2025,
-          "lon": 7.0444
-        }
-      ],
-      "priorityScore": 69,
-      "benchmarkGapCount": 0,
-      "evidenceSourceCount": 1,
-      "areaStatus": "binnen",
-      "distanceKm": 68.5,
-      "extractorsFound": [],
-      "probeDetails": {
-        "robots": "loaded",
-        "shallow_site_probe": {
-          "events": 0,
-          "pages": [
-            "https://dorpsbelangen-oostwold.nl/2026/06/05/bibliotheek-midwolda-oostwold-gratis-activiteiten/",
-            "https://dorpsbelangen-oostwold.nl/bedrijfsmatige-activiteiten/",
-            "https://dorpsbelangen-oostwold.nl/2026/10/28/boekenmarkt-7-nov-a-s-goldhoorn-6-oostwold/"
-          ],
-          "blocked": 0,
-          "errors": []
-        }
-      },
-      "probedAt": "2026-11-16",
-      "probeVersion": 3
-    },
-    {
       "id": "dorpsbelangenaalden.nl",
       "host": "dorpsbelangenaalden.nl",
       "url": "https://www.dorpsbelangenaalden.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-27T05:04:36Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 265,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 267,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -10322,8 +10401,8 @@
       "url": "https://dorpsbelangenbadnieuweschans.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -10370,8 +10449,8 @@
       "url": "https://dorpsbelangenbeltschutsloot.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T19:24:52Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 399,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 401,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -10416,8 +10495,8 @@
       "url": "https://dorpsbelangenburgum.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -10464,8 +10543,8 @@
       "url": "https://dorpsbelangendiever.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -10515,8 +10594,8 @@
       "url": "https://dorpsbelangendwingeloo.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -10563,8 +10642,8 @@
       "url": "https://www.dorpsbelangenezinge.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -10611,8 +10690,8 @@
       "url": "https://dorpsbelangengarmerwolde.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -10661,8 +10740,8 @@
       "url": "https://dorpsbelangengieten.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -10714,8 +10793,8 @@
       "url": "https://dorpsbelangengrolloo.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-26T05:09:56Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 181,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 183,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -10762,8 +10841,8 @@
       "url": "https://dorpsbelangenkloosterburen.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T17:00:34Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 404,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 406,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -10812,8 +10891,8 @@
       "url": "https://dorpsbelangenlangelo.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -10860,8 +10939,8 @@
       "url": "https://dorpsbelangenmeedhuizen.nl/?post_type=event",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -10954,8 +11033,8 @@
       "url": "https://dorpsbelangenmusselkanaal.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -11002,8 +11081,8 @@
       "url": "https://www.dorpsbelangennieuwbuinen.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 315,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 317,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -11050,8 +11129,8 @@
       "url": "https://dorpsbelangenniezijl.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -11098,8 +11177,8 @@
       "url": "https://dorpsbelangenodoorn.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -11146,8 +11225,8 @@
       "url": "https://dorpsbelangenpeize.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -11194,8 +11273,8 @@
       "url": "https://dorpsbelangenscheemda.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -11242,8 +11321,8 @@
       "url": "https://www.dorpsbelangensiddeburen.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -11290,8 +11369,8 @@
       "url": "https://dorpsbelangenzeegse.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -11338,8 +11417,8 @@
       "url": "https://dorpsbelangenzoutkamp.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -11386,8 +11465,8 @@
       "url": "https://dorpsbelangklijndijk.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -11434,8 +11513,8 @@
       "url": "http://dorpsbelangnijensleek.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T07:05:30Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 403,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 405,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -11482,8 +11561,8 @@
       "url": "https://dorpsbelangried.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T15:00:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 401,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 403,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -11530,8 +11609,8 @@
       "url": "https://dorpsbelangvledder.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T07:05:30Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 403,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 405,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -11578,8 +11657,8 @@
       "url": "https://www.dorpshuis-lollum.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T15:00:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 401,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 403,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -11626,8 +11705,8 @@
       "url": "https://www.dorpshuisannen.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -11674,8 +11753,8 @@
       "url": "https://www.dorpshuisberghuizen.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -11720,8 +11799,8 @@
       "url": "https://dorpshuisboksum.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 271,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 273,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -11766,8 +11845,8 @@
       "url": "https://dorpshuiselahuizen.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T15:00:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 401,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 403,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -11814,8 +11893,8 @@
       "url": "https://dorpshuisexloo.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -11862,8 +11941,8 @@
       "url": "https://www.dorpshuisgaastmeer.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T15:00:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 401,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 403,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -11910,8 +11989,8 @@
       "url": "https://www.dorpshuishijken.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -11960,8 +12039,8 @@
       "url": "https://dorpshuiskolham.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 274,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 276,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -12006,8 +12085,8 @@
       "url": "https://dorpshuisleek.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -12054,8 +12133,8 @@
       "url": "https://dorpshuislutjegast.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 274,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 276,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -12102,8 +12181,8 @@
       "url": "https://www.dorpshuismeeden.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -12150,8 +12229,8 @@
       "url": "https://www.dorpshuisnieuwbuinen.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -12198,8 +12277,8 @@
       "url": "https://www.dorpshuisnijemirdum.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T15:00:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 401,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 403,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -12246,8 +12325,8 @@
       "url": "https://www.dorpshuisonna.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -12294,8 +12373,8 @@
       "url": "https://dorpshuispieterburen.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -12342,8 +12421,8 @@
       "url": "https://dorpshuisried.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T15:00:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 401,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 403,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -12390,8 +12469,8 @@
       "url": "https://dorpshuistzandt.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -12438,8 +12517,8 @@
       "url": "http://dorpshuisvalthe.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T07:05:30Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 403,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 405,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -12484,8 +12563,8 @@
       "url": "https://dorpshuisveeningen.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T19:24:52Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 399,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 401,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -12532,8 +12611,8 @@
       "url": "https://dorpshuiswapse.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -12580,8 +12659,8 @@
       "url": "https://dorpshuiswarffum.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -12628,8 +12707,8 @@
       "url": "https://www.dorpshuiswesteremden.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -12676,8 +12755,8 @@
       "url": "https://www.dorpsverenigingnijeveen.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T15:00:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 401,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 403,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -12724,8 +12803,8 @@
       "url": "https://www.dorpsverenigingscharmer.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -12772,8 +12851,8 @@
       "url": "https://dorpsverenigingsmilde.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -12820,8 +12899,8 @@
       "url": "https://dorpsverenigingvlagtwedde.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -12868,8 +12947,8 @@
       "url": "https://drouwenermond.info/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -12916,8 +12995,8 @@
       "url": "https://drouwenerveen.com/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -12964,8 +13043,8 @@
       "url": "https://eastermar.eu/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -13012,8 +13091,8 @@
       "url": "https://eastermar.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -13060,8 +13139,8 @@
       "url": "https://eext.info/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -13106,8 +13185,8 @@
       "url": "https://www.eexterveen.com/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -13154,8 +13233,8 @@
       "url": "https://elahuizen.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T15:00:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 401,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 403,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -13202,8 +13281,8 @@
       "url": "https://www.enumatil.eu/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -13250,8 +13329,8 @@
       "url": "https://www.feankleaster.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -13298,8 +13377,8 @@
       "url": "https://www.ferwoude.eu/",
       "score": 45,
       "firstSeenAt": "2026-10-13T15:00:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 401,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 403,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -13346,8 +13425,8 @@
       "url": "https://www.fluitenberg-online.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-27T00:53:21Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 267,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 269,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -13394,8 +13473,8 @@
       "url": "https://www.garmerwolde.net/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -13440,8 +13519,8 @@
       "url": "https://garnwerd.eu/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -13488,8 +13567,8 @@
       "url": "https://garrelsweerinfo.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -13536,8 +13615,8 @@
       "url": "https://garyp.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -13584,8 +13663,8 @@
       "url": "https://www.goingarijp.frl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -13632,8 +13711,8 @@
       "url": "https://grolloo.com/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 295,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 297,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -13680,8 +13759,8 @@
       "url": "https://hartwerd.com/",
       "score": 45,
       "firstSeenAt": "2026-10-13T15:00:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 401,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 403,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -13734,8 +13813,8 @@
       "url": "https://haulerwijk.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -13782,8 +13861,8 @@
       "url": "https://www.hollandscheveld.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -13830,8 +13909,8 @@
       "url": "https://www.hoogenweg.net/",
       "score": 45,
       "firstSeenAt": "2026-10-13T19:24:52Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 399,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 401,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -13878,8 +13957,8 @@
       "url": "https://hooghalen.com/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -13926,8 +14005,8 @@
       "url": "https://huisterheidedrenthe.nl/BV",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -13974,8 +14053,8 @@
       "url": "https://www.huizinge.com/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -14022,8 +14101,8 @@
       "url": "https://inblesdijke.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -14070,8 +14149,8 @@
       "url": "https://www.indedemsvaart.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T19:24:52Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 399,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 401,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -14118,8 +14197,8 @@
       "url": "https://ingasteren.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -14166,8 +14245,8 @@
       "url": "https://www.ingrijpskerk.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -14214,8 +14293,8 @@
       "url": "https://jonkerslan.frl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -14262,8 +14341,8 @@
       "url": "https://www.jonkersvaart.com/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -14308,8 +14387,8 @@
       "url": "https://www.kantens.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 274,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 276,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -14356,8 +14435,8 @@
       "url": "https://katershorn.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -14404,8 +14483,8 @@
       "url": "https://www.katlijk.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -14452,8 +14531,8 @@
       "url": "https://www.kchouwingaham.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T19:24:52Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 399,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 401,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -14539,8 +14618,8 @@
       "url": "https://klazienaveen.online/",
       "score": 45,
       "firstSeenAt": "2026-10-27T05:04:36Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 265,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 267,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -14593,8 +14672,8 @@
       "url": "https://kleine-huisjes.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -14641,8 +14720,8 @@
       "url": "https://kolham.info/",
       "score": 45,
       "firstSeenAt": "2026-10-26T05:09:56Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 273,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 275,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -14678,7 +14757,7 @@
           "errors": []
         }
       },
-      "probedAt": "2026-11-16",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -14687,8 +14766,8 @@
       "url": "https://www.kornwerderzand.frl/",
       "score": 45,
       "firstSeenAt": "2026-10-27T00:53:21Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 267,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 269,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -14735,8 +14814,8 @@
       "url": "https://krewerd.eu/",
       "score": 45,
       "firstSeenAt": "2026-10-26T05:09:56Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 273,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 275,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -14783,8 +14862,8 @@
       "url": "https://lellens.com/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -14829,8 +14908,8 @@
       "url": "https://lettelbert.com/",
       "score": 45,
       "firstSeenAt": "2026-10-12T17:00:34Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 404,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 406,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -14877,8 +14956,8 @@
       "url": "https://losdorponline.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -14925,8 +15004,8 @@
       "url": "https://lutten.info/",
       "score": 45,
       "firstSeenAt": "2026-10-13T19:24:52Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 399,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 401,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -14973,8 +15052,8 @@
       "url": "https://luxwoude.net/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -15021,8 +15100,8 @@
       "url": "https://lytsewierrum.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T15:00:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 401,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 403,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -15069,8 +15148,8 @@
       "url": "https://mantgum.com/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -15123,8 +15202,8 @@
       "url": "https://marijenkampen.eu/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -15171,8 +15250,8 @@
       "url": "https://menaam.eu/",
       "score": 45,
       "firstSeenAt": "2026-10-13T15:00:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 401,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 403,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -15217,8 +15296,8 @@
       "url": "https://www.mensingeweer.com/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -15265,8 +15344,8 @@
       "url": "https://www.meppen.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T07:05:30Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 403,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 405,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -15313,8 +15392,8 @@
       "url": "https://mfcgaryp.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -15359,8 +15438,8 @@
       "url": "https://mfcschildwolde.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -15407,8 +15486,8 @@
       "url": "https://middelstum-info.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -15455,8 +15534,8 @@
       "url": "https://www.midlaren.net/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -15509,8 +15588,8 @@
       "url": "https://mildam.org/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 203,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 205,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -15557,8 +15636,8 @@
       "url": "https://www.molkwerum.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T19:24:52Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 399,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 401,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -15605,8 +15684,8 @@
       "url": "https://munnekezijl.nu/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -15653,8 +15732,8 @@
       "url": "https://www.musselkanaal.nu/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -15701,8 +15780,8 @@
       "url": "https://www.musselonline.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -15749,8 +15828,8 @@
       "url": "https://nieuw-scheemda.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -15797,8 +15876,8 @@
       "url": "https://nieuwbalinge.eu/",
       "score": 45,
       "firstSeenAt": "2026-10-27T05:04:36Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 265,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 267,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -15847,8 +15926,8 @@
       "url": "https://nieuwediep-online.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -15893,8 +15972,8 @@
       "url": "https://nieuwediep.com/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -15941,8 +16020,8 @@
       "url": "https://nijlan.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T15:00:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 401,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 403,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -15989,8 +16068,8 @@
       "url": "https://www.noord-sleen.nl/home",
       "score": 45,
       "firstSeenAt": "2026-10-13T07:05:30Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 403,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 405,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -16037,8 +16116,8 @@
       "url": "https://noordhorn.info/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -16091,8 +16170,8 @@
       "url": "https://www.norg.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -16137,8 +16216,8 @@
       "url": "https://odoornerveen.com/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -16189,8 +16268,8 @@
       "url": "https://www.oldehove.info/",
       "score": 45,
       "firstSeenAt": "2026-10-12T17:00:34Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 404,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 406,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -16237,8 +16316,8 @@
       "url": "http://oldelamer.info/index.html",
       "score": 45,
       "firstSeenAt": "2026-10-13T15:00:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 401,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 403,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -16283,8 +16362,8 @@
       "url": "https://onnen.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -16329,8 +16408,8 @@
       "url": "https://www.onnen.nu/",
       "score": 45,
       "firstSeenAt": "2026-10-26T05:09:56Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 273,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 275,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -16368,7 +16447,7 @@
           "errors": []
         }
       },
-      "probedAt": "2026-11-16",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -16377,8 +16456,8 @@
       "url": "https://oosterhesselen.eu/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -16425,8 +16504,8 @@
       "url": "https://www.oosternijkerk.com/site/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -16473,8 +16552,8 @@
       "url": "http://oosterstreek.net/",
       "score": 45,
       "firstSeenAt": "2026-10-13T07:05:30Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 403,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 405,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -16521,8 +16600,8 @@
       "url": "https://www.oosterwijtwerd.net/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -16569,8 +16648,8 @@
       "url": "https://www.oosterzee.com/",
       "score": 45,
       "firstSeenAt": "2026-10-13T15:00:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 401,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 403,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -16617,8 +16696,8 @@
       "url": "https://www.oostwold.com/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -16668,8 +16747,8 @@
       "url": "https://oranjedorp.net/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 295,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 297,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -16716,8 +16795,8 @@
       "url": "https://www.ossenzijl.com/",
       "score": 45,
       "firstSeenAt": "2026-10-13T15:00:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 401,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 403,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -16770,8 +16849,8 @@
       "url": "https://oudehaske.com/",
       "score": 45,
       "firstSeenAt": "2026-11-24T03:13:47Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 65,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 67,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -16818,8 +16897,8 @@
       "url": "https://www.parkstadveendam.nl/",
       "score": 45,
       "firstSeenAt": "2026-11-23T03:01:35Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 71,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 73,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -16864,8 +16943,8 @@
       "url": "https://pbbalkbrug.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T19:24:52Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 399,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 401,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -16912,8 +16991,8 @@
       "url": "https://www.pbdekrim.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T19:24:52Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 399,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 401,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -16960,8 +17039,8 @@
       "url": "https://www.pbdewilgen.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -17008,8 +17087,8 @@
       "url": "https://pbgrou.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -17054,8 +17133,8 @@
       "url": "http://www.pbkollumerzwaag.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T17:00:34Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 404,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 406,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -17102,8 +17181,8 @@
       "url": "https://www.pbmakkum.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T15:00:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 401,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 403,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -17150,8 +17229,8 @@
       "url": "https://www.pboudeschoot.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -17198,8 +17277,8 @@
       "url": "https://pbradewijk.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T19:24:52Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 399,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 401,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -17246,8 +17325,8 @@
       "url": "https://pbzwinderen.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -17294,8 +17373,8 @@
       "url": "https://peest.eu/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -17342,8 +17421,8 @@
       "url": "http://peest.org/",
       "score": 45,
       "firstSeenAt": "2026-10-12T17:00:34Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 404,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 406,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -17390,8 +17469,8 @@
       "url": "https://pesse.com/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -17438,8 +17517,8 @@
       "url": "https://pieterburen.net/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -17486,8 +17565,8 @@
       "url": "https://www.plaatselijkbelangdedemsvaart.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T19:24:52Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 399,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 401,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -17582,8 +17661,8 @@
       "url": "https://www.plaatselijkbelangheeg.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T15:00:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 401,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 403,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -17636,8 +17715,8 @@
       "url": "https://plaatselijkbelangheemse.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T19:24:52Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 399,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 401,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -17684,8 +17763,8 @@
       "url": "https://plaatselijkbelanghindeloopen.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T19:24:52Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 399,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 401,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -17732,8 +17811,8 @@
       "url": "https://plaatselijkbelangkollum.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -17780,8 +17859,8 @@
       "url": "https://www.plaatselijkbelangnieuwleusen.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T19:24:52Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 399,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 401,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -17829,8 +17908,8 @@
       "url": "https://www.plaatselijkbelangstiens.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -17877,8 +17956,8 @@
       "url": "https://plaatselijkbelangtwijzel.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -17925,8 +18004,8 @@
       "url": "https://www.plaatselijkbelangworkum.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T15:00:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 401,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 403,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -17973,8 +18052,8 @@
       "url": "https://plaatselijkbelangzuidhorn.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -18021,8 +18100,8 @@
       "url": "https://radewijk.eu/",
       "score": 45,
       "firstSeenAt": "2026-10-27T05:04:36Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 265,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 267,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -18069,8 +18148,8 @@
       "url": "https://roderwolde.info/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -18115,8 +18194,8 @@
       "url": "https://rolde-info.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -18163,8 +18242,8 @@
       "url": "https://www.ruttennop.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-27T00:53:21Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 267,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 269,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -18211,8 +18290,8 @@
       "url": "https://schipborg.info/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -18259,8 +18338,8 @@
       "url": "https://schoonoord.info/",
       "score": 45,
       "firstSeenAt": "2026-11-10T04:29:37Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 155,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 157,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -18307,8 +18386,8 @@
       "url": "https://schoonoord.nu/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -18355,8 +18434,8 @@
       "url": "https://www.schouwerzijl.com/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -18403,8 +18482,8 @@
       "url": "https://www.schuinesloot.info/",
       "score": 45,
       "firstSeenAt": "2026-10-13T19:24:52Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 399,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 401,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -18451,8 +18530,8 @@
       "url": "https://www.skuzum.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T15:00:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 401,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 403,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -18501,8 +18580,8 @@
       "url": "https://slagharen.info/",
       "score": 45,
       "firstSeenAt": "2026-10-13T19:24:52Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 399,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 401,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -18551,8 +18630,8 @@
       "url": "https://www.spijkerboor.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -18599,8 +18678,8 @@
       "url": "https://stitswerd.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -18647,8 +18726,8 @@
       "url": "https://www.surhuisterveen.net/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -18695,8 +18774,8 @@
       "url": "https://surhuzum.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-26T05:09:56Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 273,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 275,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -18727,14 +18806,14 @@
           "events": 0,
           "pages": [
             "https://surhuzum.nl/",
-            "https://surhuzum.nl/agenda/2026/47/klaverjassen",
-            "https://surhuzum.nl/agenda/2026/48/kerkdienst"
+            "https://surhuzum.nl/nieuws/2026/09/nijs-fan-pleatslik-belang",
+            "https://surhuzum.nl/nieuws/2026/07/hang-de-vlag-uit-voor-surhuizum"
           ],
           "blocked": 0,
           "errors": []
         }
       },
-      "probedAt": "2026-11-16",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -18743,8 +18822,8 @@
       "url": "http://suttum.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T19:24:52Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 399,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 401,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -18791,8 +18870,8 @@
       "url": "https://taarlo.net/",
       "score": 45,
       "firstSeenAt": "2026-10-26T05:09:56Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 273,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 275,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -18830,7 +18909,7 @@
           "errors": []
         }
       },
-      "probedAt": "2026-11-16",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -18839,8 +18918,8 @@
       "url": "https://tsjerkgaast.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T15:00:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 401,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 403,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -18887,8 +18966,8 @@
       "url": "https://www.tuikwerd.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -18938,8 +19017,8 @@
       "url": "https://www.uffelte.nu/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -18986,8 +19065,8 @@
       "url": "https://uithuizen.info/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -19034,8 +19113,8 @@
       "url": "https://usquert.net/",
       "score": 45,
       "firstSeenAt": "2026-10-26T05:09:56Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 273,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 275,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -19082,8 +19161,8 @@
       "url": "https://www.valthe.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -19130,8 +19209,8 @@
       "url": "https://www.veelerveen.eu/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -19178,8 +19257,8 @@
       "url": "https://vledderveendrenthe.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -19226,8 +19305,8 @@
       "url": "https://vlieland-info.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T19:24:52Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 399,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 401,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -19274,8 +19353,8 @@
       "url": "https://vriendenvannoordhorn.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T17:00:34Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 404,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 406,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -19325,8 +19404,8 @@
       "url": "https://wanswerd.com/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "moved",
@@ -19364,8 +19443,8 @@
       "url": "https://warns.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T19:24:52Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 399,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 401,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -19412,8 +19491,8 @@
       "url": "https://weidum.eu/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -19460,8 +19539,8 @@
       "url": "https://welkominwoudsend.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T15:00:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 401,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 403,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -19508,8 +19587,8 @@
       "url": "https://westeremden.com/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -19556,8 +19635,8 @@
       "url": "https://westerwijtwerd.info/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -19604,8 +19683,8 @@
       "url": "https://www.wijkraaddetrisken.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T19:24:52Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 399,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 401,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -19652,8 +19731,8 @@
       "url": "https://wikel.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T15:00:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 401,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 403,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -19700,8 +19779,8 @@
       "url": "https://winsum.org/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -19748,8 +19827,8 @@
       "url": "https://witharen.com/",
       "score": 45,
       "firstSeenAt": "2026-10-13T19:24:52Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 399,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 401,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -19796,8 +19875,8 @@
       "url": "https://www.witmarsum.com/",
       "score": 45,
       "firstSeenAt": "2026-10-13T15:00:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 401,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 403,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -19844,8 +19923,8 @@
       "url": "https://wittewierum.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -19892,8 +19971,8 @@
       "url": "https://wjelsryp.com/",
       "score": 45,
       "firstSeenAt": "2026-10-27T00:53:21Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 267,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 269,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -19940,8 +20019,8 @@
       "url": "http://wouterswoudeinfo.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T07:05:30Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 403,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 405,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -19988,8 +20067,8 @@
       "url": "https://ww.poppenwier.frl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T15:00:09Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 401,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 403,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -20036,8 +20115,8 @@
       "url": "https://wytgaard.com/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -20084,8 +20163,8 @@
       "url": "https://zeerijp.info/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -20132,8 +20211,8 @@
       "url": "https://zijldijk.eu/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -20180,8 +20259,8 @@
       "url": "https://zuides.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -20228,8 +20307,8 @@
       "url": "https://www.zuidlaarderveen.info/",
       "score": 45,
       "firstSeenAt": "2026-10-12T16:46:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 405,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 407,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -20276,8 +20355,8 @@
       "url": "http://zuurdijk.org/",
       "score": 45,
       "firstSeenAt": "2026-10-12T17:00:34Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 404,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 406,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -20324,8 +20403,8 @@
       "url": "https://zwartsluisbruist.nl/",
       "score": 45,
       "firstSeenAt": "2026-10-13T19:24:52Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 399,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 401,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -20371,8 +20450,8 @@
       "url": "https://www.zwiggelte.info/",
       "score": 45,
       "firstSeenAt": "2026-10-27T00:53:21Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 267,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 269,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -23170,7 +23249,7 @@
       "probeDetails": {
         "robots": "tls"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -25052,8 +25131,8 @@
       "url": "https://spoonk.com/",
       "score": 30,
       "firstSeenAt": "2026-10-16T07:42:48Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 374,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 376,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -25777,8 +25856,8 @@
       "url": "https://www.museumheerenveen.frl/",
       "score": 25,
       "firstSeenAt": "2026-10-11T13:25:14Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 398,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 400,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -26632,6 +26711,52 @@
       "probeVersion": 3
     },
     {
+      "id": "garsthuizen.com",
+      "host": "garsthuizen.com",
+      "url": "https://garsthuizen.com/website/?page_id=2",
+      "score": 45,
+      "firstSeenAt": "2026-12-07T03:46:51Z",
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 1,
+      "activationStatus": "candidate",
+      "policyStatus": "review",
+      "robotsStatus": "allowed",
+      "probeStatus": "no_supported_extractor",
+      "extractor": null,
+      "lastError": null,
+      "evidence": [
+        {
+          "kind": "dorpssite",
+          "sourceId": "dorpssite:Q2700594",
+          "fromUrl": "https://www.wikidata.org/wiki/Q2700594",
+          "anchorText": "Garsthuizen.com (dorpssite, Garsthuizen)",
+          "score": 45,
+          "seenAt": "2026-12-07T03:46:51Z",
+          "lat": 53.3681,
+          "lon": 6.7128
+        }
+      ],
+      "priorityScore": 51,
+      "benchmarkGapCount": 0,
+      "evidenceSourceCount": 1,
+      "areaStatus": "binnen",
+      "distanceKm": 55.1,
+      "extractorsFound": [],
+      "probeDetails": {
+        "robots": "absent",
+        "shallow_site_probe": {
+          "events": 0,
+          "pages": [
+            "https://garsthuizen.com/"
+          ],
+          "blocked": 0,
+          "errors": []
+        }
+      },
+      "probedAt": "2026-12-07",
+      "probeVersion": 3
+    },
+    {
       "id": "assen.nl",
       "host": "assen.nl",
       "url": "https://www.assen.nl/",
@@ -26706,7 +26831,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -27127,8 +27252,8 @@
       "url": "https://acantus.nl/",
       "score": 25,
       "firstSeenAt": "2026-10-16T07:42:48Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 374,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 376,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -33590,7 +33715,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -34869,7 +34994,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -39735,8 +39860,8 @@
       "url": "https://www.oka18.nl/",
       "score": 20,
       "firstSeenAt": "2026-10-16T07:42:48Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 374,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 376,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -43561,7 +43686,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -43599,7 +43724,7 @@
       },
       "areaStatus": "binnen",
       "distanceKm": 49.4,
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -43637,7 +43762,7 @@
       },
       "areaStatus": "binnen",
       "distanceKm": 33.8,
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -43675,7 +43800,7 @@
       },
       "areaStatus": "binnen",
       "distanceKm": 20.9,
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -43713,7 +43838,7 @@
       },
       "areaStatus": "binnen",
       "distanceKm": 50.0,
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -43751,7 +43876,7 @@
       },
       "areaStatus": "binnen",
       "distanceKm": 61.1,
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -43789,7 +43914,7 @@
       },
       "areaStatus": "binnen",
       "distanceKm": 23.0,
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -43827,7 +43952,7 @@
       },
       "areaStatus": "binnen",
       "distanceKm": 38.1,
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -43865,7 +43990,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -49047,8 +49172,8 @@
       "url": "https://www.nolderwoud.nl/",
       "score": 15,
       "firstSeenAt": "2026-10-16T07:42:48Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 374,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 376,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -50044,8 +50169,8 @@
       "url": "https://sanjessafari.nl/",
       "score": 15,
       "firstSeenAt": "2026-10-16T07:42:48Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 374,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 376,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "allowed",
@@ -53984,7 +54109,7 @@
       },
       "areaStatus": "binnen",
       "distanceKm": 39.4,
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -55081,7 +55206,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -55119,7 +55244,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -55157,7 +55282,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -55195,7 +55320,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -55233,7 +55358,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -55271,7 +55396,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -55309,7 +55434,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -55347,7 +55472,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -55385,7 +55510,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -55423,7 +55548,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -55461,7 +55586,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -55499,7 +55624,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -55537,7 +55662,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -55575,7 +55700,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -55613,7 +55738,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -55651,7 +55776,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -55689,7 +55814,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -55727,7 +55852,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -55765,7 +55890,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -55803,7 +55928,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -55841,7 +55966,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -55879,7 +56004,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -55917,7 +56042,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -55955,7 +56080,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -55993,7 +56118,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -56031,7 +56156,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -56069,7 +56194,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -56107,7 +56232,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -71475,7 +71600,7 @@
           "errors": []
         }
       },
-      "probedAt": "2026-11-16",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -74236,7 +74361,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -74284,7 +74409,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -80737,7 +80862,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -80775,7 +80900,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -80813,7 +80938,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -80851,7 +80976,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -80889,7 +81014,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -80927,7 +81052,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -80965,7 +81090,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -81003,7 +81128,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -81041,7 +81166,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -81079,7 +81204,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -81117,7 +81242,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -81155,7 +81280,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -81193,7 +81318,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -81231,7 +81356,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -81269,7 +81394,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -81307,7 +81432,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -81345,7 +81470,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -81383,7 +81508,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -81421,7 +81546,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -81459,7 +81584,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -81497,7 +81622,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -81535,7 +81660,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -81573,7 +81698,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -81611,7 +81736,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -81649,7 +81774,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -81687,7 +81812,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -81725,7 +81850,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -81763,7 +81888,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -81801,7 +81926,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -81839,7 +81964,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -81877,7 +82002,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -81915,7 +82040,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -81953,7 +82078,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -81991,7 +82116,7 @@
       "probeDetails": {
         "robots": "tls"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -82029,7 +82154,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -82067,7 +82192,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -82105,7 +82230,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -82143,7 +82268,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -82181,7 +82306,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -82219,7 +82344,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -82257,7 +82382,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -82583,7 +82708,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -82651,7 +82776,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -82709,7 +82834,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -82929,7 +83054,7 @@
           "errors": []
         }
       },
-      "probedAt": "2026-11-16",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -83037,7 +83162,7 @@
           ]
         }
       },
-      "probedAt": "2026-11-16",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -83075,7 +83200,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -83113,7 +83238,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -83151,7 +83276,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -83189,7 +83314,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -83227,7 +83352,7 @@
       "probeDetails": {
         "robots": "tls"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -83265,7 +83390,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -83652,7 +83777,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -83825,7 +83950,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -83863,7 +83988,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -83901,7 +84026,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -83939,7 +84064,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -83977,7 +84102,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -84015,7 +84140,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -84053,7 +84178,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -84091,7 +84216,7 @@
       "probeDetails": {
         "robots": "tls"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -84129,7 +84254,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -84167,7 +84292,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -84205,7 +84330,7 @@
       "probeDetails": {
         "robots": "tls"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -84243,7 +84368,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -84281,7 +84406,7 @@
       "probeDetails": {
         "robots": "tls"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -84319,7 +84444,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -84357,7 +84482,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -84395,7 +84520,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -84433,7 +84558,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -84471,7 +84596,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -84509,7 +84634,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -84547,7 +84672,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -84585,7 +84710,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -84623,7 +84748,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -84661,7 +84786,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -84699,7 +84824,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -84737,7 +84862,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -84775,7 +84900,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -84813,7 +84938,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -84851,7 +84976,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -84889,7 +85014,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -84927,7 +85052,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -84965,7 +85090,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -85003,7 +85128,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -85041,7 +85166,7 @@
       "probeDetails": {
         "robots": "tls"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -85079,7 +85204,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -85117,7 +85242,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -85155,7 +85280,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -85193,7 +85318,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -85231,7 +85356,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -85269,7 +85394,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -85307,7 +85432,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -85345,7 +85470,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -85383,7 +85508,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -85421,7 +85546,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -85459,7 +85584,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -85497,7 +85622,7 @@
       "probeDetails": {
         "robots": "tls"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -87335,7 +87460,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -87373,7 +87498,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -87411,7 +87536,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -87449,7 +87574,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -87487,7 +87612,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -87525,7 +87650,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -87563,7 +87688,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -87601,7 +87726,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -87639,7 +87764,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -87677,7 +87802,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -87715,7 +87840,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -87753,7 +87878,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -87791,7 +87916,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -87829,7 +87954,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -87867,7 +87992,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -87905,7 +88030,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -87943,7 +88068,7 @@
       "probeDetails": {
         "robots": "tls"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -87981,7 +88106,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -88019,7 +88144,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -88057,7 +88182,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -88095,7 +88220,7 @@
       "probeDetails": {
         "robots": "tls"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -88133,7 +88258,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -88171,7 +88296,7 @@
       "probeDetails": {
         "robots": "unavailable"
       },
-      "probedAt": "2026-12-06",
+      "probedAt": "2026-12-07",
       "probeVersion": 3
     },
     {
@@ -88180,8 +88305,8 @@
       "url": "https://halvemarathongroningen.nl/",
       "score": 60,
       "firstSeenAt": "2026-10-16T06:07:07Z",
-      "lastSeenAt": "2026-12-06T21:59:07Z",
-      "seenCount": 376,
+      "lastSeenAt": "2026-12-07T03:46:51Z",
+      "seenCount": 378,
       "activationStatus": "candidate",
       "policyStatus": "review",
       "robotsStatus": "blocked",

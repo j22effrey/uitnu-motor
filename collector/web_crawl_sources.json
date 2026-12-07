@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-05",
+  "updated": "2026-12-07",
   "policy": {
     "goal": "Eigen first-party crawl-laag zodat UITNU niet afhankelijk is van een externe zoek- of toerisme-API.",
     "rules": [
@@ -17626,6 +17626,46 @@
       },
       "activatedFromCandidate": "glemmerbeach.nl",
       "policyReviewedAt": "2026-12-05"
+    },
+    {
+      "id": "dorpsbelangen-oostwold-nl-web",
+      "name": "Vereniging Dorpsbelangen Oostwold",
+      "rootUrl": "https://dorpsbelangen-oostwold.nl/",
+      "role": "venue",
+      "enabled": true,
+      "maxPages": 40,
+      "maxDepth": 3,
+      "minDelaySeconds": 0.5,
+      "extractorHint": "html_agenda_dutch",
+      "extractorConfig": {
+        "agendaUrl": "https://dorpsbelangen-oostwold.nl/"
+      },
+      "activatedFromCandidate": "dorpsbelangen-oostwold.nl",
+      "defaultPlace": {
+        "city": "Oostwold",
+        "lat": 53.2025,
+        "lon": 7.0444
+      },
+      "policyReviewedAt": "2026-12-07"
+    },
+    {
+      "id": "assen-nu-web",
+      "name": "Agenda, wijken en uitjes in Assen",
+      "rootUrl": "https://assen.nu/",
+      "role": "venue",
+      "enabled": true,
+      "maxPages": 40,
+      "maxDepth": 3,
+      "minDelaySeconds": 0.5,
+      "extractorHint": "jsonld_event",
+      "extractorConfig": {},
+      "activatedFromCandidate": "assen.nu",
+      "defaultPlace": {
+        "city": "Assen",
+        "lat": 52.99528,
+        "lon": 6.56056
+      },
+      "policyReviewedAt": "2026-12-07"
     }
   ]
 }
