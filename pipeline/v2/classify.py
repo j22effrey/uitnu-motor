@@ -203,7 +203,7 @@ NOT_AN_OUTING = re.compile(r"\b(eredienst(?:en)?|kerkdienst(?:en)?|zondagsdienst
                            r"|(?:\w*praktijk|apotheek|bibliotheek|balie|kantoor|winkel|dorpshuis|kerk) (?:is )?gesloten"
                            # afgelast of alleen een mededeling: 'GAAT NIET DOOR', 'GEEN frietavond', de inleverdatum van
                            # het dorpskrantje, de milieubus, verkiezingen, wegwerkzaamheden, een verkoop
-                           r"|gaat niet door|geannuleerd|afgelast|vervalt|^geen \w*(?:avond|middag|ochtend|viering|dienst)\b|\w*inleverdatum"
+                           r"|gaat niet door|geannuleerd|afgelast|vervalt|^geen \w*(?:avond|middag|ochtend)|^geen (?:viering|dienst)\b(?!.*(?:concert|optreden|voorstelling|muziek|live|feest|\bwel\b|\bmaar\b|\bkom\b))|\w*inleverdatum"
                            r"|deadline (?:voor |kopij|inleveren|aanmelden|\w*(?:praet|krant|blad|bode|nieuws))"
                            r"|info volgt|milieubus|sortibak|grofvuil|grof (?:tuin)?a?f?val|ophaaldag|\w*verkiezingen|stembureau"
                            r"|\w*lidmaatschap|geef (?:jouw|je|uw) [\w ]{3,30} door|wedstrijdoverzicht|wedstrijdprogramma"

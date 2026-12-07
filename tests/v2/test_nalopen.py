@@ -971,6 +971,7 @@ def test_dagcontrole_30_november_kinderworkshops():
 def test_dagcontrole_7_december():
     for titel in ("Oefensessie Koor o.l.v. Jan Brens", "Geen Viering", "Geen dienst vanavond"):
         assert not_an_outing(_event(titel)), titel
-    for titel in ("Oefensessie open voor publiek", "Oefensessie concert", "Geen vieringen maar een concert"):
+    for titel in ("Oefensessie open voor publiek", "Oefensessie concert", "Oefensessie Open Podium", "Oefensessie van de band met publiek", "Geen vieringen maar een concert",
+                  "Geen dienst? Kom naar het concert", "Geen Dienst maar Kerstconcert", "Geen viering, wel kerstconcert"):
         assert not not_an_outing(_event(titel)), titel
     assert classify(_event("Plate fan Freed"), OVERRIDES)["kind"] == "muziek"
