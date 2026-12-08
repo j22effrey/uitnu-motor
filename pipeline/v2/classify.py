@@ -48,7 +48,7 @@ PATTERNS: dict[str, list[re.Pattern[str]]] = {
                       # Forum Groningen: 'Docs:' en 'Classics:'; filmvertoningen van theater en sport
                       r"^(?:docs|classics|cinema|kinderfilm):", r"national theatre live", r"\bnt live\b", r"reel rock", r"popcornfestival"]),   # 'L'Histoire de Souleymane (2024)': een film met jaartal
     "sport": _compile([
-        r"hardloop", r"\b\w+cross\b", r"(?<!ver)(?<!door)(?<!aan)(?<!uit)(?<!in)loop\b", r"run\b", r"\btrail", r"toertocht", r"\d+\s?(km|kilometer|mijl)\b", r"\bmijl\b", r"marathon",
+        r"hardloop", r"\b\w*(?:motor|moto|cyclo|veld|bos|duin|zand|polder)cross\b", r"(?<!ver)(?<!door)(?<!aan)(?<!uit)(?<!in)loop\b", r"run\b", r"\btrail", r"toertocht", r"\d+\s?(km|kilometer|mijl)\b", r"\bmijl\b", r"marathon",
         r"triatlon", r"wedstrijd", r"toernooi", r"regatta", r"roeiwedstrijd", r"(?<!houten )schaats",
         r"wielren", r"mountainbike", r"\bmtb\b", r"voetbal", r"korfbal", r"handbal", r"hockey",
         r"zwemtocht", r"sportdag", r"\brace\b", r"obstacle", r"gymnastiek", r"biljart", r"\bsjoel", r"koersbal", r"jeu de boules", r"gym",
@@ -601,7 +601,7 @@ def classify(event: dict, overrides: dict | None = None,
     # Een film in de rubriek '/film/' blijft een film, ook als de titel naar kinderen of feest klinkt
     # ('Club Kid' bij sliekerfilm.nl/film/, dagcontrole 21 november 2026).
     if (section and section[0] == "film" and found and set(found) <= {"kinderen", "feest", "muziek"}
-            and not re.search(r"feest|\bfest\b|disco|party|sinterklaas|kerst|halloween|workshop|knutsel|concert|live\b|optreden|band\b|tour\b", normalize(title))):
+            and not re.search(r"feest|\bfest\b|disco|party|sinterklaas|kerst|halloween|workshop|knutsel|concert|live\b|optreden|bands?\b|tour\b", normalize(title))):
         return result("film", "organisator", f"de organisator zet het in de rubriek '{section[1]}'", 0.7)
     # Een workshop met een leeftijd erbij ('Workshop Koken (8-12 jaar)', 'Klinkie knutselen (4-7 jaar)') is voor kinderen,
     # geen lezing (Kinderbieb Winschoten, dagcontrole 30 november 2026).
@@ -705,7 +705,7 @@ SWEEP_NOT_OUTING = re.compile(
     r"|volgeboekt|uitverkocht)$|\bgebedsavond\b|^bidden voor\b|\bdankdag(?:viering|dienst)?\b(?!.*(?:concert|orgel|muziek|optreden))|^stemmen op\b|^uitzending op\b"
     # Dagcontrole 4 november 2026: een open-deurdienst en Christus Koning (kerk), verkiezingen en de start van de kaartverkoop
     # (mededelingen), een kerstboom plaatsen (vrijwilligerswerk); een testregel van een website staat bij de kopjes.
-    r"|\bopendeurdienst\b|\bmobiele bibliotheek\b|\bkledingdokter\b|^help mee\b(?! met)|\bbladruimen\b|\bgratis (?:\w+ )?(?:te halen|afhalen)\b|^kniepertjes verkoop\W*$|^steun het \w+ en geniet\b|^startbijeenkomst\b(?!.*(?:concert|publiek|open|feest))|\bpraat mee over (?:je|jouw|uw|onze|de) (?:leefomgeving|dorp|buurt|wijk|toekomst)|^b ?& ?w\b[\w ]*\bop (?:besite|bezoek)\b|\bzamelt weer in\b|\bzie artikel\b|^vervanging\b.*\w*(?:brug|riolering|verlichting)\b|\bkledingkringloop\b|\beeuwigheidszondag\b|\binloop ?spreek(?:uur|uren)\b|^\d+e advent\b|\bdamensauna\b|\bvoor minima\b|^dor\w*huis open$|\bscootmobiel ?(?:training|cursus|keuring|les)\w*|\bgroot huisbezoek\b|\bnl doet\b|\bsw doet\b|\byoga ?les(?:sen)?\b|\byogales(?:sen)?\b|^\d+[- ]?(?:day|daagse|dagen)\b.*\b\w*(?:trip|reis|spectacle|arrangement)\b|^(?:[4-9]|\d{2})[- ]?(?:daags|day)\b.*\b\w*(?:spectacle|spektakel)\b|^christus,? koning\b|^verkiezing\w*\b|\bkaart(?:verkoop|ferkeap)\b|^kerstboom plaatsen\b"
+    r"|\bopendeurdienst\b|\bmobiele bibliotheek\b|\bkledingdokter\b|^help mee\b(?! met)|\bbladruimen\b|\bgratis (?:\w+ )?(?:te halen|afhalen)\b(?!.*(?:open|dag|concert|workshop|lezing|festival|markt|kaartje))|^kniepertjes verkoop\W*$|^steun het \w+ en geniet\b|^startbijeenkomst\b(?!.*(?:concert|publiek|open|feest))|\bpraat mee over (?:je|jouw|uw|onze|de) (?:leefomgeving|dorp|buurt|wijk|toekomst)|^b ?& ?w\b[\w ]*\bop (?:besite|bezoek)\b|\bzamelt weer in\b|\bzie artikel\b|^vervanging\b.*\w*(?:brug|riolering|verlichting)\b|\bkledingkringloop\b|\beeuwigheidszondag\b|\binloop ?spreek(?:uur|uren)\b|^\d+e advent\b|\bdamensauna\b|\bvoor minima\b|^dor\w*huis open$|\bscootmobiel ?(?:training|cursus|keuring|les)\w*|\bgroot huisbezoek\b|\bnl doet\b|\bsw doet\b|\byoga ?les(?:sen)?\b|\byogales(?:sen)?\b|^\d+[- ]?(?:day|daagse|dagen)\b.*\b\w*(?:trip|reis|spectacle|arrangement)\b|^(?:[4-9]|\d{2})[- ]?(?:daags|day)\b.*\b\w*(?:spectacle|spektakel)\b|^christus,? koning\b|^verkiezing\w*\b|\bkaart(?:verkoop|ferkeap)\b|^kerstboom plaatsen\b"
     # Dagcontrole 2 november 2026: een bijeenkomst of uitnodiging zonder meer (kerk of dorp), een klimaatdienst, een
     # parochieavond, een plekberaad, een verkoopactie van de club (droge worst, drop)
     # en het ophalen van iets: geen uitje. Staat er een lezing, workshop of voorstelling bij, dan blijft het staan.

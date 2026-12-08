@@ -988,3 +988,6 @@ def test_dagcontrole_8_december():
     film = _event("Queen Live in concert")
     film["url"] = "https://forum.nl/nl/agenda/film/queen-live?date=1"
     assert classify(film)["kind"] != "film"
+    assert classify(_event("Across the Universe"))["kind"] != "sport"
+    assert classify(_event("Motorcross Assen"))["kind"] == "sport"
+    assert not not_an_outing(_event("Gratis ijsje te halen bij Open dag"))
