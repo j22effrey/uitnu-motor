@@ -1,6 +1,6 @@
 {
  "version": 1,
- "bijgewerkt": "2026-12-07",
+ "bijgewerkt": "2026-12-08",
  "dubbeleNamen": [
   "aalst",
   "aalsum",
@@ -11012,7 +11012,7 @@
    "gemeente": "Ooststellingwerf",
    "lat": 52.9547,
    "lon": 6.35,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://appelscha.nl/",
@@ -11036,21 +11036,23 @@
      "naam": "Magie in Appelscha"
     },
     {
-     "url": "http://plaatselijkbelangappelscha.nl/",
-     "adres": "https://plaatselijkbelangappelscha.nl/",
-     "oordeel": "fout",
-     "reden": "niet bereikbaar (URLError)"
+     "url": "https://plaatselijkbelangappelscha.nl/",
+     "oordeel": "dorpssite",
+     "reden": "dorpswoorden (dorpsapp, dorpsgenoten, dorpskrant); gemeente Ooststellingwerf, eigen postcode",
+     "titel": "Plaatselijk Belang Appelscha",
+     "naam": "Plaatselijk Belang Appelscha"
     },
     {
-     "url": "http://appelscha.eu/",
-     "adres": "https://appelscha.eu/",
-     "oordeel": "fout",
-     "reden": "niet bereikbaar (URLError)"
+     "url": "https://appelscha.eu/",
+     "oordeel": "twijfel",
+     "reden": "hoort bij deze streek (gemeente Ooststellingwerf), maar geen dorpswoorden",
+     "titel": "Home",
+     "naam": "Appelscha"
     },
     {
      "url": "https://appelscha.frl/",
      "oordeel": "dorpssite",
-     "reden": "dorpswoorden (dorpsapp, dorpskrant, dorpsvereniging); de plaatsnaam komt in het land maar één keer voor",
+     "reden": "dorpswoorden (dorpsapp, dorpskrant, ons dorp); gemeente Ooststellingwerf",
      "titel": "Appelscha",
      "naam": "Appelscha"
     },
@@ -11061,8 +11063,8 @@
     },
     {
      "url": "https://dorpsverenigingappelscha.nl/",
-     "oordeel": "nee",
-     "reden": "robots.txt staat de robot niet toe"
+     "oordeel": "fout",
+     "reden": "robots.txt niet bereikbaar"
     },
     {
      "url": "http://appelskea.frl/",
@@ -11295,10 +11297,10 @@
    "gemeente": "Smallingerland",
    "lat": 53.1519,
    "lon": 6.0369,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
-     "url": "https://bebelab.cl/",
+     "url": "https://kitapcy.su/",
      "adres": "http://www.de-tike.nl/",
      "oordeel": "nee",
      "reden": "domeinnaam te koop, geparkeerd of nog leeg",
@@ -11478,25 +11480,23 @@
    "gemeente": "Ooststellingwerf",
    "lat": 52.9794,
    "lon": 6.2172,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
-     "url": "http://makkinga.nl/",
-     "adres": "https://makkinga.nl/",
+     "url": "https://makkinga.nl/",
      "oordeel": "nee",
-     "reden": "verwijst door naar dehaanschippersoud.nl"
+     "reden": "verwijst door naar dehaanschippers.nl"
     },
     {
-     "url": "http://makkinga.com/",
-     "adres": "https://makkinga.com/",
-     "oordeel": "fout",
-     "reden": "niet bereikbaar (URLError)"
+     "url": "https://makkinga.com/",
+     "oordeel": "nee",
+     "reden": "robots.txt staat de robot niet toe"
     },
     {
      "url": "http://makkinga.net/",
      "adres": "https://makkinga.net/",
      "oordeel": "fout",
-     "reden": "niet bereikbaar (URLError)"
+     "reden": "niet bereikbaar (TimeoutError)"
     },
     {
      "url": "https://dorpmakkinga.nl/",
@@ -11554,7 +11554,7 @@
    "gemeente": "Opsterland",
    "lat": 53.0308,
    "lon": 6.1381,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://www.dehemrik.nlrobots.txt/",
@@ -11625,7 +11625,7 @@
    "gemeente": "Borger-Odoorn",
    "lat": 52.9236,
    "lon": 6.7922,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://www.borger.nl/",
@@ -11663,14 +11663,14 @@
     {
      "url": "http://borger.nu/",
      "adres": "https://borger.nu/",
-     "oordeel": "nee",
-     "reden": "foutmelding 403"
-    },
-    {
-     "url": "http://borger.eu/",
-     "adres": "https://borger.eu/",
      "oordeel": "fout",
      "reden": "niet bereikbaar (URLError)"
+    },
+    {
+     "url": "https://www.borger.eu/",
+     "adres": "https://borger.eu/",
+     "oordeel": "nee",
+     "reden": "hoort misschien bij een andere plaats: niets op de pagina wijst naar deze streek"
     }
    ]
   },
@@ -11763,19 +11763,19 @@
    "gemeente": "Noardeast-Fryslân",
    "lat": 53.3725,
    "lon": 6.0886,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://zeilschooldemorra.nl/",
      "adres": "https://morra.nl/",
      "oordeel": "nee",
-     "reden": "de plaatsnaam staat niet op de pagina"
+     "reden": "hoort misschien bij een andere plaats: provincie Friesland"
     },
     {
      "url": "http://morra.com/",
      "adres": "https://morra.com/",
      "oordeel": "fout",
-     "reden": "niet bereikbaar (URLError)"
+     "reden": "niet bereikbaar (TimeoutError)"
     },
     {
      "url": "https://morra.net/",
@@ -11786,7 +11786,7 @@
      "url": "http://morra.org/",
      "adres": "https://morra.org/",
      "oordeel": "fout",
-     "reden": "niet bereikbaar (URLError)"
+     "reden": "niet bereikbaar (TimeoutError)"
     },
     {
      "url": "https://morra.eu/",
@@ -11807,7 +11807,7 @@
    "gemeente": "Midden-Drenthe",
    "lat": 52.8836,
    "lon": 6.6478,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://elp.nl/",
@@ -11854,7 +11854,7 @@
    "gemeente": "Borger-Odoorn",
    "lat": 52.9308,
    "lon": 6.8353,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://buinen.nl/",
@@ -11864,8 +11864,8 @@
     {
      "url": "https://www.vv-buinen.nl/",
      "adres": "https://buinen.com/",
-     "oordeel": "fout",
-     "reden": "niet bereikbaar (URLError)"
+     "oordeel": "nee",
+     "reden": "hoort misschien bij een andere plaats: niets op de pagina wijst naar deze streek"
     },
     {
      "url": "http://buinen.info/",
@@ -11904,7 +11904,7 @@
    "gemeente": "Opsterland",
    "lat": 53.0611,
    "lon": 6.0775,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://beetsterzwaag.nl/",
@@ -11924,7 +11924,7 @@
     {
      "url": "https://beetsterzwaag.frl/",
      "oordeel": "dorpssite",
-     "reden": "dorpswoorden (dorpsapp); dorpen in de buurt (olterterp), provincie Friesland",
+     "reden": "dorpswoorden (dorpsapp); gemeente Opsterland, dorpen in de buurt (olterterp)",
      "titel": "Beetsterzwaag & Olterterp",
      "naam": "Beetsterzwaag & Olterterp"
     },
@@ -12003,7 +12003,7 @@
    "gemeente": "Noardeast-Fryslân",
    "lat": 53.3306,
    "lon": 6.0611,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://oostrum.nl/",
@@ -12025,7 +12025,7 @@
      "url": "http://oostrum.net/",
      "adres": "https://oostrum.net/",
      "oordeel": "fout",
-     "reden": "niet bereikbaar (URLError)"
+     "reden": "niet bereikbaar (TimeoutError)"
     },
     {
      "url": "https://oostrum.org/",
@@ -12130,7 +12130,7 @@
    "gemeente": "Midden-Drenthe",
    "lat": 52.9078,
    "lon": 6.4464,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://www.oranje.nl/",
@@ -12335,7 +12335,7 @@
    "gemeente": "Smallingerland",
    "lat": 53.0769,
    "lon": 6.0725,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://kortehemmen.nl/",
@@ -12394,7 +12394,7 @@
    "gemeente": "Borger-Odoorn",
    "lat": 52.9078,
    "lon": 6.8056,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://ees.nl/",
@@ -12503,7 +12503,7 @@
    "gemeente": "Stadskanaal",
    "lat": 52.98947,
    "lon": 6.9504,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://www.stadskanaal.nl/",
@@ -12513,8 +12513,10 @@
     },
     {
      "url": "https://stadskanaal.info/",
-     "oordeel": "nee",
-     "reden": "hoort misschien bij een andere plaats: dorpen in de buurt (onstwedde)"
+     "oordeel": "dorpssite",
+     "reden": "dorpswoorden (dorpsplein); dorpen in de buurt (mussel, onstwedde)",
+     "titel": "Stadskanaal.info: Stadskanaal.info",
+     "naam": "Stadskanaal.info"
     },
     {
      "url": "http://stadskanaal.net/",
@@ -12532,13 +12534,13 @@
      "url": "http://stadskanaal.eu/",
      "adres": "https://stadskanaal.eu/",
      "oordeel": "fout",
-     "reden": "niet bereikbaar (IncompleteRead)"
+     "reden": "robots.txt niet bereikbaar"
     },
     {
      "url": "http://mijnstadskanaal.nl/",
      "adres": "https://mijnstadskanaal.nl/",
-     "oordeel": "nee",
-     "reden": "verwijst door naar makelaardijschiphuis.nl"
+     "oordeel": "fout",
+     "reden": "robots.txt niet bereikbaar"
     }
    ]
   },
@@ -12548,7 +12550,7 @@
    "gemeente": "Borger-Odoorn",
    "lat": 52.9683,
    "lon": 6.9583,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://nieuwbuinen.nl/",
@@ -12896,7 +12898,7 @@
    "gemeente": "Noardeast-Fryslân",
    "lat": 53.3786,
    "lon": 6.0536,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://oosternijkerk.nl/",
@@ -12913,8 +12915,10 @@
     },
     {
      "url": "https://easternijtsjerk.nl/",
-     "oordeel": "fout",
-     "reden": "foutmelding 503"
+     "oordeel": "dorpssite",
+     "reden": "dorpswoorden (doarpsbelang, dorpsapp, dorpshuis); dorpen in de buurt (dokkum), provincie Friesland",
+     "titel": "Easternijtsjerk",
+     "naam": "Easternijtsjerk"
     },
     {
      "url": "http://easternijtsjerk.frl/",
@@ -13074,7 +13078,7 @@
    "gemeente": "",
    "lat": 53.49,
    "lon": 6.225,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://www.schiermonnikoog.nl/",
@@ -13091,7 +13095,8 @@
      "naam": "Huur een huisje op Schiermonnikoog"
     },
     {
-     "url": "https://schiermonnikoog.info/",
+     "url": "https://schiermonnikoog.info/nl/",
+     "adres": "https://schiermonnikoog.info/",
      "oordeel": "nee",
      "reden": "hoort misschien bij een andere plaats: niets op de pagina wijst naar deze streek"
     },
@@ -13134,7 +13139,7 @@
     {
      "url": "https://schiermonnikoogactueel.nl/",
      "oordeel": "nee",
-     "reden": "verwijst door naar app6.scanangka.cloud"
+     "reden": "verwijst door naar m.betpark203.com"
     },
     {
      "url": "http://beleefschiermonnikoog.nl/",
@@ -13385,7 +13390,7 @@
    "gemeente": "Noardeast-Fryslân",
    "lat": 53.3253,
    "lon": 5.9989,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://dokkum.nl/",
@@ -13629,7 +13634,7 @@
    "gemeente": "Midden-Drenthe",
    "lat": 52.8517,
    "lon": 6.6094,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://westerbork.nl/",
@@ -13657,7 +13662,7 @@
    "gemeente": "Noardeast-Fryslân",
    "lat": 53.3383,
    "lon": 6.0044,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://aalsum.nl/",
@@ -13666,8 +13671,8 @@
     },
     {
      "url": "https://aalsum.com/",
-     "oordeel": "fout",
-     "reden": "niet bereikbaar (ValueError)"
+     "oordeel": "nee",
+     "reden": "hoort misschien bij een andere plaats: niets op de pagina wijst naar deze streek"
     },
     {
      "url": "https://ealsum.nl/",
@@ -13751,7 +13756,7 @@
    "gemeente": "Opsterland",
    "lat": 53.0697,
    "lon": 6.0028,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://nijbeets.nl/",
@@ -13774,7 +13779,7 @@
     {
      "url": "https://nijbeets.frl/",
      "oordeel": "dorpssite",
-     "reden": "dorpswoorden (dorpsapp, it doarp, plaatselijk belang); de plaatsnaam komt in het land maar één keer voor",
+     "reden": "dorpswoorden (dorpsapp, dorpshuis, it doarp); de plaatsnaam komt in het land maar één keer voor",
      "titel": "Nij Beets",
      "naam": "Nij Beets"
     }
@@ -13875,7 +13880,7 @@
    "gemeente": "Coevorden",
    "lat": 52.8622,
    "lon": 6.7461,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://dekiel.nl/",
@@ -13979,7 +13984,7 @@
    "gemeente": "Smallingerland",
    "lat": 53.125,
    "lon": 5.9992,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://oudega.info/",
@@ -14059,7 +14064,7 @@
    "gemeente": "Tietjerksteradeel",
    "lat": 53.1781,
    "lon": 5.9269,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://suwald.nl/",
@@ -14229,7 +14234,7 @@
    "gemeente": "Tietjerksteradeel",
    "lat": 53.1922,
    "lon": 5.9942,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://bergum.nl/en-gb",
@@ -14288,7 +14293,7 @@
     {
      "url": "https://burgum.info/",
      "oordeel": "nee",
-     "reden": "hoort misschien bij een andere plaats: niets op de pagina wijst naar deze streek"
+     "reden": "foutmelding 404"
     },
     {
      "url": "http://burgum.net/",
@@ -14323,7 +14328,7 @@
    "gemeente": "Noardeast-Fryslân",
    "lat": 53.3961,
    "lon": 6.0467,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://www.nesdongeradeel.nl/",
@@ -14332,9 +14337,10 @@
      "bron": "wikidata"
     },
     {
-     "url": "https://nes.nl/",
-     "oordeel": "nee",
-     "reden": "robots.txt staat de robot niet toe"
+     "url": "http://nes.nl/",
+     "adres": "https://nes.nl/",
+     "oordeel": "fout",
+     "reden": "niet bereikbaar (URLError)"
     },
     {
      "url": "https://nes.com/",
@@ -14358,10 +14364,12 @@
      "reden": "verwijst door naar sedo.com"
     },
     {
-     "url": "http://dorpsbelangnes.nl/",
+     "url": "https://www.dorpsbelangnes.nl/",
      "adres": "https://dorpsbelangnes.nl/",
-     "oordeel": "fout",
-     "reden": "niet bereikbaar (URLError)"
+     "oordeel": "twijfel",
+     "reden": "hoort misschien bij een andere plaats: niets op de pagina wijst naar deze streek",
+     "titel": "Dorpsbelang Nes – Welkom op de website van Dorpsbelang Nes",
+     "naam": "Dorpsbelang Nes"
     },
     {
      "url": "https://nes.nu/",
@@ -14442,7 +14450,7 @@
    "gemeente": "Stadskanaal",
    "lat": 52.955,
    "lon": 7.0381,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://mussel.nl/",
@@ -14589,7 +14597,7 @@
    "gemeente": "Opsterland",
    "lat": 53.0033,
    "lon": 6.0697,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://gorredijk.nl/",
@@ -14616,10 +14624,8 @@
     {
      "url": "https://www.pbgorredijk.nl/",
      "adres": "https://pbgorredijk.nl/",
-     "oordeel": "dorpssite",
-     "reden": "dorpswoorden (plaatselijk belang, websitenaam pbgorredijk.nl); de plaatsnaam komt in het land maar één keer voor",
-     "titel": "Home | Plaatselijk Belang Gorredijk",
-     "naam": "Plaatselijk Belang Gorredijk"
+     "oordeel": "nee",
+     "reden": "(bijna) lege pagina"
     },
     {
      "url": "https://degordyk.nl/",
@@ -14640,7 +14646,7 @@
    "gemeente": "Noardeast-Fryslân",
    "lat": 53.3806,
    "lon": 5.9639,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://www.ternaard.info/",
@@ -14713,7 +14719,7 @@
    "gemeente": "Tietjerksteradeel",
    "lat": 53.1369,
    "lon": 5.9489,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://eernewoude.nl/",
@@ -14733,18 +14739,16 @@
      "reden": "(bijna) lege pagina"
     },
     {
-     "url": "https://earnewald.nl/",
-     "oordeel": "twijfel",
-     "reden": "lijkt een tourist-site, niet van het dorp zelf: eerst nakijken",
-     "titel": "Earnewâld | Eernewoude – Tourist InfoComments Box SVG icons",
-     "naam": "Eernewoude"
+     "url": "http://earnewald.nl/",
+     "adres": "https://earnewald.nl/",
+     "oordeel": "fout",
+     "reden": "niet bereikbaar (URLError)"
     },
     {
-     "url": "https://earnewald.eu/",
-     "oordeel": "twijfel",
-     "reden": "hoort bij deze streek (eigen postcode, provincie Friesland), maar geen dorpswoorden",
-     "titel": "Earnewâld | Eernewoude – Tourist InfoComments Box SVG icons",
-     "naam": "Eernewoude"
+     "url": "http://earnewald.eu/",
+     "adres": "https://earnewald.eu/",
+     "oordeel": "fout",
+     "reden": "niet bereikbaar (URLError)"
     },
     {
      "url": "https://earnewald.frl/",
@@ -14759,13 +14763,12 @@
    "gemeente": "Westerveld",
    "lat": 52.8556,
    "lon": 6.3175,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
-     "url": "http://diever.nl/",
-     "adres": "https://diever.nl/",
-     "oordeel": "fout",
-     "reden": "niet bereikbaar (URLError)"
+     "url": "https://diever.nl/",
+     "oordeel": "nee",
+     "reden": "domeinnaam te koop, geparkeerd of nog leeg"
     },
     {
      "url": "http://diever.com/",
@@ -14911,7 +14914,7 @@
    "gemeente": "Schiermonnikoog",
    "lat": 53.4806,
    "lon": 6.16389,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://www.schiermonnikoog.nl/",
@@ -14928,9 +14931,10 @@
      "naam": "Huur een huisje op Schiermonnikoog"
     },
     {
-     "url": "https://schiermonnikoog.info/",
+     "url": "https://schiermonnikoog.info/nl/",
+     "adres": "https://schiermonnikoog.info/",
      "oordeel": "nee",
-     "reden": "hoort misschien bij een andere plaats: niets op de pagina wijst naar deze streek"
+     "reden": "hoort misschien bij een andere plaats: provincie Friesland"
     },
     {
      "url": "http://schiermonnikoog.net/schier/index.htm",
@@ -14971,7 +14975,7 @@
     {
      "url": "https://schiermonnikoogactueel.nl/",
      "oordeel": "nee",
-     "reden": "verwijst door naar app6.scanangka.cloud"
+     "reden": "verwijst door naar m.betpark203.com"
     },
     {
      "url": "http://beleefschiermonnikoog.nl/",
@@ -15041,7 +15045,7 @@
    "gemeente": "Tietjerksteradeel",
    "lat": 53.1664,
    "lon": 5.97,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://garijp.nl/",
@@ -15069,7 +15073,7 @@
     {
      "url": "https://garyp.nl/",
      "oordeel": "dorpssite",
-     "reden": "dorpswoorden (doarpsbelang, dorpsbelang, dorpsfeest); eigen postcode, provincie Friesland",
+     "reden": "dorpswoorden (doarpsbelang, dorpsbelang, dorpsfeest); eigen postcode, dorpen in de buurt (eastermar), provincie Friesland",
      "titel": "Garyp - dorp in de gemeente Tytsjerksteradiel - Garyp",
      "naam": "Garyp"
     },
@@ -15216,7 +15220,7 @@
    "gemeente": "Borger-Odoorn",
    "lat": 52.8817,
    "lon": 6.8642,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://www.exloo.info/",
@@ -15327,7 +15331,7 @@
    "gemeente": "Tietjerksteradeel",
    "lat": 53.215,
    "lon": 5.94028,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://hardegarijp.nl/en-gb",
@@ -15344,7 +15348,7 @@
     {
      "url": "https://hurdegaryp.nl/",
      "oordeel": "dorpssite",
-     "reden": "dorpswoorden (dorpsapp, dorpsbelang, dorpsbelangen); de plaatsnaam komt in het land maar één keer voor",
+     "reden": "dorpswoorden (dorpsapp, dorpsbelangen, mfc); de plaatsnaam komt in het land maar één keer voor",
      "titel": "Hurdegaryp",
      "naam": "Hurdegaryp"
     },
@@ -15613,7 +15617,7 @@
    "gemeente": "Tietjerksteradeel",
    "lat": 53.2528,
    "lon": 5.92,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://molenend.frl/",
@@ -15684,7 +15688,7 @@
    "gemeente": "Westerwolde",
    "lat": 52.9178,
    "lon": 7.0408,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://terapelkanaal.nl/",
@@ -15829,7 +15833,7 @@
    "gemeente": "Midden-Drenthe",
    "lat": 52.8183,
    "lon": 6.4675,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://spier.nl/",
@@ -15838,7 +15842,8 @@
      "reden": "niet bereikbaar (URLError)"
     },
     {
-     "url": "https://spier.com/",
+     "url": "http://spier.com/",
+     "adres": "https://spier.com/",
      "oordeel": "nee",
      "reden": "hoort misschien bij een andere plaats: niets op de pagina wijst naar deze streek"
     },
@@ -15852,19 +15857,19 @@
      "url": "http://spier.net/",
      "adres": "https://spier.net/",
      "oordeel": "fout",
-     "reden": "niet bereikbaar (URLError)"
+     "reden": "niet bereikbaar (TimeoutError)"
     },
     {
      "url": "https://www.spier.org/",
      "adres": "https://spier.org/",
      "oordeel": "nee",
-     "reden": "(bijna) lege pagina"
+     "reden": "hoort misschien bij een andere plaats: niets op de pagina wijst naar deze streek"
     },
     {
      "url": "http://spier.nu/",
      "adres": "https://spier.nu/",
-     "oordeel": "nee",
-     "reden": "hoort misschien bij een andere plaats: niets op de pagina wijst naar deze streek"
+     "oordeel": "fout",
+     "reden": "niet bereikbaar (URLError)"
     },
     {
      "url": "https://www.spier.de/",
@@ -15940,7 +15945,7 @@
    "gemeente": "Borger-Odoorn",
    "lat": 52.8508,
    "lon": 6.8481,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://odoorn.nl/",
@@ -16018,7 +16023,7 @@
    "gemeente": "Opsterland",
    "lat": 52.97972,
    "lon": 6.04111,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://jonkersland.com/",
@@ -16040,9 +16045,9 @@
     {
      "url": "https://jonkerslan.frl/",
      "oordeel": "dorpssite",
-     "reden": "dorpswoorden (doarpshus, dorpshuis, dorpsportaal); de plaatsnaam komt in het land maar één keer voor",
-     "titel": "Jonkerslân | Jonkersland – Dorpsportaal",
-     "naam": "Jonkersland"
+     "reden": "dorpswoorden (dorpsapp, dorpshuis, it doarp); gemeente Opsterland",
+     "titel": "Jonkerslân",
+     "naam": "Jonkerslân"
     }
    ]
   },
@@ -16213,7 +16218,7 @@
    "gemeente": "Smallingerland",
    "lat": 53.0969,
    "lon": 5.9497,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://deveenhoop.nl/",
@@ -16569,10 +16574,10 @@
   "Q2466507": {
    "naam": "De Knipe",
    "soort": "dorp",
-   "gemeente": "Schoterland",
+   "gemeente": "Heerenveen",
    "lat": 52.9686,
    "lon": 5.9711,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://deknipe.nl/",
@@ -16587,7 +16592,7 @@
     {
      "url": "https://deknipe.frl/",
      "oordeel": "dorpssite",
-     "reden": "dorpswoorden (dorpsapp, it doarp, plaatselijk belang); dorpen in de buurt (bontebok), provincie Friesland",
+     "reden": "dorpswoorden (dorpsapp, it doarp, plaatselijk belang); de plaatsnaam komt in het land maar één keer voor",
      "titel": "De Knipe",
      "naam": "De Knipe"
     }
@@ -16742,7 +16747,7 @@
    "gemeente": "Noardeast-Fryslân",
    "lat": 53.3122,
    "lon": 5.9053,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://janum.nl/",
@@ -16754,11 +16759,6 @@
      "adres": "https://janum.com/",
      "oordeel": "fout",
      "reden": "niet bereikbaar (URLError)"
-    },
-    {
-     "url": "https://janum.info/",
-     "oordeel": "nee",
-     "reden": "domeinnaam te koop, geparkeerd of nog leeg"
     },
     {
      "url": "http://janum.eu/",
@@ -16843,7 +16843,7 @@
    "gemeente": "Weststellingwerf",
    "lat": 52.8914,
    "lon": 6.1422,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://madnest.in/",
@@ -16994,7 +16994,7 @@
    "gemeente": "Weststellingwerf",
    "lat": 52.9125,
    "lon": 6.0783,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://nijeholtpade.nl/",
@@ -17031,7 +17031,7 @@
    "gemeente": "Noardeast-Fryslân",
    "lat": 53.3683,
    "lon": 5.9006,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://www.holwerdonline.nl/",
@@ -17145,7 +17145,7 @@
    "gemeente": "Coevorden",
    "lat": 52.7814,
    "lon": 6.6956,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://www.meppen.nl/",
@@ -17184,17 +17184,17 @@
    "gemeente": "Westerveld",
    "lat": 52.8556,
    "lon": 6.2103,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://vledder.nl/",
-     "oordeel": "nee",
-     "reden": "(bijna) lege pagina"
+     "oordeel": "fout",
+     "reden": "robots.txt niet bereikbaar"
     },
     {
      "url": "https://vledder.com/",
-     "oordeel": "fout",
-     "reden": "niet bereikbaar (HTTPError)"
+     "oordeel": "nee",
+     "reden": "domeinnaam te koop, geparkeerd of nog leeg"
     },
     {
      "url": "http://www.vledderklimaattechniek.nlrobots.txt/",
@@ -17220,6 +17220,12 @@
      "adres": "https://vledderonline.nl/",
      "oordeel": "nee",
      "reden": "robots.txt staat de robot niet toe"
+    },
+    {
+     "url": "http://ondernemersverenigingvledder.nlrobots.txt/",
+     "adres": "https://vledder.nu/",
+     "oordeel": "fout",
+     "reden": "niet bereikbaar (URLError)"
     },
     {
      "url": "http://vledder.eu/",
@@ -17341,7 +17347,7 @@
    "gemeente": "Midden-Drenthe",
    "lat": 52.7917,
    "lon": 6.5372,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://www.drijber.nl/",
@@ -17693,7 +17699,7 @@
    "gemeente": "Tietjerksteradeel",
    "lat": 53.26361,
    "lon": 5.88833,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://www.aldtsjerk.nl/",
@@ -17864,7 +17870,7 @@
    "gemeente": "Leeuwarden",
    "lat": 53.1789,
    "lon": 5.8378,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://hempens.nl/",
@@ -17886,7 +17892,7 @@
      "url": "https://www.himpens.com/",
      "adres": "https://himpens.com/",
      "oordeel": "nee",
-     "reden": "hoort misschien bij een andere plaats: niets op de pagina wijst naar deze streek"
+     "reden": "(bijna) lege pagina"
     },
     {
      "url": "http://himpens.frl/",
@@ -18029,7 +18035,7 @@
    "gemeente": "Leeuwarden",
    "lat": 53.1803,
    "lon": 5.8344,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://teerns.nl/",
@@ -18141,7 +18147,7 @@
    "gemeente": "Tietjerksteradeel",
    "lat": 53.2511,
    "lon": 5.8328,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://wijns.nl/en-gb",
@@ -18169,8 +18175,8 @@
     {
      "url": "http://wyns.nl/",
      "adres": "https://wyns.nl/",
-     "oordeel": "nee",
-     "reden": "verwijst door naar domeinhelden.nl"
+     "oordeel": "fout",
+     "reden": "niet bereikbaar (URLError)"
     },
     {
      "url": "https://wyns.com/",
@@ -18186,7 +18192,7 @@
      "url": "http://wyns.net/",
      "adres": "https://wyns.net/",
      "oordeel": "fout",
-     "reden": "niet bereikbaar (URLError)"
+     "reden": "niet bereikbaar (TimeoutError)"
     },
     {
      "url": "https://wyns.org/",
@@ -18393,7 +18399,7 @@
    "gemeente": "Heerenveen",
    "lat": 52.9361,
    "lon": 6.0017,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://mildam.nl/",
@@ -18543,7 +18549,7 @@
    "gemeente": "De Wolden",
    "lat": 52.7811,
    "lon": 6.3333,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://ansen.nl/",
@@ -18586,7 +18592,7 @@
    "gemeente": "Leeuwarden",
    "lat": 53.1,
    "lon": 5.83,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://grou.nl/",
@@ -18624,7 +18630,8 @@
      "reden": "de plaatsnaam staat niet op de pagina"
     },
     {
-     "url": "https://grou.eu/",
+     "url": "http://grou.eu/",
+     "adres": "https://grou.eu/",
      "oordeel": "nee",
      "reden": "verwijst door naar sedo.com"
     },
@@ -18655,8 +18662,8 @@
     {
      "url": "http://beleefgrou.nl/",
      "adres": "https://beleefgrou.nl/",
-     "oordeel": "nee",
-     "reden": "robots.txt staat de robot niet toe"
+     "oordeel": "fout",
+     "reden": "robots.txt niet bereikbaar"
     }
    ]
   },
@@ -18721,7 +18728,7 @@
    "gemeente": "Leeuwarden",
    "lat": 53.2522,
    "lon": 5.7844,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://britsum.nl/",
@@ -18738,7 +18745,7 @@
      "url": "https://www.britsum.frl/",
      "adres": "https://britsum.frl/",
      "oordeel": "dorpssite",
-     "reden": "dorpswoorden (dorpsagenda, dorpsbelang); gemeente Leeuwarden, dorpen in de buurt (leeuwarden), provincie Friesland",
+     "reden": "dorpswoorden (dorpsagenda, dorpsbelang); gemeente Leeuwarden, dorpen in de buurt (leeuwarden)",
      "titel": "Britsum – – Dorpsbelang –",
      "naam": "Britsum"
     }
@@ -18951,7 +18958,7 @@
    "gemeente": "Leeuwarden",
    "lat": 53.20455,
    "lon": 5.80192,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://hoek.nl/",
@@ -19008,7 +19015,7 @@
      "url": "http://mijnhoek.nl/",
      "adres": "https://mijnhoek.nl/",
      "oordeel": "nee",
-     "reden": "(bijna) lege pagina"
+     "reden": "robots.txt staat de robot niet toe"
     }
    ]
   },
@@ -19018,7 +19025,7 @@
    "gemeente": "Coevorden",
    "lat": 52.7722,
    "lon": 6.8175,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://diphoorn.nl/",
@@ -19050,13 +19057,13 @@
    "gemeente": "Heerenveen",
    "lat": 53.05,
    "lon": 5.83611,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://akkrum.net/",
      "adres": "https://akkrum.nl/",
      "oordeel": "dorpssite",
-     "reden": "dorpswoorden (dorpsagenda); gemeente Heerenveen, provincie Friesland",
+     "reden": "dorpswoorden (dorpsagenda); gemeente Heerenveen",
      "titel": "Verder in het nieuws: - Akkrum.net, de nieuwssite van Akkrum en Nes",
      "naam": "- Akkrum.net, de nieuwssite van Akkrum en Nes"
     },
@@ -19117,7 +19124,7 @@
    "gemeente": "Heerenveen",
    "lat": 53.0531,
    "lon": 5.8481,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://nes.nl/",
@@ -19146,10 +19153,10 @@
      "reden": "verwijst door naar sedo.com"
     },
     {
-     "url": "http://dorpsbelangnes.nl/",
+     "url": "https://www.dorpsbelangnes.nl/",
      "adres": "https://dorpsbelangnes.nl/",
-     "oordeel": "fout",
-     "reden": "niet bereikbaar (URLError)"
+     "oordeel": "nee",
+     "reden": "hoort misschien bij een andere plaats: postcode van elders"
     },
     {
      "url": "https://nes.nu/",
@@ -19182,7 +19189,7 @@
    "gemeente": "Noardeast-Fryslân",
    "lat": 53.3378,
    "lon": 5.8247,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://ferwertonline.nl/",
@@ -19273,7 +19280,7 @@
    "gemeente": "Heerenveen",
    "lat": 52.9458,
    "lon": 5.9511,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://www.oranjewoud-dorp.nl/",
@@ -19525,7 +19532,7 @@
    "gemeente": "Leeuwarden",
    "lat": 53.07137,
    "lon": 5.80561,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://aalsum.nl/",
@@ -19534,8 +19541,8 @@
     },
     {
      "url": "https://aalsum.com/",
-     "oordeel": "fout",
-     "reden": "niet bereikbaar (ValueError)"
+     "oordeel": "nee",
+     "reden": "hoort misschien bij een andere plaats: niets op de pagina wijst naar deze streek"
     }
    ]
   },
@@ -19545,7 +19552,7 @@
    "gemeente": "Midden-Drenthe",
    "lat": 52.7472,
    "lon": 6.4992,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://stuifzand.nl/",
@@ -19827,7 +19834,7 @@
    "gemeente": "Noardeast-Fryslân",
    "lat": 53.3064,
    "lon": 5.7856,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://hallum.nl/",
@@ -19835,22 +19842,21 @@
      "reden": "verwijst door naar domeinenbank.nl"
     },
     {
-     "url": "http://hallum.com/",
-     "adres": "https://hallum.com/",
-     "oordeel": "fout",
-     "reden": "niet bereikbaar (URLError)"
+     "url": "https://hallum.com/",
+     "oordeel": "nee",
+     "reden": "hoort misschien bij een andere plaats: niets op de pagina wijst naar deze streek"
     },
     {
      "url": "http://hallum.net/",
      "adres": "https://hallum.net/",
      "oordeel": "fout",
-     "reden": "niet bereikbaar (URLError)"
+     "reden": "niet bereikbaar (TimeoutError)"
     },
     {
      "url": "https://www.hallumonline.nl/",
      "adres": "https://hallumonline.nl/",
      "oordeel": "dorpssite",
-     "reden": "dorpswoorden (doarpsbelang, dorpsgenoten, mfc); gemeente Noardeast-Fryslân, provincie Friesland",
+     "reden": "dorpswoorden (doarpsbelang, dorpsgenoten, mfc); gemeente Noardeast-Fryslân, dorpen in de buurt (marrum), provincie Friesland",
      "titel": "Hallum Online | Nieuws, agenda, bedrijven en verenigingen",
      "naam": "Hallum Online"
     },
@@ -19949,7 +19955,7 @@
    "gemeente": "Leeuwarden",
    "lat": 53.2608,
    "lon": 5.7575,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://www.stinze-stiens.nl/",
@@ -19964,7 +19970,7 @@
      "url": "http://stiens.com/",
      "adres": "https://stiens.com/",
      "oordeel": "fout",
-     "reden": "niet bereikbaar (URLError)"
+     "reden": "niet bereikbaar (TimeoutError)"
     },
     {
      "url": "https://stiens.org/",
@@ -20193,7 +20199,7 @@
    "gemeente": "Westerveld",
    "lat": 52.7739,
    "lon": 6.2383,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://havelte.nl/",
@@ -20314,7 +20320,7 @@
    "gemeente": "Heerenveen",
    "lat": 52.95,
    "lon": 5.93333,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://www.heerenveen.nl/",
@@ -20532,7 +20538,7 @@
    "gemeente": "Waadhoeke",
    "lat": 53.1772,
    "lon": 5.7297,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://boksum.nl/",
@@ -20604,7 +20610,7 @@
    "gemeente": "Leeuwarden",
    "lat": 53.1622,
    "lon": 5.7439,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://jellum.nl/",
@@ -20641,7 +20647,7 @@
    "gemeente": "Waadhoeke",
    "lat": 53.1917,
    "lon": 5.7258,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://deinumdorp.nl/",
@@ -20864,7 +20870,7 @@
    "gemeente": "Leeuwarden",
    "lat": 53.1458,
    "lon": 5.7439,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://weidum.nl/",
@@ -20898,7 +20904,7 @@
    "gemeente": "Leeuwarden",
    "lat": 53.2,
    "lon": 5.78333,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://www.leeuwarden.nl/",
@@ -20985,7 +20991,7 @@
    "gemeente": "Steenwijkerland",
    "lat": 52.8133,
    "lon": 6.0906,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://www.baars.nl/",
@@ -21057,7 +21063,7 @@
    "gemeente": "Hoogeveen",
    "lat": 52.7167,
    "lon": 6.46667,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://www.hoogeveen.nl/",
@@ -21155,7 +21161,7 @@
    "gemeente": "Weststellingwerf",
    "lat": 52.87556,
    "lon": 5.99694,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://wolvega.nl/",
@@ -21209,7 +21215,7 @@
    "gemeente": "De Friese Meren",
    "lat": 52.9558,
    "lon": 5.8722,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://oudehaske.nl/",
@@ -21442,7 +21448,7 @@
    "gemeente": "Steenwijkerland",
    "lat": 52.8244,
    "lon": 6.0586,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://willemsoord.nl/",
@@ -21478,7 +21484,7 @@
      "url": "https://www.mfcwillemsoord.nl/",
      "adres": "https://mfcwillemsoord.nl/",
      "oordeel": "dorpssite",
-     "reden": "dorpswoorden (dorpsbelang, dorpshuis, dorpsleven); de plaatsnaam komt in het land maar één keer voor",
+     "reden": "dorpswoorden (dorpshuis, dorpsleven, feestvereniging); de plaatsnaam komt in het land maar één keer voor",
      "titel": "www.mfcwillemsoord.nl |",
      "naam": "www.mfcwillemsoord.nl"
     }
@@ -21487,10 +21493,10 @@
   "Q3116953": {
    "naam": "Steenwijkerwold",
    "soort": "dorp",
-   "gemeente": "Steenwijk",
+   "gemeente": "Steenwijkerland",
    "lat": 52.8036,
    "lon": 6.0617,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://steenwijkerwold.nl/",
@@ -21821,7 +21827,7 @@
    "gemeente": "De Wolden",
    "lat": 52.7133,
    "lon": 6.3978,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://echten.nl/",
@@ -21863,7 +21869,7 @@
    "gemeente": "Steenwijkerland",
    "lat": 52.7959,
    "lon": 6.0931,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://tuk.nl/",
@@ -21901,8 +21907,8 @@
     {
      "url": "https://www.dennistuk.nl/",
      "adres": "https://tuk.nu/",
-     "oordeel": "nee",
-     "reden": "verwijst door naar linkedin.com"
+     "oordeel": "fout",
+     "reden": "niet bereikbaar (URLError)"
     },
     {
      "url": "https://tuk.eu/",
@@ -21917,7 +21923,7 @@
    "gemeente": "De Friese Meren",
    "lat": 53.0403,
    "lon": 5.7808,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://terhorne.nl/",
@@ -21933,15 +21939,9 @@
     {
      "url": "https://terherne.nl/",
      "oordeel": "dorpssite",
-     "reden": "dorpswoorden (dorpsagenda, dorpshuis, plaatselijk belang); dorpen in de buurt (akmarijp, sneek, terkaple)",
+     "reden": "dorpswoorden (dorpsagenda, dorpshuis, plaatselijk belang); de plaatsnaam komt in het land maar één keer voor",
      "titel": "Dorpsinformatie Terherne",
      "naam": "Dorpsinformatie Terherne"
-    },
-    {
-     "url": "http://terherne.com/",
-     "adres": "https://terherne.com/",
-     "oordeel": "fout",
-     "reden": "niet bereikbaar (URLError)"
     },
     {
      "url": "https://terherne.net/",
@@ -22014,14 +22014,13 @@
    "gemeente": "Waadhoeke",
    "lat": 53.2119,
    "lon": 5.728,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
-     "url": "https://marssum.info/",
-     "oordeel": "dorpssite",
-     "reden": "officiële website volgens Wikidata",
-     "titel": "Marsum.info - Informatie over Marsum en haar activiteiten",
-     "naam": "Marsum.info",
+     "url": "http://marssum.info/",
+     "adres": "https://marssum.info/",
+     "oordeel": "fout",
+     "reden": "niet bereikbaar (TimeoutError)",
      "bron": "wikidata"
     },
     {
@@ -22040,6 +22039,12 @@
      "adres": "https://marssum.frl/",
      "oordeel": "nee",
      "reden": "(bijna) lege pagina"
+    },
+    {
+     "url": "http://marsum.nl/",
+     "adres": "https://marsum.nl/",
+     "oordeel": "fout",
+     "reden": "niet bereikbaar (URLError)"
     },
     {
      "url": "https://marsum.com/lander",
@@ -22093,7 +22098,7 @@
    "gemeente": "Steenwijkerland",
    "lat": 52.78333,
    "lon": 6.11667,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://www.steenwijk.nl/",
@@ -22102,12 +22107,11 @@
      "reden": "niet bereikbaar (URLError)"
     },
     {
-     "url": "https://www.steenwijk.com/",
-     "adres": "https://steenwijk.com/",
+     "url": "https://steenwijk.com/",
      "oordeel": "twijfel",
-     "reden": "hoort bij deze streek (gemeente Steenwijkerland, dorpen in de buurt (giethoorn), provincie Overijssel), maar geen dorpswoorden",
-     "titel": "Steenwijk - Vestingstad in Weerribben Wieden",
-     "naam": "Steenwijk"
+     "reden": "hoort bij deze streek (gemeente Steenwijkerland, dorpen in de buurt (giethoorn, havelte)), maar geen dorpswoorden",
+     "titel": "Steenwijk.com: wat is er te doen in Steenwijk",
+     "naam": "wat is er te doen in Steenwijk"
     },
     {
      "url": "http://steenwijk.net/",
@@ -22147,7 +22151,7 @@
    "gemeente": "Steenwijkerland",
    "lat": 52.7744,
    "lon": 6.1458,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://onna.nl/",
@@ -22186,7 +22190,7 @@
      "naam": "Dorpshuis Onna"
     },
     {
-     "url": "http://onna.nu/",
+     "url": "https://www.onna.nu/",
      "adres": "https://onna.nu/",
      "oordeel": "nee",
      "reden": "hoort misschien bij een andere plaats: niets op de pagina wijst naar deze streek"
@@ -22295,7 +22299,7 @@
    "gemeente": "Emmen",
    "lat": 52.7436,
    "lon": 6.9444,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://oranjedorp.nl/",
@@ -22642,7 +22646,7 @@
    "gemeente": "Leeuwarden",
    "lat": 53.1564,
    "lon": 5.7339,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://www.beers.nl/",
@@ -22652,8 +22656,8 @@
     },
     {
      "url": "https://beers.com/",
-     "oordeel": "fout",
-     "reden": "niet bereikbaar (URLError)"
+     "oordeel": "nee",
+     "reden": "verwijst door naar beer.com"
     },
     {
      "url": "https://beers.info/",
@@ -22733,10 +22737,9 @@
      "reden": "hoort misschien bij een andere plaats: niets op de pagina wijst naar deze streek"
     },
     {
-     "url": "http://bears.nu/",
-     "adres": "https://bears.nu/",
-     "oordeel": "fout",
-     "reden": "niet bereikbaar (URLError)"
+     "url": "https://bears.nu/",
+     "oordeel": "nee",
+     "reden": "domeinnaam te koop, geparkeerd of nog leeg"
     },
     {
      "url": "https://bears.eu/",
@@ -22868,7 +22871,7 @@
    "gemeente": "Coevorden",
    "lat": 52.7,
    "lon": 6.75,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://dalen.com/",
@@ -22886,13 +22889,13 @@
      "url": "http://dalen.net/",
      "adres": "https://dalen.net/",
      "oordeel": "fout",
-     "reden": "niet bereikbaar (URLError)"
+     "reden": "niet bereikbaar (TimeoutError)"
     },
     {
      "url": "http://dalen.org/",
      "adres": "https://dalen.org/",
      "oordeel": "fout",
-     "reden": "niet bereikbaar (URLError)"
+     "reden": "niet bereikbaar (TimeoutError)"
     },
     {
      "url": "http://dalen.nu/",
@@ -23030,10 +23033,10 @@
   "Q3117018": {
    "naam": "Oldemarkt",
    "soort": "dorp",
-   "gemeente": "Steenwijk",
+   "gemeente": "IJsselham",
    "lat": 52.82,
    "lon": 5.9736,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://visitoldemarkt.com/",
@@ -23055,7 +23058,7 @@
     {
      "url": "https://oldemarkt.info/",
      "oordeel": "dorpssite",
-     "reden": "dorpswoorden (dorpsgemeenschap, plaatselijk belang); gemeente Steenwijk",
+     "reden": "dorpswoorden (dorpsgemeenschap, plaatselijk belang); gemeente Steenwijkerland",
      "titel": "Home - Plaatselijk Belang Oldemarkt",
      "naam": "Plaatselijk Belang Oldemarkt"
     }
@@ -23116,10 +23119,10 @@
   "Q2317245": {
    "naam": "Joure",
    "soort": "dorp",
-   "gemeente": "Haskerland",
+   "gemeente": "Skarsterlân",
    "lat": 52.965,
    "lon": 5.8,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://joure.nl/",
@@ -23170,7 +23173,7 @@
    "gemeente": "De Wolden",
    "lat": 52.7228,
    "lon": 6.2506,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://ruinerwold.nl/",
@@ -23385,7 +23388,7 @@
    "gemeente": "Hoogeveen",
    "lat": 52.6833,
    "lon": 6.5,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://alteveer.nl/",
@@ -23412,8 +23415,8 @@
     {
      "url": "http://alteveer.eu/",
      "adres": "https://alteveer.eu/",
-     "oordeel": "nee",
-     "reden": "robots.txt staat de robot niet toe"
+     "oordeel": "fout",
+     "reden": "robots.txt niet bereikbaar"
     }
    ]
   },
@@ -23587,7 +23590,7 @@
    "gemeente": "Ameland",
    "lat": 53.4472,
    "lon": 5.7989,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://www.buren.nl/",
@@ -23604,18 +23607,13 @@
      "url": "http://buren.net/",
      "adres": "https://buren.net/",
      "oordeel": "fout",
-     "reden": "niet bereikbaar (URLError)"
+     "reden": "niet bereikbaar (TimeoutError)"
     },
     {
      "url": "http://www.buren-ameland.nl/",
      "adres": "https://dorpsbelangburen.nl/",
      "oordeel": "fout",
-     "reden": "niet bereikbaar (URLError)"
-    },
-    {
-     "url": "https://burenonline.nl/",
-     "oordeel": "nee",
-     "reden": "de plaatsnaam staat niet op de pagina"
+     "reden": "robots.txt niet bereikbaar"
     },
     {
      "url": "https://www.buren.nu/",
@@ -23760,7 +23758,7 @@
    "gemeente": "Emmen",
    "lat": 52.7108,
    "lon": 6.8483,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://veenoord.nl/",
@@ -24392,7 +24390,7 @@
    "gemeente": "Hoogeveen",
    "lat": 52.6822,
    "lon": 6.5794,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://www.elim.nl/",
@@ -24401,7 +24399,7 @@
      "reden": "hoort misschien bij een andere plaats: postcode van elders"
     },
     {
-     "url": "http://elim.com/",
+     "url": "https://www.elim.com/",
      "adres": "https://elim.com/",
      "oordeel": "nee",
      "reden": "hoort misschien bij een andere plaats: niets op de pagina wijst naar deze streek"
@@ -24424,10 +24422,11 @@
      "reden": "hoort misschien bij een andere plaats: niets op de pagina wijst naar deze streek"
     },
     {
-     "url": "http://plaatselijkbelangelim.nl/",
-     "adres": "https://plaatselijkbelangelim.nl/",
-     "oordeel": "fout",
-     "reden": "niet bereikbaar (URLError)"
+     "url": "https://plaatselijkbelangelim.nl/",
+     "oordeel": "dorpssite",
+     "reden": "dorpswoorden (dorpsbewoners, ons dorp, plaatselijk belang); gemeente Hoogeveen, dorpen in de buurt (hoogeveen)",
+     "titel": "Plaatselijk Belang Elim",
+     "naam": "Plaatselijk Belang Elim"
     },
     {
      "url": "https://elimkyrkan.se/",
@@ -24450,7 +24449,7 @@
      "url": "https://www.elim-drenthe.nl/",
      "adres": "https://elim-drenthe.nl/",
      "oordeel": "dorpssite",
-     "reden": "dorpswoorden (ons dorp); gemeente Hoogeveen, dorpen in de buurt (hollandscheveld, hoogeveen), provincie Drenthe",
+     "reden": "dorpswoorden (dorpsgenoten, ons dorp); gemeente Hoogeveen, dorpen in de buurt (hollandscheveld, hoogeveen), provincie Drenthe",
      "titel": "Dorp Elim | Een Oase in Drenthe",
      "naam": "Dorp Elim"
     }
@@ -24694,7 +24693,7 @@
    "gemeente": "Emmen",
    "lat": 52.715,
    "lon": 6.8625,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://nieuwamsterdam.nl/",
@@ -24720,13 +24719,7 @@
      "url": "https://www.nieuwamsterdam.nu/",
      "adres": "https://nieuwamsterdam.nu/",
      "oordeel": "nee",
-     "reden": "(bijna) lege pagina"
-    },
-    {
-     "url": "http://nieuwamsterdam.eu/",
-     "adres": "https://nieuwamsterdam.eu/",
-     "oordeel": "fout",
-     "reden": "niet bereikbaar (URLError)"
+     "reden": "hoort misschien bij een andere plaats: niets op de pagina wijst naar deze streek"
     },
     {
      "url": "https://nij-amsterdam.nl/",
@@ -24860,12 +24853,13 @@
    "gemeente": "Ameland",
    "lat": 53.4442,
    "lon": 5.7728,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
-     "url": "https://nes.nl/",
-     "oordeel": "nee",
-     "reden": "robots.txt staat de robot niet toe"
+     "url": "http://nes.nl/",
+     "adres": "https://nes.nl/",
+     "oordeel": "fout",
+     "reden": "robots.txt niet bereikbaar"
     },
     {
      "url": "https://nes.com/",
@@ -24889,10 +24883,12 @@
      "reden": "verwijst door naar sedo.com"
     },
     {
-     "url": "http://dorpsbelangnes.nl/",
+     "url": "https://www.dorpsbelangnes.nl/",
      "adres": "https://dorpsbelangnes.nl/",
-     "oordeel": "fout",
-     "reden": "niet bereikbaar (URLError)"
+     "oordeel": "dorpssite",
+     "reden": "dorpswoorden (dorpsbelang, websitenaam dorpsbelangnes.nl); eigen postcode",
+     "titel": "Dorpsbelang Nes – Welkom op de website van Dorpsbelang Nes",
+     "naam": "Dorpsbelang Nes"
     },
     {
      "url": "https://nes.nu/",
@@ -25371,7 +25367,7 @@
    "gemeente": "Súdwest-Fryslân",
    "lat": 53.0886,
    "lon": 5.6958,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://bozum.nl/",
@@ -25581,7 +25577,7 @@
    "gemeente": "Súdwest-Fryslân",
    "lat": 53.0578,
    "lon": 5.7131,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://gauw.nl/",
@@ -26467,7 +26463,7 @@
    "gemeente": "De Friese Meren",
    "lat": 52.9831,
    "lon": 5.7772,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://broek.nl/",
@@ -26810,7 +26806,7 @@
    "gemeente": "Leeuwarden",
    "lat": 53.1511,
    "lon": 5.6781,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://www.lions.nl/nl/",
@@ -26864,9 +26860,10 @@
      "reden": "verwijst door naar drive.google.com"
     },
     {
-     "url": "https://leons.net/",
-     "oordeel": "nee",
-     "reden": "domeinnaam te koop, geparkeerd of nog leeg"
+     "url": "http://leons.net/",
+     "adres": "https://leons.net/",
+     "oordeel": "fout",
+     "reden": "niet bereikbaar (URLError)"
     },
     {
      "url": "https://leons.org/",
@@ -28920,7 +28917,7 @@
    "gemeente": "De Friese Meren",
    "lat": 52.9586,
    "lon": 5.7444,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://boornzwaag.nl/",
@@ -29161,7 +29158,7 @@
    "gemeente": "Leeuwarden",
    "lat": 53.1422,
    "lon": 5.6686,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://baard.nl/",
@@ -29268,7 +29265,7 @@
    "gemeente": "Súdwest-Fryslân",
    "lat": 53.0956,
    "lon": 5.6572,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://rien.nl/",
@@ -29310,7 +29307,7 @@
    "gemeente": "Súdwest-Fryslân",
    "lat": 53.1019,
    "lon": 5.6414,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://www.itens.netrobots.txt/",
@@ -29329,10 +29326,10 @@
      "reden": "hoort misschien bij een andere plaats: niets op de pagina wijst naar deze streek"
     },
     {
-     "url": "http://itens.org/",
+     "url": "https://www.itens.org/",
      "adres": "https://itens.org/",
-     "oordeel": "fout",
-     "reden": "niet bereikbaar (URLError)"
+     "oordeel": "nee",
+     "reden": "hoort misschien bij een andere plaats: niets op de pagina wijst naar deze streek"
     },
     {
      "url": "https://itens.eu/",
@@ -29413,7 +29410,7 @@
    "gemeente": "Súdwest-Fryslân",
    "lat": 53.0325,
    "lon": 5.66,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://www.sneek.nl/",
@@ -29443,8 +29440,8 @@
     },
     {
      "url": "https://sneek.org/",
-     "oordeel": "fout",
-     "reden": "robots.txt niet bereikbaar"
+     "oordeel": "nee",
+     "reden": "robots.txt staat de robot niet toe"
     },
     {
      "url": "https://sneek.eu/",
@@ -29516,7 +29513,7 @@
    "gemeente": "De Friese Meren",
    "lat": 52.9578,
    "lon": 5.7228,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://langweer.nl/",
@@ -29776,7 +29773,7 @@
    "gemeente": "De Friese Meren",
    "lat": 52.9544,
    "lon": 5.7106,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://www.vandijken.nl/",
@@ -29829,7 +29826,7 @@
      "url": "http://diken.org/",
      "adres": "https://diken.org/",
      "oordeel": "fout",
-     "reden": "niet bereikbaar (TimeoutError)"
+     "reden": "robots.txt niet bereikbaar"
     },
     {
      "url": "http://diken.frl/",
@@ -29872,7 +29869,7 @@
    "gemeente": "Súdwest-Fryslân",
    "lat": 53.0589,
    "lon": 5.6264,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://tirns.nl/",
@@ -30096,15 +30093,12 @@
    "gemeente": "Waadhoeke",
    "lat": 53.1525,
    "lon": 5.6328,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
-     "url": "https://winsumfrl.nl/",
-     "adres": "http://www.winsumfrl.nl/",
-     "oordeel": "dorpssite",
-     "reden": "officiële website volgens Wikidata",
-     "titel": "Home - Winsum FRL",
-     "naam": "Winsum FRL",
+     "url": "http://www.winsumfrl.nl/",
+     "oordeel": "fout",
+     "reden": "foutmelding 520",
      "bron": "wikidata"
     },
     {
@@ -30146,8 +30140,8 @@
     },
     {
      "url": "https://winsum.frl/",
-     "oordeel": "twijfel",
-     "reden": "hoort misschien bij een andere plaats: dorpen in de buurt (spannum)",
+     "oordeel": "dorpssite",
+     "reden": "dorpswoorden (dorpsapp, dorpsbelang, it doarp); gemeente Waadhoeke",
      "titel": "Winsum",
      "naam": "Winsum"
     }
@@ -30249,7 +30243,7 @@
    "gemeente": "De Friese Meren",
    "lat": 52.8731,
    "lon": 5.7969,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://echten.nl/",
@@ -30350,7 +30344,7 @@
    "gemeente": "Súdwest-Fryslân",
    "lat": 53.0097,
    "lon": 5.6264,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://www.drylts.com/",
@@ -30487,7 +30481,7 @@
    "gemeente": "Súdwest-Fryslân",
    "lat": 53.1222,
    "lon": 5.6139,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://edens.nl/",
@@ -30503,7 +30497,7 @@
      "url": "http://edens.info/",
      "adres": "https://edens.info/",
      "oordeel": "fout",
-     "reden": "niet bereikbaar (TimeoutError)"
+     "reden": "robots.txt niet bereikbaar"
     },
     {
      "url": "https://edens.org/",
@@ -30636,7 +30630,7 @@
    "gemeente": "Waadhoeke",
    "lat": 53.1944,
    "lon": 5.6447,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://www.dronryp.nlrobots.txt/",
@@ -30666,7 +30660,7 @@
      "url": "https://www.dronryp.nl/",
      "adres": "https://dronryp.nl/",
      "oordeel": "dorpssite",
-     "reden": "dorpswoorden (dorpsbelang, dorpsfeest, dorpsgenoten); de plaatsnaam komt in het land maar één keer voor",
+     "reden": "dorpswoorden (dorpsbelang, dorpsfeest, dorpsgenoten); dorpen in de buurt (leeuwarden, winsum)",
      "titel": "Het laatste nieuws | Dorpsbelang Dronryp",
      "naam": "Het laatste nieuws"
     },
@@ -30842,7 +30836,7 @@
    "gemeente": "Weststellingwerf",
    "lat": 52.8322,
    "lon": 5.8753,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://www.scherpenzeel.nl/",
@@ -30934,10 +30928,10 @@
   "Q1329735": {
    "naam": "IJsselham",
    "soort": "dorp",
-   "gemeente": "Steenwijk",
+   "gemeente": "IJsselham",
    "lat": 52.8086,
    "lon": 5.9583,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://www.ijsselham.nl/",
@@ -31011,7 +31005,7 @@
    "gemeente": "De Friese Meren",
    "lat": 52.8422,
    "lon": 5.7964,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://bantega.nl/",
@@ -31170,13 +31164,12 @@
    "gemeente": "Súdwest-Fryslân",
    "lat": 53.0508,
    "lon": 5.5756,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
-     "url": "http://nijland.nl/",
-     "adres": "https://nijland.nl/",
-     "oordeel": "fout",
-     "reden": "niet bereikbaar (URLError)"
+     "url": "https://nijland.nl/",
+     "oordeel": "nee",
+     "reden": "hoort misschien bij een andere plaats: niets op de pagina wijst naar deze streek"
     },
     {
      "url": "https://nijland.com/",
@@ -31282,7 +31275,7 @@
    "gemeente": "Waadhoeke",
    "lat": 53.2056,
    "lon": 5.5942,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://peins.nl/",
@@ -31342,7 +31335,7 @@
    "gemeente": "Waadhoeke",
    "lat": 53.2017,
    "lon": 5.6175,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://schingen.nl/en-gb",
@@ -31552,7 +31545,7 @@
    "gemeente": "Súdwest-Fryslân",
    "lat": 52.9692,
    "lon": 5.6075,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://heeg.nl/",
@@ -31563,7 +31556,7 @@
      "url": "http://heeg.com/",
      "adres": "https://heeg.com/",
      "oordeel": "fout",
-     "reden": "niet bereikbaar (TimeoutError)"
+     "reden": "robots.txt niet bereikbaar"
     },
     {
      "url": "https://heeg.info/",
@@ -31585,8 +31578,8 @@
     },
     {
      "url": "https://dorpheeg.nl/",
-     "oordeel": "nee",
-     "reden": "verwijst door naar onlinecasinos-zondercruks.nl"
+     "oordeel": "fout",
+     "reden": "foutmelding 520"
     },
     {
      "url": "https://www.plaatselijkbelangheeg.nl/",
@@ -31779,7 +31772,7 @@
    "gemeente": "Waadhoeke",
    "lat": 53.2519,
    "lon": 5.6242,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://wier.nl/en-gb",
@@ -31791,7 +31784,7 @@
      "url": "http://wier.com/",
      "adres": "https://wier.com/",
      "oordeel": "fout",
-     "reden": "niet bereikbaar (URLError)"
+     "reden": "niet bereikbaar (TimeoutError)"
     },
     {
      "url": "http://wier.info/",
@@ -31810,8 +31803,7 @@
      "reden": "niet bereikbaar (HTTPError)"
     },
     {
-     "url": "http://wier.eu/",
-     "adres": "https://wier.eu/",
+     "url": "https://wier.eu/",
      "oordeel": "nee",
      "reden": "verwijst door naar sedo.com"
     },
@@ -31995,7 +31987,7 @@
    "gemeente": "Súdwest-Fryslân",
    "lat": 53.1256,
    "lon": 5.5319,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://lollum.nl/",
@@ -32118,7 +32110,7 @@
    "gemeente": "Waadhoeke",
    "lat": 53.2153,
    "lon": 5.5644,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://boer.nl/",
@@ -32137,16 +32129,16 @@
      "reden": "hoort misschien bij een andere plaats: niets op de pagina wijst naar deze streek"
     },
     {
-     "url": "http://www.boer.org/home.shtml",
+     "url": "http://boer.org/",
      "adres": "https://boer.org/",
-     "oordeel": "nee",
-     "reden": "hoort misschien bij een andere plaats: niets op de pagina wijst naar deze streek"
+     "oordeel": "fout",
+     "reden": "niet bereikbaar (RemoteDisconnected)"
     },
     {
      "url": "http://dorpboer.nl/",
      "adres": "https://dorpboer.nl/",
      "oordeel": "fout",
-     "reden": "niet bereikbaar (URLError)"
+     "reden": "robots.txt niet bereikbaar"
     },
     {
      "url": "https://www.boeronline.nl/",
@@ -32220,7 +32212,7 @@
    "gemeente": "Súdwest-Fryslân",
    "lat": 52.9925,
    "lon": 5.5486,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://oudega.info/",
@@ -32266,7 +32258,7 @@
    "gemeente": "Súdwest-Fryslân",
    "lat": 53.0618,
    "lon": 5.5214,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://www.bolsward.nl/",
@@ -32338,7 +32330,7 @@
    "gemeente": "Waadhoeke",
    "lat": 53.2225,
    "lon": 5.5906,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://www.ried.nl/",
@@ -32710,7 +32702,7 @@
    "gemeente": "De Friese Meren",
    "lat": 52.8437,
    "lon": 5.7093,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://www.lemmer.nl/",
@@ -32721,9 +32713,10 @@
      "naam": "Ontdek Lemmer"
     },
     {
-     "url": "https://lemmer.com/",
+     "url": "https://lemmer.com/en/",
+     "adres": "https://lemmer.com/",
      "oordeel": "nee",
-     "reden": "robots.txt staat de robot niet toe"
+     "reden": "hoort misschien bij een andere plaats: niets op de pagina wijst naar deze streek"
     },
     {
      "url": "http://lemmer.info/defaultsite",
@@ -32748,10 +32741,9 @@
      "reden": "robots.txt staat de robot niet toe"
     },
     {
-     "url": "http://www.lemmeronline.nl/",
-     "adres": "https://www.lemmeronline.nl/",
-     "oordeel": "fout",
-     "reden": "niet bereikbaar (URLError)"
+     "url": "https://www.lemmeronline.nl/",
+     "oordeel": "nee",
+     "reden": "verwijst door naar internet360.nl"
     },
     {
      "url": "https://lemmer.eu/",
@@ -32836,7 +32828,7 @@
    "gemeente": "De Friese Meren",
    "lat": 52.8944,
    "lon": 5.6453,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://www.sloten.nl/",
@@ -32932,10 +32924,10 @@
   "Q81152": {
    "naam": "Kuinre",
    "soort": "dorp",
-   "gemeente": "Steenwijk",
+   "gemeente": "Kuinre",
    "lat": 52.7864,
    "lon": 5.8433,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://www.kuinre.nl/",
@@ -32957,7 +32949,8 @@
      "reden": "niet bereikbaar (URLError)"
     },
     {
-     "url": "https://dekunder.nl/",
+     "url": "https://www.dekunder.nl/",
+     "adres": "https://dekunder.nl/",
      "oordeel": "nee",
      "reden": "hoort misschien bij een andere plaats: dorpen in de buurt (nederland)"
     },
@@ -32977,8 +32970,8 @@
     {
      "url": "http://dekunder.net/",
      "adres": "https://dekunder.net/",
-     "oordeel": "nee",
-     "reden": "(bijna) lege pagina"
+     "oordeel": "fout",
+     "reden": "niet bereikbaar (URLError)"
     }
    ]
   },
@@ -33022,7 +33015,7 @@
    "gemeente": "Steenwijkerland",
    "lat": 52.7547,
    "lon": 5.9958,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://wetering.nl/",
@@ -33050,7 +33043,7 @@
      "url": "http://wetering.org/",
      "adres": "https://wetering.org/",
      "oordeel": "fout",
-     "reden": "niet bereikbaar (URLError)"
+     "reden": "niet bereikbaar (TimeoutError)"
     },
     {
      "url": "http://wetering.eu/",
@@ -33147,13 +33140,13 @@
    "gemeente": "De Friese Meren",
    "lat": 52.9028,
    "lon": 5.5661,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://harich-ruigahuizen.nl/",
      "adres": "https://harich.nl/",
      "oordeel": "dorpssite",
-     "reden": "dorpswoorden (dorpsapp, dorpsgenoten, dorpshuis); de plaatsnaam komt in het land maar één keer voor",
+     "reden": "dorpswoorden (dorpsapp, dorpshuis, it doarp); dorpen in de buurt (oudega, ruigahuizen)",
      "titel": "Harich & Ruigahuizen",
      "naam": "Harich & Ruigahuizen"
     },
@@ -33253,7 +33246,7 @@
    "gemeente": "Steenwijkerland",
    "lat": 52.7558,
    "lon": 5.9628,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://nederland.com/",
@@ -33328,8 +33321,8 @@
     {
      "url": "http://innederland.nl/",
      "adres": "https://innederland.nl/",
-     "oordeel": "nee",
-     "reden": "verwijst door naar jumbo.com"
+     "oordeel": "fout",
+     "reden": "robots.txt niet bereikbaar"
     },
     {
      "url": "https://nederlandactueel.nl/",
@@ -33427,7 +33420,7 @@
    "gemeente": "Súdwest-Fryslân",
    "lat": 53.1297,
    "lon": 5.4753,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://arum.nl/",
@@ -33448,7 +33441,7 @@
     {
      "url": "https://arum.org/",
      "oordeel": "nee",
-     "reden": "verwijst door naar namoxy.com"
+     "reden": "domeinnaam te koop, geparkeerd of nog leeg"
     },
     {
      "url": "https://www.dorpsbelangarum.nl/",
@@ -33484,7 +33477,7 @@
    "gemeente": "De Friese Meren",
    "lat": 52.8983,
    "lon": 5.5783,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://balk.nl/",
@@ -33495,7 +33488,7 @@
      "url": "http://balk.com/",
      "adres": "https://balk.com/",
      "oordeel": "fout",
-     "reden": "niet bereikbaar (URLError)"
+     "reden": "niet bereikbaar (TimeoutError)"
     },
     {
      "url": "http://balk.info/",
@@ -33504,10 +33497,9 @@
      "reden": "niet bereikbaar (URLError)"
     },
     {
-     "url": "http://balk.net/",
-     "adres": "https://balk.net/",
+     "url": "https://balk.net/",
      "oordeel": "nee",
-     "reden": "robots.txt staat de robot niet toe"
+     "reden": "hoort misschien bij een andere plaats: niets op de pagina wijst naar deze streek"
     },
     {
      "url": "https://balk.org/",
@@ -33515,9 +33507,10 @@
      "reden": "hoort misschien bij een andere plaats: niets op de pagina wijst naar deze streek"
     },
     {
-     "url": "https://balk.nu/",
-     "oordeel": "nee",
-     "reden": "de plaatsnaam staat niet op de pagina"
+     "url": "http://balk.nu/",
+     "adres": "https://balk.nu/",
+     "oordeel": "fout",
+     "reden": "niet bereikbaar (TimeoutError)"
     },
     {
      "url": "https://balk.eu/",
@@ -33839,7 +33832,7 @@
    "gemeente": "Súdwest-Fryslân",
    "lat": 53.0553,
    "lon": 5.4636,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://exmorra.nl/",
@@ -33854,7 +33847,7 @@
     {
      "url": "https://exmorra.info/",
      "oordeel": "dorpssite",
-     "reden": "dorpswoorden (dorpsapp, dorpsbelang, it doarp); gemeente Súdwest-Fryslân, dorpen in de buurt (allingawier, schraard), provincie Friesland",
+     "reden": "dorpswoorden (dorpsapp, dorpsbelang, it doarp); dorpen in de buurt (allingawier, schraard)",
      "titel": "Exmorra",
      "naam": "Exmorra"
     },
@@ -34054,7 +34047,7 @@
    "gemeente": "Waadhoeke",
    "lat": 53.2714,
    "lon": 5.5578,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://westhoek.nl/",
@@ -34113,15 +34106,16 @@
      "reden": "hoort misschien bij een andere plaats: niets op de pagina wijst naar deze streek"
     },
     {
-     "url": "https://dewesthoek.frl/",
+     "url": "http://dewesthoek.frl/",
+     "adres": "https://dewesthoek.frl/",
      "oordeel": "nee",
      "reden": "verwijst door naar sedo.com"
     },
     {
      "url": "http://indewesthoek.nl/",
      "adres": "https://indewesthoek.nl/",
-     "oordeel": "nee",
-     "reden": "robots.txt staat de robot niet toe"
+     "oordeel": "fout",
+     "reden": "robots.txt niet bereikbaar"
     }
    ]
   },
@@ -34221,7 +34215,7 @@
    "gemeente": "Noordoostpolder",
    "lat": 52.7692,
    "lon": 5.75,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://www.bant.nl/",
@@ -34247,6 +34241,12 @@
      "reden": "robots.txt staat de robot niet toe"
     },
     {
+     "url": "http://bant.eu/",
+     "adres": "https://bant.eu/",
+     "oordeel": "fout",
+     "reden": "robots.txt niet bereikbaar"
+    },
+    {
      "url": "https://bant.frl/",
      "oordeel": "nee",
      "reden": "hoort misschien bij een andere plaats: niets op de pagina wijst naar deze streek"
@@ -34259,7 +34259,7 @@
    "gemeente": "Meppel",
    "lat": 52.7233,
    "lon": 6.1556,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://kolderveen.huisarts-plus.nl/",
@@ -34270,8 +34270,8 @@
     {
      "url": "http://kolderveen.net/",
      "adres": "https://kolderveen.net/",
-     "oordeel": "nee",
-     "reden": "(bijna) lege pagina"
+     "oordeel": "fout",
+     "reden": "niet bereikbaar (URLError)"
     }
    ]
   },
@@ -34325,10 +34325,10 @@
   "Q59605": {
    "naam": "Blokzijl",
    "soort": "dorp",
-   "gemeente": "Brederwiede",
+   "gemeente": "Steenwijkerland",
    "lat": 52.7264,
    "lon": 5.9617,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://blokzijl.nl/",
@@ -34352,8 +34352,8 @@
     {
      "url": "http://blokzijl.eu/",
      "adres": "https://blokzijl.eu/",
-     "oordeel": "nee",
-     "reden": "robots.txt staat de robot niet toe"
+     "oordeel": "fout",
+     "reden": "robots.txt niet bereikbaar"
     },
     {
      "url": "http://blokzijl-online.nl/",
@@ -34496,7 +34496,7 @@
    "gemeente": "De Friese Meren",
    "lat": 52.905,
    "lon": 5.5233,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://oudega.info/",
@@ -34683,10 +34683,10 @@
   "Q3030505": {
    "naam": "Wanneperveen",
    "soort": "dorp",
-   "gemeente": "Brederwiede",
+   "gemeente": "Steenwijkerland",
    "lat": 52.7044,
    "lon": 6.1206,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://wanneperveen.nl/",
@@ -34697,8 +34697,10 @@
     {
      "url": "https://www.wanneperveen.com/",
      "adres": "https://wanneperveen.com/",
-     "oordeel": "nee",
-     "reden": "(bijna) lege pagina"
+     "oordeel": "dorpssite",
+     "reden": "dorpswoorden (dorpsbelang); de plaatsnaam komt in het land maar één keer voor",
+     "titel": "Home | Dorpsbelang Wanneperveen",
+     "naam": "Dorpsbelang Wanneperveen"
     }
    ]
   },
@@ -34915,7 +34917,7 @@
    "gemeente": "Súdwest-Fryslân",
    "lat": 53.0839,
    "lon": 5.4233,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://wons.nl/",
@@ -34975,7 +34977,8 @@
      "reden": "domeinnaam te koop, geparkeerd of nog leeg"
     },
     {
-     "url": "https://wuns.org/",
+     "url": "http://wuns.org/",
+     "adres": "https://wuns.org/",
      "oordeel": "nee",
      "reden": "robots.txt staat de robot niet toe"
     }
@@ -35023,7 +35026,7 @@
    "gemeente": "Súdwest-Fryslân",
    "lat": 53.0164,
    "lon": 5.4083,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://gaast.nl/",
@@ -35047,10 +35050,12 @@
      "reden": "niet bereikbaar (HTTPError)"
     },
     {
-     "url": "http://gaast.eu/",
+     "url": "https://www.gaast.eu/",
      "adres": "https://gaast.eu/",
-     "oordeel": "fout",
-     "reden": "niet bereikbaar (URLError)"
+     "oordeel": "dorpssite",
+     "reden": "dorpswoorden (dorpsbelang, dorpsfeest, vereniging dorpsbelang); de plaatsnaam komt in het land maar één keer voor",
+     "titel": "Dorp Gaast | Doarp oan it Iselmar",
+     "naam": "Dorp Gaast"
     },
     {
      "url": "http://gaast.frl/",
@@ -35066,7 +35071,7 @@
    "gemeente": "Steenwijkerland",
    "lat": 52.6925,
    "lon": 6.0372,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://beulake.nl/",
@@ -35082,15 +35087,15 @@
    "gemeente": "Súdwest-Fryslân",
    "lat": 52.9147,
    "lon": 5.4503,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://koudum.nl/",
      "adres": "http://www.koudum.nl/",
      "oordeel": "dorpssite",
      "reden": "officiële website volgens Wikidata",
-     "titel": "Koudum.nl – Het warme hart van Zuidwest Friesland!",
-     "naam": "Koudum.nl",
+     "titel": "Koudum",
+     "naam": "Koudum",
      "bron": "wikidata"
     },
     {
@@ -35112,7 +35117,7 @@
    "gemeente": "Súdwest-Fryslân",
    "lat": 52.9775,
    "lon": 5.445,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://workum.nl/",
@@ -35130,16 +35135,16 @@
      "reden": "niet bereikbaar (URLError)"
     },
     {
-     "url": "http://www.workum.info/",
+     "url": "http://workum.info/",
      "adres": "https://workum.info/",
      "oordeel": "nee",
-     "reden": "hoort misschien bij een andere plaats: niets op de pagina wijst naar deze streek"
+     "reden": "robots.txt staat de robot niet toe"
     },
     {
-     "url": "http://www.workum.net/",
+     "url": "http://workum.net/",
      "adres": "https://workum.net/",
      "oordeel": "nee",
-     "reden": "hoort misschien bij een andere plaats: niets op de pagina wijst naar deze streek"
+     "reden": "robots.txt staat de robot niet toe"
     },
     {
      "url": "https://www.plaatselijkbelangworkum.nl/",
@@ -35213,7 +35218,7 @@
    "gemeente": "Harlingen",
    "lat": 53.1736,
    "lon": 5.4272,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://www.harlingen.nl/",
@@ -35247,8 +35252,10 @@
     },
     {
      "url": "https://harlingenonline.nl/",
-     "oordeel": "nee",
-     "reden": "hoort misschien bij een andere plaats: provincie Friesland"
+     "oordeel": "twijfel",
+     "reden": "hoort bij deze streek (dorpen in de buurt (wijnaldum), provincie Friesland), maar geen dorpswoorden",
+     "titel": "Harlingen Online – Nieuws uit Harlingen en omstreken",
+     "naam": "Harlingen Online"
     },
     {
      "url": "http://harlingen.frl/",
@@ -35257,16 +35264,9 @@
      "reden": "(bijna) lege pagina"
     },
     {
-     "url": "http://onsharlingen.nl/",
-     "adres": "https://onsharlingen.nl/",
-     "oordeel": "fout",
-     "reden": "niet bereikbaar (URLError)"
-    },
-    {
-     "url": "http://inharlingen.nl/",
-     "adres": "https://inharlingen.nl/",
+     "url": "https://onsharlingen.nl/",
      "oordeel": "nee",
-     "reden": "(bijna) lege pagina"
+     "reden": "lijkt een bedrijf (bestellen, winkelmand)"
     },
     {
      "url": "http://www.harlingen-friesland.nl/",
@@ -35298,7 +35298,7 @@
    "gemeente": "Meppel",
    "lat": 52.695,
    "lon": 6.275,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://broekhuizen.nl/",
@@ -35321,7 +35321,7 @@
      "url": "http://broekhuizen.org/",
      "adres": "https://broekhuizen.org/",
      "oordeel": "fout",
-     "reden": "niet bereikbaar (URLError)"
+     "reden": "niet bereikbaar (TimeoutError)"
     }
    ]
   },
@@ -35353,7 +35353,7 @@
    "gemeente": "Meppel",
    "lat": 52.6875,
    "lon": 6.2667,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://rogat.nl/",
@@ -35391,7 +35391,7 @@
    "gemeente": "De Friese Meren",
    "lat": 52.8619,
    "lon": 5.4606,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://mirns.com/",
@@ -35632,7 +35632,7 @@
    "gemeente": "Meppel",
    "lat": 52.69583,
    "lon": 6.19444,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://www.meppel.nl/",
@@ -35845,7 +35845,7 @@
    "gemeente": "De Friese Meren",
    "lat": 52.8639,
    "lon": 5.4992,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://www.rijssolutions.nl/",
@@ -35854,9 +35854,10 @@
      "reden": "hoort misschien bij een andere plaats: niets op de pagina wijst naar deze streek"
     },
     {
-     "url": "https://rijs.com/",
-     "oordeel": "nee",
-     "reden": "(bijna) lege pagina"
+     "url": "http://rijs.com/",
+     "adres": "https://rijs.com/",
+     "oordeel": "fout",
+     "reden": "niet bereikbaar (URLError)"
     },
     {
      "url": "https://www.rijs.info/",
@@ -35871,8 +35872,7 @@
      "reden": "de plaatsnaam staat niet op de pagina"
     },
     {
-     "url": "http://rijs.org/",
-     "adres": "https://rijs.org/",
+     "url": "https://rijs.org/",
      "oordeel": "nee",
      "reden": "(bijna) lege pagina"
     },
@@ -35895,10 +35895,15 @@
      "reden": "(bijna) lege pagina"
     },
     {
-     "url": "http://riis.nl/",
-     "adres": "https://riis.nl/",
+     "url": "http://rijs-online.nl/",
+     "adres": "https://rijs-online.nl/",
      "oordeel": "fout",
-     "reden": "niet bereikbaar (URLError)"
+     "reden": "robots.txt niet bereikbaar"
+    },
+    {
+     "url": "https://riis.nl/",
+     "oordeel": "nee",
+     "reden": "hoort misschien bij een andere plaats: niets op de pagina wijst naar deze streek"
     },
     {
      "url": "https://www.riis.com/",
@@ -35907,7 +35912,8 @@
      "reden": "hoort misschien bij een andere plaats: niets op de pagina wijst naar deze streek"
     },
     {
-     "url": "https://riis.net/",
+     "url": "http://riis.net/",
+     "adres": "https://riis.net/",
      "oordeel": "nee",
      "reden": "robots.txt staat de robot niet toe"
     },
@@ -35983,7 +35989,7 @@
    "gemeente": "Ameland",
    "lat": 53.4453,
    "lon": 5.6869,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://www.ameland.nl/",
@@ -36044,7 +36050,7 @@
    "gemeente": "Ameland",
    "lat": 53.43806,
    "lon": 5.61753,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://www.sierdisposables.nl/",
@@ -36109,15 +36115,12 @@
    "gemeente": "Noordoostpolder",
    "lat": 52.7631,
    "lon": 5.6614,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
-     "url": "https://creil.nl/",
-     "adres": "http://www.creil.nl/",
-     "oordeel": "dorpssite",
-     "reden": "officiële website volgens Wikidata",
-     "titel": "Home - Dorpsbelang Creil",
-     "naam": "Dorpsbelang Creil",
+     "url": "http://www.creil.nl/",
+     "oordeel": "fout",
+     "reden": "niet bereikbaar (URLError)",
      "bron": "wikidata"
     },
     {
@@ -36136,6 +36139,12 @@
      "url": "https://creil.net/",
      "oordeel": "nee",
      "reden": "domeinnaam te koop, geparkeerd of nog leeg"
+    },
+    {
+     "url": "http://creil.eu/",
+     "adres": "https://creil.eu/",
+     "oordeel": "fout",
+     "reden": "robots.txt niet bereikbaar"
     },
     {
      "url": "https://kreil.nl/",
@@ -36173,7 +36182,7 @@
    "gemeente": "De Wolden",
    "lat": 52.67,
    "lon": 6.3697,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://veeningen.nl/",
@@ -36212,7 +36221,7 @@
    "gemeente": "Zwartewaterland",
    "lat": 52.6419,
    "lon": 6.0703,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://zwartsluis.nl/",
@@ -36228,10 +36237,8 @@
     {
      "url": "https://www.zwartsluisactueel.nl/",
      "adres": "https://zwartsluisactueel.nl/",
-     "oordeel": "dorpssite",
-     "reden": "dorpswoorden (oranjevereniging); dorpen in de buurt (belt schutsloot), provincie Overijssel",
-     "titel": "Home - Zwartsluis Actueel",
-     "naam": "Zwartsluis Actueel"
+     "oordeel": "nee",
+     "reden": "hoort misschien bij een andere plaats: dorpen in de buurt (belt schutsloot)"
     },
     {
      "url": "https://zwartsluisbruist.nl/",
@@ -36276,13 +36283,13 @@
    "gemeente": "Staphorst",
    "lat": 52.63333,
    "lon": 6.2,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://www.staphorst.nl/",
      "adres": "https://staphorst.nl/",
      "oordeel": "nee",
-     "reden": "hoort misschien bij een andere plaats: niets op de pagina wijst naar deze streek"
+     "reden": "lijkt een bedrijf (onze diensten, vacatures)"
     },
     {
      "url": "https://staphorst.com/",
@@ -36462,7 +36469,7 @@
    "gemeente": "Súdwest-Fryslân",
    "lat": 52.8833,
    "lon": 5.3583,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://stavoren.nl/",
@@ -36520,7 +36527,7 @@
    "gemeente": "Súdwest-Fryslân",
    "lat": 53.1119,
    "lon": 5.3939,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://www.benelux.zurich.com/",
@@ -36596,7 +36603,7 @@
    "gemeente": "De Wolden",
    "lat": 52.6742,
    "lon": 6.4875,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://alteveer.nl/",
@@ -36623,8 +36630,8 @@
     {
      "url": "http://alteveer.eu/",
      "adres": "https://alteveer.eu/",
-     "oordeel": "nee",
-     "reden": "robots.txt staat de robot niet toe"
+     "oordeel": "fout",
+     "reden": "robots.txt niet bereikbaar"
     }
    ]
   },
@@ -36748,7 +36755,7 @@
    "gemeente": "Hardenberg",
    "lat": 52.6006,
    "lon": 6.3911,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://balkbrug.nl/",
@@ -36917,7 +36924,7 @@
    "gemeente": "Terschelling",
    "lat": 53.3936,
    "lon": 5.325,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://lies.com/",
@@ -36970,7 +36977,7 @@
    "gemeente": "De Wolden",
    "lat": 52.6394,
    "lon": 6.4469,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://www.linde-gas.nl/shop/nl/nl-ig/home",
@@ -36988,7 +36995,7 @@
      "url": "http://linde.net/",
      "adres": "https://linde.net/",
      "oordeel": "fout",
-     "reden": "niet bereikbaar (URLError)"
+     "reden": "niet bereikbaar (TimeoutError)"
     },
     {
      "url": "http://linde.org/",
@@ -37004,7 +37011,7 @@
    "gemeente": "Terschelling",
    "lat": 53.3769,
    "lon": 5.2711,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://kaard.com/",
@@ -37043,7 +37050,7 @@
    "gemeente": "Dalfsen",
    "lat": 52.5833,
    "lon": 6.2833,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://nieuwleusen.com/",
@@ -37051,9 +37058,10 @@
      "reden": "foutmelding 403"
     },
     {
-     "url": "https://nieuwleusen.info/",
-     "oordeel": "fout",
-     "reden": "niet bereikbaar (TimeoutError)"
+     "url": "https://www.nieuwleusen.info/",
+     "adres": "https://nieuwleusen.info/",
+     "oordeel": "nee",
+     "reden": "(bijna) lege pagina"
     },
     {
      "url": "https://www.nieuwleusen.net/",
@@ -37244,7 +37252,7 @@
    "gemeente": "Hardenberg",
    "lat": 52.5661,
    "lon": 6.5233,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://rheezerveen.nl/",
@@ -37264,7 +37272,7 @@
    "gemeente": "Terschelling",
    "lat": 53.375,
    "lon": 5.2547,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://hee.com/",
@@ -37367,7 +37375,7 @@
    "gemeente": "Hardenberg",
    "lat": 52.65,
    "lon": 6.6186,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://dekrim.nl/",
@@ -37437,7 +37445,7 @@
    "gemeente": "Hardenberg",
    "lat": 52.5914,
    "lon": 6.6139,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://collendoorn.nl/",
@@ -37496,7 +37504,7 @@
    "gemeente": "Hardenberg",
    "lat": 52.6133,
    "lon": 6.6508,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://ane.nl/",
@@ -37519,10 +37527,9 @@
      "reden": "niet bereikbaar (HTTPError)"
     },
     {
-     "url": "http://ane.org/",
-     "adres": "https://ane.org/",
+     "url": "https://ane.org/",
      "oordeel": "fout",
-     "reden": "niet bereikbaar (URLError)"
+     "reden": "robots.txt niet bereikbaar"
     },
     {
      "url": "http://ane.nu/",
@@ -37558,7 +37565,7 @@
    "gemeente": "Hardenberg",
    "lat": 52.6103,
    "lon": 6.6728,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://www.gramsbergen.nl/",
@@ -37599,7 +37606,7 @@
    "gemeente": "Terschelling",
    "lat": 53.3964,
    "lon": 5.3419,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://www.hoorn.nl/",
@@ -37608,7 +37615,8 @@
      "reden": "hoort misschien bij een andere plaats: niets op de pagina wijst naar deze streek"
     },
     {
-     "url": "https://hoorn.com/",
+     "url": "http://hoorn.com/",
+     "adres": "https://hoorn.com/",
      "oordeel": "nee",
      "reden": "robots.txt staat de robot niet toe"
     },
@@ -37655,18 +37663,16 @@
      "reden": "niet bereikbaar (URLError)"
     },
     {
-     "url": "https://mijn.hoorn.nl/accounts/login/",
+     "url": "http://mijnhoorn.nl/",
      "adres": "https://mijnhoorn.nl/",
-     "oordeel": "nee",
-     "reden": "hoort misschien bij een andere plaats: niets op de pagina wijst naar deze streek"
+     "oordeel": "fout",
+     "reden": "niet bereikbaar (URLError)"
     },
     {
      "url": "https://www.inhoorn.nl/",
      "adres": "https://inhoorn.nl/",
-     "oordeel": "twijfel",
-     "reden": "hoort misschien bij een andere plaats: provincie Friesland",
-     "titel": "Welkom in Hoorn - In Hoorn",
-     "naam": "Welkom in Hoorn"
+     "oordeel": "nee",
+     "reden": "hoort misschien bij een andere plaats: provincie Friesland"
     },
     {
      "url": "https://www.hoornactueel.nl/",
@@ -37705,7 +37711,7 @@
    "gemeente": "Hardenberg",
    "lat": 52.6275,
    "lon": 6.5544,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://slagharen.nl/",
@@ -37750,7 +37756,7 @@
    "gemeente": "Hardenberg",
    "lat": 52.6111,
    "lon": 6.5733,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://lutten.nl/",
@@ -37771,10 +37777,11 @@
      "naam": "Lutten a/d Dedemsvaart"
     },
     {
-     "url": "http://dorpshuislutten.nl/",
-     "adres": "https://dorpshuislutten.nl/",
-     "oordeel": "fout",
-     "reden": "niet bereikbaar (URLError)"
+     "url": "https://dorpshuislutten.nl/",
+     "oordeel": "dorpssite",
+     "reden": "dorpswoorden (dorpshuis, websitenaam dorpshuislutten.nl); de plaatsnaam komt in het land maar één keer voor",
+     "titel": "Home - Dorpshuis Lutten",
+     "naam": "Dorpshuis Lutten"
     },
     {
      "url": "https://lutten.eu/",
@@ -37782,10 +37789,12 @@
      "reden": "verwijst door naar goldenstedt.de"
     },
     {
-     "url": "http://luttenleeft.nl/",
+     "url": "https://www.luttenleeft.nl/",
      "adres": "https://luttenleeft.nl/",
-     "oordeel": "fout",
-     "reden": "niet bereikbaar (URLError)"
+     "oordeel": "dorpssite",
+     "reden": "dorpswoorden (dorpsbewoners, plaatselijk belang); gemeente Hardenberg, dorpen in de buurt (dedemsvaart, hardenberg)",
+     "titel": "Lutten Leeft – Spin in het Dorpsweb",
+     "naam": "Lutten Leeft"
     }
    ]
   },
@@ -37822,7 +37831,7 @@
    "gemeente": "Coevorden",
    "lat": 52.66103,
    "lon": 6.74046,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://coevorden.nl/",
@@ -37843,7 +37852,7 @@
     {
      "url": "https://coevordenonline.nl/",
      "oordeel": "twijfel",
-     "reden": "hoort bij deze streek (dorpen in de buurt (dalen, schoonebeek), provincie Drenthe), maar geen dorpswoorden",
+     "reden": "hoort bij deze streek (dorpen in de buurt (dalen, schoonebeek, steenwijksmoer), provincie Drenthe), maar geen dorpswoorden",
      "titel": "Nieuws uit Coevorden: 112, weer en evenementen | coevordenonline",
      "naam": "Nieuws uit Coevorden"
     },
@@ -37887,7 +37896,7 @@
    "gemeente": "Hardenberg",
    "lat": 52.6003,
    "lon": 6.6911,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://denvelde.nl/",
@@ -37922,7 +37931,7 @@
    "gemeente": "Hardenberg",
    "lat": 52.5469,
    "lon": 6.5803,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://rheeze.nl/",
@@ -37958,7 +37967,7 @@
    "gemeente": "Hardenberg",
    "lat": 52.5694,
    "lon": 6.59,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://heemse.nl/en-gb",
@@ -37967,10 +37976,11 @@
      "reden": "domeinnaam te koop, geparkeerd of nog leeg"
     },
     {
-     "url": "http://heemse.net/",
-     "adres": "https://heemse.net/",
-     "oordeel": "fout",
-     "reden": "niet bereikbaar (URLError)"
+     "url": "https://heemse.net/",
+     "oordeel": "dorpssite",
+     "reden": "dorpswoorden (dorp); gemeente Hardenberg, dorpen in de buurt (brucht, collendoorn, gramsbergen), provincie Overijssel",
+     "titel": "Heemse – van het dorp Heymiss tot een wijk van Hardenberg",
+     "naam": "Heemse"
     },
     {
      "url": "https://plaatselijkbelangheemse.nl/",
@@ -38140,7 +38150,7 @@
    "gemeente": "Ommen",
    "lat": 52.5269,
    "lon": 6.4497,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://arrien.nl/",

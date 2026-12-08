@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "policy": {
     "goal": "Eigen first-party crawl-laag zodat UITNU niet afhankelijk is van een externe zoek- of toerisme-API.",
     "rules": [
@@ -17666,6 +17666,48 @@
         "lon": 6.56056
       },
       "policyReviewedAt": "2026-12-07"
+    },
+    {
+      "id": "easternijtsjerk-nl-web",
+      "name": "Easternijtsjerk",
+      "rootUrl": "https://easternijtsjerk.nl/",
+      "role": "venue",
+      "enabled": true,
+      "maxPages": 40,
+      "maxDepth": 3,
+      "minDelaySeconds": 0.5,
+      "extractorHint": "ics",
+      "extractorConfig": {
+        "feedUrl": "https://easternijtsjerk.nl/agenda.ics"
+      },
+      "activatedFromCandidate": "easternijtsjerk.nl",
+      "defaultPlace": {
+        "city": "Oosternijkerk",
+        "lat": 53.3786,
+        "lon": 6.0536
+      },
+      "policyReviewedAt": "2026-12-08"
+    },
+    {
+      "id": "stadskanaal-info-web",
+      "name": "Stadskanaal.info",
+      "rootUrl": "https://stadskanaal.info/",
+      "role": "venue",
+      "enabled": true,
+      "maxPages": 40,
+      "maxDepth": 3,
+      "minDelaySeconds": 0.5,
+      "extractorHint": "html_agenda_dutch",
+      "extractorConfig": {
+        "agendaUrl": "https://stadskanaal.info/"
+      },
+      "activatedFromCandidate": "stadskanaal.info",
+      "defaultPlace": {
+        "city": "Stadskanaal",
+        "lat": 52.98947,
+        "lon": 6.9504
+      },
+      "policyReviewedAt": "2026-12-08"
     }
   ]
 }
