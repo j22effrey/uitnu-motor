@@ -209,6 +209,7 @@ def clean_title(value: str | None, city: str | None = None, venue: str | None = 
     # moet nog een naam overblijven. (Dagcontrole 11 november 2026.)
     bare = WEEKDAY_DATE_PREFIX.sub("", rest, count=1)
     rest = bare if len(bare.split()) >= 2 else rest
+    rest = re.sub(r"^\d{4},\s+(?=\d{1,2}[:.]\d{2}\s)", "", rest)   # '2027, 23:59 Zomerfeest 2027': jaartal en tijd vooraf
     untimed = LEADING_TIME.sub("", rest, count=1)
     rest = untimed if len(untimed) >= 3 else rest
     # Een tijd achter de naam ('BEEF 16:00 - 17:05', Jonge Harten): die staat al bij het uitje.
