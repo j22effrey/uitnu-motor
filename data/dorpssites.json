@@ -11336,7 +11336,7 @@
    "gemeente": "Westerwolde",
    "lat": 53.06971,
    "lon": 7.07468,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://wedde.nl/en-gb",
@@ -11348,7 +11348,7 @@
      "url": "http://wedde.com/",
      "adres": "https://wedde.com/",
      "oordeel": "fout",
-     "reden": "niet bereikbaar (URLError)"
+     "reden": "niet bereikbaar (TimeoutError)"
     },
     {
      "url": "http://wedde.org/",
@@ -14169,7 +14169,7 @@
    "gemeente": "Vlagtwedde",
    "lat": 53.0261,
    "lon": 7.1117,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://vlagtwedde.com/",
@@ -14177,10 +14177,10 @@
      "reden": "niet bereikbaar (HTTPError)"
     },
     {
-     "url": "https://vlagtwedde.webnode.page/",
+     "url": "http://vlagtwedde.webnode.page/",
      "adres": "https://vlagtwedde.info/",
      "oordeel": "nee",
-     "reden": "de plaatsnaam staat niet op de pagina"
+     "reden": "foutmelding 410"
     },
     {
      "url": "https://vlagtwedde.net/",
@@ -16491,7 +16491,7 @@
    "gemeente": "Vlagtwedde",
    "lat": 53.0067,
    "lon": 7.1917,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://www.bourtange.nl/",
@@ -17593,7 +17593,7 @@
    "gemeente": "Westerwolde",
    "lat": 52.8815,
    "lon": 7.06543,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://theem.nl/",
@@ -17620,10 +17620,9 @@
      "reden": "robots.txt staat de robot niet toe"
     },
     {
-     "url": "http://www.theem.org/",
-     "adres": "https://www.theem.org/",
-     "oordeel": "fout",
-     "reden": "niet bereikbaar (URLError)"
+     "url": "https://theem.org/",
+     "oordeel": "nee",
+     "reden": "foutmelding 403"
     }
    ]
   },
@@ -18097,7 +18096,7 @@
    "gemeente": "Westerwolde",
    "lat": 52.9464,
    "lon": 7.1514,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://sellingen.nl/",
@@ -18115,9 +18114,10 @@
      "reden": "domeinnaam te koop, geparkeerd of nog leeg"
     },
     {
-     "url": "https://sellingenonline.nl/",
-     "oordeel": "nee",
-     "reden": "domeinnaam te koop, geparkeerd of nog leeg"
+     "url": "http://sellingenonline.nl/",
+     "adres": "https://sellingenonline.nl/",
+     "oordeel": "fout",
+     "reden": "niet bereikbaar (URLError)"
     },
     {
      "url": "http://www.dorpsverenigingsellingen.nlrobots.txt/",
@@ -18136,8 +18136,8 @@
     {
      "url": "http://beleefsellingen.nl/",
      "adres": "https://beleefsellingen.nl/",
-     "oordeel": "nee",
-     "reden": "robots.txt staat de robot niet toe"
+     "oordeel": "fout",
+     "reden": "niet bereikbaar (URLError)"
     }
    ]
   },
@@ -21256,7 +21256,7 @@
    "gemeente": "Emmen",
    "lat": 52.7811,
    "lon": 6.8994,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://gemeente.emmen.nl/",
@@ -21295,8 +21295,8 @@
     {
      "url": "http://onsemmen.nl/",
      "adres": "https://onsemmen.nl/",
-     "oordeel": "nee",
-     "reden": "robots.txt staat de robot niet toe"
+     "oordeel": "fout",
+     "reden": "niet bereikbaar (URLError)"
     },
     {
      "url": "http://inemmen.nl/",
@@ -21307,8 +21307,8 @@
     {
      "url": "https://www.emmenactueel.nl/",
      "adres": "https://emmenactueel.nl/",
-     "oordeel": "dorpssite",
-     "reden": "dorpswoorden (dorpsgemeenschap); dorpen in de buurt (klazienaveen), provincie Drenthe",
+     "oordeel": "twijfel",
+     "reden": "hoort bij deze streek (dorpen in de buurt (barger compascuum, klazienaveen, nieuw dordrecht), provincie Drenthe), maar geen dorpswoorden",
      "titel": "Emmen Actueel | Oog voor wat er speelt in de regio",
      "naam": "Emmen Actueel"
     }
@@ -22946,7 +22946,7 @@
    "gemeente": "",
    "lat": 53.22361,
    "lon": 6.58528,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://oosterpark.nl/",
@@ -23426,7 +23426,7 @@
    "gemeente": "Midden-Groningen",
    "lat": 53.26194,
    "lon": 6.72139,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://blokum.com/",
@@ -23479,7 +23479,7 @@
    "gemeente": "Groningen",
    "lat": 53.20226,
    "lon": 6.59732,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://gideon.nl/",
@@ -23720,7 +23720,7 @@
    "gemeente": "Westerkwartier",
    "lat": 53.22111,
    "lon": 6.42583,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://westerdijk.nl/",
@@ -24043,7 +24043,7 @@
    "gemeente": "Het Hogeland",
    "lat": 53.3183,
    "lon": 6.4533,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://allersmaborg.nl/",
@@ -24164,7 +24164,7 @@
    "gemeente": "Westerkwartier",
    "lat": 53.3025,
    "lon": 6.36056,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://ikum.net/",
@@ -24249,7 +24249,7 @@
    "gemeente": "Groningen",
    "lat": 53.3075,
    "lon": 6.70806,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://hemert.nl/",
@@ -24261,7 +24261,7 @@
      "url": "http://hemert.com/",
      "adres": "https://hemert.com/",
      "oordeel": "fout",
-     "reden": "niet bereikbaar (URLError)"
+     "reden": "niet bereikbaar (TimeoutError)"
     },
     {
      "url": "https://hemert.net/",
@@ -24642,7 +24642,7 @@
    "gemeente": "Loppersum",
    "lat": 53.34139,
    "lon": 6.74222,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://stork.nl/",
@@ -24734,7 +24734,7 @@
    "gemeente": "Westerkwartier",
    "lat": 53.31306,
    "lon": 6.355,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://www.electra.nl/",
@@ -24801,7 +24801,7 @@
    "gemeente": "Westerkwartier",
    "lat": 53.13362,
    "lon": 6.37173,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://oostindie.nl/",
@@ -24939,7 +24939,7 @@
    "gemeente": "Westerkwartier",
    "lat": 53.31278,
    "lon": 6.36139,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://lammerburen.nl/",
@@ -25217,7 +25217,7 @@
    "gemeente": "Westerkwartier",
    "lat": 53.18655,
    "lon": 6.3721,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://traan.nl/",
@@ -25255,7 +25255,7 @@
    "gemeente": "Westerkwartier",
    "lat": 53.29486,
    "lon": 6.29536,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://thoekje.nl/",
@@ -25318,7 +25318,7 @@
    "gemeente": "Groningen",
    "lat": 53.18722,
    "lon": 6.59333,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://sjorshemmen.nlrobots.txt/",
@@ -25437,7 +25437,7 @@
    "gemeente": "Midden-Groningen",
    "lat": 53.17889,
    "lon": 6.85639,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://tveen.nl/",
@@ -25503,7 +25503,7 @@
    "gemeente": "Loppersum",
    "lat": 53.38556,
    "lon": 6.74361,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://honderd.nl/",
@@ -25654,7 +25654,7 @@
    "gemeente": "Het Hogeland",
    "lat": 53.3836,
    "lon": 6.69306,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://zevenhuizen.nl/",
@@ -25745,7 +25745,7 @@
    "gemeente": "Westerkwartier",
    "lat": 53.18655,
    "lon": 6.3721,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://traan.nl/",
@@ -25870,7 +25870,7 @@
    "gemeente": "Midden-Groningen",
    "lat": 53.17583,
    "lon": 6.83028,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://spitsbergen.nl/",
@@ -25927,7 +25927,7 @@
    "gemeente": "Westerkwartier",
    "lat": 53.1975,
    "lon": 6.2314,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://peebos.nl/",
@@ -25957,7 +25957,7 @@
    "gemeente": "",
    "lat": 53.3167,
    "lon": 6.83333,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://oling.nl/en-gb",
@@ -26033,7 +26033,7 @@
    "gemeente": "Het Hogeland",
    "lat": 53.3491,
    "lon": 6.2972,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://panser.nl/nl-nl",
@@ -26050,6 +26050,12 @@
      "url": "https://panser.net/",
      "oordeel": "nee",
      "reden": "verwijst door naar cyberblog.no"
+    },
+    {
+     "url": "http://panser.org/",
+     "adres": "https://panser.org/",
+     "oordeel": "fout",
+     "reden": "niet bereikbaar (RemoteDisconnected)"
     }
    ]
   },
@@ -26202,7 +26208,7 @@
    "gemeente": "Het Hogeland",
    "lat": 53.38134,
    "lon": 6.38782,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://debaat.nl/",
@@ -26224,8 +26230,8 @@
     {
      "url": "http://debaat.net/",
      "adres": "https://debaat.net/",
-     "oordeel": "nee",
-     "reden": "robots.txt staat de robot niet toe"
+     "oordeel": "fout",
+     "reden": "niet bereikbaar (URLError)"
     }
    ]
   },
@@ -26250,7 +26256,7 @@
    "gemeente": "Veendam",
    "lat": 53.06556,
    "lon": 6.91722,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://numerodertien.nl/",
@@ -26416,7 +26422,7 @@
    "gemeente": "Het Hogeland",
    "lat": 53.3986,
    "lon": 6.3931,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://bokum.nl/",
@@ -26578,7 +26584,7 @@
    "gemeente": "Eemsdelta",
    "lat": 53.37412,
    "lon": 6.86613,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://nes.nl/",
@@ -26643,7 +26649,7 @@
    "gemeente": "Het Hogeland",
    "lat": 53.3947,
    "lon": 6.4242,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://broek.nl/",
@@ -26686,7 +26692,7 @@
    "gemeente": "Westerkwartier",
    "lat": 53.2367,
    "lon": 6.2283,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://dorp.com/",
@@ -26703,7 +26709,7 @@
      "url": "http://dorp.net/",
      "adres": "https://dorp.net/",
      "oordeel": "fout",
-     "reden": "niet bereikbaar (URLError)"
+     "reden": "niet bereikbaar (TimeoutError)"
     },
     {
      "url": "http://dorp.org/",
@@ -26725,7 +26731,7 @@
    "gemeente": "Het Hogeland",
    "lat": 53.4353,
    "lon": 6.79611,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://koningsoord.nl/",
@@ -27012,7 +27018,7 @@
    "gemeente": "Midden-Groningen",
    "lat": 53.13333,
    "lon": 6.94694,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://bovenstreek.nl/",
@@ -27109,7 +27115,7 @@
    "gemeente": "Scheemda",
    "lat": 53.12656,
    "lon": 6.96046,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://bovenstreek.nl/",
@@ -27213,7 +27219,7 @@
    "gemeente": "Oldambt",
    "lat": 53.13204,
    "lon": 7.01389,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://bovenstreek.nl/",
@@ -27410,7 +27416,7 @@
    "gemeente": "Aa en Hunze",
    "lat": 53.0258,
    "lon": 6.8361,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://broek.nl/",
@@ -27453,7 +27459,7 @@
    "gemeente": "Westerveld",
    "lat": 52.86898,
    "lon": 6.42746,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://www.voshaar.nlrobots.txt/",
@@ -27513,7 +27519,7 @@
    "gemeente": "Stadskanaal",
    "lat": 53.0366,
    "lon": 7.0643,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://sterenborg.com/",
@@ -27529,7 +27535,7 @@
     {
      "url": "https://sterenborg.net/",
      "oordeel": "nee",
-     "reden": "domeinnaam te koop, geparkeerd of nog leeg"
+     "reden": "de plaatsnaam staat niet op de pagina"
     },
     {
      "url": "http://sterenborg.org/",
@@ -27694,7 +27700,7 @@
    "gemeente": "Midden-Drenthe",
    "lat": 52.92085,
    "lon": 6.53761,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://www.halen.nl/",
@@ -27718,7 +27724,7 @@
      "url": "http://halen.net/",
      "adres": "https://halen.net/",
      "oordeel": "fout",
-     "reden": "niet bereikbaar (URLError)"
+     "reden": "niet bereikbaar (TimeoutError)"
     },
     {
      "url": "http://halen.org/",
@@ -27935,19 +27941,19 @@
    "gemeente": "Bierum",
    "lat": 53.4181,
    "lon": 6.8553,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://polen.nl/",
      "adres": "https://polen.nl/",
      "oordeel": "fout",
-     "reden": "robots.txt niet bereikbaar"
+     "reden": "niet bereikbaar (URLError)"
     },
     {
      "url": "http://polen.com/",
      "adres": "https://polen.com/",
      "oordeel": "fout",
-     "reden": "niet bereikbaar (URLError)"
+     "reden": "niet bereikbaar (TimeoutError)"
     },
     {
      "url": "http://polen.info/",
@@ -28070,7 +28076,7 @@
    "gemeente": "Westerwolde",
    "lat": 52.9858,
    "lon": 7.1561,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://plaggenborg.nl/",
@@ -28161,7 +28167,7 @@
    "gemeente": "Westerwolde",
    "lat": 52.9492,
    "lon": 7.1292,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://overdiep.com/",
@@ -28291,7 +28297,7 @@
    "gemeente": "Westerwolde",
    "lat": 53.09503,
    "lon": 7.15737,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://bovenstreek.nl/",
@@ -28307,7 +28313,7 @@
    "gemeente": "Westerwolde",
    "lat": 53.0908,
    "lon": 7.0528,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://www.hoorn.nl/",
@@ -28316,7 +28322,8 @@
      "reden": "hoort misschien bij een andere plaats: niets op de pagina wijst naar deze streek"
     },
     {
-     "url": "https://hoorn.com/",
+     "url": "http://hoorn.com/",
+     "adres": "https://hoorn.com/",
      "oordeel": "nee",
      "reden": "robots.txt staat de robot niet toe"
     },
@@ -28385,7 +28392,7 @@
    "gemeente": "Hoogeveen",
    "lat": 52.72167,
    "lon": 6.52069,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://www.wijkkrakeel.nlrobots.txt/",
@@ -28537,7 +28544,7 @@
    "gemeente": "Westerwolde",
    "lat": 53.14,
    "lon": 7.1697,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://denham.nl/",
@@ -28580,7 +28587,7 @@
    "gemeente": "Westerwolde",
    "lat": 52.9278,
    "lon": 7.1283,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://www.laude.nl/",
@@ -28657,7 +28664,7 @@
    "gemeente": "Stadskanaal",
    "lat": 53.0175,
    "lon": 7.06,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://barlage.nl/",
@@ -28678,7 +28685,7 @@
     {
      "url": "https://barlage.net/",
      "oordeel": "nee",
-     "reden": "domeinnaam te koop, geparkeerd of nog leeg"
+     "reden": "robots.txt staat de robot niet toe"
     },
     {
      "url": "http://barlage.org/",
@@ -28770,7 +28777,7 @@
    "gemeente": "Westerwolde",
    "lat": 53.0242,
    "lon": 7.1394,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://www.weite.com/",
@@ -28804,7 +28811,7 @@
    "gemeente": "Stadskanaal",
    "lat": 52.94528,
    "lon": 7.00778,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://horsten.nl/",
@@ -38123,7 +38130,7 @@
    "gemeente": "Vlieland",
    "lat": 53.2959,
    "lon": 5.0665,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://oostvlieland.nl/",
@@ -38210,7 +38217,7 @@
    "gemeente": "Emmen",
    "lat": 52.725,
    "lon": 6.9842,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://klazienaveen.nl/",
@@ -38248,7 +38255,7 @@
    "gemeente": "Emmen",
    "lat": 52.7206,
    "lon": 7.0422,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://zwartemeer.nl/",
@@ -38273,7 +38280,7 @@
    "gemeente": "Hardenberg",
    "lat": 52.5931,
    "lon": 6.6639,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://loozen.nl/",
@@ -38455,7 +38462,7 @@
    "gemeente": "Emmen",
    "lat": 52.7125,
    "lon": 6.9258,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://erica.nl/",
@@ -38488,8 +38495,8 @@
     },
     {
      "url": "https://ericaonline.nl/",
-     "oordeel": "twijfel",
-     "reden": "hoort bij deze streek (gemeente Emmen, dorpen in de buurt (emmen, nieuw amsterdam, schoonebeek), provincie Drenthe), maar geen dorpswoorden",
+     "oordeel": "dorpssite",
+     "reden": "dorpswoorden (dorpshuis); gemeente Emmen, dorpen in de buurt (emmen, nieuw amsterdam, schoonebeek), provincie Drenthe",
      "titel": "Nieuws uit Erica: 112, weer, evenementen en afval | ericaonline",
      "naam": "Nieuws uit Erica"
     },
@@ -38521,7 +38528,7 @@
    "gemeente": "Hardenberg",
    "lat": 52.57583,
    "lon": 6.61944,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://www.hardenberg.nl/",
@@ -38725,7 +38732,7 @@
    "gemeente": "Súdwest-Fryslân",
    "lat": 52.8625,
    "lon": 5.3897,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://www.scharl.com/",
@@ -38770,7 +38777,7 @@
    "gemeente": "Súdwest-Fryslân",
    "lat": 53.0293,
    "lon": 5.6332,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://bons.nl/",
@@ -38793,7 +38800,7 @@
      "url": "http://bons.org/",
      "adres": "https://bons.org/",
      "oordeel": "fout",
-     "reden": "niet bereikbaar (URLError)"
+     "reden": "niet bereikbaar (TimeoutError)"
     },
     {
      "url": "http://www.bunswear.comrobots.txt/",
@@ -38803,8 +38810,8 @@
     },
     {
      "url": "https://buns.info/",
-     "oordeel": "nee",
-     "reden": "domeinnaam te koop, geparkeerd of nog leeg"
+     "oordeel": "fout",
+     "reden": "robots.txt niet bereikbaar"
     },
     {
      "url": "https://buns.net/lander",
@@ -38899,7 +38906,7 @@
    "gemeente": "",
    "lat": 53.2583,
    "lon": 4.9558,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://www.vlieland.nl/",
@@ -38914,7 +38921,7 @@
      "reden": "niet bereikbaar (URLError)"
     },
     {
-     "url": "https://vlieland.org/",
+     "url": "https://vlieland.org/nl/",
      "adres": "https://vlieland.info/",
      "oordeel": "nee",
      "reden": "hoort misschien bij een andere plaats: niets op de pagina wijst naar deze streek"
@@ -38991,7 +38998,7 @@
    "gemeente": "De Wolden",
    "lat": 52.62428,
    "lon": 6.39433,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://wildenberg.nl/",
@@ -39008,7 +39015,7 @@
      "url": "http://wildenberg.net/",
      "adres": "https://wildenberg.net/",
      "oordeel": "fout",
-     "reden": "niet bereikbaar (URLError)"
+     "reden": "niet bereikbaar (TimeoutError)"
     },
     {
      "url": "https://wildenberg.org/",
@@ -39139,7 +39146,7 @@
    "gemeente": "Hardenberg",
    "lat": 52.58054,
    "lon": 6.60545,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "http://www.marslandenhypotheek.nl/",
@@ -39238,7 +39245,7 @@
    "gemeente": "Coevorden",
    "lat": 52.67814,
    "lon": 6.74883,
-   "gekekenOp": "2026-11-24",
+   "gekekenOp": "2026-12-08",
    "sites": [
     {
      "url": "https://deloo.nl/",
@@ -39358,5 +39365,5 @@
    ]
   }
  },
- "klaarOp": "2026-12-07"
+ "klaarOp": "2026-12-08"
 }

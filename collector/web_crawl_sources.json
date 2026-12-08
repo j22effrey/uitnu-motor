@@ -17708,6 +17708,27 @@
         "lon": 6.9504
       },
       "policyReviewedAt": "2026-12-08"
+    },
+    {
+      "id": "ericaonline-nl-web",
+      "name": "Nieuws uit Erica",
+      "rootUrl": "https://ericaonline.nl/",
+      "role": "venue",
+      "enabled": true,
+      "maxPages": 40,
+      "maxDepth": 3,
+      "minDelaySeconds": 0.5,
+      "extractorHint": "html_agenda_dutch",
+      "extractorConfig": {
+        "agendaUrl": "https://ericaonline.nl/"
+      },
+      "activatedFromCandidate": "ericaonline.nl",
+      "defaultPlace": {
+        "city": "Erica",
+        "lat": 52.7125,
+        "lon": 6.9258
+      },
+      "policyReviewedAt": "2026-12-08"
     }
   ]
 }
