@@ -973,7 +973,7 @@ def test_dagcontrole_9_december():
                   "Evenementen rond Erica", "Wedstrijdschema", "Opgeven kan nog tot zaterdag", "Het Vlucht Voorwaarts Praathuis"):
         assert not_an_outing(_event(titel)), titel
     for titel in ("Agenda concert Oostwold", "8 december 2026 concert", "Evenementen rond Erica: kerstmarkt",
-                  "Praathuis voorstelling"):
+                  "Praathuis voorstelling", "Agenda \u2013 Kerstconcert", "Evenementen in Groningen festival", "Theater Praathuis"):
         assert not not_an_outing(_event(titel)), titel
     kerk = _event("Enumatil")
     kerk["url"] = "https://www.ngkgrijpskerk.nl/category/eredienst/"
