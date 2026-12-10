@@ -2,6 +2,11 @@
  "uitleg": "Vaste correcties op de indeling, altijd met een reden (vaste regel 3). 'namen' werkt op de titel (kleine letters, zonder accenten, als zoekpatroon) en geldt ook voor volgende jaren. 'uitjes' werkt op het id van één uitje. Een festival is alleen een festival met een groot terrein of meerdere zalen, meerdere podia en vooral verschillende artiesten. Met 'nakijken': true is het een vuistregel; zulke uitjes komen op de twijfellijst (data/v2/twijfel.json) tot iemand ze bevestigt.",
  "namen": [
   {
+   "naam": "^plate fan\\b",
+   "soort": "muziek",
+   "reden": "'Plate fan ...' is Fries voor 'plaat van ...': een muziekvoorstelling, geen eten (plate = bord)."
+  },
+  {
    "naam": "eurosonic|noorderslag|\\besns\\b",
    "soort": "festival",
    "reden": "Showcasefestival met honderden artiesten op tientallen podia in de binnenstad."

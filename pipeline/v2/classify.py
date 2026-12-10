@@ -203,7 +203,7 @@ NOT_AN_OUTING = re.compile(r"\b(eredienst(?:en)?|kerkdienst(?:en)?|zondagsdienst
                            r"|(?:\w*praktijk|apotheek|bibliotheek|balie|kantoor|winkel|dorpshuis|kerk) (?:is )?gesloten"
                            # afgelast of alleen een mededeling: 'GAAT NIET DOOR', 'GEEN frietavond', de inleverdatum van
                            # het dorpskrantje, de milieubus, verkiezingen, wegwerkzaamheden, een verkoop
-                           r"|gaat niet door|geannuleerd|afgelast|vervalt|^geen \w*(?:avond|middag|ochtend)|\w*inleverdatum"
+                           r"|gaat niet door|geannuleerd|afgelast|vervalt|^geen \w*(?:avond|middag|ochtend)|^geen (?:viering|dienst)\b(?!.*(?:concert|optreden|voorstelling|muziek|live|feest|\bwel\b|\bmaar\b|\bkom\b))|\w*inleverdatum"
                            r"|deadline (?:voor |kopij|inleveren|aanmelden|\w*(?:praet|krant|blad|bode|nieuws))"
                            r"|info volgt|milieubus|sortibak|grofvuil|grof (?:tuin)?a?f?val|ophaaldag|\w*verkiezingen|stembureau"
                            r"|\w*lidmaatschap|geef (?:jouw|je|uw) [\w ]{3,30} door|wedstrijdoverzicht|wedstrijdprogramma"
@@ -290,7 +290,7 @@ ADULT_ONLY = re.compile(r"\bnaakt\b|\bnaked\b|\bmen only\b|\bt-?girl|\berot|\bse
 CLUB_SESSION = re.compile(
     r"^(?:(?:ying|yin|hatha|stoel|zwangerschaps|senioren) ?)?yoga|^pilates|^zumba|^fitness|^bootcamp|^spinning"
     r"|^aquarobics|^(?:senioren|ouderen|stoel) ?(?:gym|fit|yoga)|^stoelfit|^gym\b|^badminton|^tafeltennis|^volleybal"
-    r"|^basketbal|^kickboks\w*|^boksen|^judo|^karate|^taekwondo|^picklebal\w*|^pickleball|^koersbal|^damles\b|^kangoeroe ?klup\b|^crea[- ]?(?:groep|club|middag|ochtend|avond)\b|^jeu de boules"
+    r"|^basketbal|^kickboks\w*|^boksen|^judo|^karate|^taekwondo|^picklebal\w*|^pickleball|^koersbal|^damles\b|^oefen ?sessie\b(?!.*(?:open|publiek|concert|optreden))|^kangoeroe ?klup\b|^crea[- ]?(?:groep|club|middag|ochtend|avond)\b|^jeu de boules"
     r"|^petanque|^biljart(?:en)?\b|^biljart- en kaartsoos|^sjoelen|^dammen|^schaken|^bridge\b(?! over\b)|^bridgeclub"
     r"|^klaverjas(?:sen|kompetitie|competitie|avond)?\b|^kaarten\b|^kaartclub|^rummikub|^spelletjes ?(?:middag|avond)"
     r"|^spellen ?(?:middag|avond)|^koffie ?(?:ochtend|inloop|uurtje|drinken|middag)|^(?:vrijdag ?)?(?:middag|avond) ?caf[eé]"
