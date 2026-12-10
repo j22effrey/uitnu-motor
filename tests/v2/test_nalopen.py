@@ -965,3 +965,12 @@ def test_dagcontrole_30_november_kinderworkshops():
         assert classify(_event(titel))["kind"] != "kinderen", titel
     for titel in ("Workshop Koken", "Lezing over het levenstestament", "Concert (12-18 jaar)"):
         assert classify(_event(titel))["kind"] != "kinderen", titel
+
+
+# Dagcontrole 2 december 2026: mededelingen van een dorp (krantbezorging, controle brandblussers, snoeihout inleveren, inspraak).
+def test_dagcontrole_2_december_dorpsmededelingen():
+    for titel in ("Bezorging Dorpsblad De Dreijer later dan normaal", "Controle brandblussers Ewald / Smeding", "inleveren snoeihout voor Paasvuur",
+                  "Denk mee over de toekomst van warmte op Terschelling"):
+        assert not_an_outing(_event(titel)), titel
+    for titel in ("Paasvuur", "Brandweer open dag: brandblussers uitproberen", "Denk mee over de toekomst: avond vol muziek", "Inleveren snoeihout, daarna Paasvuur", "Brandblussers demonstratie", "Dorpsblad presentatie concert"):
+        assert not not_an_outing(_event(titel)), titel
