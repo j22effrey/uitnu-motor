@@ -16466,7 +16466,7 @@
       "name": "Emmen Actueel",
       "rootUrl": "https://www.emmenactueel.nl/",
       "role": "venue",
-      "enabled": true,
+      "enabled": false,
       "maxPages": 40,
       "maxDepth": 3,
       "minDelaySeconds": 0.5,
@@ -16480,7 +16480,8 @@
         "lat": 52.7811,
         "lon": 6.8994
       },
-      "policyReviewedAt": "2026-11-10"
+      "policyReviewedAt": "2026-11-10",
+      "disabledReason": "Emmen Actueel is een nieuwssite (een krant): CLAUDE.md zegt nooit een krant als bron. Naast de evenementenpagina's leverde de bron nieuwsberichten als uitje (8 december 2026: 'Fietser gewond bij aanrijding op Rondweg in Emmen'). Wat er echt te doen is (Reuzenkerstmarkt, Superkerst, kerstmarkt Openlucht museum Ellert en Brammert) zoeken we bij de organisator."
     },
     {
       "id": "steenwijkerwold-eu-web",
