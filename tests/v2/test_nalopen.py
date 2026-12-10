@@ -965,3 +965,14 @@ def test_dagcontrole_30_november_kinderworkshops():
         assert classify(_event(titel))["kind"] != "kinderen", titel
     for titel in ("Workshop Koken", "Lezing over het levenstestament", "Concert (12-18 jaar)"):
         assert classify(_event(titel))["kind"] != "kinderen", titel
+
+
+# Dagcontrole 3 december 2026: info en verhuur zijn geen uitje, kerkelijke dagen als titel, soort van een kerstdiner en Clean Pete.
+def test_dagcontrole_3_december():
+    for titel in ("Definitieve informatie opruimen boorputten NAM bij Ommelanderwijk", "Verhuurd aan Sanquin", "Sneek verrast 365 dagen per jaar!",
+                  "Kaatsers en tennissers verkopen droge worsten", "Brei/haakles", "Palmzondag", "Week van Gebed", "Pinksteren en doopjubilea"):
+        assert not_an_outing(_event(titel)), titel
+    for titel in ("Informatiemarkt: dorpsfeest", "Verhuurd aan het publiek: open dag", "Palmzondag concert", "Pinksteren festival", "Brei/haak workshop met optreden", "Palmzondag optocht", "Week van Gebed concert"):
+        assert not not_an_outing(_event(titel)), titel
+    assert classify(_event("Christmas Dinner by Nayana"), OVERRIDES)["kind"] == "eten"
+    assert classify(_event("Clean Pete – Parelvissers"), OVERRIDES)["kind"] == "theater"
