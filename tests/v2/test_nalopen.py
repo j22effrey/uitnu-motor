@@ -3,7 +3,7 @@ Vier hulpagenten lazen alle 3.024 uitjes; wat geen uitje was, werd een algemene 
 import json
 from pathlib import Path
 
-from pipeline.v2.classify import classify, not_an_outing
+from pipeline.v2.classify import classify, not_an_outing, page_hints
 from pipeline.v2.convert import clean_title
 
 OVERRIDES = json.loads((Path(__file__).parents[2] / "pipeline" / "v2" / "overrides.json").read_text(encoding="utf-8"))
@@ -965,3 +965,24 @@ def test_dagcontrole_30_november_kinderworkshops():
         assert classify(_event(titel))["kind"] != "kinderen", titel
     for titel in ("Workshop Koken", "Lezing over het levenstestament", "Concert (12-18 jaar)"):
         assert classify(_event(titel))["kind"] != "kinderen", titel
+
+
+# Dagcontrole 5 december 2026: kopjes van een agenda, een kerkdienst-pagina met alleen een plaatsnaam, en 'informatie' als hint.
+def test_dagcontrole_5_december():
+    for titel in ("Ook binnenkort in de agenda", "Binnenkort op de agenda", "Upcoming Events", "Kosten en aanmelden", "AANKONDIGING",
+                  "Leden: Gratis Niet-leden: \u20ac6,00 p.p."):
+        assert not_an_outing(_event(titel)), titel
+    for titel in ("Aankondiging nieuw seizoen concert", "Binnenkort op de agenda: Kerstconcert", "Kosten en aanmelden workshop"):
+        assert not not_an_outing(_event(titel)), titel
+    kerk = _event("Enumatil")
+    kerk["url"] = "https://www.ngkgrijpskerk.nl/erediensten/"
+    assert not_an_outing(kerk)
+    kerk["title"] = "Kerstconcert"
+    assert not not_an_outing(kerk)
+    cafe = _event("Hopper")
+    cafe["pageHints"] = {"soort": "lezing", "woord": "informatie"}
+    assert classify(cafe)["kind"] != "lezing"
+    cafe["pageHints"] = {"soort": "lezing", "woord": "cursus"}
+    assert classify(cafe)["kind"] == "lezing"
+    assert page_hints("Informatie: voorlichting over zonnepanelen")["woord"] != "informatie"
+    assert not not_an_outing(_event("Leden: gratis Niet-leden: 6 euro concert"))
