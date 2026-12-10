@@ -973,5 +973,6 @@ def test_dagcontrole_10_december():
                   "Paasvuur Rolde kan opschuiven, maar vergunning wordt zwaar",
                   "Taalondersteuning vrouwengroep", "Wolcaf\u00e9"):
         assert not_an_outing(_event(titel)), titel
-    for titel in ("Wolcaf\u00e9 workshop", "Taalondersteuning concert"):
+    for titel in ("Wolcaf\u00e9 workshop", "Taalondersteuning concert",
+                  "Brandweer demo aanrijding bij Open dag", "Wedstrijd: wie wordt uitgeschakeld door de jury", "Aanrijding op het podium (toneelstuk)"):
         assert not not_an_outing(_event(titel)), titel
