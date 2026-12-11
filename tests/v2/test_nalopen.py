@@ -965,3 +965,29 @@ def test_dagcontrole_30_november_kinderworkshops():
         assert classify(_event(titel))["kind"] != "kinderen", titel
     for titel in ("Workshop Koken", "Lezing over het levenstestament", "Concert (12-18 jaar)"):
         assert classify(_event(titel))["kind"] != "kinderen", titel
+
+
+# Dagcontrole 8 december 2026: weggeefacties en verkoopacties, clubs van de bibliotheek, EHBO-cursus, een cross, een film met 'rock'.
+def test_dagcontrole_8_december():
+    for titel in ("Houtsnippers gratis te halen in het Spannumerbos", "Gratis bloembollen afhalen bij Kruize Bloembollen!", "Kniepertjes verkoop.",
+                  "Steun het zwembad en geniet van heerlijke oliebollen.", "Startbijeenkomst voor de nazorgers",
+                  "Haak en breiclub", "Teken- en schilderclub", "Game Caf\u00e9"):
+        assert not_an_outing(_event(titel)), titel
+    for titel in ("Gratis concert in het park", "Startbijeenkomst festival: open voor publiek", "Game Caf\u00e9 toernooi en feest", "Schilderclub tentoonstelling"):
+        assert not not_an_outing(_event(titel)), titel
+    assert classify(_event("Eerste hulp bij kinderen"))["kind"] == "lezing"
+    assert classify(_event("Annerboscross 2027"))["kind"] == "sport"
+    assert classify(_event("Crossroads concert"))["kind"] != "sport"
+    assert classify(_event("Racing Johnny"), OVERRIDES)["kind"] == "theater"
+    assert classify(_event("Kerstshow Sparkle & Sing"), OVERRIDES)["kind"] == "theater"
+    from pipeline.v2.convert import clean_title
+    assert clean_title("2027, 23:59 Zomerfeest 2027", "Witharen", None) == "Zomerfeest 2027"
+    film = _event("I Play Rocky")
+    film["url"] = "https://forum.nl/nl/agenda/film/i-play-rocky?date=1"
+    assert classify(film)["kind"] == "film"
+    film = _event("Queen Live in concert")
+    film["url"] = "https://forum.nl/nl/agenda/film/queen-live?date=1"
+    assert classify(film)["kind"] != "film"
+    assert classify(_event("Across the Universe"))["kind"] != "sport"
+    assert classify(_event("Motorcross Assen"))["kind"] == "sport"
+    assert not not_an_outing(_event("Gratis ijsje te halen bij Open dag"))
