@@ -965,3 +965,16 @@ def test_dagcontrole_30_november_kinderworkshops():
         assert classify(_event(titel))["kind"] != "kinderen", titel
     for titel in ("Workshop Koken", "Lezing over het levenstestament", "Concert (12-18 jaar)"):
         assert classify(_event(titel))["kind"] != "kinderen", titel
+
+
+# Dagcontrole 9 december 2026: kopjes en pagina's van dorpssites, een kerkdienstrubriek, 'opgeven kan nog'.
+def test_dagcontrole_9_december():
+    for titel in ("\U0001f4e2Bekendmakingen", "Benzineprijs vandaag", "AGENDA \u2013 OOSTWOLD", "8 Dezember 2026", "19 december 2026",
+                  "Evenementen rond Erica", "Wedstrijdschema", "Opgeven kan nog tot zaterdag", "Het Vlucht Voorwaarts Praathuis"):
+        assert not_an_outing(_event(titel)), titel
+    for titel in ("Agenda concert Oostwold", "8 december 2026 concert", "Evenementen rond Erica: kerstmarkt",
+                  "Praathuis voorstelling", "Agenda \u2013 Kerstconcert", "Evenementen in Groningen festival", "Theater Praathuis"):
+        assert not not_an_outing(_event(titel)), titel
+    kerk = _event("Enumatil")
+    kerk["url"] = "https://www.ngkgrijpskerk.nl/category/eredienst/"
+    assert not_an_outing(kerk)
