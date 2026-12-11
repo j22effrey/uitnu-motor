@@ -7140,7 +7140,7 @@
       "name": "AV de Sprinter",
       "rootUrl": "https://www.avdesprinter.nl/",
       "role": "venue",
-      "enabled": true,
+      "enabled": false,
       "maxPages": 40,
       "maxDepth": 3,
       "minDelaySeconds": 0.5,
@@ -7155,7 +7155,8 @@
         "lat": 52.6893881,
         "lon": 6.2032893
       },
-      "policyReviewedAt": "2026-10-13"
+      "policyReviewedAt": "2026-10-13",
+      "disabledReason": "De website (Cloudflare) stuurt de motor sinds 24 november 2026 weg met een 403; bevestigd in de ophaallog van 7 december. We laten de site met rust; opnieuw proberen als de vereniging ons toelaat."
     },
     {
       "id": "dorpshuisdealke-nl-web",
@@ -13774,20 +13775,22 @@
       "enabled": true,
       "extractorHint": "html_cards",
       "extractorConfig": {
-        "endpointUrl": "https://miluk.nl/agenda/",
-        "card": "<div class=\"miluk-card\"",
+        "endpointUrl": "https://miluk.nl/verkoop/",
+        "card": "<article class=\"tt-card",
         "fields": {
-          "title": "<div class=\"miluk-title\"><a [^>]*>(.*?)</a>",
-          "url": "<div class=\"miluk-title\"><a href=\"([^\"]+)\"",
-          "date": "<div class=\"miluk-date\"><span>([^<]+)</span>",
-          "time": "<div class=\"miluk-date\"><span>[^<]+</span><span class=\"miluk-time\">\\s*(\\d{1,2}[:.]\\d\\d)",
-          "genre": "<span class=\"miluk-tag miluk-tag-([a-z]+)\""
+          "title": "<h3><a [^>]*>(.*?)</a>",
+          "url": "<h3><a href=\"([^\"]+)\"",
+          "date": "<ul class=\"tt-dates\">\\s*<li><span>([^<]+)</span>",
+          "time": "<span class=\"tt-times\"><a [^>]*>(\\d{1,2}[:.]\\d\\d)",
+          "genre": "class=\"tt-card tt-([a-z]+)\"",
+          "tags": "<span class=\"tt-tag tt-kind\">([^<]+)</span>"
         },
         "genres": {
           "film": "ScreeningEvent",
           "muziek": "MusicEvent",
           "theater": "TheaterEvent"
-        }
+        },
+        "skipTags": "informatiebijeenkomst"
       },
       "defaultPlace": {
         "venue": "Milûk, Midlumerlaan 24",
@@ -13798,7 +13801,7 @@
       "maxPages": 1,
       "maxDepth": 1,
       "minDelaySeconds": 1,
-      "note": "Cultureel centrum Milûk in Harlingen (stichting; podium, film, middagconcerten 'Taek ontvangt'). Geen robots.txt (404) = welkom. De agenda /agenda/ is een rij kaartjes (miluk-card) met soort, titel en een of meer data; html_cards neemt per kaartje de eerste speeldag (films met meerdere vertoningen komen dus met hun eerste dag). Alleen feiten.",
+      "note": "Cultureel centrum Milûk in Harlingen (eigen website, geen robots.txt: welkom). Het programma staat sinds december 2026 op /verkoop/ (de oude /agenda/ verwijst door): kaartjes met titel, soort (film, muziek, theater), datum en tijd; per kaartje alleen de eerste datum (de volgende voorstellingen van dezelfde titel komen met de volgende ophaalronde). Informatiebijeenkomsten vallen weg. Alleen feiten.",
       "policyReviewedAt": "2026-10-22"
     },
     {
@@ -14060,7 +14063,7 @@
       "name": "Schouwburg De Lawei",
       "rootUrl": "https://www.lawei.nl/",
       "role": "venue",
-      "enabled": true,
+      "enabled": false,
       "extractorHint": "html_cards",
       "extractorConfig": {
         "endpointUrl": "https://www.lawei.nl/agenda",
@@ -14118,8 +14121,9 @@
         "lon": 6.0947
       },
       "kindHint": "theater",
-      "note": "Zelfde platform als De Klinker: kaartjes op /agenda, 9 per pagina, bladeren met ?p54_page=2 (robots.txt staat '?p*_page=' uitdrukkelijk toe). Wachtkamer met cookie (csq_token) is geen blokkade. Crawl-delay 5 seconden. Ook het filmhuis staat in de agenda. Een reeks voorstellingen staat als één kaartje met een periode ('do 22 okt - za 31 okt').",
-      "policyReviewedAt": "2026-10-22"
+      "note": "Zelfde platform als De Klinker: kaartjes op /agenda, 9 per pagina, bladeren met ?p54_page=2 (robots.txt staat '?p*_page=' uitdrukkelijk toe). Wachtkamer met cookie (csq_token) is geen blokkade. Crawl-delay 5 seconden. Ook het filmhuis staat in de agenda. Een reeks voorstellingen staat als één kaartje met een periode ('do 22 okt - za 31 okt'). Sinds 11 november 2026 geeft de site een 403 (geweigerd).",
+      "policyReviewedAt": "2026-10-22",
+      "disabledReason": "De website geeft de motor sinds 11 november 2026 een 403 volgens de ophaallog (laatst bevestigd op 7 december). We laten de site met rust."
     },
     {
       "id": "iduna-nl-web",
