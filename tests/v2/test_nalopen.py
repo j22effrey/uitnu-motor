@@ -965,3 +965,12 @@ def test_dagcontrole_30_november_kinderworkshops():
         assert classify(_event(titel))["kind"] != "kinderen", titel
     for titel in ("Workshop Koken", "Lezing over het levenstestament", "Concert (12-18 jaar)"):
         assert classify(_event(titel))["kind"] != "kinderen", titel
+
+
+# Dagcontrole 11 december 2026: data achter een streepje en een dubbele punt aan het eind van de naam.
+def test_dagcontrole_11_december_titels():
+    from pipeline.v2.convert import clean_title
+    assert clean_title("Kerstmarkt | 12 & 13 december 2026", "Roden", None) == "Kerstmarkt"
+    assert clean_title("Boekpresentatie Maite Vermeulen:", "Ter Apel", None) == "Boekpresentatie Maite Vermeulen"
+    assert clean_title("Kerstmarkt | Roden", "Roden", None) != ""
+    assert clean_title("Workshop: schilderen", "Roden", None) == "Workshop: schilderen"

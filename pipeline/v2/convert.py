@@ -220,6 +220,10 @@ def clean_title(value: str | None, city: str | None = None, venue: str | None = 
     # de tijd staat al bij het uitje. Er moeten nog minstens twee woorden overblijven. (Dagcontrole 14 november 2026.)
     untimed_name = TIME_IN_NAME.sub("", rest)
     rest = untimed_name if len(untimed_name.split()) >= 2 else rest
+    # 'Kerstmarkt | 12 & 13 december 2026': de data staan al bij het uitje; en een dubbele punt aan het eind ('Boekpresentatie X:').
+    dated = re.sub(rf"\s*\|\s*\d{{1,2}}(?:\s*[&-]\s*\d{{1,2}})?\s+(?:{_DATE_MONTHS})(?:\s+\d{{4}})?\s*$", "", rest, flags=re.IGNORECASE)
+    dated = re.sub(r"(?<=\w):\s*$", "", dated)
+    rest = dated if len(dated) >= 3 else rest
     cut = TRAILING_DATE.sub("", TRAILING_CUT.sub("", rest))
     rest = cut if len(cut.split()) >= 2 else rest
     bare = TRAILING_LABEL.sub("", rest)
