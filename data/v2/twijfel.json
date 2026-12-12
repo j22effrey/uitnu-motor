@@ -10,21 +10,31 @@
   ]
  },
  {
-  "id": "evt_ed9f38e18949e0",
-  "title": "Stadslichtfestival Hoogeveen",
-  "kind": "kunst",
-  "reason": "Lichtfestivals zijn routes langs lichtkunst; geen podia met artiesten.",
-  "url": "https://wildro.nl/event/stadslichtfestival-hoogeveen-2026/",
-  "waarom": [
-   "ingedeeld met een vuistregel op naam; nog nakijken of het klopt"
-  ]
- },
- {
   "id": "evt_efb7aeaf3d8e93",
   "title": "Benzineprijs vandaag",
   "kind": "overig",
   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
   "url": "https://ericaonline.nl/benzineprijs-erica/",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
+  "id": "evt_a70853f5ce4a80",
+  "title": "Evenement weergaven navigatie",
+  "kind": "overig",
+  "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
+  "url": "https://www.midwolde.info/kalender/lijst/",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
+  "id": "evt_145eaa2dc5a613",
+  "title": "Frisse blik gezocht voor Appelscha!",
+  "kind": "overig",
+  "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
+  "url": "https://appelscha.frl/frisse-blik-gezocht-voor-appelscha",
   "waarom": [
    "soort niet uit de titel en niet van de organisator zelf"
   ]
@@ -54,7 +64,7 @@
   "title": "Meer in Sneek",
   "kind": "overig",
   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
-  "url": "https://www.sneek.nl/activiteiten/heel-sneek-zingt-kerstliederen-om-20-00-uur/70721",
+  "url": "https://www.sneek.nl/activiteiten/kribjesroute-kerststalwandeling/111084",
   "waarom": [
    "soort niet uit de titel en niet van de organisator zelf"
   ]
@@ -68,6 +78,16 @@
   "waarom": [
    "soort niet uit de titel en niet van de organisator zelf",
    "noemt zich festival, maar zonder bewijs van meerdere podia en artiesten"
+  ]
+ },
+ {
+  "id": "evt_cf998a04ad9827",
+  "title": "Opening De Húskeamer Berltsum",
+  "kind": "overig",
+  "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
+  "url": "https://berlikum.com/opening-de-huskeamer-berltsum/",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
   ]
  },
  {
@@ -121,16 +141,6 @@
   ]
  },
  {
-  "id": "evt_01b2fad0b59bb3",
-  "title": "Park BinDerBij: plantsje!",
-  "kind": "overig",
-  "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
-  "url": "https://nijbeets.frl/evenement/park-binderbij-plantsje",
-  "waarom": [
-   "soort niet uit de titel en niet van de organisator zelf"
-  ]
- },
- {
   "id": "evt_63a498ea1d4f65",
   "title": "Milieudag Maarsstee",
   "kind": "overig",
@@ -151,21 +161,31 @@
   ]
  },
  {
-  "id": "evt_b0a9e05f4aa023_405edf8c705c",
+  "id": "evt_b0a9e05f4aa023",
   "title": "Midwinter in Middelstum",
-  "kind": "theater",
-  "reason": "website kerkfeerwerd.nl",
-  "url": "https://www.kerkfeerwerd.nl/activiteiten",
+  "kind": "muziek",
+  "reason": "website kerkalspodium.nl",
+  "url": "https://kerkalspodium.nl/nl/activiteiten/midwinter-in-middelstum/13859/-/-/-/-/0",
   "waarom": [
    "soort niet uit de titel en niet van de organisator zelf"
   ]
  },
  {
-  "id": "evt_062be39db6b3fe",
-  "title": "Kerst in Sneek",
+  "id": "evt_8ad2c4dd33a2d8",
+  "title": "Midwinter in Middelstum",
   "kind": "overig",
   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
-  "url": "https://www.sneek.nl/uitagenda",
+  "url": "https://www.kerkmidwolde.nl/activiteiten",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
+  "id": "evt_6f8e5ed7b29e51",
+  "title": "Midwinter in Middelstum",
+  "kind": "overig",
+  "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
+  "url": "https://www.kerkuithuizen.nl/activiteiten",
   "waarom": [
    "soort niet uit de titel en niet van de organisator zelf"
   ]
@@ -221,31 +241,11 @@
   ]
  },
  {
-  "id": "evt_b0a9e05f4aa023_221181e3b33e",
-  "title": "Midwinter in Middelstum",
-  "kind": "muziek",
-  "reason": "website kerkalspodium.nl",
-  "url": "https://kerkalspodium.nl/nl/activiteiten/midwinter-in-middelstum/13859/-/-/-/-/0",
-  "waarom": [
-   "soort niet uit de titel en niet van de organisator zelf"
-  ]
- },
- {
-  "id": "evt_8ad2c4dd33a2d8_cdcb70207f14",
-  "title": "Midwinter in Middelstum",
+  "id": "evt_062be39db6b3fe",
+  "title": "Kerst in Sneek",
   "kind": "overig",
   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
-  "url": "https://www.kerkmidwolde.nl/activiteiten",
-  "waarom": [
-   "soort niet uit de titel en niet van de organisator zelf"
-  ]
- },
- {
-  "id": "evt_6f8e5ed7b29e51_192d1b14d724",
-  "title": "Midwinter in Middelstum",
-  "kind": "overig",
-  "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
-  "url": "https://www.kerkuithuizen.nl/activiteiten",
+  "url": "https://www.sneek.nl/uitagenda",
   "waarom": [
    "soort niet uit de titel en niet van de organisator zelf"
   ]
@@ -326,16 +326,6 @@
   "kind": "overig",
   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
   "url": "https://reduzum.com/agenda/?event_id1=61153",
-  "waarom": [
-   "soort niet uit de titel en niet van de organisator zelf"
-  ]
- },
- {
-  "id": "evt_45f8145e9a5993",
-  "title": "Lichtceremonie",
-  "kind": "overig",
-  "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
-  "url": "https://doopsgezindengroningen.nl/",
   "waarom": [
    "soort niet uit de titel en niet van de organisator zelf"
   ]
@@ -645,7 +635,7 @@
   "title": "Organisator",
   "kind": "overig",
   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
-  "url": "https://hooghalen.nu/cdn-cgi/l/email-protection#84f7e1e7f6e1f0e5f6edf7c4e5e0f2e1eae0ebaaeae8",
+  "url": "https://hooghalen.nu/cdn-cgi/l/email-protection#5a293f39283f2e3b2833291a3b3e2c3f343e35743436",
   "waarom": [
    "soort niet uit de titel en niet van de organisator zelf"
   ]
@@ -907,6 +897,16 @@
   "kind": "overig",
   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
   "url": "https://www.veendam.nl/Onderwerpen/Recreatie_sport_en_evenementen/Activiteit_of_evenement_organiseren/Evenementenkalender",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
+  "id": "evt_864bedc2cf92c7",
+  "title": "Een wintersprookje in Bolsward",
+  "kind": "overig",
+  "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
+  "url": "https://www.bolsward.nl/agenda/kerstmarkt-in-de-11-leukste-straatjes/",
   "waarom": [
    "soort niet uit de titel en niet van de organisator zelf"
   ]
@@ -1632,16 +1632,6 @@
   ]
  },
  {
-  "id": "evt_ed2ba0e0d2a899",
-  "title": "Kerstviering",
-  "kind": "overig",
-  "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
-  "url": "https://www.bantega.net/agenda/kerstviering-2026",
-  "waarom": [
-   "soort niet uit de titel en niet van de organisator zelf"
-  ]
- },
- {
   "id": "evt_e995dbbe1abb41",
   "title": "KERST SAMEN VIEREN BIJ PIER'S HIEM",
   "kind": "overig",
@@ -2115,6 +2105,16 @@
   ]
  },
  {
+  "id": "evt_080a60bc9e03eb",
+  "title": "Oaljebollenferkeap by De Tsjerne! 🎆",
+  "kind": "overig",
+  "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
+  "url": "https://easterein.nl/agenda/oaljebollenferkeap-by-de-tsjerne-%f0%9f%8e%86/",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
   "id": "evt_6d533283cdd414",
   "title": "Steun het zwembad en geniet van heerlijke oliebollen.",
   "kind": "overig",
@@ -2340,6 +2340,26 @@
   "kind": "overig",
   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
   "url": "https://forum.nl/nl/agenda/een-introductie-tot-wes-anderson?date=02-01-2027",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
+  "id": "evt_18d05cc7cd339e",
+  "title": "1 evenement, 2",
+  "kind": "overig",
+  "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
+  "url": "https://www.midwolde.info/activiteit/nijjoars-veziede-2027/",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
+  "id": "evt_ab7525a54ee883",
+  "title": "DVM: NIJJOARS VEZIEDE 2027",
+  "kind": "overig",
+  "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
+  "url": "https://www.midwolde.info/activiteit/nijjoars-veziede-2027/",
   "waarom": [
    "soort niet uit de titel en niet van de organisator zelf"
   ]
@@ -4757,26 +4777,6 @@
   "kind": "sport",
   "reason": "zaal TT Circuit Assen",
   "url": "https://www.rszmotorsport.nl/",
-  "waarom": [
-   "soort niet uit de titel en niet van de organisator zelf"
-  ]
- },
- {
-  "id": "evt_acc32bfdcdba61",
-  "title": "DNS Brick Event",
-  "kind": "overig",
-  "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
-  "url": "https://www.debontewever.nl/nl/events/dns-brick-event",
-  "waarom": [
-   "soort niet uit de titel en niet van de organisator zelf"
-  ]
- },
- {
-  "id": "evt_7546169930a87a",
-  "title": "DNS Brick Event",
-  "kind": "overig",
-  "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
-  "url": "https://dnsbricks.nl/",
   "waarom": [
    "soort niet uit de titel en niet van de organisator zelf"
   ]
