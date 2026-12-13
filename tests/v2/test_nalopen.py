@@ -965,3 +965,12 @@ def test_dagcontrole_30_november_kinderworkshops():
         assert classify(_event(titel))["kind"] != "kinderen", titel
     for titel in ("Workshop Koken", "Lezing over het levenstestament", "Concert (12-18 jaar)"):
         assert classify(_event(titel))["kind"] != "kinderen", titel
+
+
+# Dagcontrole 13 december 2026: kalenderkopjes van een dorpssite, een oproep voor vrijwilligers, inspraak ('meedenkmarkt').
+def test_dagcontrole_13_december():
+    for titel in ("Evenement weergaven navigatie", "Evenementen in 12 december 2026", "1 evenement, 20", "1 evenement, 2",
+                  "Frisse blik gezocht voor Appelscha!"):
+        assert not_an_outing(_event(titel)), titel
+    for titel in ("Evenementen in december concert", "Frisse blik gezocht: tentoonstelling", "2 evenementen concert"):
+        assert not not_an_outing(_event(titel)), titel
