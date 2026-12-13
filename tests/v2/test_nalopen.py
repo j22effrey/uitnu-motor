@@ -967,7 +967,7 @@ def test_dagcontrole_30_november_kinderworkshops():
         assert classify(_event(titel))["kind"] != "kinderen", titel
 
 
-# Dagcontrole 13 december 2026: kalenderkopjes van een dorpssite, een oproep voor vrijwilligers, inspraak ('meedenkmarkt').
+# Dagcontrole 13 december 2026: kalenderkopjes van een dorpssite en een oproep voor een frisse blik.
 def test_dagcontrole_13_december():
     for titel in ("Evenement weergaven navigatie", "Evenementen in 12 december 2026", "1 evenement, 20", "1 evenement, 2",
                   "Frisse blik gezocht voor Appelscha!"):
