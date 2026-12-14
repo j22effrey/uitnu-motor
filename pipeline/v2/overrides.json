@@ -2,6 +2,26 @@
  "uitleg": "Vaste correcties op de indeling, altijd met een reden (vaste regel 3). 'namen' werkt op de titel (kleine letters, zonder accenten, als zoekpatroon) en geldt ook voor volgende jaren. 'uitjes' werkt op het id van één uitje. Een festival is alleen een festival met een groot terrein of meerdere zalen, meerdere podia en vooral verschillende artiesten. Met 'nakijken': true is het een vuistregel; zulke uitjes komen op de twijfellijst (data/v2/twijfel.json) tot iemand ze bevestigt.",
  "namen": [
   {
+   "naam": "^bookfolding voor kinderen\\b",
+   "soort": "kinderen",
+   "reden": "Een knutselmiddag voor kinderen in de bibliotheek; de website van de bibliotheek zegt niets over de soort."
+  },
+  {
+   "naam": "^libertas danza\\b",
+   "soort": "theater",
+   "reden": "Libertas Danza is een dansvoorstelling (theater), geen muziek."
+  },
+  {
+   "naam": "^babyschwimmen\\b",
+   "soort": "kinderen",
+   "reden": "Babyzwemmen (Duits) is een activiteit voor baby's en hun ouders: Kinderen en familie."
+  },
+  {
+   "naam": "^quilts van\\b",
+   "soort": "kunst",
+   "reden": "Een tentoonstelling van quilts in de bibliotheek: Kunst en erfgoed, geen lezing."
+  },
+  {
    "naam": "eurosonic|noorderslag|\\besns\\b",
    "soort": "festival",
    "reden": "Showcasefestival met honderden artiesten op tientallen podia in de binnenstad."
