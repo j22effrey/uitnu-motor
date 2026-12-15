@@ -981,3 +981,19 @@ def test_dagcontrole_4_december():
     assert _web_link("https://www.google.com/search?q=iets") is None
     assert _web_link("https://www.google.com/maps/place/x")
     assert _web_link("https://www.sportcentrumdehullen.nl/") == "https://www.sportcentrumdehullen.nl/"
+# Dagcontrole 3 december 2026: info en verhuur zijn geen uitje, kerkelijke dagen als titel, soort van een kerstdiner en Clean Pete.
+def test_dagcontrole_3_december():
+    for titel in ("Definitieve informatie opruimen boorputten NAM bij Ommelanderwijk", "Verhuurd aan Sanquin", "Sneek verrast 365 dagen per jaar!",
+                  "Kaatsers en tennissers verkopen droge worsten", "Brei/haakles", "Palmzondag", "Week van Gebed", "Pinksteren en doopjubilea"):
+        assert not_an_outing(_event(titel)), titel
+    for titel in ("Informatiemarkt: dorpsfeest", "Verhuurd aan het publiek: open dag", "Palmzondag concert", "Pinksteren festival", "Brei/haak workshop met optreden", "Palmzondag optocht", "Week van Gebed concert"):
+        assert not not_an_outing(_event(titel)), titel
+    assert classify(_event("Christmas Dinner by Nayana"), OVERRIDES)["kind"] == "eten"
+    assert classify(_event("Clean Pete – Parelvissers"), OVERRIDES)["kind"] == "theater"
+# Dagcontrole 2 december 2026: mededelingen van een dorp (krantbezorging, controle brandblussers, snoeihout inleveren, inspraak).
+def test_dagcontrole_2_december_dorpsmededelingen():
+    for titel in ("Bezorging Dorpsblad De Dreijer later dan normaal", "Controle brandblussers Ewald / Smeding", "inleveren snoeihout voor Paasvuur",
+                  "Denk mee over de toekomst van warmte op Terschelling"):
+        assert not_an_outing(_event(titel)), titel
+    for titel in ("Paasvuur", "Brandweer open dag: brandblussers uitproberen", "Denk mee over de toekomst: avond vol muziek", "Inleveren snoeihout, daarna Paasvuur", "Brandblussers demonstratie", "Dorpsblad presentatie concert"):
+        assert not not_an_outing(_event(titel)), titel
