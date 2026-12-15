@@ -967,6 +967,14 @@ def test_dagcontrole_30_november_kinderworkshops():
         assert classify(_event(titel))["kind"] != "kinderen", titel
 
 
+# Dagcontrole 7 december 2026: koor-oefensessie, 'Geen viering' en een Friese plaat-titel.
+def test_dagcontrole_7_december():
+    for titel in ("Oefensessie Koor o.l.v. Jan Brens", "Geen Viering", "Geen dienst vanavond"):
+        assert not_an_outing(_event(titel)), titel
+    for titel in ("Oefensessie open voor publiek", "Oefensessie concert", "Oefensessie Open Podium", "Oefensessie van de band met publiek", "Geen vieringen maar een concert",
+                  "Geen dienst? Kom naar het concert", "Geen Dienst maar Kerstconcert", "Geen viering, wel kerstconcert"):
+        assert not not_an_outing(_event(titel)), titel
+    assert classify(_event("Plate fan Freed"), OVERRIDES)["kind"] == "muziek"
 # Dagcontrole 5 december 2026: kopjes van een agenda, een kerkdienst-pagina met alleen een plaatsnaam, en 'informatie' als hint.
 def test_dagcontrole_5_december():
     for titel in ("Ook binnenkort in de agenda", "Binnenkort op de agenda", "Upcoming Events", "Kosten en aanmelden", "AANKONDIGING",
