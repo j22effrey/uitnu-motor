@@ -976,3 +976,10 @@ def test_dagcontrole_3_december():
         assert not not_an_outing(_event(titel)), titel
     assert classify(_event("Christmas Dinner by Nayana"), OVERRIDES)["kind"] == "eten"
     assert classify(_event("Clean Pete – Parelvissers"), OVERRIDES)["kind"] == "theater"
+# Dagcontrole 2 december 2026: mededelingen van een dorp (krantbezorging, controle brandblussers, snoeihout inleveren, inspraak).
+def test_dagcontrole_2_december_dorpsmededelingen():
+    for titel in ("Bezorging Dorpsblad De Dreijer later dan normaal", "Controle brandblussers Ewald / Smeding", "inleveren snoeihout voor Paasvuur",
+                  "Denk mee over de toekomst van warmte op Terschelling"):
+        assert not_an_outing(_event(titel)), titel
+    for titel in ("Paasvuur", "Brandweer open dag: brandblussers uitproberen", "Denk mee over de toekomst: avond vol muziek", "Inleveren snoeihout, daarna Paasvuur", "Brandblussers demonstratie", "Dorpsblad presentatie concert"):
+        assert not not_an_outing(_event(titel)), titel
