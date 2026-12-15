@@ -1095,3 +1095,11 @@ def test_dagcontrole_13_december():
         assert not_an_outing(_event(titel)), titel
     for titel in ("Evenementen in december concert", "Frisse blik gezocht: tentoonstelling", "2 evenementen concert"):
         assert not not_an_outing(_event(titel)), titel
+
+
+# Dagcontrole 14 december 2026: kopje 'Recent', dorpsontbijt en spelletjescafe (vaste dorpsavonden).
+def test_dagcontrole_14_december():
+    for titel in ("Recent", "Dorpsontbijt", "Spelletjes caf\u00e9"):
+        assert not_an_outing(_event(titel)), titel
+    for titel in ("Recent werk expositie", "Dorpsontbijt en markt", "Spelletjes caf\u00e9 toernooi", "Dorpsontbijt met concert"):
+        assert not not_an_outing(_event(titel)), titel
