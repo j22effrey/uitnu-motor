@@ -76,6 +76,9 @@ def _web_link(value) -> str | None:
         link = doubled.group(2)
     if not canonical_url(link) or TICKET_HOSTS.search(_host(link) or ""):
         return None
+    # Een zoekopdracht in een zoekmachine is geen website van de organisator (Dagcontrole 4 december 2026: een Bing-link).
+    if re.search(r"^(?:www\.)?(?:bing\.com|duckduckgo\.com|ecosia\.org)$", _host(link) or "") or re.search(r"^https?://(?:www\.)?google\.[a-z.]+/search", link):
+        return None
     return link
 
 
@@ -209,6 +212,7 @@ def clean_title(value: str | None, city: str | None = None, venue: str | None = 
     # moet nog een naam overblijven. (Dagcontrole 11 november 2026.)
     bare = WEEKDAY_DATE_PREFIX.sub("", rest, count=1)
     rest = bare if len(bare.split()) >= 2 else rest
+    rest = re.sub(r"^\d{4},\s+(?=\d{1,2}[:.]\d{2}\s)", "", rest)   # '2027, 23:59 Zomerfeest 2027': jaartal en tijd vooraf
     untimed = LEADING_TIME.sub("", rest, count=1)
     rest = untimed if len(untimed) >= 3 else rest
     # Een tijd achter de naam ('BEEF 16:00 - 17:05', Jonge Harten): die staat al bij het uitje.
@@ -220,6 +224,10 @@ def clean_title(value: str | None, city: str | None = None, venue: str | None = 
     # de tijd staat al bij het uitje. Er moeten nog minstens twee woorden overblijven. (Dagcontrole 14 november 2026.)
     untimed_name = TIME_IN_NAME.sub("", rest)
     rest = untimed_name if len(untimed_name.split()) >= 2 else rest
+    # 'Kerstmarkt | 12 & 13 december 2026': de data staan al bij het uitje; en een dubbele punt aan het eind ('Boekpresentatie X:').
+    dated = re.sub(rf"\s*\|\s*\d{{1,2}}(?:\s*[&-]\s*\d{{1,2}})?\s+(?:{_DATE_MONTHS})(?:\s+\d{{4}})?\s*$", "", rest, flags=re.IGNORECASE)
+    dated = re.sub(r"(?<=\w):\s*$", "", dated)
+    rest = dated if len(dated) >= 3 else rest
     cut = TRAILING_DATE.sub("", TRAILING_CUT.sub("", rest))
     rest = cut if len(cut.split()) >= 2 else rest
     bare = TRAILING_LABEL.sub("", rest)
