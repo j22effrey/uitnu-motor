@@ -1066,3 +1066,14 @@ def test_dagcontrole_2_december_dorpsmededelingen():
         assert not_an_outing(_event(titel)), titel
     for titel in ("Paasvuur", "Brandweer open dag: brandblussers uitproberen", "Denk mee over de toekomst: avond vol muziek", "Inleveren snoeihout, daarna Paasvuur", "Brandblussers demonstratie", "Dorpsblad presentatie concert"):
         assert not not_an_outing(_event(titel)), titel
+
+
+# Dagcontrole 10 december 2026: nieuwsberichten van dorps- en krantensites (ongeluk, wedstrijdverslag, vergunning), taalondersteuning, Wolcafe.
+def test_dagcontrole_10_december():
+    for titel in ("Fietser gewond bij aanrijding op Rondweg in Emmen", "Akkrum na sterke eerste helft uitgeschakeld door Urk",
+                  "Paasvuur Rolde kan opschuiven, maar vergunning wordt zwaar",
+                  "Taalondersteuning vrouwengroep", "Wolcaf\u00e9"):
+        assert not_an_outing(_event(titel)), titel
+    for titel in ("Wolcaf\u00e9 workshop", "Taalondersteuning concert",
+                  "Brandweer demo aanrijding bij Open dag", "Wedstrijd: wie wordt uitgeschakeld door de jury", "Aanrijding op het podium (toneelstuk)"):
+        assert not not_an_outing(_event(titel)), titel
