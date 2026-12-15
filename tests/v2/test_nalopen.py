@@ -1121,5 +1121,6 @@ def test_dagcontrole_15_december():
                   "Schutjassen", "voetbaltraining jeugd"):
         assert not_an_outing(_event(titel)), titel
     for titel in ("Mahjongtoernooi Oude Draken (NTS)", "Winterpause Festival", "Join the Waitlist concert",
-                  "Kerststukjes verkrijgbaar op de kerstmarkt"):
+                  "Kerststukjes verkrijgbaar op de kerstmarkt", "Clowntraining voor kinderen", "Schutjassen NK", "Mahjong Kampioenschap",
+                  "Beatles tribute - kaarten verkrijgbaar", "Boek over Groningen nu verkrijgbaar - presentatie", "Winterpause: Film Night"):
         assert not not_an_outing(_event(titel)), titel
