@@ -1077,3 +1077,12 @@ def test_dagcontrole_10_december():
     for titel in ("Wolcaf\u00e9 workshop", "Taalondersteuning concert",
                   "Brandweer demo aanrijding bij Open dag", "Wedstrijd: wie wordt uitgeschakeld door de jury", "Aanrijding op het podium (toneelstuk)"):
         assert not not_an_outing(_event(titel)), titel
+
+
+# Dagcontrole 12 december 2026: 'Club' als titel, 'Dit artikel wordt ook geplaatst op ...', bestelmogelijkheid, macrame-cafe.
+def test_dagcontrole_12_december():
+    for titel in ("Club", "Dit artikel wordt ook geplaatst op slim-met-energie.schoonloo.nl", "Laatste bestelmogelijkheid oliebollen ODV",
+                  "Maandelijks Macram\u00e9 Caf\u00e9 bij Bezoekerscentrum Mar & Klif"):
+        assert not_an_outing(_event(titel)), titel
+    for titel in ("Club Nights", "Dit artikel concert", "Bestelmogelijkheid kerstconcert kaarten", "Macram\u00e9 Caf\u00e9 workshop"):
+        assert not not_an_outing(_event(titel)), titel
