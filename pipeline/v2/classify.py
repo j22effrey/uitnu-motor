@@ -203,7 +203,7 @@ NOT_AN_OUTING = re.compile(r"\b(eredienst(?:en)?|kerkdienst(?:en)?|zondagsdienst
                            r"|(?:\w*praktijk|apotheek|bibliotheek|balie|kantoor|winkel|dorpshuis|kerk) (?:is )?gesloten"
                            # afgelast of alleen een mededeling: 'GAAT NIET DOOR', 'GEEN frietavond', de inleverdatum van
                            # het dorpskrantje, de milieubus, verkiezingen, wegwerkzaamheden, een verkoop
-                           r"|gaat niet door|geannuleerd|afgelast|vervalt|^geen \w*(?:avond|middag|ochtend)|\w*inleverdatum"
+                           r"|gaat niet door|geannuleerd|afgelast|vervalt|^geen \w*(?:avond|middag|ochtend)|^geen (?:viering|dienst)\b(?!.*(?:concert|optreden|voorstelling|muziek|live|feest|\bwel\b|\bmaar\b|\bkom\b))|\w*inleverdatum"
                            r"|deadline (?:voor |kopij|inleveren|aanmelden|\w*(?:praet|krant|blad|bode|nieuws))"
                            r"|info volgt|milieubus|sortibak|grofvuil|grof (?:tuin)?a?f?val|ophaaldag|\w*verkiezingen|stembureau"
                            r"|\w*lidmaatschap|geef (?:jouw|je|uw) [\w ]{3,30} door|wedstrijdoverzicht|wedstrijdprogramma"
@@ -290,7 +290,7 @@ ADULT_ONLY = re.compile(r"\bnaakt\b|\bnaked\b|\bmen only\b|\bt-?girl|\berot|\bse
 CLUB_SESSION = re.compile(
     r"^(?:(?:ying|yin|hatha|stoel|zwangerschaps|senioren) ?)?yoga|^pilates|^zumba|^fitness|^bootcamp|^spinning"
     r"|^aquarobics|^(?:senioren|ouderen|stoel) ?(?:gym|fit|yoga)|^stoelfit|^gym\b|^badminton|^tafeltennis|^volleybal"
-    r"|^basketbal|^kickboks\w*|^boksen|^judo|^karate|^taekwondo|^picklebal\w*|^pickleball|^koersbal|^damles\b|^(?:haak|brei|teken|schilder|knutsel|game)\b[\w -]{0,20}(?:club|caf[eé])$|^kangoeroe ?klup\b|^crea[- ]?(?:groep|club|middag|ochtend|avond)\b|^jeu de boules"
+    r"|^basketbal|^kickboks\w*|^boksen|^judo|^karate|^taekwondo|^picklebal\w*|^pickleball|^koersbal|^damles\b|^oefen ?sessie\b(?!.*(?:open|publiek|concert|optreden))|^(?:haak|brei|teken|schilder|knutsel|game)\b[\w -]{0,20}(?:club|caf[eé])$|^kangoeroe ?klup\b|^crea[- ]?(?:groep|club|middag|ochtend|avond)\b|^jeu de boules"
     r"|^petanque|^biljart(?:en)?\b|^biljart- en kaartsoos|^sjoelen|^dammen|^schaken|^bridge\b(?! over\b)|^bridgeclub"
     r"|^klaverjas(?:sen|kompetitie|competitie|avond)?\b|^kaarten\b|^kaartclub|^rummikub|^spelletjes ?(?:middag|avond)"
     r"|^spellen ?(?:middag|avond)|^koffie ?(?:ochtend|inloop|uurtje|drinken|middag)|^(?:vrijdag ?)?(?:middag|avond) ?caf[eé]"
@@ -317,7 +317,7 @@ TEAM_MATCH = re.compile(r"^(?:beker:? )?[\w .'’/&-]+ (?:[a-z]{1,2} ?|jo\d+-|mo
                         r"(?:[a-z]{1,2} ?|jo\d+-|mo\d+-)?\d{1,2}(?:\+\d)?\b")
 # Een vacaturepagina is geen uitje ('Reageren' op kloosterterapel.nl/vacatures/..., dagcontrole 24 november 2026).
 VACANCY_PATH = re.compile(r"/(?:vacatures?|werken-bij|solliciteren)(?:/|$)", re.IGNORECASE)
-NEWS_PATH = re.compile(r"/(?:nieuws|nieuwsberichten?|berichten|author)/", re.IGNORECASE)
+NEWS_PATH = re.compile(r"/(?:nieuws|nieuwsberichten?|berichten|author|nieuws-categorie)/", re.IGNORECASE)
 # De uitslagenpagina van een club ('scfraneker.nl/200/63638/uitslagen/wedstrijd-details/'): een competitiewedstrijd.
 MATCH_PATH = re.compile(r"/uitslagen/(?:[\w-]+/)*wedstrijd-details", re.IGNORECASE)
 # Een spel of sport van de club, ook midden in de naam ('Maatbiljarten Krekt Rekke', 'Darten in dorpshuis
@@ -411,7 +411,7 @@ SENIORS_PUBLIC = re.compile(r"festival|beurs|toerno(?:o|a)i|concert|markt|voorst
 SHOPS_ONLY = re.compile(r"\bkoop(?:zondag|avond)\b")
 # De rubriek in de link zegt het ook: een kerkdienst ('/dienst/arend-kroes/', '?categorie=Kerkdienst') of
 # de activiteiten voor de ouderen van het dorp ('/activiteiten-en-verenigingen/welzijn-ouderen').
-SERVICE_PATH = re.compile(r"/(?:dienst|diensten|kerkdiensten?|vieringen|preekrooster)(?:/|$)|kerkdienst", re.IGNORECASE)
+SERVICE_PATH = re.compile(r"/(?:dienst|diensten|kerkdiensten?|vieringen|preekrooster|erediensten)(?:/|$)|kerkdienst", re.IGNORECASE)
 SENIORS_PATH = re.compile(r"/[\w-]*(?:ouderen|senioren|55-?plus|50-?plus)[\w-]*(?:/|$)", re.IGNORECASE)
 # De pagina van een zaal met de naam van die zaal als titel: dat is de zaal, geen uitje.
 # (Een uitje mét eigen naam dat naar de zaal linkt, blijft gewoon staan.)
@@ -624,7 +624,7 @@ def classify(event: dict, overrides: dict | None = None,
     # (cabaretiers in Winsum, dagcontrole 18 november 2026).
     if section and section[0] == "theater" and page.get("soort") == "lezing":
         return result("theater", "organisator", f"de organisator zet het in de rubriek '{section[1]}' (gaat voor trefwoord '{page.get('woord')}')", 0.65)
-    if page.get("soort") in KINDS and page.get("soort") != "festival":
+    if page.get("soort") in KINDS and page.get("soort") != "festival" and page.get("woord") != "informatie":
         return result(page["soort"], "organisator", f"trefwoord '{page.get('woord')}' op de pagina van de organisator", 0.65)
     if section:
         return result(section[0], "organisator", f"de organisator zet het in de rubriek '{section[1]}'", 0.6)
@@ -673,7 +673,9 @@ def page_hints(text: str) -> dict:
     found = _matches(text)
     for kind in PRIORITY:
         if kind in found:
-            hints = {"soort": kind, "woord": found[kind][0]}
+            # 'informatie' zegt weinig: staat er een ander trefwoord naast, neem dat.
+            woorden = [w for w in found[kind] if w != "informatie"] or found[kind]
+            hints = {"soort": kind, "woord": woorden[0]}
             break
     stages = STAGES.search(text)
     if stages and FESTIVAL.search(text):
@@ -683,7 +685,7 @@ def page_hints(text: str) -> dict:
 
 # Gevonden bij het nalopen van de hele agenda (20 oktober 2026, 3.024 uitjes): menukopjes en knoppen,
 # aanbiedingen, mededelingen, werkgroepen en vrijwilligerswerk, vaste dorps- en clubavonden, computerhulp.
-SWEEP_HEADING = re.compile(r"^\W*(?://\s*\w+|\d+ excursies|alle datums|event info|event gegevens|inbreng [a-z]*dag(?: \d{4})?|(?:(?:zater|zon)dag )?(?:thuis|uit)wedstrijden? [\w .'’-]+: [\w .'’-]+ \d{1,2} tegen [\w .'’-]+ \d{1,2}|alvast (?:iets|wat) ondernemen|links|klus(?:ochtend|dag|middag)|start (?:winter|zomer)seizoen(?: [\d/]+)?|hanze ?hogeschool|waarme h[uú]skeamer|inloopcaf[eé]|open kerk|gft|nieuws(?:berichten)?|dag \d{1,2}|programma \(onder voorbehoud\)|(?:witte donderdag|stille zaterdag|goede vrijdag|eerste paasdag|tweede paasdag|pasen|hemelvaart|pinksteren|gedachteniszondag|bijbelgesprekskring|moderamenbijeenkomst)(?:\W+\d{1,2} (?:januari|februari|maart|april|mei|juni|juli|augustus|september|oktober|november|december)(?: \d{4})?)?|ontdek alle \w+|nu te zien|leste nijs"
+SWEEP_HEADING = re.compile(r"^\W*(?://\s*\w+|(?:ook )?binnenkort (?:in|op) de agenda|upcoming events|kosten en aanmelden|aankondiging|leden: (?!.*(?:concert|voorstelling|workshop|lezing)).*niet-leden: .*|home|palmzondag|pinksteren(?: en doopjubilea)?|week van gebed|world fellowship day|\d+ excursies|alle datums|event info|event gegevens|inbreng [a-z]*dag(?: \d{4})?|(?:(?:zater|zon)dag )?(?:thuis|uit)wedstrijden? [\w .'’-]+: [\w .'’-]+ \d{1,2} tegen [\w .'’-]+ \d{1,2}|alvast (?:iets|wat) ondernemen|links|klus(?:ochtend|dag|middag)|start (?:winter|zomer)seizoen(?: [\d/]+)?|hanze ?hogeschool|waarme h[uú]skeamer|inloopcaf[eé]|open kerk|gft|nieuws(?:berichten)?|dag \d{1,2}|programma \(onder voorbehoud\)|(?:witte donderdag|stille zaterdag|goede vrijdag|eerste paasdag|tweede paasdag|pasen|hemelvaart|pinksteren|gedachteniszondag|bijbelgesprekskring|moderamenbijeenkomst)(?:\W+\d{1,2} (?:januari|februari|maart|april|mei|juni|juli|augustus|september|oktober|november|december)(?: \d{4})?)?|ontdek alle \w+|nu te zien|leste nijs"
                            r"|maandelijkse weergave|tickets en info|uitgevoerde activiteiten|programma ?overzicht(?: \d{4})?"
                            r"|\w+ jaaragenda(?: \d{4})?|(?:\w+ )?(?:dorps?|dorpskracht|activiteiten|evenementen|agenda)\s?kalender (?:\w+/)?(?:januari|februari|maart|april|mei|juni|juli|augustus|september|oktober|november|december)(?:/\w+)?(?: \d{4})?|museum open|save the date|wordt verwacht\W*"
                            r"|in [\w ]+ is altijd wat te doen|agenda \d{1,2} [a-z]+(?: \d{4})?|bestel de serie|doors open .*|\w+ datum|thema: .{1,12}"
@@ -705,7 +707,7 @@ SWEEP_NOT_OUTING = re.compile(
     r"|volgeboekt|uitverkocht)$|\bgebedsavond\b|^bidden voor\b|\bdankdag(?:viering|dienst)?\b(?!.*(?:concert|orgel|muziek|optreden))|^stemmen op\b|^uitzending op\b"
     # Dagcontrole 4 november 2026: een open-deurdienst en Christus Koning (kerk), verkiezingen en de start van de kaartverkoop
     # (mededelingen), een kerstboom plaatsen (vrijwilligerswerk); een testregel van een website staat bij de kopjes.
-    r"|\bopendeurdienst\b|\bmobiele bibliotheek\b|\bkledingdokter\b|^help mee\b(?! met)|\bbladruimen\b|\bgratis (?:\w+ )?(?:te halen|afhalen)\b(?!.*(?:open|dag|concert|workshop|lezing|festival|markt|kaartje))|^kniepertjes verkoop\W*$|^steun het \w+ en geniet\b|^startbijeenkomst\b(?!.*(?:concert|publiek|open|feest))|\bpraat mee over (?:je|jouw|uw|onze|de) (?:leefomgeving|dorp|buurt|wijk|toekomst)|^b ?& ?w\b[\w ]*\bop (?:besite|bezoek)\b|\bzamelt weer in\b|\bzie artikel\b|^vervanging\b.*\w*(?:brug|riolering|verlichting)\b|\bkledingkringloop\b|\beeuwigheidszondag\b|\binloop ?spreek(?:uur|uren)\b|^\d+e advent\b|\bdamensauna\b|\bvoor minima\b|^dor\w*huis open$|\bscootmobiel ?(?:training|cursus|keuring|les)\w*|\bgroot huisbezoek\b|\bnl doet\b|\bsw doet\b|\byoga ?les(?:sen)?\b|\byogales(?:sen)?\b|^\d+[- ]?(?:day|daagse|dagen)\b.*\b\w*(?:trip|reis|spectacle|arrangement)\b|^(?:[4-9]|\d{2})[- ]?(?:daags|day)\b.*\b\w*(?:spectacle|spektakel)\b|^christus,? koning\b|^verkiezing\w*\b|\bkaart(?:verkoop|ferkeap)\b|^kerstboom plaatsen\b"
+    r"|\bopendeurdienst\b|\bmobiele bibliotheek\b|\bkledingdokter\b|^help mee\b(?! met)|\bbladruimen\b|^bezorging dorpsblad\b|\bcontrole brandblussers?\b|^inleveren (?:van )?snoeihout\b(?!.*(?:daarna|feest|markt|optreden|muziek))|^denk mee over (?:de |het )?(?:toekomst|warmte|energie)\b(?!.*(?:concert|workshop|lezing|avond|muziek|optreden|film|expositie))|^definitieve informatie\b|^verhuurd aan\b(?!.*(?:open|publiek|concert|feest|show|optreden))|\bverkopen droge worst|^sneek verrast 365 dagen\b|^brei ?/ ?haak\w*$|^heb jij (?:een )?(?:initiatief|project|(?:goed )?idee)\b[^?]*\?\s*(?:dan (?:horen|laat|meld)\b[^?]*)?$|\bgratis (?:\w+ )?(?:te halen|afhalen)\b(?!.*(?:open|dag|concert|workshop|lezing|festival|markt|kaartje))|^kniepertjes verkoop\W*$|^steun het \w+ en geniet\b|^startbijeenkomst\b(?!.*(?:concert|publiek|open|feest))|\bpraat mee over (?:je|jouw|uw|onze|de) (?:leefomgeving|dorp|buurt|wijk|toekomst)|^b ?& ?w\b[\w ]*\bop (?:besite|bezoek)\b|\bzamelt weer in\b|\bzie artikel\b|^vervanging\b.*\w*(?:brug|riolering|verlichting)\b|\bkledingkringloop\b|\beeuwigheidszondag\b|\binloop ?spreek(?:uur|uren)\b|^\d+e advent\b|\bdamensauna\b|\bvoor minima\b|^dor\w*huis open$|\bscootmobiel ?(?:training|cursus|keuring|les)\w*|\bgroot huisbezoek\b|\bnl doet\b|\bsw doet\b|\byoga ?les(?:sen)?\b|\byogales(?:sen)?\b|^\d+[- ]?(?:day|daagse|dagen)\b.*\b\w*(?:trip|reis|spectacle|arrangement)\b|^(?:[4-9]|\d{2})[- ]?(?:daags|day)\b.*\b\w*(?:spectacle|spektakel)\b|^christus,? koning\b|^verkiezing\w*\b|\bkaart(?:verkoop|ferkeap)\b|^kerstboom plaatsen\b"
     # Dagcontrole 2 november 2026: een bijeenkomst of uitnodiging zonder meer (kerk of dorp), een klimaatdienst, een
     # parochieavond, een plekberaad, een verkoopactie van de club (droge worst, drop)
     # en het ophalen van iets: geen uitje. Staat er een lezing, workshop of voorstelling bij, dan blijft het staan.
