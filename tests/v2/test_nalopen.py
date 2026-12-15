@@ -3,7 +3,7 @@ Vier hulpagenten lazen alle 3.024 uitjes; wat geen uitje was, werd een algemene 
 import json
 from pathlib import Path
 
-from pipeline.v2.classify import classify, not_an_outing
+from pipeline.v2.classify import classify, not_an_outing, page_hints
 from pipeline.v2.convert import clean_title
 
 OVERRIDES = json.loads((Path(__file__).parents[2] / "pipeline" / "v2" / "overrides.json").read_text(encoding="utf-8"))
@@ -965,6 +965,136 @@ def test_dagcontrole_30_november_kinderworkshops():
         assert classify(_event(titel))["kind"] != "kinderen", titel
     for titel in ("Workshop Koken", "Lezing over het levenstestament", "Concert (12-18 jaar)"):
         assert classify(_event(titel))["kind"] != "kinderen", titel
+
+
+# Dagcontrole 11 december 2026: data achter een streepje en een dubbele punt aan het eind van de naam.
+def test_dagcontrole_11_december_titels():
+    from pipeline.v2.convert import clean_title
+    assert clean_title("Kerstmarkt | 12 & 13 december 2026", "Roden", None) == "Kerstmarkt"
+    assert clean_title("Boekpresentatie Maite Vermeulen:", "Ter Apel", None) == "Boekpresentatie Maite Vermeulen"
+    assert clean_title("Kerstmarkt | Roden", "Roden", None) != ""
+    assert clean_title("Workshop: schilderen", "Roden", None) == "Workshop: schilderen"
+# Dagcontrole 9 december 2026: kopjes en pagina's van dorpssites, een kerkdienstrubriek, 'opgeven kan nog'.
+def test_dagcontrole_9_december():
+    for titel in ("\U0001f4e2Bekendmakingen", "Benzineprijs vandaag", "AGENDA \u2013 OOSTWOLD", "8 Dezember 2026", "19 december 2026",
+                  "Evenementen rond Erica", "Wedstrijdschema", "Opgeven kan nog tot zaterdag", "Het Vlucht Voorwaarts Praathuis"):
+        assert not_an_outing(_event(titel)), titel
+    for titel in ("Agenda concert Oostwold", "8 december 2026 concert", "Evenementen rond Erica: kerstmarkt",
+                  "Praathuis voorstelling", "Agenda \u2013 Kerstconcert", "Evenementen in Groningen festival", "Theater Praathuis"):
+        assert not not_an_outing(_event(titel)), titel
+    kerk = _event("Enumatil")
+    kerk["url"] = "https://www.ngkgrijpskerk.nl/category/eredienst/"
+    assert not_an_outing(kerk)
+# Dagcontrole 8 december 2026: weggeefacties en verkoopacties, clubs van de bibliotheek, EHBO-cursus, een cross, een film met 'rock'.
+def test_dagcontrole_8_december():
+    for titel in ("Houtsnippers gratis te halen in het Spannumerbos", "Gratis bloembollen afhalen bij Kruize Bloembollen!", "Kniepertjes verkoop.",
+                  "Steun het zwembad en geniet van heerlijke oliebollen.", "Startbijeenkomst voor de nazorgers",
+                  "Haak en breiclub", "Teken- en schilderclub", "Game Caf\u00e9"):
+        assert not_an_outing(_event(titel)), titel
+    for titel in ("Gratis concert in het park", "Startbijeenkomst festival: open voor publiek", "Game Caf\u00e9 toernooi en feest", "Schilderclub tentoonstelling"):
+        assert not not_an_outing(_event(titel)), titel
+    assert classify(_event("Eerste hulp bij kinderen"))["kind"] == "lezing"
+    assert classify(_event("Annerboscross 2027"))["kind"] == "sport"
+    assert classify(_event("Crossroads concert"))["kind"] != "sport"
+    assert classify(_event("Racing Johnny"), OVERRIDES)["kind"] == "theater"
+    assert classify(_event("Kerstshow Sparkle & Sing"), OVERRIDES)["kind"] == "theater"
+    from pipeline.v2.convert import clean_title
+    assert clean_title("2027, 23:59 Zomerfeest 2027", "Witharen", None) == "Zomerfeest 2027"
+    film = _event("I Play Rocky")
+    film["url"] = "https://forum.nl/nl/agenda/film/i-play-rocky?date=1"
+    assert classify(film)["kind"] == "film"
+    film = _event("Queen Live in concert")
+    film["url"] = "https://forum.nl/nl/agenda/film/queen-live?date=1"
+    assert classify(film)["kind"] != "film"
+    assert classify(_event("Across the Universe"))["kind"] != "sport"
+    assert classify(_event("Motorcross Assen"))["kind"] == "sport"
+    assert not not_an_outing(_event("Gratis ijsje te halen bij Open dag"))
+# Dagcontrole 7 december 2026: koor-oefensessie, 'Geen viering' en een Friese plaat-titel.
+def test_dagcontrole_7_december():
+    for titel in ("Oefensessie Koor o.l.v. Jan Brens", "Geen Viering", "Geen dienst vanavond"):
+        assert not_an_outing(_event(titel)), titel
+    for titel in ("Oefensessie open voor publiek", "Oefensessie concert", "Oefensessie Open Podium", "Oefensessie van de band met publiek", "Geen vieringen maar een concert",
+                  "Geen dienst? Kom naar het concert", "Geen Dienst maar Kerstconcert", "Geen viering, wel kerstconcert"):
+        assert not not_an_outing(_event(titel)), titel
+    assert classify(_event("Plate fan Freed"), OVERRIDES)["kind"] == "muziek"
+# Dagcontrole 5 december 2026: kopjes van een agenda, een kerkdienst-pagina met alleen een plaatsnaam, en 'informatie' als hint.
+def test_dagcontrole_5_december():
+    for titel in ("Ook binnenkort in de agenda", "Binnenkort op de agenda", "Upcoming Events", "Kosten en aanmelden", "AANKONDIGING",
+                  "Leden: Gratis Niet-leden: \u20ac6,00 p.p."):
+        assert not_an_outing(_event(titel)), titel
+    for titel in ("Aankondiging nieuw seizoen concert", "Binnenkort op de agenda: Kerstconcert", "Kosten en aanmelden workshop"):
+        assert not not_an_outing(_event(titel)), titel
+    kerk = _event("Enumatil")
+    kerk["url"] = "https://www.ngkgrijpskerk.nl/erediensten/"
+    assert not_an_outing(kerk)
+    kerk["title"] = "Kerstconcert"
+    assert not not_an_outing(kerk)
+    cafe = _event("Hopper")
+    cafe["pageHints"] = {"soort": "lezing", "woord": "informatie"}
+    assert classify(cafe)["kind"] != "lezing"
+    cafe["pageHints"] = {"soort": "lezing", "woord": "cursus"}
+    assert classify(cafe)["kind"] == "lezing"
+    assert page_hints("Informatie: voorlichting over zonnepanelen")["woord"] != "informatie"
+    assert not not_an_outing(_event("Leden: gratis Niet-leden: 6 euro concert"))
+# Dagcontrole 4 december 2026: 'Home' (menu), nieuwsrubriek, oproep voor ideeen, en een zoekopdracht als link.
+def test_dagcontrole_4_december():
+    from pipeline.v2.convert import _web_link
+    for titel in ("Home", "Heb jij een initiatief, project of een goed idee voor Pride Groningen 2027? Dan horen we graag van je!"):
+        assert not_an_outing(_event(titel)), titel
+    for titel in ("Home sweet home concert", "Heb jij talent? Open podium", "Heb jij een goed idee? Workshop ideeen", "Heb jij een project? Open dag", "Heb jij een initiatief? Pitchavond", "Heb jij een project? Dan is dit je kans: Startersdag Pride"):
+        assert not not_an_outing(_event(titel)), titel
+    nieuws = _event("Metamorfose: Artist-in-Residence geeft onze gevel een nieuwe look")
+    nieuws["url"] = "https://podiumzuidhaege.nl/nieuws-categorie/update/"
+    assert not_an_outing(nieuws)
+    assert _web_link("https://www.bing.com/search?q=zwemmen+met+zinja") is None
+    assert _web_link("https://www.google.com/search?q=iets") is None
+    assert _web_link("https://www.google.com/maps/place/x")
+    assert _web_link("https://www.sportcentrumdehullen.nl/") == "https://www.sportcentrumdehullen.nl/"
+# Dagcontrole 3 december 2026: info en verhuur zijn geen uitje, kerkelijke dagen als titel, soort van een kerstdiner en Clean Pete.
+def test_dagcontrole_3_december():
+    for titel in ("Definitieve informatie opruimen boorputten NAM bij Ommelanderwijk", "Verhuurd aan Sanquin", "Sneek verrast 365 dagen per jaar!",
+                  "Kaatsers en tennissers verkopen droge worsten", "Brei/haakles", "Palmzondag", "Week van Gebed", "Pinksteren en doopjubilea"):
+        assert not_an_outing(_event(titel)), titel
+    for titel in ("Informatiemarkt: dorpsfeest", "Verhuurd aan het publiek: open dag", "Palmzondag concert", "Pinksteren festival", "Brei/haak workshop met optreden", "Palmzondag optocht", "Week van Gebed concert"):
+        assert not not_an_outing(_event(titel)), titel
+    assert classify(_event("Christmas Dinner by Nayana"), OVERRIDES)["kind"] == "eten"
+    assert classify(_event("Clean Pete – Parelvissers"), OVERRIDES)["kind"] == "theater"
+# Dagcontrole 2 december 2026: mededelingen van een dorp (krantbezorging, controle brandblussers, snoeihout inleveren, inspraak).
+def test_dagcontrole_2_december_dorpsmededelingen():
+    for titel in ("Bezorging Dorpsblad De Dreijer later dan normaal", "Controle brandblussers Ewald / Smeding", "inleveren snoeihout voor Paasvuur",
+                  "Denk mee over de toekomst van warmte op Terschelling"):
+        assert not_an_outing(_event(titel)), titel
+    for titel in ("Paasvuur", "Brandweer open dag: brandblussers uitproberen", "Denk mee over de toekomst: avond vol muziek", "Inleveren snoeihout, daarna Paasvuur", "Brandblussers demonstratie", "Dorpsblad presentatie concert"):
+        assert not not_an_outing(_event(titel)), titel
+
+
+# Dagcontrole 10 december 2026: nieuwsberichten van dorps- en krantensites (ongeluk, wedstrijdverslag, vergunning), taalondersteuning, Wolcafe.
+def test_dagcontrole_10_december():
+    for titel in ("Fietser gewond bij aanrijding op Rondweg in Emmen", "Akkrum na sterke eerste helft uitgeschakeld door Urk",
+                  "Paasvuur Rolde kan opschuiven, maar vergunning wordt zwaar",
+                  "Taalondersteuning vrouwengroep", "Wolcaf\u00e9"):
+        assert not_an_outing(_event(titel)), titel
+    for titel in ("Wolcaf\u00e9 workshop", "Taalondersteuning concert",
+                  "Brandweer demo aanrijding bij Open dag", "Wedstrijd: wie wordt uitgeschakeld door de jury", "Aanrijding op het podium (toneelstuk)"):
+        assert not not_an_outing(_event(titel)), titel
+
+
+# Dagcontrole 12 december 2026: 'Club' als titel, 'Dit artikel wordt ook geplaatst op ...', bestelmogelijkheid, macrame-cafe.
+def test_dagcontrole_12_december():
+    for titel in ("Club", "Dit artikel wordt ook geplaatst op slim-met-energie.schoonloo.nl", "Laatste bestelmogelijkheid oliebollen ODV",
+                  "Maandelijks Macram\u00e9 Caf\u00e9 bij Bezoekerscentrum Mar & Klif"):
+        assert not_an_outing(_event(titel)), titel
+    for titel in ("Club Nights", "Dit artikel concert", "Bestelmogelijkheid kerstconcert kaarten", "Macram\u00e9 Caf\u00e9 workshop"):
+        assert not not_an_outing(_event(titel)), titel
+
+
+# Dagcontrole 13 december 2026: kalenderkopjes van een dorpssite en een oproep voor een frisse blik.
+def test_dagcontrole_13_december():
+    for titel in ("Evenement weergaven navigatie", "Evenementen in 12 december 2026", "1 evenement, 20", "1 evenement, 2",
+                  "Frisse blik gezocht voor Appelscha!"):
+        assert not_an_outing(_event(titel)), titel
+    for titel in ("Evenementen in december concert", "Frisse blik gezocht: tentoonstelling", "2 evenementen concert"):
+        assert not not_an_outing(_event(titel)), titel
 
 
 # Dagcontrole 14 december 2026: kopje 'Recent', dorpsontbijt en spelletjescafe (vaste dorpsavonden).
