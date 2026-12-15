@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "policy": {
     "goal": "Eigen first-party crawl-laag zodat UITNU niet afhankelijk is van een externe zoek- of toerisme-API.",
     "rules": [
@@ -17901,6 +17901,212 @@
         "lon": 6.6
       },
       "policyReviewedAt": "2026-12-14"
+    },
+    {
+      "id": "skutsjesilen-nl-web",
+      "name": "SKS skûtsjesilen",
+      "rootUrl": "https://www.skutsjesilen.nl/",
+      "role": "venue",
+      "enabled": true,
+      "maxPages": 40,
+      "maxDepth": 3,
+      "minDelaySeconds": 0.5,
+      "extractorHint": "html_agenda_dutch",
+      "extractorConfig": {
+        "agendaUrl": "https://www.skutsjesilen.nl/"
+      },
+      "activatedFromCandidate": "skutsjesilen.nl",
+      "policyReviewedAt": "2026-12-15"
+    },
+    {
+      "id": "dehimrik-nl-web",
+      "name": "De Himrik",
+      "rootUrl": "http://www.dehimrik.nl/",
+      "role": "venue",
+      "enabled": true,
+      "maxPages": 40,
+      "maxDepth": 3,
+      "minDelaySeconds": 0.5,
+      "extractorHint": "ics",
+      "extractorConfig": {
+        "feedUrl": "https://dehimrik.nl/agenda.ics"
+      },
+      "activatedFromCandidate": "dehimrik.nl",
+      "defaultPlace": {
+        "city": "Hemrik",
+        "lat": 53.0308,
+        "lon": 6.1381
+      },
+      "policyReviewedAt": "2026-12-15"
+    },
+    {
+      "id": "fietselfstedentocht-frl-web",
+      "name": "Fietselfstedentocht",
+      "rootUrl": "https://www.fietselfstedentocht.frl/",
+      "role": "venue",
+      "enabled": true,
+      "maxPages": 40,
+      "maxDepth": 3,
+      "minDelaySeconds": 0.5,
+      "extractorHint": "html_agenda_dutch",
+      "extractorConfig": {
+        "agendaUrl": "https://www.fietselfstedentocht.frl/"
+      },
+      "activatedFromCandidate": "fietselfstedentocht.frl",
+      "kindHint": "kunst",
+      "policyReviewedAt": "2026-12-15"
+    },
+    {
+      "id": "klompenmuseum-nl-web",
+      "name": "Internationaal Klompenmuseum",
+      "rootUrl": "https://klompenmuseum.nl/",
+      "role": "venue",
+      "enabled": true,
+      "maxPages": 40,
+      "maxDepth": 3,
+      "minDelaySeconds": 0.5,
+      "extractorHint": "html_agenda_dutch",
+      "extractorConfig": {
+        "agendaUrl": "https://klompenmuseum.nl/"
+      },
+      "activatedFromCandidate": "klompenmuseum.nl",
+      "defaultPlace": {
+        "venue": "Internationaal Klompenmuseum",
+        "city": "Eelde",
+        "lat": 53.1381587,
+        "lon": 6.5680018
+      },
+      "kindHint": "kunst",
+      "policyReviewedAt": "2026-12-15"
+    },
+    {
+      "id": "museumbelvedere-nl-web",
+      "name": "Museum Belvédère",
+      "rootUrl": "https://www.museumbelvedere.nl/",
+      "role": "venue",
+      "enabled": true,
+      "maxPages": 40,
+      "maxDepth": 3,
+      "minDelaySeconds": 0.5,
+      "extractorHint": "html_agenda_dutch",
+      "extractorConfig": {
+        "agendaUrl": "https://www.museumbelvedere.nl/nl/activiteiten/agenda/"
+      },
+      "activatedFromCandidate": "museumbelvedere.nl",
+      "defaultPlace": {
+        "venue": "Museum Belvédère",
+        "city": "Oranjewoud",
+        "lat": 52.9574348,
+        "lon": 5.9644382
+      },
+      "kindHint": "kunst",
+      "policyReviewedAt": "2026-12-15"
+    },
+    {
+      "id": "museumhindeloopen-nl-web",
+      "name": "Museum Hindeloopen",
+      "rootUrl": "https://www.museumhindeloopen.nl/",
+      "role": "venue",
+      "enabled": true,
+      "maxPages": 40,
+      "maxDepth": 3,
+      "minDelaySeconds": 0.5,
+      "extractorHint": "html_agenda_dutch",
+      "extractorConfig": {
+        "agendaUrl": "https://www.museumhindeloopen.nl/"
+      },
+      "activatedFromCandidate": "museumhindeloopen.nl",
+      "defaultPlace": {
+        "venue": "Museum Hindeloopen",
+        "city": "Hindeloopen",
+        "lat": 52.9433219,
+        "lon": 5.3986723
+      },
+      "kindHint": "kunst",
+      "policyReviewedAt": "2026-12-15"
+    },
+    {
+      "id": "beeldbrengers-nl-web",
+      "name": "Galerie Beeldbrengers",
+      "rootUrl": "https://beeldbrengers.nl/",
+      "role": "venue",
+      "enabled": true,
+      "maxPages": 40,
+      "maxDepth": 3,
+      "minDelaySeconds": 0.5,
+      "extractorHint": "html_agenda_dutch",
+      "extractorConfig": {
+        "agendaUrl": "https://beeldbrengers.nl/"
+      },
+      "activatedFromCandidate": "beeldbrengers.nl",
+      "defaultPlace": {
+        "venue": "Galerie Beeldbrengers",
+        "city": "Emmer-Compascuum",
+        "lat": 52.8102558,
+        "lon": 7.0460975
+      },
+      "kindHint": "kunst",
+      "policyReviewedAt": "2026-12-15"
+    },
+    {
+      "id": "wijkcentrumhetdok-nl-web",
+      "name": "Wijkcentrum Het Dok",
+      "rootUrl": "https://www.wijkcentrumhetdok.nl/",
+      "role": "venue",
+      "enabled": true,
+      "maxPages": 40,
+      "maxDepth": 3,
+      "minDelaySeconds": 0.5,
+      "extractorHint": "html_agenda_dutch",
+      "extractorConfig": {
+        "agendaUrl": "https://www.wijkcentrumhetdok.nl/activiteiten/"
+      },
+      "activatedFromCandidate": "wijkcentrumhetdok.nl",
+      "policyReviewedAt": "2026-12-15"
+    },
+    {
+      "id": "aclosport-nl-web",
+      "name": "Sportcentrum ACLO",
+      "rootUrl": "https://aclosport.nl/",
+      "role": "venue",
+      "enabled": true,
+      "maxPages": 40,
+      "maxDepth": 3,
+      "minDelaySeconds": 0.5,
+      "extractorHint": "jsonld_event",
+      "extractorConfig": {},
+      "activatedFromCandidate": "aclosport.nl",
+      "defaultPlace": {
+        "venue": "Sportcentrum ACLO",
+        "city": "Groningen",
+        "lat": 53.2371275,
+        "lon": 6.5311548
+      },
+      "kindHint": "sport",
+      "policyReviewedAt": "2026-12-15"
+    },
+    {
+      "id": "barger-oosterveld-nl-web",
+      "name": "Sporthal Meerdijk",
+      "rootUrl": "https://www.barger-oosterveld.nl/",
+      "role": "venue",
+      "enabled": true,
+      "maxPages": 40,
+      "maxDepth": 3,
+      "minDelaySeconds": 0.5,
+      "extractorHint": "html_agenda_dutch",
+      "extractorConfig": {
+        "agendaUrl": "https://www.barger-oosterveld.nl/news-/"
+      },
+      "activatedFromCandidate": "barger-oosterveld.nl",
+      "defaultPlace": {
+        "venue": "Sporthal Meerdijk",
+        "city": "Emmen",
+        "lat": 52.7738302,
+        "lon": 6.946063
+      },
+      "kindHint": "sport",
+      "policyReviewedAt": "2026-12-15"
     }
   ]
 }
