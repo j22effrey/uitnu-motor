@@ -1112,3 +1112,15 @@ def test_onderhoud_14_december_twijfellijst():
     for titel, soort in (("Bookfolding voor kinderen - Kerst", "kinderen"), ("Libertas Danza", "theater"),
                          ("Babyschwimmen im Koppke Greetsiel", "kinderen"), ("Quilts van Andrea Schinkel", "kunst")):
         assert classify(_event(titel), OVERRIDES)["kind"] == soort, titel
+
+
+# Dagcontrole 15 december 2026: knoptekst, sluitingsbericht, verkoop, clubspellen (mahjong, schutjassen), een training.
+def test_dagcontrole_15_december():
+    for titel in ("Join the Waitlist", "Weihnachtsurlaub und Winterpause", "Kerststukjes verkrijgbaar in het Ontmoetingshuis",
+                  "Samenwerking Dorpshuis en Rowolop1!", "Mijn overheid: regel je", "Mahjong op Oudjaarsdag", "Kniepertjes Mahjong",
+                  "Schutjassen", "voetbaltraining jeugd"):
+        assert not_an_outing(_event(titel)), titel
+    for titel in ("Mahjongtoernooi Oude Draken (NTS)", "Winterpause Festival", "Join the Waitlist concert",
+                  "Kerststukjes verkrijgbaar op de kerstmarkt", "Clowntraining voor kinderen", "Schutjassen NK", "Mahjong Kampioenschap",
+                  "Beatles tribute - kaarten verkrijgbaar", "Boek over Groningen nu verkrijgbaar - presentatie", "Winterpause: Film Night"):
+        assert not not_an_outing(_event(titel)), titel
