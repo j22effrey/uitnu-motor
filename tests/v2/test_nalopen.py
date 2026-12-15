@@ -1103,3 +1103,12 @@ def test_dagcontrole_14_december():
         assert not_an_outing(_event(titel)), titel
     for titel in ("Recent werk expositie", "Dorpsontbijt en markt", "Spelletjes caf\u00e9 toernooi", "Dorpsontbijt met concert"):
         assert not not_an_outing(_event(titel)), titel
+
+
+# Onderhoud 14 december 2026: twijfellijst (soorten met reden) en het kopje 'Organisator'.
+def test_onderhoud_14_december_twijfellijst():
+    assert not_an_outing(_event("Organisator"))
+    assert not not_an_outing(_event("Organisator Kerstconcert"))
+    for titel, soort in (("Bookfolding voor kinderen - Kerst", "kinderen"), ("Libertas Danza", "theater"),
+                         ("Babyschwimmen im Koppke Greetsiel", "kinderen"), ("Quilts van Andrea Schinkel", "kunst")):
+        assert classify(_event(titel), OVERRIDES)["kind"] == soort, titel

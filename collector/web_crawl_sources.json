@@ -3372,9 +3372,9 @@
       "maxPages": 40,
       "maxDepth": 3,
       "minDelaySeconds": 0.5,
-      "extractorHint": "wordpress_tribe",
+      "extractorHint": "ics",
       "extractorConfig": {
-        "endpointUrl": "https://www.sumar.nl/wp-json/tribe/events/v1/events?page=1&per_page=1"
+        "feedUrl": "https://sumar.nl/agenda.ics"
       },
       "activatedFromCandidate": "sumar.nl",
       "defaultPlace": {
@@ -3382,7 +3382,8 @@
         "lat": 53.1767,
         "lon": 5.9983
       },
-      "policyReviewedAt": "2026-10-12"
+      "policyReviewedAt": "2026-10-12",
+      "note": " Sinds november 2026 geeft de WordPress-agenda-API een 404; de site heeft een eigen agenda met een ics-bestand (/agenda.ics), dat nu gelezen wordt."
     },
     {
       "id": "tenpost-info-web",
@@ -4632,9 +4633,9 @@
       "maxPages": 40,
       "maxDepth": 3,
       "minDelaySeconds": 0.5,
-      "extractorHint": "wordpress_tribe",
+      "extractorHint": "ics",
       "extractorConfig": {
-        "endpointUrl": "https://harich-ruigahuizen.nl/wp-json/tribe/events/v1/events?page=1&per_page=1"
+        "feedUrl": "https://harich-ruigahuizen.nl/agenda.ics"
       },
       "activatedFromCandidate": "harich-ruigahuizen.nl",
       "defaultPlace": {
@@ -4642,7 +4643,8 @@
         "lat": 52.9028,
         "lon": 5.5661
       },
-      "policyReviewedAt": "2026-10-13"
+      "policyReviewedAt": "2026-10-13",
+      "note": " Sinds november 2026 geeft de WordPress-agenda-API een 404; de site heeft een eigen agenda met een ics-bestand (/agenda.ics), dat nu gelezen wordt."
     },
     {
       "id": "heeg-frl-web",
@@ -4906,9 +4908,9 @@
       "maxPages": 40,
       "maxDepth": 3,
       "minDelaySeconds": 0.5,
-      "extractorHint": "wordpress_tribe",
+      "extractorHint": "ics",
       "extractorConfig": {
-        "endpointUrl": "https://tsjom.nl/wp-json/tribe/events/v1/events?page=1&per_page=1"
+        "feedUrl": "https://tsjom.nl/agenda.ics"
       },
       "activatedFromCandidate": "tsjom.nl",
       "defaultPlace": {
@@ -4916,7 +4918,8 @@
         "lat": 53.1578,
         "lon": 5.5644
       },
-      "policyReviewedAt": "2026-10-13"
+      "policyReviewedAt": "2026-10-13",
+      "note": " Sinds november 2026 geeft de WordPress-agenda-API een 404; de site heeft een eigen agenda met een ics-bestand (/agenda.ics), dat nu gelezen wordt."
     },
     {
       "id": "wanneperveen-com-web",

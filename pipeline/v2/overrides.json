@@ -27,6 +27,26 @@
    "reden": "Een kerstshow is een voorstelling; 'wedstrijd' op de pagina van de zaal (danswedstrijd in de agenda) is geen sport."
   },
   {
+   "naam": "^bookfolding voor kinderen\\b",
+   "soort": "kinderen",
+   "reden": "Een knutselmiddag voor kinderen in de bibliotheek; de website van de bibliotheek zegt niets over de soort."
+  },
+  {
+   "naam": "^libertas danza\\b",
+   "soort": "theater",
+   "reden": "Libertas Danza is een dansvoorstelling (theater), geen muziek."
+  },
+  {
+   "naam": "^babyschwimmen\\b",
+   "soort": "kinderen",
+   "reden": "Babyzwemmen (Duits) is een activiteit voor baby's en hun ouders: Kinderen en familie."
+  },
+  {
+   "naam": "^quilts van\\b",
+   "soort": "kunst",
+   "reden": "Een tentoonstelling van quilts in de bibliotheek: Kunst en erfgoed, geen lezing."
+  },
+  {
    "naam": "eurosonic|noorderslag|\\besns\\b",
    "soort": "festival",
    "reden": "Showcasefestival met honderden artiesten op tientallen podia in de binnenstad."
