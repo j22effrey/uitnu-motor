@@ -986,3 +986,33 @@ def test_dagcontrole_5_december():
     assert classify(cafe)["kind"] == "lezing"
     assert page_hints("Informatie: voorlichting over zonnepanelen")["woord"] != "informatie"
     assert not not_an_outing(_event("Leden: gratis Niet-leden: 6 euro concert"))
+# Dagcontrole 4 december 2026: 'Home' (menu), nieuwsrubriek, oproep voor ideeen, en een zoekopdracht als link.
+def test_dagcontrole_4_december():
+    from pipeline.v2.convert import _web_link
+    for titel in ("Home", "Heb jij een initiatief, project of een goed idee voor Pride Groningen 2027? Dan horen we graag van je!"):
+        assert not_an_outing(_event(titel)), titel
+    for titel in ("Home sweet home concert", "Heb jij talent? Open podium", "Heb jij een goed idee? Workshop ideeen", "Heb jij een project? Open dag", "Heb jij een initiatief? Pitchavond", "Heb jij een project? Dan is dit je kans: Startersdag Pride"):
+        assert not not_an_outing(_event(titel)), titel
+    nieuws = _event("Metamorfose: Artist-in-Residence geeft onze gevel een nieuwe look")
+    nieuws["url"] = "https://podiumzuidhaege.nl/nieuws-categorie/update/"
+    assert not_an_outing(nieuws)
+    assert _web_link("https://www.bing.com/search?q=zwemmen+met+zinja") is None
+    assert _web_link("https://www.google.com/search?q=iets") is None
+    assert _web_link("https://www.google.com/maps/place/x")
+    assert _web_link("https://www.sportcentrumdehullen.nl/") == "https://www.sportcentrumdehullen.nl/"
+# Dagcontrole 3 december 2026: info en verhuur zijn geen uitje, kerkelijke dagen als titel, soort van een kerstdiner en Clean Pete.
+def test_dagcontrole_3_december():
+    for titel in ("Definitieve informatie opruimen boorputten NAM bij Ommelanderwijk", "Verhuurd aan Sanquin", "Sneek verrast 365 dagen per jaar!",
+                  "Kaatsers en tennissers verkopen droge worsten", "Brei/haakles", "Palmzondag", "Week van Gebed", "Pinksteren en doopjubilea"):
+        assert not_an_outing(_event(titel)), titel
+    for titel in ("Informatiemarkt: dorpsfeest", "Verhuurd aan het publiek: open dag", "Palmzondag concert", "Pinksteren festival", "Brei/haak workshop met optreden", "Palmzondag optocht", "Week van Gebed concert"):
+        assert not not_an_outing(_event(titel)), titel
+    assert classify(_event("Christmas Dinner by Nayana"), OVERRIDES)["kind"] == "eten"
+    assert classify(_event("Clean Pete – Parelvissers"), OVERRIDES)["kind"] == "theater"
+# Dagcontrole 2 december 2026: mededelingen van een dorp (krantbezorging, controle brandblussers, snoeihout inleveren, inspraak).
+def test_dagcontrole_2_december_dorpsmededelingen():
+    for titel in ("Bezorging Dorpsblad De Dreijer later dan normaal", "Controle brandblussers Ewald / Smeding", "inleveren snoeihout voor Paasvuur",
+                  "Denk mee over de toekomst van warmte op Terschelling"):
+        assert not_an_outing(_event(titel)), titel
+    for titel in ("Paasvuur", "Brandweer open dag: brandblussers uitproberen", "Denk mee over de toekomst: avond vol muziek", "Inleveren snoeihout, daarna Paasvuur", "Brandblussers demonstratie", "Dorpsblad presentatie concert"):
+        assert not not_an_outing(_event(titel)), titel

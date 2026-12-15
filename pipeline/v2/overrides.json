@@ -2,6 +2,16 @@
  "uitleg": "Vaste correcties op de indeling, altijd met een reden (vaste regel 3). 'namen' werkt op de titel (kleine letters, zonder accenten, als zoekpatroon) en geldt ook voor volgende jaren. 'uitjes' werkt op het id van één uitje. Een festival is alleen een festival met een groot terrein of meerdere zalen, meerdere podia en vooral verschillende artiesten. Met 'nakijken': true is het een vuistregel; zulke uitjes komen op de twijfellijst (data/v2/twijfel.json) tot iemand ze bevestigt.",
  "namen": [
   {
+   "naam": "^christmas dinner by\\b",
+   "soort": "eten",
+   "reden": "Een kerstdiner is 'Eten en drinken', ook als de pagina van de organisator (klimhal) over cursussen gaat."
+  },
+  {
+   "naam": "^clean pete(?!.*film)\\b",
+   "soort": "theater",
+   "reden": "Clean Pete is een muziektheatervoorstelling in de schouwburg; 'wijn' op de pagina van de zaal is geen eten."
+  },
+  {
    "naam": "eurosonic|noorderslag|\\besns\\b",
    "soort": "festival",
    "reden": "Showcasefestival met honderden artiesten op tientallen podia in de binnenstad."

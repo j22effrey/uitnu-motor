@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-05",
+  "updated": "2026-12-14",
   "policy": {
     "goal": "Eigen first-party crawl-laag zodat UITNU niet afhankelijk is van een externe zoek- of toerisme-API.",
     "rules": [
@@ -17626,6 +17626,273 @@
       },
       "activatedFromCandidate": "glemmerbeach.nl",
       "policyReviewedAt": "2026-12-05"
+    },
+    {
+      "id": "dorpsbelangen-oostwold-nl-web",
+      "name": "Vereniging Dorpsbelangen Oostwold",
+      "rootUrl": "https://dorpsbelangen-oostwold.nl/",
+      "role": "venue",
+      "enabled": true,
+      "maxPages": 40,
+      "maxDepth": 3,
+      "minDelaySeconds": 0.5,
+      "extractorHint": "html_agenda_dutch",
+      "extractorConfig": {
+        "agendaUrl": "https://dorpsbelangen-oostwold.nl/"
+      },
+      "activatedFromCandidate": "dorpsbelangen-oostwold.nl",
+      "defaultPlace": {
+        "city": "Oostwold",
+        "lat": 53.2025,
+        "lon": 7.0444
+      },
+      "policyReviewedAt": "2026-12-07"
+    },
+    {
+      "id": "assen-nu-web",
+      "name": "Agenda, wijken en uitjes in Assen",
+      "rootUrl": "https://assen.nu/",
+      "role": "venue",
+      "enabled": true,
+      "maxPages": 40,
+      "maxDepth": 3,
+      "minDelaySeconds": 0.5,
+      "extractorHint": "jsonld_event",
+      "extractorConfig": {},
+      "activatedFromCandidate": "assen.nu",
+      "defaultPlace": {
+        "city": "Assen",
+        "lat": 52.99528,
+        "lon": 6.56056
+      },
+      "policyReviewedAt": "2026-12-07"
+    },
+    {
+      "id": "easternijtsjerk-nl-web",
+      "name": "Easternijtsjerk",
+      "rootUrl": "https://easternijtsjerk.nl/",
+      "role": "venue",
+      "enabled": true,
+      "maxPages": 40,
+      "maxDepth": 3,
+      "minDelaySeconds": 0.5,
+      "extractorHint": "ics",
+      "extractorConfig": {
+        "feedUrl": "https://easternijtsjerk.nl/agenda.ics"
+      },
+      "activatedFromCandidate": "easternijtsjerk.nl",
+      "defaultPlace": {
+        "city": "Oosternijkerk",
+        "lat": 53.3786,
+        "lon": 6.0536
+      },
+      "policyReviewedAt": "2026-12-08"
+    },
+    {
+      "id": "stadskanaal-info-web",
+      "name": "Stadskanaal.info",
+      "rootUrl": "https://stadskanaal.info/",
+      "role": "venue",
+      "enabled": true,
+      "maxPages": 40,
+      "maxDepth": 3,
+      "minDelaySeconds": 0.5,
+      "extractorHint": "html_agenda_dutch",
+      "extractorConfig": {
+        "agendaUrl": "https://stadskanaal.info/"
+      },
+      "activatedFromCandidate": "stadskanaal.info",
+      "defaultPlace": {
+        "city": "Stadskanaal",
+        "lat": 52.98947,
+        "lon": 6.9504
+      },
+      "policyReviewedAt": "2026-12-08"
+    },
+    {
+      "id": "ericaonline-nl-web",
+      "name": "Nieuws uit Erica",
+      "rootUrl": "https://ericaonline.nl/",
+      "role": "venue",
+      "enabled": true,
+      "maxPages": 40,
+      "maxDepth": 3,
+      "minDelaySeconds": 0.5,
+      "extractorHint": "html_agenda_dutch",
+      "extractorConfig": {
+        "agendaUrl": "https://ericaonline.nl/"
+      },
+      "activatedFromCandidate": "ericaonline.nl",
+      "defaultPlace": {
+        "city": "Erica",
+        "lat": 52.7125,
+        "lon": 6.9258
+      },
+      "policyReviewedAt": "2026-12-08"
+    },
+    {
+      "id": "benneveld-eu-web",
+      "name": "Benneveld",
+      "rootUrl": "https://benneveld.eu/",
+      "role": "venue",
+      "enabled": true,
+      "maxPages": 40,
+      "maxDepth": 3,
+      "minDelaySeconds": 0.5,
+      "extractorHint": "html_agenda_dutch",
+      "extractorConfig": {
+        "agendaUrl": "https://benneveld.eu/agenda/"
+      },
+      "activatedFromCandidate": "benneveld.eu",
+      "defaultPlace": {
+        "city": "Benneveld",
+        "lat": 52.7781,
+        "lon": 6.7433
+      },
+      "policyReviewedAt": "2026-12-14"
+    },
+    {
+      "id": "donderen-nl-web",
+      "name": "Donderen Drenthe",
+      "rootUrl": "https://www.donderen.nl/",
+      "role": "venue",
+      "enabled": true,
+      "maxPages": 40,
+      "maxDepth": 3,
+      "minDelaySeconds": 0.5,
+      "extractorHint": "html_agenda_dutch",
+      "extractorConfig": {
+        "agendaUrl": "https://www.donderen.nl/"
+      },
+      "activatedFromCandidate": "donderen.nl",
+      "defaultPlace": {
+        "city": "Donderen",
+        "lat": 53.095,
+        "lon": 6.5456
+      },
+      "policyReviewedAt": "2026-12-14"
+    },
+    {
+      "id": "dorpsbelangenscheemda-nl-web",
+      "name": "Dorpsbelangen Scheemda",
+      "rootUrl": "https://dorpsbelangenscheemda.nl/",
+      "role": "venue",
+      "enabled": true,
+      "maxPages": 40,
+      "maxDepth": 3,
+      "minDelaySeconds": 0.5,
+      "extractorHint": "jsonld_event",
+      "extractorConfig": {},
+      "activatedFromCandidate": "dorpsbelangenscheemda.nl",
+      "defaultPlace": {
+        "city": "Scheemda",
+        "lat": 53.16667,
+        "lon": 6.96667
+      },
+      "policyReviewedAt": "2026-12-14"
+    },
+    {
+      "id": "jonkerslan-frl-web",
+      "name": "Jonkersland",
+      "rootUrl": "https://jonkerslan.frl/",
+      "role": "venue",
+      "enabled": true,
+      "maxPages": 40,
+      "maxDepth": 3,
+      "minDelaySeconds": 0.5,
+      "extractorHint": "ics",
+      "extractorConfig": {
+        "feedUrl": "https://jonkerslan.frl/agenda.ics"
+      },
+      "activatedFromCandidate": "jonkerslan.frl",
+      "defaultPlace": {
+        "city": "Jonkersland",
+        "lat": 52.97972,
+        "lon": 6.04111
+      },
+      "policyReviewedAt": "2026-12-14"
+    },
+    {
+      "id": "mantgum-com-web",
+      "name": "✔️Mantgum bijna 700 jaar history",
+      "rootUrl": "https://mantgum.com/",
+      "role": "venue",
+      "enabled": true,
+      "maxPages": 40,
+      "maxDepth": 3,
+      "minDelaySeconds": 0.5,
+      "extractorHint": "ics",
+      "extractorConfig": {
+        "feedUrl": "https://mantgum.com/agenda.ics"
+      },
+      "activatedFromCandidate": "mantgum.com",
+      "defaultPlace": {
+        "city": "Mantgum",
+        "lat": 53.1297,
+        "lon": 5.7197
+      },
+      "policyReviewedAt": "2026-12-14"
+    },
+    {
+      "id": "parkstadveendam-nl-web",
+      "name": "Parkstad Veendam",
+      "rootUrl": "https://www.parkstadveendam.nl/",
+      "role": "venue",
+      "enabled": true,
+      "maxPages": 40,
+      "maxDepth": 3,
+      "minDelaySeconds": 0.5,
+      "extractorHint": "html_agenda_dutch",
+      "extractorConfig": {
+        "agendaUrl": "https://www.parkstadveendam.nl/"
+      },
+      "activatedFromCandidate": "parkstadveendam.nl",
+      "defaultPlace": {
+        "city": "Veendam",
+        "lat": 53.10611,
+        "lon": 6.87194
+      },
+      "policyReviewedAt": "2026-12-14"
+    },
+    {
+      "id": "pesse-com-web",
+      "name": "Pesse, precies goed!",
+      "rootUrl": "https://pesse.com/",
+      "role": "venue",
+      "enabled": true,
+      "maxPages": 40,
+      "maxDepth": 3,
+      "minDelaySeconds": 0.5,
+      "extractorHint": "html_agenda_dutch",
+      "extractorConfig": {
+        "agendaUrl": "https://pesse.com/"
+      },
+      "activatedFromCandidate": "pesse.com",
+      "defaultPlace": {
+        "city": "Pesse",
+        "lat": 52.7717,
+        "lon": 6.4506
+      },
+      "policyReviewedAt": "2026-12-14"
+    },
+    {
+      "id": "stitswerd-nl-web",
+      "name": "Stitswerd",
+      "rootUrl": "https://stitswerd.nl/",
+      "role": "venue",
+      "enabled": true,
+      "maxPages": 40,
+      "maxDepth": 3,
+      "minDelaySeconds": 0.5,
+      "extractorHint": "jsonld_event",
+      "extractorConfig": {},
+      "activatedFromCandidate": "stitswerd.nl",
+      "defaultPlace": {
+        "city": "Stitswerd",
+        "lat": 53.36111,
+        "lon": 6.6
+      },
+      "policyReviewedAt": "2026-12-14"
     }
   ]
 }
