@@ -17,6 +17,16 @@
    "reden": "Clean Pete is een muziektheatervoorstelling in de schouwburg; 'wijn' op de pagina van de zaal is geen eten."
   },
   {
+   "naam": "^racing johnny\\b",
+   "soort": "theater",
+   "reden": "Racing Johnny is een show (muziektheater), geen sport; 'racing' in de naam is geen wedstrijd."
+  },
+  {
+   "naam": "^kerstshow\\b",
+   "soort": "theater",
+   "reden": "Een kerstshow is een voorstelling; 'wedstrijd' op de pagina van de zaal (danswedstrijd in de agenda) is geen sport."
+  },
+  {
    "naam": "eurosonic|noorderslag|\\besns\\b",
    "soort": "festival",
    "reden": "Showcasefestival met honderden artiesten op tientallen podia in de binnenstad."
