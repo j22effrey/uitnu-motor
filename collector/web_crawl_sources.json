@@ -18107,6 +18107,99 @@
       },
       "kindHint": "sport",
       "policyReviewedAt": "2026-12-15"
+    },
+    {
+      "id": "drenthina-nl-web",
+      "name": "VV Drenthina",
+      "rootUrl": "https://www.drenthina.nl/",
+      "role": "venue",
+      "enabled": true,
+      "maxPages": 40,
+      "maxDepth": 3,
+      "minDelaySeconds": 0.5,
+      "extractorHint": "html_agenda_dutch",
+      "extractorConfig": {
+        "agendaUrl": "https://www.drenthina.nl/"
+      },
+      "activatedFromCandidate": "drenthina.nl",
+      "defaultPlace": {
+        "venue": "VV Drenthina",
+        "city": "Emmen",
+        "lat": 52.8018322,
+        "lon": 6.9156154
+      },
+      "kindHint": "sport",
+      "policyReviewedAt": "2026-12-15"
+    },
+    {
+      "id": "pkc83-nl-web",
+      "name": "pkc83.nl",
+      "rootUrl": "https://pkc83.nl/",
+      "role": "venue",
+      "enabled": true,
+      "maxPages": 40,
+      "maxDepth": 3,
+      "minDelaySeconds": 0.5,
+      "extractorHint": "html_agenda_dutch",
+      "extractorConfig": {
+        "agendaUrl": "https://pkc83.nl/"
+      },
+      "activatedFromCandidate": "pkc83.nl",
+      "kindHint": "sport",
+      "policyReviewedAt": "2026-12-15"
+    },
+    {
+      "id": "rcbargeres-nl-web",
+      "name": "Racket Club Bargeres",
+      "rootUrl": "https://rcbargeres.nl/",
+      "role": "venue",
+      "enabled": true,
+      "maxPages": 40,
+      "maxDepth": 3,
+      "minDelaySeconds": 0.5,
+      "extractorHint": "html_agenda_dutch",
+      "extractorConfig": {
+        "agendaUrl": "https://rcbargeres.nl/agenda.html"
+      },
+      "activatedFromCandidate": "rcbargeres.nl",
+      "defaultPlace": {
+        "venue": "Racket Club Bargeres",
+        "city": "Emmen",
+        "lat": 52.7568169,
+        "lon": 6.8861339
+      },
+      "kindHint": "sport",
+      "policyReviewedAt": "2026-12-15"
+    },
+    {
+      "id": "ngkaduard-nl-web",
+      "name": "Ontmoetingskerk",
+      "rootUrl": "https://ngkaduard.nl/",
+      "role": "venue",
+      "enabled": true,
+      "maxPages": 40,
+      "maxDepth": 3,
+      "minDelaySeconds": 0.5,
+      "extractorHint": "html_agenda_dutch",
+      "extractorConfig": {
+        "agendaUrl": "https://ngkaduard.nl/"
+      },
+      "activatedFromCandidate": "ngkaduard.nl",
+      "policyReviewedAt": "2026-12-15"
+    },
+    {
+      "id": "ngkdehoeksteensauwerd-nl-web",
+      "name": "De Hoeksteen",
+      "rootUrl": "https://www.ngkdehoeksteensauwerd.nl/",
+      "role": "venue",
+      "enabled": true,
+      "maxPages": 40,
+      "maxDepth": 3,
+      "minDelaySeconds": 0.5,
+      "extractorHint": "jsonld_event",
+      "extractorConfig": {},
+      "activatedFromCandidate": "ngkdehoeksteensauwerd.nl",
+      "policyReviewedAt": "2026-12-15"
     }
   ]
 }
