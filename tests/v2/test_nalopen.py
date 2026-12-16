@@ -1124,3 +1124,14 @@ def test_dagcontrole_15_december():
                   "Kerststukjes verkrijgbaar op de kerstmarkt", "Clowntraining voor kinderen", "Schutjassen NK", "Mahjong Kampioenschap",
                   "Beatles tribute - kaarten verkrijgbaar", "Boek over Groningen nu verkrijgbaar - presentatie", "Winterpause: Film Night"):
         assert not not_an_outing(_event(titel)), titel
+
+
+# Dagcontrole 16 december 2026: nieuwsupdate, inspraak ('Denk mee over'), en een voorleeslink (ReadSpeaker) is geen website.
+def test_dagcontrole_16_december():
+    from pipeline.v2.convert import _web_link
+    for titel in ("Update: Herontwikkeling De Trime", "Denk mee over de locatieprofielen voor evenementen op Terschelling"):
+        assert not_an_outing(_event(titel)), titel
+    for titel in ("Denk mee over muziek: concert", "Update: concert in de kerk", "Update: Nieuwjaarsduik gaat door", "Update: Sinterklaasintocht", "Update: Lichtjesavond", "Denk mee over kunst: expositie"):
+        assert not not_an_outing(_event(titel)), titel
+    assert _web_link("https://app-eu.readspeaker.com/cgi-bin/rsent?customerid=1&url=https%3A%2F%2Fdorp.nl") is None
+    assert _web_link("https://www.dorp.nl/agenda") == "https://www.dorp.nl/agenda"
