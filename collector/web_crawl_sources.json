@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "policy": {
     "goal": "Eigen first-party crawl-laag zodat UITNU niet afhankelijk is van een externe zoek- of toerisme-API.",
     "rules": [
@@ -18200,6 +18200,44 @@
       "extractorConfig": {},
       "activatedFromCandidate": "ngkdehoeksteensauwerd.nl",
       "policyReviewedAt": "2026-12-15"
+    },
+    {
+      "id": "unie-abc-nl-web",
+      "name": "De Ontmoeting",
+      "rootUrl": "https://unie-abc.nl/",
+      "role": "venue",
+      "enabled": true,
+      "maxPages": 40,
+      "maxDepth": 3,
+      "minDelaySeconds": 0.5,
+      "extractorHint": "html_agenda_dutch",
+      "extractorConfig": {
+        "agendaUrl": "https://unie-abc.nl/?view=article&id=960:baptistengemeente-workum-de-ontmoeting"
+      },
+      "activatedFromCandidate": "unie-abc.nl",
+      "policyReviewedAt": "2026-12-16"
+    },
+    {
+      "id": "hetbrouwdok-nl-web",
+      "name": "Het Proefdok",
+      "rootUrl": "https://hetbrouwdok.nl/",
+      "role": "venue",
+      "enabled": true,
+      "maxPages": 40,
+      "maxDepth": 3,
+      "minDelaySeconds": 0.5,
+      "extractorHint": "html_agenda_dutch",
+      "extractorConfig": {
+        "agendaUrl": "https://hetbrouwdok.nl/events/"
+      },
+      "activatedFromCandidate": "hetbrouwdok.nl",
+      "defaultPlace": {
+        "venue": "Het Proefdok",
+        "city": "Harlingen",
+        "lat": 53.171272,
+        "lon": 5.4127177
+      },
+      "policyReviewedAt": "2026-12-16"
     }
   ]
 }
