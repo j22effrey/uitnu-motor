@@ -20359,7 +20359,7 @@
    "url": null
   },
   "plek:fixy groningen|groningen": {
-   "checkedAt": "2026-10-15",
+   "checkedAt": "2026-12-17",
    "url": null
   },
   "plek:fixy|groningen": {
@@ -21362,6 +21362,10 @@
   },
   "plek:huisartsenpraktijk bakkeveen|bakkeveen": {
    "checkedAt": "2026-10-13",
+   "url": null
+  },
+  "plek:huisartsenpraktijk de hoek|nij beets": {
+   "checkedAt": "2026-12-17",
    "url": null
   },
   "plek:huiskamercafe swarte jantsje|blija": {
@@ -24495,6 +24499,10 @@
    "checkedAt": "2026-12-11",
    "url": null
   },
+  "plek:suwald camperplaats|suwald": {
+   "checkedAt": "2026-12-17",
+   "url": null
+  },
   "plek:szdrnzll|wergea": {
    "checkedAt": "2026-12-13",
    "url": null
@@ -27337,6 +27345,15 @@
    "image": "https://mijnbuurtassen.nl/images/Aanhaken%20Assen-Oost%20knuffel.jpg",
    "via": "schema.org"
   },
+  "https://assen.nu/de/evenementen/bingoavond-voor-jong-oud-08c096": {
+   "checkedAt": "2026-12-17",
+   "hints": {
+    "soort": "feest",
+    "woord": "bingo"
+   },
+   "image": "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/bda339d3-2bf5-4924-93e4-97f9c7399356/id-preview-5be7fa83--8af0d2b2-3436-41ee-9d4e-860c31777d42.lovable.app-1781041428478.png",
+   "via": "og:image"
+  },
   "https://assen.nu/de/evenementen/darten-18-7b9060": {
    "checkedAt": "2026-12-16",
    "hints": {
@@ -27435,6 +27452,15 @@
    "checkedAt": "2026-12-16",
    "image": "https://mijnbuurtassen.nl/images/Aanhaken%20Assen-Oost%20knuffel.jpg",
    "via": "schema.org"
+  },
+  "https://assen.nu/en/evenementen/bingoavond-voor-jong-oud-08c096": {
+   "checkedAt": "2026-12-17",
+   "hints": {
+    "soort": "feest",
+    "woord": "bingo"
+   },
+   "image": "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/bda339d3-2bf5-4924-93e4-97f9c7399356/id-preview-5be7fa83--8af0d2b2-3436-41ee-9d4e-860c31777d42.lovable.app-1781041428478.png",
+   "via": "og:image"
   },
   "https://assen.nu/en/evenementen/darten-18-7b9060": {
    "checkedAt": "2026-12-16",
@@ -29465,6 +29491,16 @@
    "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/bitgum/branding/h30YtIbWxJGaHtMcN6L3p5yk9ogP8GkMnOsXTqqa.jpg",
    "via": "og:image"
   },
+  "https://bitgum.nl/evenement/koersbal-38": {
+   "checkedAt": "2026-12-17",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/bitgum/branding/h30YtIbWxJGaHtMcN6L3p5yk9ogP8GkMnOsXTqqa.jpg",
+   "via": "og:image"
+  },
+  "https://bitgum.nl/evenement/koersbal-39": {
+   "checkedAt": "2026-12-17",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/bitgum/branding/h30YtIbWxJGaHtMcN6L3p5yk9ogP8GkMnOsXTqqa.jpg",
+   "via": "og:image"
+  },
   "https://bitgum.nl/evenement/mfa-overleg": {
    "checkedAt": "2026-11-09",
    "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/bitgum/branding/h30YtIbWxJGaHtMcN6L3p5yk9ogP8GkMnOsXTqqa.jpg",
@@ -29481,11 +29517,6 @@
     "soort": "natuur",
     "woord": "landgoed"
    },
-   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/bitgum/branding/h30YtIbWxJGaHtMcN6L3p5yk9ogP8GkMnOsXTqqa.jpg",
-   "via": "og:image"
-  },
-  "https://bitgum.nl/evenement/soos-138": {
-   "checkedAt": "2026-11-09",
    "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/bitgum/branding/h30YtIbWxJGaHtMcN6L3p5yk9ogP8GkMnOsXTqqa.jpg",
    "via": "og:image"
   },
@@ -29521,11 +29552,6 @@
     "woord": "kampioen"
    },
    "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/blija/library/variants/XonsDDsBshEzxc71yfLagFBacgnNzi9NmiMIimVY-l.webp",
-   "via": "og:image"
-  },
-  "https://blije.frl/evenement/op-weg-naar-bethlehem-kerstwandeltocht-volg-het-licht": {
-   "checkedAt": "2026-11-17",
-   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/blija/library/variants/zif6U1d3RX3UjgdUz3ebFJ24EcnTLl7zhhyaGXVZ-l.webp",
    "via": "og:image"
   },
   "https://blije.frl/evenement/spoarfeest-2027": {
@@ -29802,7 +29828,7 @@
    "via": null
   },
   "https://bmf.op-shop.nl/9814/filosofische-wandelingen/20-03-2027": {
-   "checkedAt": "2026-12-11",
+   "checkedAt": "2026-12-17",
    "hints": {
     "soort": "natuur",
     "woord": "wandel"
@@ -31750,6 +31776,11 @@
    "image": null,
    "via": null
   },
+  "https://buurtcentrumtuinpad.nl/activiteit_of_cursus/eetcafe-vlamboyant/": {
+   "checkedAt": "2026-12-17",
+   "image": null,
+   "via": null
+  },
   "https://buurtcentrumtuinpad.nl/activiteit_of_cursus/forro-van-groningen/": {
    "checkedAt": "2026-12-03",
    "image": null,
@@ -32180,7 +32211,7 @@
    "via": null
   },
   "https://dbieb.op-shop.nl/10988/jij-bent-je-dna/11-03-2027": {
-   "checkedAt": "2026-12-11",
+   "checkedAt": "2026-12-17",
    "hints": {
     "soort": "lezing",
     "woord": "lezing"
@@ -33722,6 +33753,15 @@
    "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/de-knipe/library/variants/rAakblvVyaz6dTQuGjWnAKVLDhcmvjDS3b1N0S9F-l.webp",
    "via": "og:image"
   },
+  "https://deknipe.frl/evenement/spellenmiddagen-in-cafe-de-knyp-2027-03-14": {
+   "checkedAt": "2026-12-17",
+   "hints": {
+    "soort": "feest",
+    "woord": "spellen"
+   },
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/de-knipe/library/variants/rAakblvVyaz6dTQuGjWnAKVLDhcmvjDS3b1N0S9F-l.webp",
+   "via": "og:image"
+  },
   "https://deknipe.frl/evenement/trekker-ljochtjestocht-vrijdag-18-december": {
    "checkedAt": "2026-12-15",
    "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/de-knipe/library/variants/68LglGGNRXiYWMecZ7ynHIoHkzsBXPoYUXowdtZp-l.webp",
@@ -34334,6 +34374,16 @@
     "woord": "theater"
    },
    "image": "https://media.denieuwekolk.nl/019e07ef-919e-7d72-9d3e-053426bd3a56/staatsopera-van-stara-zagora-bulgarije-het-zwanenmeer-onbekend-campagnebeeld-3?crop=3552%2C2131%2C0%2C42&scale=1920&optimizer=image",
+   "type": "TheaterEvent",
+   "via": "schema.org"
+  },
+  "https://denieuwekolk.nl/theater/agenda/inleiding-ivgi-greben-10046521": {
+   "checkedAt": "2026-12-17",
+   "hints": {
+    "soort": "film",
+    "woord": "bioscoop"
+   },
+   "image": "https://media.denieuwekolk.nl/019bdc12-810a-7438-8fdd-8fdd0bd1539d/inleiding-675x1000-02?crop=2592%2C1555%2C0%2C1142&scale=1920&optimizer=image",
    "type": "TheaterEvent",
    "via": "schema.org"
   },
@@ -38794,11 +38844,6 @@
    "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/easthim-nijesyl/featured/variants/HQNXmWpXBwU1xGxTaZhG70YuCuliJuLdSDe6x6zH-l.webp",
    "via": "og:image"
   },
-  "https://easthim.nl/evenement/breiclub-23-2026-12-17": {
-   "checkedAt": "2026-11-09",
-   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/easthim-nijesyl/featured/variants/wGn9LU0ubaokuenkwBTHGdex82OIpInDSzDGQtk2-l.webp",
-   "via": "og:image"
-  },
   "https://easthim.nl/evenement/breiclub-23-2026-12-24": {
    "checkedAt": "2026-11-09",
    "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/easthim-nijesyl/featured/variants/wGn9LU0ubaokuenkwBTHGdex82OIpInDSzDGQtk2-l.webp",
@@ -38837,11 +38882,6 @@
   "https://easthim.nl/evenement/pilates-29-2026-12-18": {
    "checkedAt": "2026-11-09",
    "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/easthim-nijesyl/featured/variants/D7gCNwb03K7nHnhvTyZrYxhmWOB2EzOF8kGPWVsw-l.webp",
-   "via": "og:image"
-  },
-  "https://easthim.nl/evenement/tafeltennis-30-2026-12-17": {
-   "checkedAt": "2026-11-09",
-   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/easthim-nijesyl/featured/variants/c9BQJEFSVFIs82JkZrhSXoFdCKWFhndsoq0N6JsT-l.webp",
    "via": "og:image"
   },
   "https://easthim.nl/evenement/tafeltennis-30-2026-12-24": {
@@ -38960,7 +39000,7 @@
    "tijdelijk": true
   },
   "https://elfstedenhal.frl/agenda/chris-laheij-bokaal-kunstrijden/": {
-   "checkedAt": "2026-12-11",
+   "checkedAt": "2026-12-17",
    "image": null,
    "tijdelijk": true
   },
@@ -39043,12 +39083,12 @@
    "tijdelijk": true
   },
   "https://elfstedenhal.frl/agenda/nk-shorttrack-junioren-3/": {
-   "checkedAt": "2026-12-12",
+   "checkedAt": "2026-12-17",
    "image": null,
    "tijdelijk": true
   },
   "https://elfstedenhal.frl/agenda/nk-shorttrack-junioren-4/": {
-   "checkedAt": "2026-12-10",
+   "checkedAt": "2026-12-17",
    "image": null,
    "tijdelijk": true
   },
@@ -40504,6 +40544,15 @@
    "image": null,
    "via": null
   },
+  "https://engelstede.nl/event/presentatie-noorder-muziekinstituut/": {
+   "checkedAt": "2026-12-17",
+   "hints": {
+    "soort": "lezing",
+    "woord": "presentatie"
+   },
+   "image": "https://engelstede.nl/wp-content/uploads/2024/10/Noorder-Muziek-Instituut-1-e1729197152960-optimized.jpg",
+   "via": "og:image"
+  },
   "https://engelstede.nl/event/randy-hansen/": {
    "checkedAt": "2026-11-14",
    "hints": {
@@ -40850,7 +40899,7 @@
    "via": null
   },
   "https://facet-emmen.op-shop.nl/9464/bijbelverhalen-als-literatuur/09-03-2027": {
-   "checkedAt": "2026-12-11",
+   "checkedAt": "2026-12-17",
    "hints": {
     "soort": "lezing",
     "woord": "lezing"
@@ -40860,7 +40909,7 @@
    "via": null
   },
   "https://facet-emmen.op-shop.nl/9465/bijbelverhalen-als-literatuur/11-03-2027": {
-   "checkedAt": "2026-12-11",
+   "checkedAt": "2026-12-17",
    "hints": {
     "soort": "lezing",
     "woord": "lezing"
@@ -40970,7 +41019,7 @@
    "via": null
   },
   "https://facet-emmen.op-shop.nl/9621/lezing-hans-schuman-een-beknopte-geschiedenis-van-de-britse-tuinkunst/11-03-2027": {
-   "checkedAt": "2026-12-11",
+   "checkedAt": "2026-12-17",
    "hints": {
     "soort": "lezing",
     "woord": "lezing"
@@ -41369,6 +41418,16 @@
    "image": null,
    "via": null
   },
+  "https://fixy.club/events/esns-unofficial-afterparty-16-01-2027": {
+   "checkedAt": "2026-12-17",
+   "hints": {
+    "soort": "feest",
+    "woord": "disco"
+   },
+   "image": "https://a.storyblok.com/f/286043840377434/1280x720/a43e1a43ea/event-flyer.JPG",
+   "type": "MusicEvent",
+   "via": "schema.org"
+  },
   "https://fixy.club/events/fixy-clubnight-12-12-2026": {
    "checkedAt": "2026-12-08",
    "hints": {
@@ -41497,7 +41556,7 @@
    "tijdelijk": true
   },
   "https://forms.gle/WLtTTPBnjF9k7PMH9": {
-   "checkedAt": "2026-12-11",
+   "checkedAt": "2026-12-17",
    "image": null,
    "tijdelijk": true
   },
@@ -41834,6 +41893,11 @@
    "image": "https://static.forum.nl/cache/domoticagrunn.24987/domoticagrunn-s1920x1080.jpg",
    "via": "og:image"
   },
+  "https://forum.nl/nl/agenda/double-dutch-3?date=13-02-2027": {
+   "checkedAt": "2026-12-17",
+   "image": "https://static.forum.nl/cache/double-dutch-3.29567/double-dutch-3-s1920x1080.jpg",
+   "via": "og:image"
+  },
   "https://forum.nl/nl/agenda/een-introductie-tot-wes-anderson?date=02-01-2027": {
    "checkedAt": "2026-12-01",
    "image": "https://static.forum.nl/cache/een-introductie-tot-wes-anderson.29442/een-introductie-tot-wes-anderson-s1920x1080.jpg",
@@ -42116,12 +42180,6 @@
    "via": "schema.org"
   },
   "https://forum.nl/nl/agenda/film/classics-fanny-and-alexander?date=03-01-2027": {
-   "checkedAt": "2026-11-17",
-   "image": "https://static.forum.nl/cache/29316.29316/29316.jpg",
-   "type": "ScreeningEvent",
-   "via": "schema.org"
-  },
-  "https://forum.nl/nl/agenda/film/classics-fanny-and-alexander?date=17-12-2026": {
    "checkedAt": "2026-11-17",
    "image": "https://static.forum.nl/cache/29316.29316/29316.jpg",
    "type": "ScreeningEvent",
@@ -45001,6 +45059,12 @@
    "type": "ScreeningEvent",
    "via": "schema.org"
   },
+  "https://forum.nl/nl/agenda/framed-x-kaboom-anime-liz-and-the-bluebird?date=21-03-2027": {
+   "checkedAt": "2026-12-17",
+   "image": "https://static.forum.nl/cache/29533.29533/29533.jpg",
+   "type": "ScreeningEvent",
+   "via": "schema.org"
+  },
   "https://forum.nl/nl/agenda/frank-westerman-alfabet-van-de-onsterfelijkheid?date=14-02-2027": {
    "checkedAt": "2026-11-10",
    "image": "https://static.forum.nl/cache/frank-westerman-alfabet-van-de-onsterfelijkheid.29208/frank-westerman-alfabet-van-de-onsterfelijkheid-s1920x1080.png",
@@ -45636,6 +45700,12 @@
    "type": "ScreeningEvent",
    "via": "schema.org"
   },
+  "https://forum.nl/nl/agenda/rehearsals-for-a-revolution?date=29-01-2027": {
+   "checkedAt": "2026-12-17",
+   "image": "https://static.forum.nl/cache/28692.28692/28692.png",
+   "type": "ScreeningEvent",
+   "via": "schema.org"
+  },
   "https://forum.nl/nl/agenda/repair-cafe-kids-2027?date=09-06-2027": {
    "checkedAt": "2026-11-15",
    "image": "https://static.forum.nl/cache/repair-cafe-kids-2027-6.20577/repair-cafe-kids-2027-6-s1920x1080.jpg",
@@ -45901,11 +45971,6 @@
    "image": "https://static.forum.nl/cache/storyworld.17364/storyworld-s1920x1080.jpg",
    "via": "og:image"
   },
-  "https://forum.nl/nl/agenda/storyworld?date=17-12-2026": {
-   "checkedAt": "2026-11-01",
-   "image": "https://static.forum.nl/cache/storyworld.17364/storyworld-s1920x1080.jpg",
-   "via": "og:image"
-  },
   "https://forum.nl/nl/agenda/storyworld?date=18-02-2027": {
    "checkedAt": "2026-12-04",
    "image": "https://static.forum.nl/cache/storyworld.17364/storyworld-s1920x1080.jpg",
@@ -46126,6 +46191,11 @@
    "image": "https://static.forum.nl/cache/de-toekomst-van-europa.18855/de-toekomst-van-europa-s1920x1080.jpg",
    "via": "og:image"
   },
+  "https://forum.nl/nl/agenda/talks-events/debat-provinciale-statenverkiezingen?date=15-03-2027": {
+   "checkedAt": "2026-12-17",
+   "image": "https://static.forum.nl/cache/debat-provinciale-statenverkiezingen.29557/debat-provinciale-statenverkiezingen-s1920x1080.jpg",
+   "via": "og:image"
+  },
   "https://forum.nl/nl/agenda/talks-events/fashion-repair?date=07-01-2027": {
    "checkedAt": "2026-11-04",
    "image": "https://static.forum.nl/cache/fashion-repair.23843/fashion-repair-s1920x1080.jpg",
@@ -46269,11 +46339,6 @@
   "https://forum.nl/nl/agenda/voorleeshalfuurtje-2027?date=27-01-2027": {
    "checkedAt": "2026-11-17",
    "image": "https://static.forum.nl/cache/voorleeshalfuurtje-2027-2.4726/voorleeshalfuurtje-2027-2-s1920x1080.jpg",
-   "via": "og:image"
-  },
-  "https://forum.nl/nl/agenda/voorleeshalfuurtje?date=17-12-2026": {
-   "checkedAt": "2026-11-01",
-   "image": "https://static.forum.nl/cache/voorleeshalfuurtje-2.4726/voorleeshalfuurtje-2-s1920x1080.jpg",
    "via": "og:image"
   },
   "https://forum.nl/nl/agenda/walk-in-smartlab?date=02-01-2027": {
@@ -47085,6 +47150,15 @@
     "woord": "film"
    },
    "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/gauw/library/variants/CmdBzX7JjSc64cNcFBP5U25XhaiRQApsF4M8uwlQ-l.webp",
+   "via": "og:image"
+  },
+  "https://gauw.frl/evenement/filmweekend-januari-2027": {
+   "checkedAt": "2026-12-17",
+   "hints": {
+    "soort": "film",
+    "woord": "film"
+   },
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/gauw/library/variants/doJluBjqiflqipxuJJQJxKxgAmkIwJTiFN9Sy7Yr-l.webp",
    "via": "og:image"
   },
   "https://gauw.frl/evenement/italiaanse-filmmarathon-met-italiaanse-maaltijd": {
@@ -49167,6 +49241,15 @@
    "image": "https://grou.nl/wp-content/uploads/2026/12/Scherm­afbeelding-2026-12-08-om-20.48.13.png",
    "via": "schema.org"
   },
+  "https://grou.nl/agenda/hulde/": {
+   "checkedAt": "2026-12-17",
+   "hints": {
+    "soort": "theater",
+    "woord": "teater"
+   },
+   "image": null,
+   "via": null
+  },
   "https://grou.nl/agenda/just-for-fun-kerstconcert/": {
    "checkedAt": "2026-12-16",
    "hints": {
@@ -49389,6 +49472,11 @@
   "https://harich-ruigahuizen.nl/evenement/oliebollenactie-kc-harich": {
    "checkedAt": "2026-12-15",
    "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/harich-ruigahuizen/library/variants/o7QYpZksCuy5sa216M2nyBjrQg8wbpvGbitwuKyh-l.webp",
+   "via": "og:image"
+  },
+  "https://harich-ruigahuizen.nl/evenement/optreden-gerbrich-van-dekken": {
+   "checkedAt": "2026-12-17",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/harich-ruigahuizen/featured/variants/L6OrE2wZOCJrfTSiIQKiJczCNOORHBnK2NKMi84X-m.webp",
    "via": "og:image"
   },
   "https://harmonie.nl/agenda/101-dalmatiers/52939": {
@@ -52091,6 +52179,15 @@
    "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/ijlst/library/variants/DQptGZgp3WN51KdypzrpSIhEz2QdUa6TlsT87TJM-m.webp",
    "via": "og:image"
   },
+  "https://ijlst.frl/evenement/fries-cohen-collectief-doopsgezinde-kerk": {
+   "checkedAt": "2026-12-17",
+   "hints": {
+    "soort": "muziek",
+    "woord": "muzika"
+   },
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/ijlst/library/variants/2Bhofhy12D337eNplAxBzB6CrLXMsZ4G5v6NZEzI-l.webp",
+   "via": "og:image"
+  },
   "https://ijlst.frl/evenement/inloopconcert-vocal-group-drylts-op-woensdagavond-16-december-2026": {
    "checkedAt": "2026-12-11",
    "hints": {
@@ -54690,6 +54787,15 @@
    "image": "https://mijnbuurtje.imgix.net/2610/5be89920-c87f-11f1-988a-0b8f8153cb26.jpg?h=283&w=425&s=1bea14a83d142ae87bd4796d1bfbb8f3",
    "via": "og:image"
   },
+  "https://levendigmusselkanaal.nl/agenda/153587/2027-02-01/bouw-mee-aan-onze-foto-expositie": {
+   "checkedAt": "2026-12-17",
+   "hints": {
+    "soort": "kunst",
+    "woord": "expositie"
+   },
+   "image": "https://mijnbuurtje.imgix.net/2610/5be89920-c87f-11f1-988a-0b8f8153cb26.jpg?h=283&w=425&s=1bea14a83d142ae87bd4796d1bfbb8f3",
+   "via": "og:image"
+  },
   "https://levendigmusselkanaal.nl/agenda/153805/2026-11-27/gezellige-vrijdagavond-in-de-huiskamer": {
    "checkedAt": "2026-11-21",
    "image": "https://mijnbuurtje.imgix.net/2610/85c49a90-cb16-11f1-8bc6-f593ec0b2bc1.jpg?h=1200&w=1200&s=31b638ef1681a7f3ce1b855db594ac1c",
@@ -54780,6 +54886,11 @@
   },
   "https://levendigmusselkanaal.nl/agenda/156181/2026-12-21/warm-je-op-met-kniepertjes-en-koffie": {
    "checkedAt": "2026-12-16",
+   "image": "https://mijnbuurtje.imgix.net/2611/bdce9fc0-e5eb-11f1-9084-719f1d78ae6d.jpg?h=1388&w=2048&s=9d366c75062daf179e7d54315feefcb5",
+   "via": "og:image"
+  },
+  "https://levendigmusselkanaal.nl/agenda/156181/2026-12-22/warm-je-op-met-kniepertjes-en-koffie": {
+   "checkedAt": "2026-12-17",
    "image": "https://mijnbuurtje.imgix.net/2611/bdce9fc0-e5eb-11f1-9084-719f1d78ae6d.jpg?h=1388&w=2048&s=9d366c75062daf179e7d54315feefcb5",
    "via": "og:image"
   },
@@ -55917,6 +56028,11 @@
    "image": null,
    "via": null
   },
+  "https://miluk.nl/verkoop/titels/01a22cd2-9c5f-75f4-a682-2781621b572d": {
+   "checkedAt": "2026-12-17",
+   "image": null,
+   "via": null
+  },
   "https://miluk.nl/verkoop/titels/01a22cde-bcec-730a-87a4-439a319c675f": {
    "checkedAt": "2026-12-15",
    "image": null,
@@ -55958,6 +56074,11 @@
    "via": null
   },
   "https://miluk.nl/verkoop/titels/01a280c6-1ed4-742e-b412-a26fa2d45439": {
+   "checkedAt": "2026-12-17",
+   "image": null,
+   "via": null
+  },
+  "https://miluk.nl/verkoop/titels/01a2839e-cf3f-7169-92bd-0f0727b2f0f5": {
    "checkedAt": "2026-12-17",
    "image": null,
    "via": null
@@ -56738,6 +56859,56 @@
   "https://nijbeets.frl/evenement/hemelvaart-6-mei": {
    "checkedAt": "2026-11-17",
    "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/nij-beets/branding/WNC9YyOrzrzNHmiOzgT3AXnLc2WJpyq9f0A4jUCv.webp",
+   "via": "og:image"
+  },
+  "https://nijbeets.frl/evenement/huisartsenpraktijk-de-hoek-gesloten": {
+   "checkedAt": "2026-12-17",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/nij-beets/library/variants/jqFcsAh7tPCxHDAopDFAVo7w6iEtRpp8pYLuZGUi-m.webp",
+   "via": "og:image"
+  },
+  "https://nijbeets.frl/evenement/huisartsenpraktijk-geopend": {
+   "checkedAt": "2026-12-17",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/nij-beets/library/variants/jqFcsAh7tPCxHDAopDFAVo7w6iEtRpp8pYLuZGUi-m.webp",
+   "via": "og:image"
+  },
+  "https://nijbeets.frl/evenement/huisartsenpraktijk-geopend-2": {
+   "checkedAt": "2026-12-17",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/nij-beets/library/variants/jqFcsAh7tPCxHDAopDFAVo7w6iEtRpp8pYLuZGUi-m.webp",
+   "via": "og:image"
+  },
+  "https://nijbeets.frl/evenement/huisartsenpraktijk-geopend-3": {
+   "checkedAt": "2026-12-17",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/nij-beets/library/variants/jqFcsAh7tPCxHDAopDFAVo7w6iEtRpp8pYLuZGUi-m.webp",
+   "via": "og:image"
+  },
+  "https://nijbeets.frl/evenement/huisartsenpraktijk-geopend-4": {
+   "checkedAt": "2026-12-17",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/nij-beets/library/variants/jqFcsAh7tPCxHDAopDFAVo7w6iEtRpp8pYLuZGUi-m.webp",
+   "via": "og:image"
+  },
+  "https://nijbeets.frl/evenement/huisartsenpraktijk-geopend-5": {
+   "checkedAt": "2026-12-17",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/nij-beets/library/variants/jqFcsAh7tPCxHDAopDFAVo7w6iEtRpp8pYLuZGUi-m.webp",
+   "via": "og:image"
+  },
+  "https://nijbeets.frl/evenement/huisartsenpraktijk-geopend-6": {
+   "checkedAt": "2026-12-17",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/nij-beets/library/variants/jqFcsAh7tPCxHDAopDFAVo7w6iEtRpp8pYLuZGUi-m.webp",
+   "via": "og:image"
+  },
+  "https://nijbeets.frl/evenement/huisartsenpraktijk-gesloten-4": {
+   "checkedAt": "2026-12-17",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/nij-beets/library/variants/jqFcsAh7tPCxHDAopDFAVo7w6iEtRpp8pYLuZGUi-m.webp",
+   "via": "og:image"
+  },
+  "https://nijbeets.frl/evenement/huisartsenpraktijk-gesloten-5": {
+   "checkedAt": "2026-12-17",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/nij-beets/library/variants/jqFcsAh7tPCxHDAopDFAVo7w6iEtRpp8pYLuZGUi-m.webp",
+   "via": "og:image"
+  },
+  "https://nijbeets.frl/evenement/huisartsenpraktijk-gesloten-6": {
+   "checkedAt": "2026-12-17",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/nij-beets/library/variants/jqFcsAh7tPCxHDAopDFAVo7w6iEtRpp8pYLuZGUi-m.webp",
    "via": "og:image"
   },
   "https://nijbeets.frl/evenement/kerst-samen-vieren-bij-piers-hiem": {
@@ -61559,6 +61730,11 @@
    "image": "https://onstwedde.info/fileadmin/user_upload/481981150_1200761448716085_1284274470946318899_n.jpg",
    "via": "og:image"
   },
+  "https://onstwedde.info/agenda/artikel/poeziewandeling-in-smeerling-1-1": {
+   "checkedAt": "2026-12-17",
+   "image": "https://onstwedde.info/fileadmin/user_upload/Poeziewandeling_1.jpg",
+   "via": "og:image"
+  },
   "https://onstwedde.info/agenda/artikel/puzzelruilmiddag-in-bibliotheek-onstwedde-op-14-december-1": {
    "checkedAt": "2026-11-25",
    "image": "https://onstwedde.info/fileadmin/_processed_/1/1/csm_Puzzelruilmiddag_met_kleurrijke_puzzeldozen_1294e11989.png",
@@ -66196,6 +66372,16 @@
    "image": null,
    "via": null
   },
+  "https://pesse.com/2026/12/06/bospoeste-carnaval-13-maart-2027/": {
+   "checkedAt": "2026-12-17",
+   "image": null,
+   "via": null
+  },
+  "https://pesse.com/2026/12/10/rijbewijskeuring-dichtbij/": {
+   "checkedAt": "2026-12-17",
+   "image": null,
+   "via": null
+  },
   "https://pesse.com/agenda/": {
    "checkedAt": "2026-12-08",
    "image": null,
@@ -69070,6 +69256,11 @@
    "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/rottevalle/library/variants/fN4JM0jTHoLRLI27mHxCJerKZeH38BeLahdJ9t6C-m.webp",
    "via": "og:image"
   },
+  "https://rottevalle.com/evenement/eetcafe-8-2027-03-18": {
+   "checkedAt": "2026-12-17",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/rottevalle/library/variants/fN4JM0jTHoLRLI27mHxCJerKZeH38BeLahdJ9t6C-m.webp",
+   "via": "og:image"
+  },
   "https://rottevalle.com/evenement/eetcafe-9": {
    "checkedAt": "2026-11-02",
    "hints": {
@@ -69164,6 +69355,11 @@
    "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/rottevalle/branding/J1EIeYEu8dHk4r46715mHcoLLqfNVceH7twfh0PO.webp",
    "via": "og:image"
   },
+  "https://rottevalle.com/evenement/muzikale-bingo": {
+   "checkedAt": "2026-12-17",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/rottevalle/library/variants/VhBkEPKDzBFWr9CGrAniJZedVWZcvJ4a4z6xKf5G-m.webp",
+   "via": "og:image"
+  },
   "https://rottevalle.com/evenement/pilates-10": {
    "checkedAt": "2026-11-02",
    "hints": {
@@ -69218,6 +69414,16 @@
    "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/rottevalle/library/variants/VhBkEPKDzBFWr9CGrAniJZedVWZcvJ4a4z6xKf5G-m.webp",
    "via": "og:image"
   },
+  "https://rottevalle.com/evenement/pilates-11-2027-03-08": {
+   "checkedAt": "2026-12-17",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/rottevalle/library/variants/VhBkEPKDzBFWr9CGrAniJZedVWZcvJ4a4z6xKf5G-m.webp",
+   "via": "og:image"
+  },
+  "https://rottevalle.com/evenement/pilates-11-2027-03-15": {
+   "checkedAt": "2026-12-17",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/rottevalle/library/variants/VhBkEPKDzBFWr9CGrAniJZedVWZcvJ4a4z6xKf5G-m.webp",
+   "via": "og:image"
+  },
   "https://rottevalle.com/evenement/pubquiz-vvr": {
    "checkedAt": "2026-11-04",
    "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/rottevalle/branding/J1EIeYEu8dHk4r46715mHcoLLqfNVceH7twfh0PO.webp",
@@ -69235,6 +69441,11 @@
   },
   "https://rottevalle.com/evenement/repair-cafe-15-2027-02-13": {
    "checkedAt": "2026-12-13",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/rottevalle/library/variants/n2bBeiMDGcxSVoSkAM8ha3sBv0VUv8W5A8W0Pzhx-m.webp",
+   "via": "og:image"
+  },
+  "https://rottevalle.com/evenement/repair-cafe-15-2027-03-13": {
+   "checkedAt": "2026-12-17",
    "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/rottevalle/library/variants/n2bBeiMDGcxSVoSkAM8ha3sBv0VUv8W5A8W0Pzhx-m.webp",
    "via": "og:image"
   },
@@ -69281,6 +69492,11 @@
   "https://rottevalle.com/evenement/utfiering-rottefalster-toaniel": {
    "checkedAt": "2026-11-06",
    "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/rottevalle/featured/variants/NJhfFhlWN3T3tfiyXJVW5nB2MX8cfB1JDLxeMVn9-l.webp",
+   "via": "og:image"
+  },
+  "https://rottevalle.com/evenement/workshop-paas-arrengement": {
+   "checkedAt": "2026-12-17",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/rottevalle/library/variants/VhBkEPKDzBFWr9CGrAniJZedVWZcvJ4a4z6xKf5G-m.webp",
    "via": "og:image"
   },
   "https://sagittariusemmen.nl/aktiviteiten-kalender/": {
@@ -69871,7 +70087,7 @@
    "via": null
   },
   "https://simplon.nl/events/stephen-sire/": {
-   "checkedAt": "2026-11-25",
+   "checkedAt": "2026-12-17",
    "hints": {
     "soort": "muziek",
     "woord": "concert"
@@ -71881,6 +72097,11 @@
    "image": "https://sliekerfilm.nl/app/uploads/2026/12/Buddha-s-Lost-Children-2026-editie_ps_1_jpg_sd-low.jpg",
    "via": "og:image"
   },
+  "https://sliekerfilm.nl/film/de-eerste-zone/": {
+   "checkedAt": "2026-12-17",
+   "image": "https://sliekerfilm.nl/app/uploads/2026/12/De-Eerste-Zone_ps_1_jpg_sd-low.jpg",
+   "via": "og:image"
+  },
   "https://sliekerfilm.nl/film/dikkie-dik-2-een-nieuwe-vriend-voor-dikkie-dik/": {
    "checkedAt": "2026-12-14",
    "hints": {
@@ -72119,6 +72340,11 @@
    "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/spannum/library/variants/M0Zi9wki7LYS2ETT7LF1dbnw3D6bAqZDY3Vfky9x-l.webp",
    "via": "og:image"
   },
+  "https://spannum.frl/evenement/kerstbomen-ophaal-actie": {
+   "checkedAt": "2026-12-17",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/spannum/library/variants/jcXScXFvXDlLXHJ8zbA4VnTeHPjqwNpw1M1XHI9l-l.webp",
+   "via": "og:image"
+  },
   "https://spannum.frl/evenement/kerstboomverkoop-2026-kv-spannum": {
    "checkedAt": "2026-11-18",
    "hints": {
@@ -72140,6 +72366,15 @@
   "https://spannum.frl/evenement/oranje-naar-dickens-festijn": {
    "checkedAt": "2026-12-07",
    "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/spannum/library/variants/KeGMEzuBdiVa05cRKyla8stuLW9ZMlJHJZbv4vdn-l.webp",
+   "via": "og:image"
+  },
+  "https://spannum.frl/evenement/snert-maat-biljartpartij": {
+   "checkedAt": "2026-12-17",
+   "hints": {
+    "soort": "sport",
+    "woord": "biljart"
+   },
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/spannum/library/variants/T4KqVlyiKy7lEdZEnmIRGWzsCPQUoD4pIcEXw2nk-m.webp",
    "via": "og:image"
   },
   "https://spannum.frl/fotos-afscheidsfeestje-menno-en-botsje": {
@@ -72660,6 +72895,11 @@
    "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/sumar/library/variants/RItsDJjwGAqLsWke8iqyc40hfHI5qxGeKaRxcoN5-l.webp",
    "via": "og:image"
   },
+  "https://sumar.nl/evenement/3-banden-competitie-6": {
+   "checkedAt": "2026-12-17",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/sumar/library/variants/RItsDJjwGAqLsWke8iqyc40hfHI5qxGeKaRxcoN5-l.webp",
+   "via": "og:image"
+  },
   "https://sumar.nl/evenement/country-line-dance-in-de-kamp": {
    "checkedAt": "2026-12-15",
    "hints": {
@@ -72714,6 +72954,11 @@
   },
   "https://sumar.nl/evenement/nijjierstoernooi-en-resepsje-vv-suameer": {
    "checkedAt": "2026-12-15",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/sumar/featured/variants/XqVqSg4ftY9boRIHaSbXAn7wRzHbg4501UxKtCT5-m.webp",
+   "via": "og:image"
+  },
+  "https://sumar.nl/evenement/tropical-party-vv-suameer": {
+   "checkedAt": "2026-12-17",
    "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/sumar/featured/variants/XqVqSg4ftY9boRIHaSbXAn7wRzHbg4501UxKtCT5-m.webp",
    "via": "og:image"
   },
@@ -74051,11 +74296,6 @@
    "image": "https://ticketing.groningsebibliotheken.nl/index.php?cmd=file&action=open&file=8713",
    "via": "og:image"
   },
-  "https://ticketing.groningsebibliotheken.nl/inschrijven/774754/Digitale-vaardigheden.html": {
-   "checkedAt": "2026-11-05",
-   "image": "https://ticketing.groningsebibliotheken.nl/index.php?cmd=file&action=open&file=8741",
-   "via": "og:image"
-  },
   "https://ticketing.groningsebibliotheken.nl/inschrijven/774781/Groningse-film-en-verhalenmiddag.html": {
    "checkedAt": "2026-12-09",
    "hints": {
@@ -74494,6 +74734,11 @@
    "image": null,
    "tijdelijk": true
   },
+  "https://ticketing.groningsebibliotheken.nl/inschrijven/776835/Voorlezen-in-het-Gronings-door-Gé-Post.html": {
+   "checkedAt": "2026-12-17",
+   "image": null,
+   "tijdelijk": true
+  },
   "https://ticketing.groningsebibliotheken.nl/inschrijven/776897/Keuvel,-Kovvie-en-bordspelletjes-in-de-bieb-van-Finsterwolde.html": {
    "checkedAt": "2026-12-08",
    "hints": {
@@ -74701,6 +74946,26 @@
    "image": "https://ticketing.groningsebibliotheken.nl/index.php?cmd=file&action=open&file=6725",
    "via": "og:image"
   },
+  "https://ticketing.groningsebibliotheken.nl/inschrijven/778588/Buurtgezinnen.html": {
+   "checkedAt": "2026-12-17",
+   "image": "https://ticketing.groningsebibliotheken.nl/index.php?cmd=file&action=open&file=8887",
+   "via": "og:image"
+  },
+  "https://ticketing.groningsebibliotheken.nl/inschrijven/778589/Buurtgezinnen.html": {
+   "checkedAt": "2026-12-17",
+   "image": "https://ticketing.groningsebibliotheken.nl/index.php?cmd=file&action=open&file=8887",
+   "via": "og:image"
+  },
+  "https://ticketing.groningsebibliotheken.nl/inschrijven/778590/Buurtgezinnen.html": {
+   "checkedAt": "2026-12-17",
+   "image": "https://ticketing.groningsebibliotheken.nl/index.php?cmd=file&action=open&file=8887",
+   "via": "og:image"
+  },
+  "https://ticketing.groningsebibliotheken.nl/inschrijven/778591/Buurtgezinnen.html": {
+   "checkedAt": "2026-12-17",
+   "image": "https://ticketing.groningsebibliotheken.nl/index.php?cmd=file&action=open&file=8887",
+   "via": "og:image"
+  },
   "https://ticketshop.barontheater.nl/programma/adri-de-boer-zingt-stef-bos-714": {
    "checkedAt": "2026-11-29",
    "image": null,
@@ -74898,6 +75163,11 @@
    "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/tsjom/library/M5Lib3n15Cmp4hkqBf0yNsM2JDOjH6HrkDSSX5TY.jpg",
    "via": "og:image"
   },
+  "https://tsjom.nl/evenement/beheeroverleg-moeting-7-2": {
+   "checkedAt": "2026-12-17",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/tsjom/library/M5Lib3n15Cmp4hkqBf0yNsM2JDOjH6HrkDSSX5TY.jpg",
+   "via": "og:image"
+  },
   "https://tsjom.nl/evenement/besloten-evenement-3519": {
    "checkedAt": "2026-12-15",
    "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/tsjom/library/M5Lib3n15Cmp4hkqBf0yNsM2JDOjH6HrkDSSX5TY.jpg",
@@ -74919,6 +75189,26 @@
    "via": "og:image"
   },
   "https://tsjom.nl/evenement/besloten-evenement-3527": {
+   "checkedAt": "2026-12-17",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/tsjom/library/M5Lib3n15Cmp4hkqBf0yNsM2JDOjH6HrkDSSX5TY.jpg",
+   "via": "og:image"
+  },
+  "https://tsjom.nl/evenement/besloten-evenement-3528": {
+   "checkedAt": "2026-12-17",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/tsjom/library/M5Lib3n15Cmp4hkqBf0yNsM2JDOjH6HrkDSSX5TY.jpg",
+   "via": "og:image"
+  },
+  "https://tsjom.nl/evenement/besloten-evenement-3529": {
+   "checkedAt": "2026-12-17",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/tsjom/library/M5Lib3n15Cmp4hkqBf0yNsM2JDOjH6HrkDSSX5TY.jpg",
+   "via": "og:image"
+  },
+  "https://tsjom.nl/evenement/besloten-evenement-3530": {
+   "checkedAt": "2026-12-17",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/tsjom/library/M5Lib3n15Cmp4hkqBf0yNsM2JDOjH6HrkDSSX5TY.jpg",
+   "via": "og:image"
+  },
+  "https://tsjom.nl/evenement/besloten-evenement-3531": {
    "checkedAt": "2026-12-17",
    "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/tsjom/library/M5Lib3n15Cmp4hkqBf0yNsM2JDOjH6HrkDSSX5TY.jpg",
    "via": "og:image"
@@ -75007,6 +75297,11 @@
    "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/tsjom/library/M5Lib3n15Cmp4hkqBf0yNsM2JDOjH6HrkDSSX5TY.jpg",
    "via": "og:image"
   },
+  "https://tsjom.nl/evenement/koffieochtend-6": {
+   "checkedAt": "2026-12-17",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/tsjom/library/M5Lib3n15Cmp4hkqBf0yNsM2JDOjH6HrkDSSX5TY.jpg",
+   "via": "og:image"
+  },
   "https://tsjom.nl/evenement/krekt-rekke-10/": {
    "checkedAt": "2026-12-11",
    "image": null,
@@ -75075,6 +75370,16 @@
    "via": "og:image"
   },
   "https://tsjom.nl/evenement/krekt-rekke-23": {
+   "checkedAt": "2026-12-17",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/tsjom/library/M5Lib3n15Cmp4hkqBf0yNsM2JDOjH6HrkDSSX5TY.jpg",
+   "via": "og:image"
+  },
+  "https://tsjom.nl/evenement/krekt-rekke-24": {
+   "checkedAt": "2026-12-17",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/tsjom/library/M5Lib3n15Cmp4hkqBf0yNsM2JDOjH6HrkDSSX5TY.jpg",
+   "via": "og:image"
+  },
+  "https://tsjom.nl/evenement/krekt-rekke-25": {
    "checkedAt": "2026-12-17",
    "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/tsjom/library/M5Lib3n15Cmp4hkqBf0yNsM2JDOjH6HrkDSSX5TY.jpg",
    "via": "og:image"
@@ -75162,6 +75467,16 @@
    "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/tsjom/library/M5Lib3n15Cmp4hkqBf0yNsM2JDOjH6HrkDSSX5TY.jpg",
    "via": "og:image"
   },
+  "https://tsjom.nl/evenement/krijt-op-tijd-biljarten-36": {
+   "checkedAt": "2026-12-17",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/tsjom/library/M5Lib3n15Cmp4hkqBf0yNsM2JDOjH6HrkDSSX5TY.jpg",
+   "via": "og:image"
+  },
+  "https://tsjom.nl/evenement/krijt-op-tijd-biljarten-37": {
+   "checkedAt": "2026-12-17",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/tsjom/library/M5Lib3n15Cmp4hkqBf0yNsM2JDOjH6HrkDSSX5TY.jpg",
+   "via": "og:image"
+  },
   "https://tsjom.nl/evenement/maatbiljarten-krekt-rekke": {
    "checkedAt": "2026-12-15",
    "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/tsjom/library/M5Lib3n15Cmp4hkqBf0yNsM2JDOjH6HrkDSSX5TY.jpg",
@@ -75213,6 +75528,21 @@
    "via": "og:image"
   },
   "https://tsjom.nl/evenement/ouderengym-43": {
+   "checkedAt": "2026-12-17",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/tsjom/library/M5Lib3n15Cmp4hkqBf0yNsM2JDOjH6HrkDSSX5TY.jpg",
+   "via": "og:image"
+  },
+  "https://tsjom.nl/evenement/ouderengym-44": {
+   "checkedAt": "2026-12-17",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/tsjom/library/M5Lib3n15Cmp4hkqBf0yNsM2JDOjH6HrkDSSX5TY.jpg",
+   "via": "og:image"
+  },
+  "https://tsjom.nl/evenement/ouderengym-45": {
+   "checkedAt": "2026-12-17",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/tsjom/library/M5Lib3n15Cmp4hkqBf0yNsM2JDOjH6HrkDSSX5TY.jpg",
+   "via": "og:image"
+  },
+  "https://tsjom.nl/evenement/ouderengym-46": {
    "checkedAt": "2026-12-17",
    "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/tsjom/library/M5Lib3n15Cmp4hkqBf0yNsM2JDOjH6HrkDSSX5TY.jpg",
    "via": "og:image"
@@ -75342,6 +75672,16 @@
    "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/tsjom/library/M5Lib3n15Cmp4hkqBf0yNsM2JDOjH6HrkDSSX5TY.jpg",
    "via": "og:image"
   },
+  "https://tsjom.nl/evenement/seniorensoos-40-2": {
+   "checkedAt": "2026-12-17",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/tsjom/library/M5Lib3n15Cmp4hkqBf0yNsM2JDOjH6HrkDSSX5TY.jpg",
+   "via": "og:image"
+  },
+  "https://tsjom.nl/evenement/seniorensoos-41-2": {
+   "checkedAt": "2026-12-17",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/tsjom/library/M5Lib3n15Cmp4hkqBf0yNsM2JDOjH6HrkDSSX5TY.jpg",
+   "via": "og:image"
+  },
   "https://tsjom.nl/evenement/seniorensoos-43/": {
    "checkedAt": "2026-11-18",
    "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/tsjom/library/M5Lib3n15Cmp4hkqBf0yNsM2JDOjH6HrkDSSX5TY.jpg",
@@ -75438,6 +75778,16 @@
    "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/tsjom/library/M5Lib3n15Cmp4hkqBf0yNsM2JDOjH6HrkDSSX5TY.jpg",
    "via": "og:image"
   },
+  "https://tsjom.nl/evenement/snacktime-50-2": {
+   "checkedAt": "2026-12-17",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/tsjom/library/M5Lib3n15Cmp4hkqBf0yNsM2JDOjH6HrkDSSX5TY.jpg",
+   "via": "og:image"
+  },
+  "https://tsjom.nl/evenement/snacktime-51": {
+   "checkedAt": "2026-12-17",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/tsjom/library/M5Lib3n15Cmp4hkqBf0yNsM2JDOjH6HrkDSSX5TY.jpg",
+   "via": "og:image"
+  },
   "https://tsjom.nl/evenement/steven-koster-wallball-24": {
    "checkedAt": "2026-12-15",
    "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/tsjom/library/M5Lib3n15Cmp4hkqBf0yNsM2JDOjH6HrkDSSX5TY.jpg",
@@ -75484,6 +75834,11 @@
    "via": "og:image"
   },
   "https://tsjom.nl/evenement/steven-koster-wallball-44": {
+   "checkedAt": "2026-12-17",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/tsjom/library/M5Lib3n15Cmp4hkqBf0yNsM2JDOjH6HrkDSSX5TY.jpg",
+   "via": "og:image"
+  },
+  "https://tsjom.nl/evenement/steven-koster-wallball-46": {
    "checkedAt": "2026-12-17",
    "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/tsjom/library/M5Lib3n15Cmp4hkqBf0yNsM2JDOjH6HrkDSSX5TY.jpg",
    "via": "og:image"
@@ -75548,6 +75903,21 @@
    "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/tsjom/library/M5Lib3n15Cmp4hkqBf0yNsM2JDOjH6HrkDSSX5TY.jpg",
    "via": "og:image"
   },
+  "https://tsjom.nl/evenement/steven-koster-wallball-65": {
+   "checkedAt": "2026-12-17",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/tsjom/library/M5Lib3n15Cmp4hkqBf0yNsM2JDOjH6HrkDSSX5TY.jpg",
+   "via": "og:image"
+  },
+  "https://tsjom.nl/evenement/steven-koster-wallball-66": {
+   "checkedAt": "2026-12-17",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/tsjom/library/M5Lib3n15Cmp4hkqBf0yNsM2JDOjH6HrkDSSX5TY.jpg",
+   "via": "og:image"
+  },
+  "https://tsjom.nl/evenement/verkiezingen-provinciale-staten-en-wetterskip": {
+   "checkedAt": "2026-12-17",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/tsjom/library/M5Lib3n15Cmp4hkqBf0yNsM2JDOjH6HrkDSSX5TY.jpg",
+   "via": "og:image"
+  },
   "https://tsjom.nl/evenement/voetbaltraining-jeugd-4": {
    "checkedAt": "2026-12-15",
    "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/tsjom/library/M5Lib3n15Cmp4hkqBf0yNsM2JDOjH6HrkDSSX5TY.jpg",
@@ -75599,6 +75969,16 @@
    "via": "og:image"
   },
   "https://tsjom.nl/evenement/volleybal-72": {
+   "checkedAt": "2026-12-17",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/tsjom/library/M5Lib3n15Cmp4hkqBf0yNsM2JDOjH6HrkDSSX5TY.jpg",
+   "via": "og:image"
+  },
+  "https://tsjom.nl/evenement/volleybal-73": {
+   "checkedAt": "2026-12-17",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/tsjom/library/M5Lib3n15Cmp4hkqBf0yNsM2JDOjH6HrkDSSX5TY.jpg",
+   "via": "og:image"
+  },
+  "https://tsjom.nl/evenement/volleybal-74": {
    "checkedAt": "2026-12-17",
    "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/tsjom/library/M5Lib3n15Cmp4hkqBf0yNsM2JDOjH6HrkDSSX5TY.jpg",
    "via": "og:image"
@@ -75714,6 +76094,31 @@
    "via": "og:image"
   },
   "https://tsjom.nl/evenement/yoga-122": {
+   "checkedAt": "2026-12-17",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/tsjom/library/M5Lib3n15Cmp4hkqBf0yNsM2JDOjH6HrkDSSX5TY.jpg",
+   "via": "og:image"
+  },
+  "https://tsjom.nl/evenement/yoga-123": {
+   "checkedAt": "2026-12-17",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/tsjom/library/M5Lib3n15Cmp4hkqBf0yNsM2JDOjH6HrkDSSX5TY.jpg",
+   "via": "og:image"
+  },
+  "https://tsjom.nl/evenement/yoga-124": {
+   "checkedAt": "2026-12-17",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/tsjom/library/M5Lib3n15Cmp4hkqBf0yNsM2JDOjH6HrkDSSX5TY.jpg",
+   "via": "og:image"
+  },
+  "https://tsjom.nl/evenement/yoga-125": {
+   "checkedAt": "2026-12-17",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/tsjom/library/M5Lib3n15Cmp4hkqBf0yNsM2JDOjH6HrkDSSX5TY.jpg",
+   "via": "og:image"
+  },
+  "https://tsjom.nl/evenement/yoga-126": {
+   "checkedAt": "2026-12-17",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/tsjom/library/M5Lib3n15Cmp4hkqBf0yNsM2JDOjH6HrkDSSX5TY.jpg",
+   "via": "og:image"
+  },
+  "https://tsjom.nl/evenement/yoga-127": {
    "checkedAt": "2026-12-17",
    "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/tsjom/library/M5Lib3n15Cmp4hkqBf0yNsM2JDOjH6HrkDSSX5TY.jpg",
    "via": "og:image"
@@ -76094,6 +76499,11 @@
    "image": "https://tumultgroningen.nl/media/1/_1200x630_crop_center-center_82_none_ns/VRIJDAG_Meezingcafe-NielsKnelis-0223-DSC_8342.jpg?v=1791456350",
    "via": "og:image"
   },
+  "https://tumultgroningen.nl/agenda/muziek-op-schoot-concert-rijden-rijden-rijden-in-een-wagentje": {
+   "checkedAt": "2026-12-17",
+   "image": "https://tumultgroningen.nl/media/1/_1200x630_crop_center-center_82_none_ns/Muziek-Op-Schoot-NielsKnelis-0037-DSC_5532.jpg?v=1797520862%2C0.4987%2C0.4463",
+   "via": "og:image"
+  },
   "https://tumultgroningen.nl/agenda/open-jazz-session": {
    "checkedAt": "2026-10-16",
    "hints": {
@@ -76175,6 +76585,24 @@
     "woord": "klaverjas"
    },
    "image": "https://tytsjerk.nl/wp-content/uploads/2026/09/klaver.jpg",
+   "via": "schema.org"
+  },
+  "https://tytsjerk.nl/event/%f0%9f%8d%bb-bar-open-10/": {
+   "checkedAt": "2026-12-17",
+   "hints": {
+    "soort": "eten",
+    "woord": "borrel"
+   },
+   "image": "https://tytsjerk.nl/wp-content/uploads/2026/08/barisopen-1.png",
+   "via": "schema.org"
+  },
+  "https://tytsjerk.nl/event/%f0%9f%8d%bb-bar-open-11/": {
+   "checkedAt": "2026-12-17",
+   "hints": {
+    "soort": "eten",
+    "woord": "borrel"
+   },
+   "image": "https://tytsjerk.nl/wp-content/uploads/2026/08/barisopen-1.png",
    "via": "schema.org"
   },
   "https://tytsjerk.nl/event/%f0%9f%8d%bb-bar-open-2/": {
@@ -76320,6 +76748,11 @@
    "image": null,
    "via": null
   },
+  "https://tytsjerk.nl/event/heel-tytsjerk-bakt-samen-lekkers-maken-in-de-kerstvakantie/": {
+   "checkedAt": "2026-12-17",
+   "image": "https://tytsjerk.nl/wp-content/uploads/2026/12/tytsjerk-bakt.png",
+   "via": "schema.org"
+  },
   "https://tytsjerk.nl/event/hymphamp-theater-dubelportret/": {
    "checkedAt": "2026-11-10",
    "hints": {
@@ -76373,6 +76806,11 @@
    },
    "image": "https://tytsjerk.nl/wp-content/uploads/2024/12/320214100_470309528517392_6251929047713996675_n-e1788432381134.jpg",
    "via": "schema.org"
+  },
+  "https://tytsjerk.nl/event/oudejaarsdag-in-suwald-it-suwaldster-carbidfestival-vuurwerkshow/": {
+   "checkedAt": "2026-12-17",
+   "image": null,
+   "via": null
   },
   "https://van-gogh-huis-drenthe.avayo.nl/tickets/111481-workshop-schilderen-a-la-van-gogh": {
    "checkedAt": "2026-12-04",
@@ -76900,6 +77338,11 @@
    "image": "https://www.wergea.com/joomla5/images/stories/2026/Gemeente%20Leeuwarden/nieuwjaarsbijeenkomst-2027-landscape.png",
    "via": "og:image"
   },
+  "https://wergea.com/joomla5/home/nieuws/15-gemeente-boarnsterhim/2093-toekomstplannen-gemeente-leeuwarden-inloopbijeenkomst-omgevingsvisie-28-januari": {
+   "checkedAt": "2026-12-17",
+   "image": "https://www.wergea.com/joomla5/images/stories/2026/Gemeente%20Leeuwarden/gemeentescheppen.png",
+   "via": "og:image"
+  },
   "https://wergea.com/joomla5/home/nieuws/17-cultuur/2084-vrijdag-18-december-filmkafe-bagdad-film-the-outrun": {
    "checkedAt": "2026-12-04",
    "image": "https://www.wergea.com/joomla5/images/stories/2026/Filmcafe%20Bagdad/the-outrun.png",
@@ -76999,6 +77442,25 @@
   "https://wier.frl/evenement/competitie-avond-2027-02-18": {
    "checkedAt": "2026-12-17",
    "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/wier/library/variants/ofjQK84jH16ROeslwVKKVNDZlAnJ2BJxR0HsHTIs-m.webp",
+   "via": "og:image"
+  },
+  "https://wier.frl/evenement/inez-timmer-carrousel": {
+   "checkedAt": "2026-12-17",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/wier/content/variants/NiErtiBDaUvyYDh9co7sMH4pvbtPAXFEFlKkuSqV-m.webp",
+   "via": "og:image"
+  },
+  "https://wier.frl/evenement/kars-van-nus": {
+   "checkedAt": "2026-12-17",
+   "hints": {
+    "soort": "muziek",
+    "woord": "blues"
+   },
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/wier/content/variants/8dknghGSQNtjPFhPgPRfPSfO4i40AylReQbfADbc-l.webp",
+   "via": "og:image"
+  },
+  "https://wier.frl/evenement/kroe-jo-witte-wol-aldjiersdei": {
+   "checkedAt": "2026-12-17",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/wier/branding/x1gOLd9DoBp285vevrXNtys4rgtLrsDptS74L4Ji.jpeg",
    "via": "og:image"
   },
   "https://wier.frl/evenement/mal-o-maniacs": {
@@ -81413,8 +81875,23 @@
    "image": null,
    "via": null
   },
+  "https://www.barger-oosterveld.nl/products/07-mrt-toneelvereniging-presenteert-op-een-blauwe-maandag/": {
+   "checkedAt": "2026-12-17",
+   "image": null,
+   "via": null
+  },
   "https://www.barger-oosterveld.nl/products/12-jan-bijeenkomst-voor-behoud-kerkgebied/": {
    "checkedAt": "2026-12-16",
+   "image": null,
+   "via": null
+  },
+  "https://www.barger-oosterveld.nl/products/12-mrt-toneelvereniging-op-een-blauwe-maandag/": {
+   "checkedAt": "2026-12-17",
+   "image": null,
+   "via": null
+  },
+  "https://www.barger-oosterveld.nl/products/13-mrt-toneelvereniging-op-een-blauwe-maandag/": {
+   "checkedAt": "2026-12-17",
    "image": null,
    "via": null
   },
@@ -81428,8 +81905,23 @@
    "image": null,
    "via": null
   },
+  "https://www.barger-oosterveld.nl/products/18-mrt-sbo-bingomiddag/": {
+   "checkedAt": "2026-12-17",
+   "image": null,
+   "via": null
+  },
   "https://www.barger-oosterveld.nl/products/19-dec-kerstmarkt-en-kerstlichtjesroute/": {
    "checkedAt": "2026-12-16",
+   "image": null,
+   "via": null
+  },
+  "https://www.barger-oosterveld.nl/products/19-mrt/": {
+   "checkedAt": "2026-12-17",
+   "image": null,
+   "via": null
+  },
+  "https://www.barger-oosterveld.nl/products/20-mrt-toneelvereniging-op-een-blauwe-maandag/": {
+   "checkedAt": "2026-12-17",
    "image": null,
    "via": null
   },
@@ -81469,7 +81961,7 @@
    "via": null
   },
   "https://www.bierum.net/activiteit/55middag-5/": {
-   "checkedAt": "2026-11-25",
+   "checkedAt": "2026-12-17",
    "image": null,
    "via": null
   },
@@ -81518,7 +82010,7 @@
    "via": "og:image"
   },
   "https://www.bierum.net/activiteit/klaverjassen-10/": {
-   "checkedAt": "2026-11-23",
+   "checkedAt": "2026-12-17",
    "hints": {
     "soort": "sport",
     "woord": "vv"
@@ -81694,7 +82186,7 @@
    "via": null
   },
   "https://www.bierum.net/activiteit/samen-eten-5/": {
-   "checkedAt": "2026-11-23",
+   "checkedAt": "2026-12-17",
    "hints": {
     "soort": "eten",
     "woord": "eten"
@@ -81895,6 +82387,11 @@
   "https://www.bolsward.nl/agenda/retteketet-markt-pret/": {
    "checkedAt": "2026-12-01",
    "image": "https://www.bolsward.nl/wp-content/uploads/2026/08/861754926_1503680845153937_8966233184099645676_n.jpg",
+   "via": "og:image"
+  },
+  "https://www.bolsward.nl/agenda/santa-run-jeugd/": {
+   "checkedAt": "2026-12-17",
+   "image": "https://www.bolsward.nl/wp-content/uploads/2026/12/Vijf-kinderen-rennen-in-kerstkostuums-819x1024.png",
    "via": "og:image"
   },
   "https://www.bolsward.nl/agenda/schaatsbaan-marktplein/": {
@@ -82719,6 +83216,11 @@
    "image": null,
    "via": null
   },
+  "https://www.buinerveen.info/event/vrouwencafe-5/": {
+   "checkedAt": "2026-12-17",
+   "image": null,
+   "via": null
+  },
   "https://www.buinerveen.info/ommetje-en-nieuwjaarsinstuif-zondag-17-januari/": {
    "checkedAt": "2026-12-14",
    "image": null,
@@ -83252,6 +83754,15 @@
    "image": "https://s3.eu-central-1.amazonaws.com/media.2025.debontewever.nl/media/12494/colorful-interlocking-plastic-building-bricks-back-2026-09-21-16-10-15-utc.jpg",
    "via": "schema.org"
   },
+  "https://www.debontewever.nl/nl/events/dutch-open-darts-2027": {
+   "checkedAt": "2026-12-17",
+   "hints": {
+    "soort": "sport",
+    "woord": "toernooi"
+   },
+   "image": "https://s3.eu-central-1.amazonaws.com/media.2025.debontewever.nl/media/3307/DOdarts2.jpg",
+   "via": "schema.org"
+  },
   "https://www.debontewever.nl/nl/events/master-pullz-assen": {
    "checkedAt": "2026-12-06",
    "hints": {
@@ -83307,6 +83818,15 @@
    "image": "https://s3.eu-central-1.amazonaws.com/media.2025.debontewever.nl/media/12206/20251227_134924.jpg",
    "via": "schema.org"
   },
+  "https://www.debontewever.nl/nl/events/stones-beatles": {
+   "checkedAt": "2026-12-17",
+   "hints": {
+    "soort": "muziek",
+    "woord": "concert"
+   },
+   "image": "https://s3.eu-central-1.amazonaws.com/media.2025.debontewever.nl/media/15406/Stones-Beatles-overzicht.jpg",
+   "via": "schema.org"
+  },
   "https://www.debontewever.nl/nl/events/tech-event-noordnl": {
    "checkedAt": "2026-11-22",
    "hints": {
@@ -83314,15 +83834,6 @@
     "woord": "techno"
    },
    "image": "https://s3.eu-central-1.amazonaws.com/media.2025.debontewever.nl/media/6136/TENL25-4_1305px.jpg",
-   "via": "schema.org"
-  },
-  "https://www.debontewever.nl/nl/events/the-dire-straits-experience": {
-   "checkedAt": "2026-11-14",
-   "hints": {
-    "soort": "muziek",
-    "woord": "concert"
-   },
-   "image": "https://s3.eu-central-1.amazonaws.com/media.2025.debontewever.nl/media/5874/The-Dire-Straits-Experience.jpeg",
    "via": "schema.org"
   },
   "https://www.debontewever.nl/nl/events/udo-streetdance": {
@@ -84240,6 +84751,15 @@
    "image": null,
    "via": null
   },
+  "https://www.despylder.nl/aanmelden/le-ballon-rouge-klassieke-muziek/": {
+   "checkedAt": "2026-12-17",
+   "hints": {
+    "soort": "film",
+    "woord": "film"
+   },
+   "image": null,
+   "via": null
+  },
   "https://www.despylder.nl/aanmelden/nee-jouw-kop-is-kermis-klub-karmijn/": {
    "checkedAt": "2026-11-08",
    "hints": {
@@ -84380,6 +84900,11 @@
   },
   "https://www.donderen.nl/": {
    "checkedAt": "2026-12-16",
+   "image": null,
+   "via": null
+  },
+  "https://www.donderen.nl/agenda": {
+   "checkedAt": "2026-12-17",
    "image": null,
    "via": null
   },
@@ -84590,6 +85115,11 @@
    "image": "https://static.wixstatic.com/media/6414ce_ce44e6475084494a9b24d61b1468df0c~mv2.png/v1/fill/w_1086,h_1448,al_c/6414ce_ce44e6475084494a9b24d61b1468df0c~mv2.png",
    "via": "schema.org"
   },
+  "https://www.dorpzurich.nl/agenda/": {
+   "checkedAt": "2026-12-17",
+   "image": "https://www.dorpzurich.nl/wp-content/uploads/2025/11/dorpzurich-voorkant.jpg",
+   "via": "og:image"
+  },
   "https://www.drenthina.nl/": {
    "checkedAt": "2026-12-16",
    "image": null,
@@ -84616,7 +85146,7 @@
    "via": null
   },
   "https://www.drentsarchief.nl/ervaren/agenda/workshop-genealogie-voor-beginners-mrt27": {
-   "checkedAt": "2026-11-24",
+   "checkedAt": "2026-12-17",
    "image": null,
    "via": null
   },
@@ -85447,6 +85977,15 @@
    "image": "https://www.gramsbergen.nl/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-27-at-19.20.55.jpeg",
    "via": "og:image"
   },
+  "https://www.gramsbergen.nl/event/alles-voor-als-gramsbergen/": {
+   "checkedAt": "2026-12-17",
+   "hints": {
+    "soort": "muziek",
+    "woord": "optreden"
+   },
+   "image": "https://www.gramsbergen.nl/wp-content/uploads/2026/12/AVA2025-1024x683.webp",
+   "via": "og:image"
+  },
   "https://www.gramsbergen.nl/event/gramsbergen-1-germanicus-1/": {
    "checkedAt": "2026-11-19",
    "hints": {
@@ -85519,6 +86058,11 @@
    "image": "https://www.gramsbergen.nl/wp-content/uploads/2026/12/800642765_1659345732829047_5239164731649689433_n.webp.jpeg",
    "via": "og:image"
   },
+  "https://www.gramsbergen.nl/event/oliebollen-actie-voor-als/": {
+   "checkedAt": "2026-12-17",
+   "image": "https://www.gramsbergen.nl/wp-content/uploads/2026/12/Oliebollenactie-voor-ALS-in-Gramsbergen.png",
+   "via": "og:image"
+  },
   "https://www.gramsbergen.nl/event/schuif-maar-aan-kersteditie/": {
    "checkedAt": "2026-12-01",
    "hints": {
@@ -85526,6 +86070,15 @@
     "woord": "diner"
    },
    "image": "https://www.gramsbergen.nl/wp-content/uploads/2026/11/Schuif-maar-aan-16-december.png",
+   "via": "og:image"
+  },
+  "https://www.gramsbergen.nl/event/snertloop/": {
+   "checkedAt": "2026-12-17",
+   "hints": {
+    "soort": "sport",
+    "woord": "hardloop"
+   },
+   "image": "https://www.gramsbergen.nl/wp-content/uploads/2026/12/Snertloop-poster-2027.jpg",
    "via": "og:image"
   },
   "https://www.gramsbergen.nl/event/toneelvereniging-roke-toneelstuk-een-lot-uit-de-loterij-8/": {
@@ -86227,6 +86780,11 @@
    },
    "image": null,
    "via": null
+  },
+  "https://www.hortusharen.nl/agenda/hortuslezing-herbaria-gedroogde-planten-als-tijdsdocument/": {
+   "checkedAt": "2026-12-17",
+   "image": "https://www.hortusharen.nl/wp-content/uploads/2026/12/Kopie-van-Website-activiteitenoverzicht.webp",
+   "via": "og:image"
   },
   "https://www.hortusharen.nl/agenda/hortuslezing-tine-tammes-hoogleraar-tegen-de-stroom-in/": {
    "checkedAt": "2026-12-02",
@@ -91350,13 +91908,13 @@
    "via": "og:image"
   },
   "https://www.neushoorn.nl/events/band-of-friends": {
-   "checkedAt": "2026-11-24",
+   "checkedAt": "2026-12-17",
    "hints": {
     "soort": "muziek",
     "woord": "rock"
    },
-   "image": null,
-   "via": null
+   "image": "https://cdn.prod.website-files.com/68406d1cc758e72eef6296d8/6b0990d16e166384260267e8_bandoffriends_detail.avif",
+   "via": "og:image"
   },
   "https://www.neushoorn.nl/events/bettys-verjaardag": {
    "checkedAt": "2026-10-12",
@@ -91465,6 +92023,11 @@
   "https://www.neushoorn.nl/events/fenix-festival": {
    "checkedAt": "2026-12-10",
    "image": "https://cdn.prod.website-files.com/68406d1cc758e72eef6296d8/6b17cea345fcfb5f041fe303_fenix_detail-597a.png",
+   "via": "og:image"
+  },
+  "https://www.neushoorn.nl/events/firda-live-ii": {
+   "checkedAt": "2026-12-17",
+   "image": "https://cdn.prod.website-files.com/68406d1cc758e72eef6296d8/6b23faf8820b6c5aa60dd621_Firda_Live_detail.png",
    "via": "og:image"
   },
   "https://www.neushoorn.nl/events/fleddy-melculy": {
@@ -93071,6 +93634,11 @@
    "image": "https://www.rolde.nl/uploads/variants/01a14022-f316-7028-9234-531072465f86/bg--paasvuur-in-rolde-in-2024.webp",
    "via": "og:image"
   },
+  "https://www.roswinkel.com/event/openbare-ledenvergadering-plaatselijk-belang-roswinkel/": {
+   "checkedAt": "2026-12-17",
+   "image": null,
+   "via": null
+  },
   "https://www.rszmotorsport.nl/": {
    "checkedAt": "2026-11-26",
    "image": "https://www.rszmotorsport.nl/wp-content/uploads/2025/10/race-2-scaled.jpg?id=46055",
@@ -93981,6 +94549,11 @@
    "image": null,
    "via": null
   },
+  "https://www.scharnegoutum.nl/agenda/de-lakenkrakers-bc-scharnegoutum/": {
+   "checkedAt": "2026-12-17",
+   "image": null,
+   "via": null
+  },
   "https://www.scharnegoutum.nl/agenda/de-lakenkrakers/2026-12-01/": {
    "checkedAt": "2026-12-01",
    "hints": {
@@ -94179,6 +94752,11 @@
   },
   "https://www.scharnegoutum.nl/agenda/familiefeest-10/": {
    "checkedAt": "2026-11-20",
+   "image": null,
+   "via": null
+  },
+  "https://www.scharnegoutum.nl/agenda/familiefeest-2/": {
+   "checkedAt": "2026-12-17",
    "image": null,
    "via": null
   },
@@ -95946,6 +96524,15 @@
    "image": null,
    "tijdelijk": true
   },
+  "https://www.sneek.nl/activiteiten/projectkoor-vocalup-friesland/111280": {
+   "checkedAt": "2026-12-17",
+   "hints": {
+    "soort": "muziek",
+    "woord": "koor"
+   },
+   "image": "https://assets.plaece.nl/odp-friesland/image/vocalup-friesland_2309070889.jpg",
+   "via": "schema.org"
+  },
   "https://www.sneek.nl/activiteiten/rondritten-met-paard-en-wagen/109688": {
    "checkedAt": "2026-12-03",
    "image": null,
@@ -96140,7 +96727,7 @@
    "via": null
   },
   "https://www.societeitdeharmonie.nl/agenda/dwars-door-de-jazzmuziek-23-maart/": {
-   "checkedAt": "2026-11-22",
+   "checkedAt": "2026-12-17",
    "image": null,
    "via": null
   },
@@ -96150,7 +96737,7 @@
    "via": null
   },
   "https://www.societeitdeharmonie.nl/agenda/dwars-door-de-jazzmuziek-9-maart/": {
-   "checkedAt": "2026-11-22",
+   "checkedAt": "2026-12-17",
    "image": null,
    "via": null
   },
@@ -96196,6 +96783,11 @@
   },
   "https://www.societeitdeharmonie.nl/agenda/klaverjassen-maandag-15-februari/": {
    "checkedAt": "2026-12-16",
+   "image": null,
+   "via": null
+  },
+  "https://www.societeitdeharmonie.nl/agenda/klaverjassen-maandag-15-maart/": {
+   "checkedAt": "2026-12-17",
    "image": null,
    "via": null
   },
@@ -96350,7 +96942,7 @@
    "via": null
   },
   "https://www.societeitdeharmonie.nl/agenda/uurtje-cultuurtjewillem-barend-van-marle-leven-en-werk-van-een-vergeten-groninger-schilder-1909-1988-door-rienk-bijma/": {
-   "checkedAt": "2026-11-22",
+   "checkedAt": "2026-12-17",
    "image": null,
    "via": null
   },
@@ -96462,11 +97054,47 @@
    "image": null,
    "via": null
   },
+  "https://www.spijk.net/event/klaverjasavond-2/": {
+   "checkedAt": "2026-12-17",
+   "hints": {
+    "soort": "feest",
+    "woord": "klaverjas"
+   },
+   "image": null,
+   "via": null
+  },
+  "https://www.spijk.net/event/klaverjasavond-3/": {
+   "checkedAt": "2026-12-17",
+   "hints": {
+    "soort": "feest",
+    "woord": "klaverjas"
+   },
+   "image": null,
+   "via": null
+  },
   "https://www.spijk.net/event/klaverjasavond-4/": {
    "checkedAt": "2026-11-20",
    "hints": {
     "soort": "feest",
     "woord": "klaverjas"
+   },
+   "image": null,
+   "via": null
+  },
+  "https://www.spijk.net/event/klaverjasavond/": {
+   "checkedAt": "2026-12-17",
+   "hints": {
+    "soort": "feest",
+    "woord": "klaverjas"
+   },
+   "image": null,
+   "via": null
+  },
+  "https://www.spijk.net/event/koffie-ochtend-2/": {
+   "checkedAt": "2026-12-17",
+   "hints": {
+    "soort": "eten",
+    "woord": "koffie"
    },
    "image": null,
    "via": null
@@ -96544,6 +97172,11 @@
    "image": null,
    "via": null
   },
+  "https://www.spijk.net/event/spieksters-aan-toavel/": {
+   "checkedAt": "2026-12-17",
+   "image": null,
+   "via": null
+  },
   "https://www.spijk.net/event/voorjaarsworkshop/": {
    "checkedAt": "2026-12-11",
    "image": null,
@@ -96551,6 +97184,15 @@
   },
   "https://www.spijk.net/event/vrijdagmiddag-borrel/": {
    "checkedAt": "2026-12-06",
+   "hints": {
+    "soort": "eten",
+    "woord": "vrijmibo"
+   },
+   "image": null,
+   "via": null
+  },
+  "https://www.spijk.net/event/vrijdagmiddagborrel/": {
+   "checkedAt": "2026-12-17",
    "hints": {
     "soort": "eten",
     "woord": "vrijmibo"
@@ -98548,6 +99190,15 @@
    "image": "https://www.spotgroningen.nl/wp-content/uploads/2026/10/Marike-Jager-persfoto-liggend-1280x727.jpeg",
    "via": "schema.org"
   },
+  "https://www.spotgroningen.nl/programma/marjas-spetterende-bingo-show/": {
+   "checkedAt": "2026-12-17",
+   "hints": {
+    "soort": "feest",
+    "woord": "bingo"
+   },
+   "image": "https://www.spotgroningen.nl/wp-content/uploads/2026/12/Marja_van_Katendrecht_Marjas_Spetterende_Bingo_Show_LIGGEND_Copyright-Maarten-Laupman-1-1-1280x852.jpg",
+   "via": "schema.org"
+  },
   "https://www.spotgroningen.nl/programma/marlene-bakker-noordpool-orkest/": {
    "checkedAt": "2026-11-06",
    "hints": {
@@ -99719,6 +100370,15 @@
    "image": "https://www.spotgroningen.nl/wp-content/uploads/2026/10/Steve-Wynn-2-zonder-witte-rand-1280x841.jpg",
    "via": "schema.org"
   },
+  "https://www.spotgroningen.nl/programma/studenten-prins-claus-conservatorium-2/": {
+   "checkedAt": "2026-12-17",
+   "hints": {
+    "soort": "muziek",
+    "woord": "concert"
+   },
+   "image": "https://www.spotgroningen.nl/wp-content/uploads/2026/12/Prins-Claus-Concert.jpg",
+   "via": "schema.org"
+  },
   "https://www.spotgroningen.nl/programma/sven-matthijs/": {
    "checkedAt": "2026-11-02",
    "hints": {
@@ -100381,6 +101041,15 @@
    "image": "https://www.staatsbosbeheer.nl/-/media/drents-friese-wold/drents-friese-wold-bosbaden.jpg",
    "via": "og:image"
   },
+  "https://www.staatsbosbeheer.nl/activiteiten/drents-friese-wold/bossafari-drents-friese-wold": {
+   "checkedAt": "2026-12-17",
+   "hints": {
+    "soort": "natuur",
+    "woord": "wandel"
+   },
+   "image": "https://www.staatsbosbeheer.nl/-/media/drents-friese-wold/drents-friese-wold-blotenvoetenpad-9520.jpg",
+   "via": "og:image"
+  },
   "https://www.staatsbosbeheer.nl/activiteiten/drents-friese-wold/escape-route-raadsels-van-raaf": {
    "checkedAt": "2026-10-19",
    "hints": {
@@ -100388,6 +101057,15 @@
     "woord": "natuur"
    },
    "image": "https://www.staatsbosbeheer.nl/-/media/04-activiteiten/kinderen/escaperoute-drentsfriesewold.jpg",
+   "via": "og:image"
+  },
+  "https://www.staatsbosbeheer.nl/activiteiten/drents-friese-wold/roofvogel-fietstocht-in-het-drents-friese-wold": {
+   "checkedAt": "2026-12-17",
+   "hints": {
+    "soort": "natuur",
+    "woord": "vogel"
+   },
+   "image": "https://www.staatsbosbeheer.nl/-/media/03-florafauna/vogels/havik.jpg",
    "via": "og:image"
   },
   "https://www.staatsbosbeheer.nl/activiteiten/drents-friese-wold/seizoenswandeling-aekingerzand": {
@@ -100406,6 +101084,15 @@
     "woord": "wandel"
    },
    "image": "https://www.staatsbosbeheer.nl/-/media/04-activiteiten/avond-en-nacht/volle-maan-bos-7705.jpg",
+   "via": "og:image"
+  },
+  "https://www.staatsbosbeheer.nl/activiteiten/drents-friese-wold/wild-op-woensdag-drents-friese-wold": {
+   "checkedAt": "2026-12-17",
+   "hints": {
+    "soort": "natuur",
+    "woord": "excursie"
+   },
+   "image": "https://www.staatsbosbeheer.nl/-/media/drents-friese-wold/drents-friese-wold-wandeling.jpg",
    "via": "og:image"
   },
   "https://www.staatsbosbeheer.nl/activiteiten/drents-friese-wold/workshop-fotografie-drents-friese-wold": {
@@ -102445,7 +103132,7 @@
    "via": null
   },
   "https://www.tulpenrallye.nl": {
-   "checkedAt": "2026-11-26",
+   "checkedAt": "2026-12-17",
    "image": null,
    "via": null
   },
@@ -102624,6 +103311,11 @@
     "woord": "wedstrijd"
    },
    "image": "http://www.uithuizermeeden.nl/assets/Uploads/Foto-1__FocusFillWyIwLjAwIiwiMC4wMCIsMTIwMCw2MzBd.jpeg",
+   "via": "og:image"
+  },
+  "https://www.uithuizermeeden.nl/nieuws/de-dorpskrant-uithuizermeeden-eindejaarseditie-2026/": {
+   "checkedAt": "2026-12-17",
+   "image": "http://www.uithuizermeeden.nl/assets/Uploads/Dorpskrant-Uithuizermeeden-december-2026-VV-__FocusFillWyIwLjAwIiwiMC4wMCIsMTIwMCw2MzBd.png",
    "via": "og:image"
   },
   "https://www.uithuizermeeden.nl/nieuws/een-bijzondere-adventsavond-in-het-nijkerkje/": {
@@ -103788,6 +104480,11 @@
    "image": "https://www.vanberesteyn.nl/wp-content/uploads/2025/04/VKSO-scaled.jpg",
    "via": "og:image"
   },
+  "https://www.vanberesteyn.nl/programma/voorleesfestival-15-t-m-6-jaar/": {
+   "checkedAt": "2026-12-17",
+   "image": "https://www.vanberesteyn.nl/wp-content/uploads/2025/01/Banner-Voorleesfestival-2025.png",
+   "via": "og:image"
+  },
   "https://www.vanberesteyn.nl/programma/vos-en-haas-2/": {
    "checkedAt": "2026-11-14",
    "image": "https://www.vanberesteyn.nl/wp-content/uploads/2026/04/Vos-Haas…-met-vrienden-rechtenvrij-4_RGB-72-dpi.jpg",
@@ -103991,15 +104688,6 @@
   "https://www.vera-groningen.nl/?post_type=events&p=154379&lang=nl": {
    "checkedAt": "2026-11-07",
    "image": "https://cdn.vera-groningen.nl/2026/09/Hudson-Freeman-2400.jpg",
-   "via": "og:image"
-  },
-  "https://www.vera-groningen.nl/?post_type=events&p=154380&lang=nl": {
-   "checkedAt": "2026-11-06",
-   "hints": {
-    "soort": "muziek",
-    "woord": "rock"
-   },
-   "image": "https://cdn.vera-groningen.nl/2026/09/BBR-2400.jpg",
    "via": "og:image"
   },
   "https://www.vera-groningen.nl/?post_type=events&p=154502&lang=nl": {
@@ -104437,6 +105125,43 @@
    "image": "https://cdn.vera-groningen.nl/2026/12/Jagersonic-2027-2400.jpg",
    "via": "og:image"
   },
+  "https://www.vera-groningen.nl/?post_type=events&p=156579&lang=nl": {
+   "checkedAt": "2026-12-17",
+   "hints": {
+    "soort": "sport",
+    "woord": "bewegen"
+   },
+   "image": "https://cdn.vera-groningen.nl/2026/12/Texoprint-2400.jpg",
+   "via": "og:image"
+  },
+  "https://www.vera-groningen.nl/?post_type=events&p=156596&lang=nl": {
+   "checkedAt": "2026-12-17",
+   "hints": {
+    "soort": "muziek",
+    "woord": "dj"
+   },
+   "image": "https://cdn.vera-groningen.nl/2026/08/Club-VERA-September-2400.jpg",
+   "via": "og:image"
+  },
+  "https://www.vera-groningen.nl/?post_type=events&p=156603&lang=nl": {
+   "checkedAt": "2026-12-17",
+   "hints": {
+    "soort": "muziek",
+    "woord": "band"
+   },
+   "image": "https://cdn.vera-groningen.nl/2026/12/Dr-Neffe-2400.jpg",
+   "via": "og:image"
+  },
+  "https://www.vera-groningen.nl/?post_type=events&p=156610&lang=nl": {
+   "checkedAt": "2026-12-17",
+   "image": "https://cdn.vera-groningen.nl/2026/12/TV-Cult-2400.jpg",
+   "via": "og:image"
+  },
+  "https://www.vera-groningen.nl/?post_type=events&p=156613&lang=nl": {
+   "checkedAt": "2026-12-17",
+   "image": "https://cdn.vera-groningen.nl/2026/12/Nomads-Radio-2400.jpg",
+   "via": "og:image"
+  },
   "https://www.verkuno.nl/": {
    "checkedAt": "2026-11-14",
    "image": "https://image.jimcdn.com/app/cms/image/transf/dimension=1920x10000:format=jpg/path/s441df3a77f66ba23/image/i91ea24abcc7022da/version/1789202115/image.jpg",
@@ -104692,7 +105417,7 @@
    "via": null
   },
   "https://www.vipassana-groningen.nl/wp/event/woensdag-open-inloop-meditatie/2027-03-10/": {
-   "checkedAt": "2026-11-24",
+   "checkedAt": "2026-12-17",
    "hints": {
     "soort": "lezing",
     "woord": "meditatie"
@@ -104701,7 +105426,7 @@
    "via": null
   },
   "https://www.vipassana-groningen.nl/wp/event/woensdag-open-inloop-meditatie/2027-03-17/": {
-   "checkedAt": "2026-11-25",
+   "checkedAt": "2026-12-17",
    "hints": {
     "soort": "lezing",
     "woord": "meditatie"
@@ -105127,6 +105852,15 @@
   "https://www.woudsendonline.nl/nieuws/520971_nieuwe-corona-maatregelen-mfc-4-nov": {
    "checkedAt": "2026-11-04",
    "image": "https://primary.jwwb.nl/public/v/s/l/temp-uaykfusteibgblbdxhtu/iaebj1/MFCdeDriuwpolle.png",
+   "via": "og:image"
+  },
+  "https://www.wsv-stnic.nl/events/algemene-ledenvergadering/": {
+   "checkedAt": "2026-12-17",
+   "hints": {
+    "soort": "feest",
+    "woord": "sint"
+   },
+   "image": "https://www.wsv-stnic.nl/wp-content/uploads/2024/01/Wimpel-WSV_new_1.png",
    "via": "og:image"
   },
   "https://www.wsv-stnic.nl/events/himmeldei-op-de-haven/": {
