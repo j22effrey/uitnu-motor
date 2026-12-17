@@ -1135,3 +1135,14 @@ def test_dagcontrole_16_december():
         assert not not_an_outing(_event(titel)), titel
     assert _web_link("https://app-eu.readspeaker.com/cgi-bin/rsent?customerid=1&url=https%3A%2F%2Fdorp.nl") is None
     assert _web_link("https://www.dorp.nl/agenda") == "https://www.dorp.nl/agenda"
+
+
+# Dagcontrole 17 december 2026: seniorenbond (SBO), wandelgroepen, kopjes van een cursuspagina en kerkpagina's, bezoek van een wethouder.
+def test_dagcontrole_17_december():
+    for titel in ("SBO Kerstmiddag", "SBO Dagreis", "Pittelo Walking Group", "Spaziergruppe Kloosterveen", "Meer info en aanmelden",
+                  "Cursusdata en locaties", "Examendatum", "Periode", "Kerknieuws", "Viering Rottevalle", "Samenkomst Rottevalle",
+                  "Afscheidsdienst", "juli 1 activiteit", "Kerstsluiting", "Bezoek Wethouder Abel Reitsma"):
+        assert not_an_outing(_event(titel)), titel
+    for titel in ("Viering van 100 jaar Concordia", "Periode expositie opening", "Walking Group concert", "Kerstsluiting concert",
+                  "Bezoek wethouder: opening tentoonstelling"):
+        assert not not_an_outing(_event(titel)), titel
