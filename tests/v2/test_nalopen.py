@@ -1144,5 +1144,5 @@ def test_dagcontrole_17_december():
                   "Afscheidsdienst", "juli 1 activiteit", "Kerstsluiting", "Bezoek Wethouder Abel Reitsma"):
         assert not_an_outing(_event(titel)), titel
     for titel in ("Viering van 100 jaar Concordia", "Periode expositie opening", "Walking Group concert", "Kerstsluiting concert",
-                  "Bezoek wethouder: opening tentoonstelling"):
+                  "Bezoek wethouder: opening tentoonstelling", "Viering Concordia", "Viering Kerst", "Walking Group evenement"):
         assert not not_an_outing(_event(titel)), titel
