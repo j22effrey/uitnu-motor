@@ -1,6 +1,6 @@
 {
  "version": 2,
- "refreshedAt": "2026-12-18T02:23:43+00:00",
+ "refreshedAt": "2026-12-18T05:43:35+00:00",
  "today": "2026-12-18",
  "total": 5075,
  "bewaardVanVorigeKeer": {},
@@ -29,12 +29,12 @@
   "radiusKm": 110
  },
  "byKind": {
-  "muziek": 1326,
+  "muziek": 1327,
   "theater": 1012,
   "film": 640,
   "overig": 342,
   "lezing": 312,
-  "sport": 271,
+  "sport": 270,
   "kinderen": 262,
   "feest": 257,
   "kunst": 214,
@@ -840,7 +840,7 @@
   "wikimedia": 2450,
   "zonder": 95
  },
- "twijfel": 585,
+ "twijfel": 584,
  "groot": {
   "aantal": 58,
   "redenen": {
@@ -877,9 +877,9 @@
   "groot": "Groot evenement"
  },
  "changes": {
-  "new": 38,
-  "changed": 99,
-  "removed": 81
+  "new": 0,
+  "changed": 1,
+  "removed": 0
  },
  "gate": {
   "passed": true,
@@ -887,7 +887,7 @@
    {
     "name": "aantal_tegenover_vorige_run",
     "passed": true,
-    "detail": "5075 nu, 5059 vorige keer (minimaal 85%)"
+    "detail": "5075 nu, 5075 vorige keer (minimaal 85%)"
    },
    {
     "name": "geen_bron_ineens_leeg",

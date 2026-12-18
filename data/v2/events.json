@@ -92135,17 +92135,17 @@
     "seenAt": "2026-12-17"
    }
   ],
-  "kind": "sport",
-  "kindLabel": "Sport",
+  "kind": "muziek",
+  "kindLabel": "Muziek",
   "tags": [
    "meerdaags"
   ],
   "classification": {
-   "method": "locatie",
-   "reason": "website apexboulders.nl",
-   "confidence": 0.6
+   "method": "correctie",
+   "reason": "Apex Acoustic is een akoestische muziekavond in de klimhal; de pagina van de klimhal zegt 'sport' en dat is hier niet de soort.",
+   "confidence": 1.0
   },
-  "hash": "e78e4834a285",
+  "hash": "e6aac91d5ea9",
   "image": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Graffiti_Langestraat_Groningen_%288087124757%29.jpg/1280px-Graffiti_Langestraat_Groningen_%288087124757%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
