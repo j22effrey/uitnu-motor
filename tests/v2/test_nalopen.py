@@ -1146,3 +1146,8 @@ def test_dagcontrole_17_december():
     for titel in ("Viering van 100 jaar Concordia", "Periode expositie opening", "Walking Group concert", "Kerstsluiting concert",
                   "Bezoek wethouder: opening tentoonstelling", "Viering Concordia", "Viering Kerst", "Walking Group evenement"):
         assert not not_an_outing(_event(titel)), titel
+
+
+# Dagcontrole 18 december 2026: een muziekavond in een klimhal is muziek, geen sport.
+def test_dagcontrole_18_december():
+    assert classify(_event("Apex Acoustic"), OVERRIDES)["kind"] == "muziek"
