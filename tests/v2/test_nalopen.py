@@ -1151,3 +1151,15 @@ def test_dagcontrole_17_december():
 # Dagcontrole 18 december 2026: een muziekavond in een klimhal is muziek, geen sport.
 def test_dagcontrole_18_december():
     assert classify(_event("Apex Acoustic"), OVERRIDES)["kind"] == "muziek"
+
+
+# Dagcontrole 19 december 2026: een categorielabel als titel, een nieuwsrubriek van een dorpssite, een wintercross is sport.
+def test_dagcontrole_19_december():
+    assert not_an_outing(_event("Hervormde Kerk Visvliet Overig"))
+    assert not not_an_outing(_event("Kerstmarkt Overig Festival"))
+    nieuws = _event("Zaterdag 19 december, hamburgeravond")
+    nieuws["url"] = "https://adorp.com/category/algemeen-nieuws/"
+    assert not_an_outing(nieuws)
+    nieuws["title"] = "Vuurwerkshow 01-01-2027"
+    assert not not_an_outing(nieuws)
+    assert classify(_event("Wintercross"))["kind"] == "sport"
