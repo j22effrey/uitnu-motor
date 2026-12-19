@@ -19443,6 +19443,10 @@
    "checkedAt": "2026-11-01",
    "url": null
   },
+  "plek:de schakel|midwolda": {
+   "checkedAt": "2026-12-19",
+   "url": null
+  },
   "plek:de schierstins|feanwalden": {
    "checkedAt": "2026-10-27",
    "url": null
@@ -20966,6 +20970,10 @@
   },
   "plek:groen ambacht boerderij|sellingen": {
    "checkedAt": "2026-10-21",
+   "url": null
+  },
+  "plek:groningen|midwolda": {
+   "checkedAt": "2026-12-19",
    "url": null
   },
   "plek:groninger archieven|groningen": {
@@ -25926,6 +25934,21 @@
    "image": "https://a-theater.nl/wp-content/uploads/2025/03/Scherm­afbeelding-2025-03-18-om-18.28.02.png",
    "via": "og:image"
   },
+  "https://a-theater.nl/show/de-wichter-van-champ-clark-2/": {
+   "checkedAt": "2026-12-19",
+   "image": "https://a-theater.nl/wp-content/uploads/2026/07/De-Wachter-van-Champ-Clark-sold-out.png",
+   "via": "schema.org"
+  },
+  "https://a-theater.nl/show/de-wichter-van-champ-clark-extra-show/": {
+   "checkedAt": "2026-12-19",
+   "image": "https://a-theater.nl/wp-content/uploads/2026/07/De-Wachter-van-Champ-Clark-sold-out.png",
+   "via": "schema.org"
+  },
+  "https://a-theater.nl/show/de-wichter-van-champ-clark/": {
+   "checkedAt": "2026-12-19",
+   "image": "https://a-theater.nl/wp-content/uploads/2026/07/De-Wachter-van-Champ-Clark-sold-out.png",
+   "via": "schema.org"
+  },
   "https://a-theater.nl/show/kunstroute-winterwelvaart/": {
    "checkedAt": "2026-11-24",
    "hints": {
@@ -30435,7 +30458,7 @@
    "via": null
   },
   "https://buurtcentrumoranjewijk.nl/activiteit/collage-maken/2027-02-22/": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "hints": {
     "soort": "kinderen",
     "woord": "knutsel"
@@ -31053,12 +31076,12 @@
    "via": null
   },
   "https://buurtcentrumoranjewijk.nl/activiteit/samen-vitaal/2027-02-18/": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },
   "https://buurtcentrumoranjewijk.nl/activiteit/samen-vitaal/2027-02-25/": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },
@@ -31723,6 +31746,11 @@
    "image": null,
    "via": null
   },
+  "https://buurtcentrumtuinpad.nl/Locatie/buurtcentrum-tuinpad/": {
+   "checkedAt": "2026-12-19",
+   "image": null,
+   "via": null
+  },
   "https://buurtcentrumtuinpad.nl/Locatie/tuinpad/": {
    "checkedAt": "2026-12-19",
    "image": null,
@@ -31730,6 +31758,11 @@
   },
   "https://buurtcentrumtuinpad.nl/activiteit_of_cursus/2026-long-covid-13-00-14-30/": {
    "checkedAt": "2026-12-15",
+   "image": null,
+   "via": null
+  },
+  "https://buurtcentrumtuinpad.nl/activiteit_of_cursus/2026-paaslunch/": {
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },
@@ -33508,6 +33541,15 @@
    "image": null,
    "via": null
   },
+  "https://dekemastate.nl/evenement/feest-op-dekema-state/": {
+   "checkedAt": "2026-12-19",
+   "hints": {
+    "soort": "feest",
+    "woord": "feest"
+   },
+   "image": "https://dekemastate.nl/wp-content/uploads/2025/01/Pake-en-Beppe-de-vakantie-door.png",
+   "via": "og:image"
+  },
   "https://dekluiseext.nl/event/bestuursvergadering-8/": {
    "checkedAt": "2026-11-20",
    "image": null,
@@ -34207,6 +34249,16 @@
     "woord": "bioscoop"
    },
    "image": "https://media.denieuwekolk.nl/019e11e3-9c8e-7b22-b0c1-5aaf529f1b30/de-kleine-prins-rechtenvrij-2?crop=2533%2C1520%2C2%2C311&scale=1920&optimizer=image",
+   "type": "TheaterEvent",
+   "via": "schema.org"
+  },
+  "https://denieuwekolk.nl/theater/agenda/de-waanzinnige-boomhut-van-78-verdiepingen": {
+   "checkedAt": "2026-12-19",
+   "hints": {
+    "soort": "theater",
+    "woord": "theater"
+   },
+   "image": "https://media.denieuwekolk.nl/019e02ee-9680-75f6-85db-94c507845856/meneer-monster-de-waanzinnige-boomhut-van-78-verdiepingen-paulina-matusiak-eddy-wenting-1?crop=2843%2C1706%2C0%2C450&scale=1920&optimizer=image",
    "type": "TheaterEvent",
    "via": "schema.org"
   },
@@ -36092,6 +36144,16 @@
    "image": null,
    "via": null
   },
+  "https://dorpsbelangenmidwolda.nl/evenementen/eieren-zoeken-koetshuis/": {
+   "checkedAt": "2026-12-19",
+   "image": null,
+   "via": null
+  },
+  "https://dorpsbelangenmidwolda.nl/evenementen/kerstmarkt-bij-oude-strokartonfabriek-de-toekomst/": {
+   "checkedAt": "2026-12-19",
+   "image": null,
+   "via": null
+  },
   "https://dorpsbelangenmidwolda.nl/evenementen/kerstwandeling/": {
    "checkedAt": "2026-12-14",
    "hints": {
@@ -36101,11 +36163,55 @@
    "image": null,
    "via": null
   },
+  "https://dorpsbelangenmidwolda.nl/evenementen/kinderbijbelclub/": {
+   "checkedAt": "2026-12-19",
+   "image": null,
+   "via": null
+  },
+  "https://dorpsbelangenmidwolda.nl/evenementen/koffieochtend-de-verbinding-2/": {
+   "checkedAt": "2026-12-19",
+   "image": null,
+   "via": null
+  },
+  "https://dorpsbelangenmidwolda.nl/evenementen/koffieochtend-de-verbinding-3/": {
+   "checkedAt": "2026-12-19",
+   "image": null,
+   "via": null
+  },
+  "https://dorpsbelangenmidwolda.nl/evenementen/koffieochtend-de-verbinding-4/": {
+   "checkedAt": "2026-12-19",
+   "image": null,
+   "via": null
+  },
   "https://dorpsbelangenmidwolda.nl/evenementen/lezing-over-mysterieuze-bewoners-van-het-midwolderbos-en-wandeling/": {
    "checkedAt": "2026-11-20",
    "hints": {
     "soort": "natuur",
     "woord": "wandel"
+   },
+   "image": null,
+   "via": null
+  },
+  "https://dorpsbelangenmidwolda.nl/evenementen/nestkastjes-timmeren-koethshuis/": {
+   "checkedAt": "2026-12-19",
+   "image": null,
+   "via": null
+  },
+  "https://dorpsbelangenmidwolda.nl/evenementen/schatzoeken-koetshuis/": {
+   "checkedAt": "2026-12-19",
+   "image": null,
+   "via": null
+  },
+  "https://dorpsbelangenmidwolda.nl/evenementen/snertwandeling-koetshuis-ennemaborg/": {
+   "checkedAt": "2026-12-19",
+   "image": null,
+   "via": null
+  },
+  "https://dorpsbelangenmidwolda.nl/evenementen/vrouwen-van-nu-nieuwjaarsbijeenkomst/": {
+   "checkedAt": "2026-12-19",
+   "hints": {
+    "soort": "feest",
+    "woord": "nieuwjaarsbijeenkomst"
    },
    "image": null,
    "via": null
@@ -38006,6 +38112,11 @@
    "image": null,
    "via": null
   },
+  "https://dorpshuislekkum.nl/index.php/agenda/evenementdetail/2801/-/biljart-toernooi": {
+   "checkedAt": "2026-12-19",
+   "image": null,
+   "via": null
+  },
   "https://dorpshuislekkum.nl/index.php/agenda/evenementdetail/2811/-/kerst-bloemschikken-voormalig-aegon": {
    "checkedAt": "2026-12-15",
    "image": null,
@@ -38320,7 +38431,7 @@
    "via": null
   },
   "https://easterein.nl/agenda/2de-snein-40-dagen-tiid/": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },
@@ -38801,6 +38912,11 @@
   },
   "https://echtenerbrug.info/agenda/evenementdetail/501/17,27,28/gft-delfstrahuizen": {
    "checkedAt": "2026-12-08",
+   "image": null,
+   "via": null
+  },
+  "https://echtenerbrug.info/agenda/evenementdetail/502/17,27,28/gft-delfstrahuizen": {
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },
@@ -39822,12 +39938,12 @@
    "via": null
   },
   "https://elsloo-fr.nl/agenda/ouderengym/2027-02-18/": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },
   "https://elsloo-fr.nl/agenda/ouderengym/2027-02-25/": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },
@@ -41271,7 +41387,7 @@
    "via": null
   },
   "https://flal.nl/evenement/de-polderputten-wandeltocht/": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "hints": {
     "soort": "sport",
     "woord": "50 km"
@@ -48214,6 +48330,11 @@
    "image": "https://grotekerkleeuwarden.nl/wp-content/uploads/2026/12/affiche-leeuwarden-kerst-2026-orgel.webp",
    "via": "schema.org"
   },
+  "https://grotekerkleeuwarden.nl/event/kerstconcert-op-het-mullerorgel/": {
+   "checkedAt": "2026-12-19",
+   "image": "https://grotekerkleeuwarden.nl/wp-content/uploads/2026/12/Affiche-Kerstconcert-2026.jpg",
+   "via": "schema.org"
+  },
   "https://grotekerkleeuwarden.nl/event/kerstzangavond-achter-de-hoven/": {
    "checkedAt": "2026-12-11",
    "hints": {
@@ -50965,7 +51086,7 @@
    "via": null
   },
   "https://hemelum.nl/event/bestuursvergadering-dorpsbelang-5/": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },
@@ -51145,6 +51266,15 @@
    "image": null,
    "via": null
   },
+  "https://historischcentrumleeuwarden.nl/": {
+   "checkedAt": "2026-12-19",
+   "hints": {
+    "soort": "lezing",
+    "woord": "informatie"
+   },
+   "image": null,
+   "via": null
+  },
   "https://historischcentrumleeuwarden.nl/actueel/activiteiten/dinsdag-29-december-winterwandeling-door-bearn-bilker": {
    "checkedAt": "2026-11-12",
    "hints": {
@@ -51163,6 +51293,42 @@
    "image": null,
    "via": null
   },
+  "https://historischcentrumleeuwarden.nl/actueel/activiteiten/vrijdag-19-februari-stadhuistour": {
+   "checkedAt": "2026-12-19",
+   "hints": {
+    "soort": "lezing",
+    "woord": "informatie"
+   },
+   "image": null,
+   "via": null
+  },
+  "https://historischcentrumleeuwarden.nl/actueel/activiteiten/vrijdag-26-februari-stadhuistour": {
+   "checkedAt": "2026-12-19",
+   "hints": {
+    "soort": "lezing",
+    "woord": "informatie"
+   },
+   "image": null,
+   "via": null
+  },
+  "https://historischcentrumleeuwarden.nl/actueel/activiteiten/zaterdag-13-februari-elfstegenwandeling": {
+   "checkedAt": "2026-12-19",
+   "hints": {
+    "soort": "lezing",
+    "woord": "informatie"
+   },
+   "image": null,
+   "via": null
+  },
+  "https://historischcentrumleeuwarden.nl/actueel/activiteiten/zaterdag-23-januari-elfstegenwandeling": {
+   "checkedAt": "2026-12-19",
+   "hints": {
+    "soort": "lezing",
+    "woord": "informatie"
+   },
+   "image": null,
+   "via": null
+  },
   "https://historischcentrumleeuwarden.nl/actueel/activiteiten/zaterdag-26-december-filmvertoning-winter-in-leeuwarden-met-toelichting-door-ad-fahner": {
    "checkedAt": "2026-11-02",
    "hints": {
@@ -51172,6 +51338,15 @@
    "image": "https://historischcentrumleeuwarden.nl/images/Activiteiten/Schotsje_lopen_website.jpg",
    "via": "og:image"
   },
+  "https://historischcentrumleeuwarden.nl/actueel/activiteiten/zaterdag-27-februari-elfstegenwandeling": {
+   "checkedAt": "2026-12-19",
+   "hints": {
+    "soort": "lezing",
+    "woord": "informatie"
+   },
+   "image": null,
+   "via": null
+  },
   "https://historischcentrumleeuwarden.nl/actueel/activiteiten/zaterdag-6-december-een-warme-winterwandeling": {
    "checkedAt": "2026-12-05",
    "hints": {
@@ -51180,6 +51355,24 @@
    },
    "image": "https://historischcentrumleeuwarden.nl/images/Activiteiten/Winterwandeling.jpg",
    "via": "og:image"
+  },
+  "https://historischcentrumleeuwarden.nl/actueel/activiteiten/zondag-14-februari-henk-de-vries-over-van-cafe-naar-kantoor": {
+   "checkedAt": "2026-12-19",
+   "hints": {
+    "soort": "lezing",
+    "woord": "informatie"
+   },
+   "image": null,
+   "via": null
+  },
+  "https://historischcentrumleeuwarden.nl/actueel/activiteiten/zondag-14-februari-schatkamerrondleiding": {
+   "checkedAt": "2026-12-19",
+   "hints": {
+    "soort": "lezing",
+    "woord": "informatie"
+   },
+   "image": null,
+   "via": null
   },
   "https://historischcentrumleeuwarden.nl/actueel/activiteiten/zondag-17-januari-aly-van-der-mark-over-aaltje-de-jong-een-liwwadder-weesmeisje": {
    "checkedAt": "2026-11-16",
@@ -51199,6 +51392,15 @@
    "image": "https://historischcentrumleeuwarden.nl/images/Activiteiten/Winterwandeling.jpg",
    "via": "og:image"
   },
+  "https://historischcentrumleeuwarden.nl/actueel/activiteiten/zondag-21-februari-schatkamerrondleiding": {
+   "checkedAt": "2026-12-19",
+   "hints": {
+    "soort": "lezing",
+    "woord": "informatie"
+   },
+   "image": null,
+   "via": null
+  },
   "https://historischcentrumleeuwarden.nl/actueel/activiteiten/zondag-27-december-winterwandeling-door-bearn-bilker": {
    "checkedAt": "2026-11-09",
    "hints": {
@@ -51207,6 +51409,24 @@
    },
    "image": "https://historischcentrumleeuwarden.nl/images/IMG_0670_002.jpg",
    "via": "og:image"
+  },
+  "https://historischcentrumleeuwarden.nl/actueel/activiteiten/zondag-28-februari-albert-pasma-over-de-bagijnestraat": {
+   "checkedAt": "2026-12-19",
+   "hints": {
+    "soort": "lezing",
+    "woord": "informatie"
+   },
+   "image": null,
+   "via": null
+  },
+  "https://historischcentrumleeuwarden.nl/actueel/activiteiten/zondag-7-februari-schatkamerrondleiding": {
+   "checkedAt": "2026-12-19",
+   "hints": {
+    "soort": "lezing",
+    "woord": "informatie"
+   },
+   "image": null,
+   "via": null
   },
   "https://holwierde.com/": {
    "checkedAt": "2026-11-29",
@@ -53276,6 +53496,29 @@
    "image": "https://kerstmarkt-bourtange.eventsquare.store/images/eventsquare.png",
    "via": "og:image"
   },
+  "https://klameare-workum.nl/event/brucetime/": {
+   "checkedAt": "2026-12-19",
+   "hints": {
+    "soort": "lezing",
+    "woord": "verhalen"
+   },
+   "image": "https://klameare-workum.nl/wp-content/uploads/2026/06/bruce.jpg",
+   "via": "og:image"
+  },
+  "https://klameare-workum.nl/event/buter-bear-bluesband/": {
+   "checkedAt": "2026-12-19",
+   "hints": {
+    "soort": "muziek",
+    "woord": "rock"
+   },
+   "image": "https://klameare-workum.nl/wp-content/uploads/2026/06/Band.jpg",
+   "via": "og:image"
+  },
+  "https://klameare-workum.nl/event/jan-arendz-marijke-geertsma-hulde/": {
+   "checkedAt": "2026-12-19",
+   "image": "https://klameare-workum.nl/wp-content/uploads/2026/09/Hulde-e1787087873886.webp",
+   "via": "og:image"
+  },
   "https://klameare-workum.nl/event/kerstklappers-kerstavond-2026/": {
    "checkedAt": "2026-11-02",
    "image": "https://klameare-workum.nl/wp-content/uploads/2026/07/IMG_6378.jpeg",
@@ -54430,6 +54673,11 @@
    "image": "https://mijnbuurtje.imgix.net/2610/85c49a90-cb16-11f1-8bc6-f593ec0b2bc1.jpg?h=1200&w=1200&s=31b638ef1681a7f3ce1b855db594ac1c",
    "via": "og:image"
   },
+  "https://levendigmusselkanaal.nl/agenda/153805/2026-12-25/gezellige-vrijdagavond-in-de-huiskamer": {
+   "checkedAt": "2026-12-19",
+   "image": "https://mijnbuurtje.imgix.net/2610/85c49a90-cb16-11f1-8bc6-f593ec0b2bc1.jpg?h=1200&w=1200&s=31b638ef1681a7f3ce1b855db594ac1c",
+   "via": "og:image"
+  },
   "https://levendigmusselkanaal.nl/agenda/155007/2026-12-19/christmas-night-in-concert": {
    "checkedAt": "2026-11-05",
    "hints": {
@@ -54544,6 +54792,11 @@
    "checkedAt": "2026-12-08",
    "image": null,
    "via": null
+  },
+  "https://levendigmusselkanaal.nl/agenda/157827/2027-01-07/oud-papier-eenmalig-op-de-donderdag": {
+   "checkedAt": "2026-12-19",
+   "image": "https://mijnbuurtje.imgix.net/2612/738fd0e0-f867-11f1-9ae9-ab5943bd7662.jpg?h=800&w=1200&s=718f61f7e2a463556680d598c9d349fc",
+   "via": "og:image"
   },
   "https://levendigmusselkanaal.nl/agenda/158045/2026-12-20/4e-advent": {
    "checkedAt": "2026-12-18",
@@ -54808,13 +55061,13 @@
    "via": null
   },
   "https://luthersbachensemble.nl/event/lbe-familie-mattheus-passie-edwin-rutten-brengt-de-matthaus-passion-tot-leven-voor-jong-en-oud-groningen-akerk-25-februari-2027-aanvang-19-00-uur-kinderen-en-jongeren-t-m-18-jaar/": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "image": null,
    "note": "robots.txt staat het niet toe",
    "via": null
   },
   "https://luthersbachensemble.nl/event/lbe-familie-mattheus-passie-edwin-rutten-brengt-de-matthaus-passion-tot-leven-voor-jong-en-oud-nunspeet-driestwegkerk-24-februari-2027-aanvang-15-00-uur-jongeren-t-m-27-j/": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "image": null,
    "note": "robots.txt staat het niet toe",
    "via": null
@@ -56062,7 +56315,7 @@
    "via": null
   },
   "https://natuurverenigingzuidwolde.nl/events/jeugdworkshop-vliegen-bij-buningshof/": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "hints": {
     "soort": "lezing",
     "woord": "workshop"
@@ -58011,7 +58264,7 @@
    "via": null
   },
   "https://nijeskalm.nl/evenement/ite-jo-mei/2027-02-24/": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "hints": {
     "soort": "eten",
     "woord": "maaltijd"
@@ -58200,7 +58453,7 @@
    "via": null
   },
   "https://nijeskalm.nl/evenement/loopgroep-stiens/2027-02-23/": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "hints": {
     "soort": "sport",
     "woord": "loopgroep"
@@ -58376,6 +58629,11 @@
   },
   "https://nijeskalm.nl/evenement/meidenclub-in-jeugdhonk/2027-04-22/": {
    "checkedAt": "2026-12-12",
+   "image": "https://nijeskalm.nl/wp-content/uploads/2026/01/meidenclub.jpg",
+   "via": "og:image"
+  },
+  "https://nijeskalm.nl/evenement/meidenclub-in-jeugdhonk/2027-04-29/": {
+   "checkedAt": "2026-12-19",
    "image": "https://nijeskalm.nl/wp-content/uploads/2026/01/meidenclub.jpg",
    "via": "og:image"
   },
@@ -58614,7 +58872,7 @@
    "via": null
   },
   "https://nijeskalm.nl/evenement/naaigroep-stiens-2/2027-02-18/": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "hints": {
     "soort": "lezing",
     "woord": "cursus"
@@ -58623,7 +58881,7 @@
    "via": null
   },
   "https://nijeskalm.nl/evenement/naaigroep-stiens-2/2027-02-23/": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "hints": {
     "soort": "lezing",
     "woord": "cursus"
@@ -58632,7 +58890,7 @@
    "via": null
   },
   "https://nijeskalm.nl/evenement/naaigroep-stiens-2/2027-02-25/": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "hints": {
     "soort": "lezing",
     "woord": "cursus"
@@ -58964,6 +59222,15 @@
    "image": "https://nijeskalm.nl/wp-content/uploads/2022/09/repair-cafe-vierkant-1591284889-e1722008764164.jpeg",
    "via": "og:image"
   },
+  "https://nijeskalm.nl/evenement/repair-cafe/2027-04-30/": {
+   "checkedAt": "2026-12-19",
+   "hints": {
+    "soort": "lezing",
+    "woord": "reparatie"
+   },
+   "image": "https://nijeskalm.nl/wp-content/uploads/2022/09/repair-cafe-vierkant-1591284889-e1722008764164.jpeg",
+   "via": "og:image"
+  },
   "https://nijeskalm.nl/evenement/samen-lezen-mei-inoar-leze-2-2/2026-12-24/": {
    "checkedAt": "2026-11-02",
    "hints": {
@@ -59038,6 +59305,15 @@
   },
   "https://nijeskalm.nl/evenement/samen-lezen-mei-inoar-leze-2-2/2027-04-15/": {
    "checkedAt": "2026-12-05",
+   "hints": {
+    "soort": "lezing",
+    "woord": "verhalen"
+   },
+   "image": "https://nijeskalm.nl/wp-content/uploads/2026/03/samen-lezen.jpg",
+   "via": "og:image"
+  },
+  "https://nijeskalm.nl/evenement/samen-lezen-mei-inoar-leze-2-2/2027-04-29/": {
+   "checkedAt": "2026-12-19",
    "hints": {
     "soort": "lezing",
     "woord": "verhalen"
@@ -59304,6 +59580,15 @@
   },
   "https://nijeskalm.nl/evenement/vorleespicknick-2/2027-04-23/": {
    "checkedAt": "2026-12-12",
+   "hints": {
+    "soort": "lezing",
+    "woord": "voorlees"
+   },
+   "image": "https://nijeskalm.nl/wp-content/uploads/2024/09/voorlezen.jpg",
+   "via": "og:image"
+  },
+  "https://nijeskalm.nl/evenement/vorleespicknick-2/2027-04-30/": {
+   "checkedAt": "2026-12-19",
    "hints": {
     "soort": "lezing",
     "woord": "voorlees"
@@ -59593,7 +59878,7 @@
    "via": null
   },
   "https://nijeskalm.nl/evenement/woon-friesland-2/2027-02-18/": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },
@@ -62945,12 +63230,13 @@
    "via": null
   },
   "https://oosternieland.nl/agenda/muziekavond-met-quizzz/": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "hints": {
     "soort": "lezing",
     "woord": "informatie"
    },
    "image": null,
+   "tijdelijk": true,
    "via": null
   },
   "https://oosternieland.nl/agenda/oudjaar-in-dorpshoes-nijland/": {
@@ -63102,7 +63388,7 @@
    "via": null
   },
   "https://oudeschip.nl/activiteiten/23-februari-uitnodiging-planten-eerste-boom-dijkweg/": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "hints": {
     "soort": "feest",
     "woord": "feest"
@@ -63349,6 +63635,24 @@
    },
    "image": null,
    "via": null
+  },
+  "https://overentinghe.nl/evenementen/filmhuis-dwingeloo-la-vita-va-cosi/": {
+   "checkedAt": "2026-12-19",
+   "hints": {
+    "soort": "film",
+    "woord": "film"
+   },
+   "image": null,
+   "via": null
+  },
+  "https://overentinghe.nl/evenementen/filmhuis-dwingeloo-the-cycle-of-love/": {
+   "checkedAt": "2026-12-19",
+   "hints": {
+    "soort": "film",
+    "woord": "film"
+   },
+   "image": "https://overentinghe.nl/wp-content/uploads/2026/12/The-Cycle-of-love.jpg",
+   "via": "schema.org"
   },
   "https://overentinghe.nl/evenementen/filmhuis-dwingeloo-the-rivals-of-amziah-king/": {
    "checkedAt": "2026-12-11",
@@ -65937,7 +66241,7 @@
    "via": null
   },
   "https://pieterzijl.net/event/samen-eten-4/": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },
@@ -66292,12 +66596,13 @@
    "via": null
   },
   "https://ravenswoud.nl/wp/activiteiten/bingo-5/": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "hints": {
     "soort": "feest",
     "woord": "bingo"
    },
    "image": null,
+   "tijdelijk": true,
    "via": null
   },
   "https://ravenswoud.nl/wp/activiteiten/bingo-6/": {
@@ -66320,7 +66625,7 @@
    "via": null
   },
   "https://ravenswoud.nl/wp/activiteiten/kindermiddag-4/": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "hints": {
     "soort": "lezing",
     "woord": "informatie"
@@ -67304,7 +67609,7 @@
    "via": null
   },
   "https://roodeschool.com/event/samen-aan-tafel-2-2-2-2-2/2027-02-24/": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },
@@ -67456,7 +67761,7 @@
    "via": null
   },
   "https://roodeschool.com/event/sociaal-vitaal-7-2-2/2027-02-18/": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "hints": {
     "soort": "sport",
     "woord": "bewegen"
@@ -67465,7 +67770,7 @@
    "via": null
   },
   "https://roodeschool.com/event/sociaal-vitaal-7-2-2/2027-02-25/": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "hints": {
     "soort": "sport",
     "woord": "bewegen"
@@ -68175,7 +68480,7 @@
    "via": null
   },
   "https://roodeschool.com/event/thuiskamer/2027-02-19/": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },
@@ -70046,7 +70351,7 @@
    "via": null
   },
   "https://skans.nl/agenda-voorstelling/biodanza-met-kees/2027-02-24/": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },
@@ -71296,7 +71601,7 @@
    "via": null
   },
   "https://skans.nl/agenda-voorstelling/bridge/2027-02-23/": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },
@@ -72125,7 +72430,7 @@
    "via": null
   },
   "https://stedum.com/event/voorjaarsvakantie-regio-noord/": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },
@@ -77592,6 +77897,15 @@
    "image": "https://wijnjewoude.net/wp-content/uploads/2020/09/filmhuis-wijnjewoude.png",
    "via": "schema.org"
   },
+  "https://wijnjewoude.net/agenda/filmhuis-21/": {
+   "checkedAt": "2026-12-19",
+   "hints": {
+    "soort": "film",
+    "woord": "film"
+   },
+   "image": "https://wijnjewoude.net/wp-content/uploads/2020/09/filmhuis-wijnjewoude.png",
+   "via": "schema.org"
+  },
   "https://wijnjewoude.net/agenda/karaoke/": {
    "checkedAt": "2026-12-08",
    "hints": {
@@ -79035,6 +79349,11 @@
    "image": null,
    "via": null
   },
+  "https://wjukken.nl/evenement/the-choral-2025/": {
+   "checkedAt": "2026-12-19",
+   "image": null,
+   "via": null
+  },
   "https://woltersum.net/evenement/cafe-de-witte-brug-open-oudejaarsnacht/": {
    "checkedAt": "2026-12-09",
    "hints": {
@@ -80385,7 +80704,7 @@
    "via": null
   },
   "https://www.abdijconcerten.nl/concert/carel-kraayenhof-quartet/": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },
@@ -80758,7 +81077,7 @@
    "via": null
   },
   "https://www.atlastheater.nl/voorstellingen/de-musical-zonder-billen-4plus-21-feb/": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },
@@ -80798,7 +81117,7 @@
    "via": null
   },
   "https://www.atlastheater.nl/voorstellingen/dinsdagmiddag-van-der-laan-woe-17-feb/": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },
@@ -80893,7 +81212,7 @@
    "via": null
   },
   "https://www.atlastheater.nl/voorstellingen/izhar-elias-fernando-cordas-dos-amigos-21-feb/": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },
@@ -81018,7 +81337,7 @@
    "via": null
   },
   "https://www.atlastheater.nl/voorstellingen/masterminds-michael-pilarczyk-20-feb/": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },
@@ -81028,7 +81347,7 @@
    "via": null
   },
   "https://www.atlastheater.nl/voorstellingen/met-soy-kroon-als-frans-halsema-voor-haar-de-frans-halsema-musical-24-feb/": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },
@@ -82290,6 +82609,11 @@
    "image": null,
    "tijdelijk": true
   },
+  "https://www.bolsward.nl/agenda/activiteiten-bibliotheek/": {
+   "checkedAt": "2026-12-19",
+   "image": "https://www.bolsward.nl/wp-content/uploads/2026/02/IMG_5263-kopie-scaled.jpeg",
+   "via": "og:image"
+  },
   "https://www.bolsward.nl/agenda/apres-skiparty-op-het-marktplein/": {
    "checkedAt": "2026-12-14",
    "image": "https://www.bolsward.nl/wp-content/uploads/2026/12/Gezellig-apres-ski-feest-in-witte-partytent-819x1024.png",
@@ -82342,6 +82666,11 @@
    "image": "https://www.bolsward.nl/wp-content/uploads/2026/10/Kerstconcert-It-Ljocht-fan-Kryst-Poster-724x1024.png",
    "via": "og:image"
   },
+  "https://www.bolsward.nl/agenda/kerstnachtdienst-in-de-martinikerk-met-nicsz/": {
+   "checkedAt": "2026-12-19",
+   "image": "https://www.bolsward.nl/wp-content/uploads/2026/12/Poster-Kerstnachtdienst-2026-1-e1797243923921.png",
+   "via": "og:image"
+  },
   "https://www.bolsward.nl/agenda/kerststal-broerekerk/": {
    "checkedAt": "2026-12-11",
    "image": "https://www.bolsward.nl/wp-content/uploads/2025/12/IMG_0136-scaled.jpg",
@@ -82357,9 +82686,19 @@
    "image": "https://www.bolsward.nl/wp-content/uploads/2026/12/Kinderen-in-winterse-kerstmagie-1024x934.png",
    "via": "og:image"
   },
+  "https://www.bolsward.nl/agenda/koopzondag/": {
+   "checkedAt": "2026-12-19",
+   "image": "https://www.bolsward.nl/wp-content/uploads/2025/07/winkelen-2-scaled.jpg",
+   "via": "og:image"
+  },
   "https://www.bolsward.nl/agenda/lezing-digitaal-nalatenschap/": {
    "checkedAt": "2026-11-24",
    "image": "https://www.bolsward.nl/wp-content/uploads/2026/11/66bc828eccca7.jpg",
+   "via": "og:image"
+  },
+  "https://www.bolsward.nl/agenda/midwinterlicht-even-tijd-voor-jezelf/": {
+   "checkedAt": "2026-12-19",
+   "image": "https://www.bolsward.nl/wp-content/uploads/2026/11/Midwinterlicht-flyer.jpeg",
    "via": "og:image"
   },
   "https://www.bolsward.nl/agenda/moment-van-stilte-en-bezinning/": {
@@ -82379,6 +82718,11 @@
   "https://www.bolsward.nl/agenda/retteketet-markt-pret/": {
    "checkedAt": "2026-12-01",
    "image": "https://www.bolsward.nl/wp-content/uploads/2026/08/861754926_1503680845153937_8966233184099645676_n.jpg",
+   "via": "og:image"
+  },
+  "https://www.bolsward.nl/agenda/santa-bingo-met-theun-mireille/": {
+   "checkedAt": "2026-12-19",
+   "image": "https://www.bolsward.nl/wp-content/uploads/2026/12/Intieme-Santa-bingo-in-de-feesttent-819x1024.png",
    "via": "og:image"
   },
   "https://www.bolsward.nl/agenda/santa-run-jeugd/": {
@@ -82423,6 +82767,11 @@
   "https://www.bolsward.nl/agenda/weids-foute-kerstbingo/": {
    "checkedAt": "2026-12-03",
    "image": "https://www.bolsward.nl/wp-content/uploads/2026/12/Foute-kerstbingo-met-truien大小规律.png",
+   "via": "og:image"
+  },
+  "https://www.bolsward.nl/agenda/weids-top-2000-cafe/": {
+   "checkedAt": "2026-12-19",
+   "image": "https://www.bolsward.nl/wp-content/uploads/2026/12/Top2000-Cafe-3.jpg",
    "via": "og:image"
   },
   "https://www.bolsward.nl/agenda/wereldlichtjesdag-in-de-broerekerk/": {
@@ -83160,7 +83509,7 @@
    "via": null
   },
   "https://www.buinerveen.info/event/vrouwen-van-nu-drentse-verhalenavond/": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },
@@ -83495,6 +83844,15 @@
   "https://www.deblauweschuit-winsum.nl/evenement/workshop-sacred-dance-en-werelddansen-dansen-in-verbondenheid/": {
    "checkedAt": "2026-11-07",
    "image": "https://www.deblauweschuit-winsum.nl/wp-content/uploads/2026/10/Scherm­afbeelding-2026-10-05-om-14.36.50.png",
+   "via": "og:image"
+  },
+  "https://www.debontewever.nl/en/business/conferences-and-events": {
+   "checkedAt": "2026-12-19",
+   "hints": {
+    "soort": "feest",
+    "woord": "disco"
+   },
+   "image": "https://s3.eu-central-1.amazonaws.com/media.2025.debontewever.nl/media/3145/JAV_190304_081-%281%29.jpg",
    "via": "og:image"
   },
   "https://www.debontewever.nl/en/business/conferences-and-events/abba-tribute": {
@@ -84751,7 +85109,7 @@
    "via": null
   },
   "https://www.despylder.nl/aanmelden/wen-er-maar-aan-film/": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "hints": {
     "soort": "film",
     "woord": "film"
@@ -85459,6 +85817,15 @@
    "image": null,
    "via": null
   },
+  "https://www.filmhuisnoordwolde.nl/filmagenda/the-cycle-of-love": {
+   "checkedAt": "2026-12-19",
+   "hints": {
+    "soort": "film",
+    "woord": "film"
+   },
+   "image": null,
+   "via": null
+  },
   "https://www.filmhuisnoordwolde.nl/filmagenda/the-history-of-sound": {
    "checkedAt": "2026-12-19",
    "hints": {
@@ -85549,7 +85916,7 @@
    "via": null
   },
   "https://www.fochteloo.nl/agenda/koffieochtend-4/": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },
@@ -86518,6 +86885,15 @@
    "image": null,
    "via": null
   },
+  "https://www.holwert.frl/agenda/lezing-van-arjen-dijkstra-stjerrende-wier-heite/": {
+   "checkedAt": "2026-12-19",
+   "hints": {
+    "soort": "lezing",
+    "woord": "vertelt over"
+   },
+   "image": null,
+   "via": null
+  },
   "https://www.holwert.frl/agenda/nachtkuier-holwerd-2027/": {
    "checkedAt": "2026-11-18",
    "hints": {
@@ -86601,7 +86977,7 @@
    "via": null
   },
   "https://www.holwert.frl/agenda/vivaldis-vier-jaargetijden-a-candlelight-experience-2/": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "hints": {
     "soort": "muziek",
     "woord": "concert"
@@ -86610,7 +86986,7 @@
    "via": null
   },
   "https://www.holwert.frl/agenda/vivaldis-vier-jaargetijden-a-candlelight-experience/": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "hints": {
     "soort": "muziek",
     "woord": "concert"
@@ -88821,7 +89197,7 @@
    "via": null
   },
   "https://www.ioannistheatertsjerkewier.nl/event/marica-van-der-meer/": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "hints": {
     "soort": "theater",
     "woord": "theater"
@@ -89452,7 +89828,7 @@
    "via": null
   },
   "https://www.kielzog.nl/evenementen/aolvolk": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },
@@ -89557,7 +89933,7 @@
    "via": null
   },
   "https://www.kielzog.nl/evenementen/dana-winner-2": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },
@@ -89600,22 +89976,22 @@
    "via": null
   },
   "https://www.kielzog.nl/evenementen/doe-museum-2?instance=yesplan-3242636033-1788167773": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },
   "https://www.kielzog.nl/evenementen/doe-museum-2?instance=yesplan-3243774209-1788167762": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },
   "https://www.kielzog.nl/evenementen/doe-museum-2?instance=yesplan-3248792321-1788167775": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },
   "https://www.kielzog.nl/evenementen/doe-museum-2?instance=yesplan-3249961473-1788167776": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },
@@ -89625,7 +90001,7 @@
    "via": null
   },
   "https://www.kielzog.nl/evenementen/faulty-towers": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "hints": {
     "soort": "eten",
     "woord": "wijn"
@@ -89819,7 +90195,7 @@
    "via": null
   },
   "https://www.kielzog.nl/evenementen/liv-greene-cahalon-morrison": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },
@@ -89879,7 +90255,7 @@
    "via": null
   },
   "https://www.kielzog.nl/evenementen/maartje-en-kine-2": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "hints": {
     "soort": "feest",
     "woord": "bingo"
@@ -90023,7 +90399,7 @@
    "via": null
   },
   "https://www.kielzog.nl/evenementen/sunday-jam-3?instance=yesplan-4504248065-1788253626": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },
@@ -90053,7 +90429,7 @@
    "via": null
   },
   "https://www.kielzog.nl/evenementen/tbs-met-job-knoester": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },
@@ -92518,8 +92894,43 @@
    "image": null,
    "via": null
   },
+  "https://www.ontmoetingskerkharen.nl/agenda/biddag-2/": {
+   "checkedAt": "2026-12-19",
+   "image": null,
+   "via": null
+  },
+  "https://www.ontmoetingskerkharen.nl/agenda/kerkdienst-zondag-10-januari-2027/": {
+   "checkedAt": "2026-12-19",
+   "image": null,
+   "via": null
+  },
+  "https://www.ontmoetingskerkharen.nl/agenda/kerkdienst-zondag-11-april-2027/": {
+   "checkedAt": "2026-12-19",
+   "image": null,
+   "via": null
+  },
   "https://www.ontmoetingskerkharen.nl/agenda/kerkdienst-zondag-13-december-2026/": {
    "checkedAt": "2026-12-12",
+   "image": null,
+   "via": null
+  },
+  "https://www.ontmoetingskerkharen.nl/agenda/kerkdienst-zondag-14-februari-2027/": {
+   "checkedAt": "2026-12-19",
+   "image": null,
+   "via": null
+  },
+  "https://www.ontmoetingskerkharen.nl/agenda/kerkdienst-zondag-14-maart-2027/": {
+   "checkedAt": "2026-12-19",
+   "image": null,
+   "via": null
+  },
+  "https://www.ontmoetingskerkharen.nl/agenda/kerkdienst-zondag-17-januari-2027/": {
+   "checkedAt": "2026-12-19",
+   "image": null,
+   "via": null
+  },
+  "https://www.ontmoetingskerkharen.nl/agenda/kerkdienst-zondag-18-april-2027/": {
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },
@@ -92528,13 +92939,68 @@
    "image": null,
    "via": null
   },
+  "https://www.ontmoetingskerkharen.nl/agenda/kerkdienst-zondag-21-februari-2027/": {
+   "checkedAt": "2026-12-19",
+   "image": null,
+   "via": null
+  },
+  "https://www.ontmoetingskerkharen.nl/agenda/kerkdienst-zondag-21-maart-2027/": {
+   "checkedAt": "2026-12-19",
+   "image": null,
+   "via": null
+  },
+  "https://www.ontmoetingskerkharen.nl/agenda/kerkdienst-zondag-24-januari-2027/": {
+   "checkedAt": "2026-12-19",
+   "image": null,
+   "via": null
+  },
+  "https://www.ontmoetingskerkharen.nl/agenda/kerkdienst-zondag-25-april-2027/": {
+   "checkedAt": "2026-12-19",
+   "image": null,
+   "via": null
+  },
   "https://www.ontmoetingskerkharen.nl/agenda/kerkdienst-zondag-27-december-2026/": {
    "checkedAt": "2026-12-15",
    "image": null,
    "via": null
   },
+  "https://www.ontmoetingskerkharen.nl/agenda/kerkdienst-zondag-28-februari-2027/": {
+   "checkedAt": "2026-12-19",
+   "image": null,
+   "via": null
+  },
+  "https://www.ontmoetingskerkharen.nl/agenda/kerkdienst-zondag-28-maart-2027/": {
+   "checkedAt": "2026-12-19",
+   "image": null,
+   "via": null
+  },
+  "https://www.ontmoetingskerkharen.nl/agenda/kerkdienst-zondag-3-januari-2027/": {
+   "checkedAt": "2026-12-19",
+   "image": null,
+   "via": null
+  },
+  "https://www.ontmoetingskerkharen.nl/agenda/kerkdienst-zondag-31-januari-2027/": {
+   "checkedAt": "2026-12-19",
+   "image": null,
+   "via": null
+  },
+  "https://www.ontmoetingskerkharen.nl/agenda/kerkdienst-zondag-4-april-2027/": {
+   "checkedAt": "2026-12-19",
+   "image": null,
+   "via": null
+  },
   "https://www.ontmoetingskerkharen.nl/agenda/kerkdienst-zondag-6-december-2026/": {
    "checkedAt": "2026-11-20",
+   "image": null,
+   "via": null
+  },
+  "https://www.ontmoetingskerkharen.nl/agenda/kerkdienst-zondag-7-februari-2027/": {
+   "checkedAt": "2026-12-19",
+   "image": null,
+   "via": null
+  },
+  "https://www.ontmoetingskerkharen.nl/agenda/kerkdienst-zondag-7-maart-2027/": {
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },
@@ -92690,7 +93156,7 @@
    "via": null
   },
   "https://www.paesens-moddergat.nl/event/christelijke-vrouwengroep-13/": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "hints": {
     "soort": "film",
     "woord": "film"
@@ -93904,7 +94370,7 @@
    "via": null
   },
   "https://www.scharnegoutum.nl/agenda/bloedprikken/2027-02-24/": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },
@@ -94896,7 +95362,7 @@
    "via": null
   },
   "https://www.scharnegoutum.nl/agenda/knutsel-en-spelletjesmiddag/": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },
@@ -95194,7 +95660,7 @@
    "via": null
   },
   "https://www.scharnegoutum.nl/agenda/rondom-10-2/2027-02-24/": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },
@@ -95234,7 +95700,7 @@
    "via": null
   },
   "https://www.scharnegoutum.nl/agenda/shantykoor-de-bruskoppen/2027-02-24/": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },
@@ -95285,7 +95751,7 @@
    "via": null
   },
   "https://www.scharnegoutum.nl/agenda/shantykoor-de-bruskoppen/2027-09-22/": {
-   "checkedAt": "2026-11-18",
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },
@@ -95446,7 +95912,7 @@
    "via": null
   },
   "https://www.scharnegoutum.nl/agenda/vergadering-bestuur-dorpshuis-3/2027-02-23/": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },
@@ -95482,7 +95948,7 @@
    "via": null
   },
   "https://www.scharnegoutum.nl/agenda/vergadering-dorpsbelang-3/2027-02-22/": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },
@@ -97090,7 +97556,7 @@
    "via": null
   },
   "https://www.spijk.net/event/spelletjesmiddag-6/": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },
@@ -100955,6 +101421,15 @@
    "image": "https://www.staatsbosbeheer.nl/-/media/drents-friese-wold/drents-friese-wold-blotenvoetenpad-9520.jpg",
    "via": "og:image"
   },
+  "https://www.staatsbosbeheer.nl/activiteiten/drents-friese-wold/escape-route-raadsels-van-raaf": {
+   "checkedAt": "2026-12-19",
+   "hints": {
+    "soort": "natuur",
+    "woord": "natuur"
+   },
+   "image": "https://www.staatsbosbeheer.nl/-/media/04-activiteiten/kinderen/escaperoute-drentsfriesewold.jpg",
+   "via": "og:image"
+  },
   "https://www.staatsbosbeheer.nl/activiteiten/drents-friese-wold/roofvogel-fietstocht-in-het-drents-friese-wold": {
    "checkedAt": "2026-12-17",
    "hints": {
@@ -101511,22 +101986,22 @@
    "via": null
   },
   "https://www.theaterdekoornbeurs.nl/voorstelling/10047631/de-zoektocht-naar-buitenaards-leven-inge-loes-ten-kate/10362820": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },
   "https://www.theaterdekoornbeurs.nl/voorstelling/10047632/10-years-strong/10362821": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },
   "https://www.theaterdekoornbeurs.nl/voorstelling/10047633/de-eenzame-ziel/10362822": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },
   "https://www.theaterdekoornbeurs.nl/voorstelling/10047634/the-roaring-twenties/10362823": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },
@@ -101731,7 +102206,7 @@
    "via": null
   },
   "https://www.theaterdekoornbeurs.nl/voorstelling/10048546/Titel/10369954": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },
@@ -103306,7 +103781,7 @@
    "via": "og:image"
   },
   "https://www.unisflyers.nl/wedstrijden/": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },
@@ -104935,6 +105410,15 @@
    "image": null,
    "via": null
   },
+  "https://www.vipassana-groningen.nl/wp/event/insight-dialogue-dag/": {
+   "checkedAt": "2026-12-19",
+   "hints": {
+    "soort": "lezing",
+    "woord": "meditatie"
+   },
+   "image": null,
+   "via": null
+  },
   "https://www.vipassana-groningen.nl/wp/event/jaargroep-2026-2027/2026-12-20/": {
    "checkedAt": "2026-12-13",
    "hints": {
@@ -104998,12 +105482,53 @@
    "image": null,
    "via": null
   },
+  "https://www.vipassana-groningen.nl/wp/event/meditatie-met-de-handpan/2027-01-15/": {
+   "checkedAt": "2026-12-19",
+   "hints": {
+    "soort": "lezing",
+    "woord": "meditatie"
+   },
+   "image": null,
+   "via": null
+  },
+  "https://www.vipassana-groningen.nl/wp/event/meditatie-met-de-handpan/2027-02-12/": {
+   "checkedAt": "2026-12-19",
+   "hints": {
+    "soort": "lezing",
+    "woord": "meditatie"
+   },
+   "image": null,
+   "via": null
+  },
+  "https://www.vipassana-groningen.nl/wp/event/meditatie-met-de-handpan/2027-03-19/": {
+   "checkedAt": "2026-12-19",
+   "hints": {
+    "soort": "lezing",
+    "woord": "meditatie"
+   },
+   "image": null,
+   "via": null
+  },
   "https://www.vipassana-groningen.nl/wp/event/meditatiedag-vipassana-en-qigong/": {
    "checkedAt": "2026-12-12",
    "hints": {
     "soort": "lezing",
     "woord": "cursus"
    },
+   "image": null,
+   "via": null
+  },
+  "https://www.vipassana-groningen.nl/wp/event/meditatiedag-vipassana-en-qigong/2027-01-23/": {
+   "checkedAt": "2026-12-19",
+   "hints": {
+    "soort": "lezing",
+    "woord": "cursus"
+   },
+   "image": null,
+   "via": null
+  },
+  "https://www.vipassana-groningen.nl/wp/event/paasretraite/": {
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },
@@ -105235,6 +105760,33 @@
   },
   "https://www.vipassana-groningen.nl/wp/event/zondagochtend-meditatie/2026-12-20/": {
    "checkedAt": "2026-12-13",
+   "hints": {
+    "soort": "lezing",
+    "woord": "meditatie"
+   },
+   "image": null,
+   "via": null
+  },
+  "https://www.vipassana-groningen.nl/wp/event/zondagochtend-meditatie/2027-01-24/": {
+   "checkedAt": "2026-12-19",
+   "hints": {
+    "soort": "lezing",
+    "woord": "meditatie"
+   },
+   "image": null,
+   "via": null
+  },
+  "https://www.vipassana-groningen.nl/wp/event/zondagochtend-meditatie/2027-02-28/": {
+   "checkedAt": "2026-12-19",
+   "hints": {
+    "soort": "lezing",
+    "woord": "meditatie"
+   },
+   "image": null,
+   "via": null
+  },
+  "https://www.vipassana-groningen.nl/wp/event/zondagochtend-meditatie/2027-03-14/": {
+   "checkedAt": "2026-12-19",
    "hints": {
     "soort": "lezing",
     "woord": "meditatie"
@@ -105710,7 +106262,7 @@
    "via": null
   },
   "https://ydedepunt.com/agenda/?event_id1=15936": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },
@@ -105815,7 +106367,7 @@
    "via": null
   },
   "https://ydedepunt.com/agenda/?event_id1=16085": {
-   "checkedAt": "2026-11-28",
+   "checkedAt": "2026-12-19",
    "image": null,
    "via": null
   },

@@ -150,21 +150,21 @@
   ]
  },
  {
-  "id": "evt_aea83ac528c5fd_543a1cd0ac38",
-  "title": "XMAS Sneek",
-  "kind": "overig",
-  "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
-  "url": "https://www.sneek.nl/xmas-sneek",
-  "waarom": [
-   "soort niet uit de titel en niet van de organisator zelf"
-  ]
- },
- {
   "id": "evt_3432626ab3847e",
   "title": "Hartje winter",
   "kind": "overig",
   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
   "url": "https://www.centrumheerenveen.nl/agenda/hartje-winter/",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
+  "id": "evt_aea83ac528c5fd",
+  "title": "XMAS Sneek",
+  "kind": "overig",
+  "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
+  "url": "https://www.sneek.nl/xmas-sneek",
   "waarom": [
    "soort niet uit de titel en niet van de organisator zelf"
   ]
@@ -280,11 +280,11 @@
   ]
  },
  {
-  "id": "evt_9beb5038a9e98f",
-  "title": "Kerstliederen Viering Drachten",
+  "id": "evt_857bbd1be1dd5e",
+  "title": "Midwinterlicht – Even tijd voor jezelf",
   "kind": "overig",
   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
-  "url": "https://doopsgezindendrachtenureterp.nl/",
+  "url": "https://www.bolsward.nl/agenda/midwinterlicht-even-tijd-voor-jezelf/",
   "waarom": [
    "soort niet uit de titel en niet van de organisator zelf"
   ]
@@ -370,8 +370,8 @@
   ]
  },
  {
-  "id": "evt_c72302778498f0",
-  "title": "Groningen: Kerst voor Jong en Oud",
+  "id": "evt_d0ba68cb206cb6",
+  "title": "Kerst voor Jong en Oud",
   "kind": "overig",
   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
   "url": "https://doopsgezindengroningen.nl/",
@@ -651,6 +651,16 @@
   ]
  },
  {
+  "id": "evt_20c4d6f6778347",
+  "title": "Gratis dreumesuurtje in Bibliotheek",
+  "kind": "overig",
+  "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
+  "url": "https://onstwedde.info/agenda/artikel/gratis-dreumesuurtje-in-bibliotheek-op-23-december-1",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
   "id": "evt_6e0165316c18df",
   "title": "Kerstdorp Winterlee in de Tuin van Labyrint",
   "kind": "overig",
@@ -796,26 +806,6 @@
   "kind": "overig",
   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
   "url": "https://wijnjewoude.net/agenda/karaoke/",
-  "waarom": [
-   "soort niet uit de titel en niet van de organisator zelf"
-  ]
- },
- {
-  "id": "evt_a605f926e49813",
-  "title": "Kerstavond Viering Drachten",
-  "kind": "overig",
-  "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
-  "url": "https://doopsgezindendrachtenureterp.nl/",
-  "waarom": [
-   "soort niet uit de titel en niet van de organisator zelf"
-  ]
- },
- {
-  "id": "evt_c17ab9937eac79",
-  "title": "Kerstavond Viering Rottevalle",
-  "kind": "overig",
-  "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
-  "url": "https://doopsgezindendrachtenureterp.nl/",
   "waarom": [
    "soort niet uit de titel en niet van de organisator zelf"
   ]
@@ -1001,26 +991,6 @@
   ]
  },
  {
-  "id": "evt_41802486f8a8eb",
-  "title": "Kerstviering Rottevalle",
-  "kind": "overig",
-  "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
-  "url": "https://doopsgezindendrachtenureterp.nl/agenda/",
-  "waarom": [
-   "soort niet uit de titel en niet van de organisator zelf"
-  ]
- },
- {
-  "id": "evt_ee11dadbe3d280",
-  "title": "Kerstviering voor jong & oud Drachten",
-  "kind": "overig",
-  "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
-  "url": "https://doopsgezindendrachtenureterp.nl/agenda/",
-  "waarom": [
-   "soort niet uit de titel en niet van de organisator zelf"
-  ]
- },
- {
   "id": "evt_e82620d4660286",
   "title": "La Bola Negra",
   "kind": "film",
@@ -1196,6 +1166,26 @@
   "kind": "sport",
   "reason": "website elfstedenhal.frl",
   "url": "https://elfstedenhal.frl/agenda/friesland-bokaal-2/",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
+  "id": "evt_69da44212e6c14",
+  "title": "WEIDS Top 2000 Café",
+  "kind": "overig",
+  "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
+  "url": "https://www.bolsward.nl/agenda/weids-top-2000-cafe/",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
+  "id": "evt_589e65bbedbaa7",
+  "title": "Heilige Familie",
+  "kind": "kinderen",
+  "reason": "oude categorie 'familie'",
+  "url": "https://www.hildegardparochie.nl/event/heilige-familie-2/",
   "waarom": [
    "soort niet uit de titel en niet van de organisator zelf"
   ]
@@ -1423,17 +1413,6 @@
   ]
  },
  {
-  "id": "evt_a947165a433b6b",
-  "title": "Spring festival",
-  "kind": "overig",
-  "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
-  "url": "https://shop.paylogic.com/0126a62645a44262b6ab32a4f25fb23d",
-  "waarom": [
-   "soort niet uit de titel en niet van de organisator zelf",
-   "noemt zich festival, maar zonder bewijs van meerdere podia en artiesten"
-  ]
- },
- {
   "id": "evt_813fdf55273fac",
   "title": "Springfestijn 25",
   "kind": "overig",
@@ -1500,6 +1479,16 @@
   "kind": "overig",
   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
   "url": "https://dorpshuislutten.nl/index.php/agenda/69-top-2000-van-lutten.html",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
+  "id": "evt_05b0c300a78a83",
+  "title": "Ald en Nij Echtenerbrug",
+  "kind": "overig",
+  "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
+  "url": "https://www.defryskemarren.nl/direct-regelen/vergunningen-toestemming/evenementenkalender/",
   "waarom": [
    "soort niet uit de titel en niet van de organisator zelf"
   ]
@@ -1735,6 +1724,16 @@
   ]
  },
  {
+  "id": "evt_3cbae4b98ed552",
+  "title": "New Year’s Eve ’27",
+  "kind": "overig",
+  "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
+  "url": "https://sensedokkum.nl/programma/new-years-eve-27/",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
   "id": "evt_5d0265e11fb630",
   "title": "Oud & Nieuw",
   "kind": "overig",
@@ -1759,7 +1758,7 @@
   "title": "Nieuwsjaarsduik",
   "kind": "overig",
   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
-  "url": "https://jubbega-hoornsterzwaag.nl/activiteiten/nieuwjaarsduik/",
+  "url": "https://www.onderdendam.com/event/nieuwsjaarsduik/",
   "waarom": [
    "soort niet uit de titel en niet van de organisator zelf"
   ]
@@ -2336,6 +2335,16 @@
   ]
  },
  {
+  "id": "evt_2e754352a4fd79",
+  "title": "Jan Arendz & Marijke Geertsma – HULDE!",
+  "kind": "theater",
+  "reason": "website klameare-workum.nl",
+  "url": "https://klameare-workum.nl/event/jan-arendz-marijke-geertsma-hulde/",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
   "id": "evt_d599557738b679",
   "title": "Cláirhlin",
   "kind": "overig",
@@ -2646,6 +2655,16 @@
   ]
  },
  {
+  "id": "evt_47e2a126a61106",
+  "title": "Marcel Smit",
+  "kind": "theater",
+  "reason": "website klameare-workum.nl",
+  "url": "https://klameare-workum.nl/event/marcel-smit/",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
   "id": "evt_19368ed117b66c",
   "title": "Rob Kamphues",
   "kind": "theater",
@@ -2851,6 +2870,16 @@
   "kind": "overig",
   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
   "url": "https://www.uutgaon.nl/agenda/156015/2027-02-01/apenkooixl-on-tour-oosterwolde",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
+  "id": "evt_956095c49c2984",
+  "title": "Kleintje Bieb",
+  "kind": "overig",
+  "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
+  "url": "https://www.sleen.nu/home/agenda/pagina/2",
   "waarom": [
    "soort niet uit de titel en niet van de organisator zelf"
   ]
@@ -3246,6 +3275,16 @@
   ]
  },
  {
+  "id": "evt_b372e30800f37d",
+  "title": "Nestkastjes timmeren Koethshuis",
+  "kind": "overig",
+  "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
+  "url": "https://dorpsbelangenmidwolda.nl/evenementen/nestkastjes-timmeren-koethshuis/",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
   "id": "evt_d4373d0b26911d_5e75cc479e61",
   "title": "Double Dutch 3",
   "kind": "overig",
@@ -3281,6 +3320,16 @@
   "kind": "theater",
   "reason": "oude categorie 'theater'",
   "url": "https://www.veelerveen.eu/?p=5868",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
+  "id": "evt_cb2755092e049e",
+  "title": "Henk de Vries over Van café naar kantoor",
+  "kind": "kunst",
+  "reason": "website historischcentrumleeuwarden.nl",
+  "url": "https://historischcentrumleeuwarden.nl/actueel/activiteiten/zondag-14-februari-henk-de-vries-over-van-cafe-naar-kantoor",
   "waarom": [
    "soort niet uit de titel en niet van de organisator zelf"
   ]
@@ -3411,6 +3460,16 @@
   "kind": "theater",
   "reason": "website kielzog.nl",
   "url": "https://www.kielzog.nl/evenementen/tbs-met-job-knoester",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
+  "id": "evt_de518911545bdf",
+  "title": "Stadhuistour",
+  "kind": "kunst",
+  "reason": "website historischcentrumleeuwarden.nl",
+  "url": "https://historischcentrumleeuwarden.nl/actueel/activiteiten/vrijdag-19-februari-stadhuistour",
   "waarom": [
    "soort niet uit de titel en niet van de organisator zelf"
   ]
@@ -3586,6 +3645,16 @@
   ]
  },
  {
+  "id": "evt_3624f45329c977",
+  "title": "Stadhuistour",
+  "kind": "kunst",
+  "reason": "website historischcentrumleeuwarden.nl",
+  "url": "https://historischcentrumleeuwarden.nl/actueel/activiteiten/vrijdag-26-februari-stadhuistour",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
   "id": "evt_f3514e52fb9729",
   "title": "Help pake en beppe de vakantie door!",
   "kind": "overig",
@@ -3651,6 +3720,16 @@
   "kind": "muziek",
   "reason": "oude categorie 'muziek'",
   "url": "https://www.veelerveen.eu/?p=5868",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
+  "id": "evt_6466866bfb61cb",
+  "title": "Albert Pasma over De Bagijnestraat",
+  "kind": "kunst",
+  "reason": "website historischcentrumleeuwarden.nl",
+  "url": "https://historischcentrumleeuwarden.nl/actueel/activiteiten/zondag-28-februari-albert-pasma-over-de-bagijnestraat",
   "waarom": [
    "soort niet uit de titel en niet van de organisator zelf"
   ]
@@ -3967,6 +4046,16 @@
   ]
  },
  {
+  "id": "evt_ca5cb47fb58b3d",
+  "title": "Schatzoeken Koetshuis",
+  "kind": "overig",
+  "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
+  "url": "https://dorpsbelangenmidwolda.nl/evenementen/schatzoeken-koetshuis/",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
   "id": "evt_b049f3e257bff8",
   "title": "Silent Book Club De Schierstins",
   "kind": "overig",
@@ -4249,6 +4338,16 @@
   ]
  },
  {
+  "id": "evt_1be1d82ba0e8e1",
+  "title": "Eieren zoeken Koetshuis",
+  "kind": "overig",
+  "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
+  "url": "https://dorpsbelangenmidwolda.nl/evenementen/eieren-zoeken-koetshuis/",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
   "id": "evt_0c27b8c72f79dd",
   "title": "Gemeentebelangen tevreden over begroting: “Nu doorpakken voor zichtbaar resultaat”",
   "kind": "overig",
@@ -4442,11 +4541,21 @@
   ]
  },
  {
-  "id": "evt_7546169930a87a",
+  "id": "evt_acc32bfdcdba61",
   "title": "DNS Brick Event",
   "kind": "overig",
   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
   "url": "https://www.debontewever.nl/nl/events/dns-brick-event",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
+  "id": "evt_7546169930a87a",
+  "title": "DNS Brick Event",
+  "kind": "overig",
+  "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
+  "url": "https://dnsbricks.nl/",
   "waarom": [
    "soort niet uit de titel en niet van de organisator zelf"
   ]
@@ -4966,16 +5075,6 @@
   ]
  },
  {
-  "id": "evt_4d3d4688086788",
-  "title": "Assen Card Convention",
-  "kind": "overig",
-  "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
-  "url": "https://www.assencardconvention.nl/standhouders",
-  "waarom": [
-   "soort niet uit de titel en niet van de organisator zelf"
-  ]
- },
- {
   "id": "evt_a2f7bbf8fc0205",
   "title": "Dflat Carpet",
   "kind": "overig",
@@ -4991,6 +5090,16 @@
   "kind": "overig",
   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
   "url": "https://reduzum.com/agenda/?event_id1=61590",
+  "waarom": [
+   "soort niet uit de titel en niet van de organisator zelf"
+  ]
+ },
+ {
+  "id": "evt_7b2307a1538c04",
+  "title": "2e editie Assen Card Convention 29",
+  "kind": "overig",
+  "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
+  "url": "https://www.assencardconvention.nl/standhouders",
   "waarom": [
    "soort niet uit de titel en niet van de organisator zelf"
   ]
