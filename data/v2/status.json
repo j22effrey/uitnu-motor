@@ -1,8 +1,8 @@
 {
  "version": 2,
- "refreshedAt": "2026-12-19T02:55:38+00:00",
+ "refreshedAt": "2026-12-19T05:41:53+00:00",
  "today": "2026-12-19",
- "total": 5005,
+ "total": 5003,
  "bewaardVanVorigeKeer": {
   "sensedokkum.nl": 10
  },
@@ -10,7 +10,7 @@
  "nietBewaardDoorRegel": {},
  "inputRecords": 11936,
  "outsideArea": 80,
- "geenUitje": 4284,
+ "geenUitje": 4286,
  "vasteActiviteit": 1316,
  "vertaling": 9,
  "teVerVooruit": 334,
@@ -34,9 +34,9 @@
   "muziek": 1301,
   "theater": 1002,
   "film": 631,
-  "overig": 334,
+  "overig": 331,
   "lezing": 310,
-  "sport": 266,
+  "sport": 267,
   "kinderen": 260,
   "feest": 245,
   "kunst": 223,
@@ -109,10 +109,10 @@
   "Terherne": 12,
   "Haren Gn": 12,
   "Mantgum": 11,
-  "Visvliet": 11,
   "Schildwolde": 11,
   "Lutten": 11,
   "Oosterend": 10,
+  "Visvliet": 10,
   "Ballum": 10,
   "Noordwolde": 10,
   "Lemmer": 10,
@@ -254,7 +254,6 @@
   "Zuidbroek": 2,
   "Wijster": 2,
   "Oldenzijl": 2,
-  "Adorp": 2,
   "Elim": 2,
   "Doesburg": 2,
   "Suwâld": 2,
@@ -319,6 +318,7 @@
   "Benneveld": 1,
   "It Heidenskip": 1,
   "Oosteinde": 1,
+  "Adorp": 1,
   "Woltersum": 1,
   "Vlagtwedde": 1,
   "Engwierum": 1,
@@ -443,7 +443,6 @@
   "barger-oosterveld.nl": 11,
   "podiumzuidhaege.nl": 11,
   "parkstadveendam.nl": 11,
-  "visvliet.com": 11,
   "dorpsbelangenschildwolde.nl": 11,
   "debontewever.nl": 11,
   "dorpshuislutten.nl": 11,
@@ -455,6 +454,7 @@
   "dorpsbelangentenboer.com": 10,
   "dearsum.nl": 10,
   "luthersbachensemble.nl": 10,
+  "visvliet.com": 10,
   "shakespearetheaterdiever.nl": 10,
   "doopsgezindengroningen.nl": 10,
   "margarethakerknorg.nl": 10,
@@ -640,7 +640,6 @@
   "wehe-denhoorn.nl": 2,
   "oldenzijl.nl": 2,
   "winterwelvaartzoutkamp.nl": 2,
-  "adorp.com": 2,
   "elim-drenthe.nl": 2,
   "cafethert.nl": 2,
   "wetlands-outdoor.nl": 2,
@@ -750,6 +749,7 @@
   "benneveld.eu": 1,
   "szdrnzll.nl": 1,
   "it-heidenskip.nl": 1,
+  "adorp.com": 1,
   "woltersum.net": 1,
   "sagittariusemmen.nl": 1,
   "dorpshuisusquert.nl": 1,
@@ -829,10 +829,10 @@
  },
  "photos": {
   "organisator": 2493,
-  "wikimedia": 2408,
+  "wikimedia": 2406,
   "zonder": 94
  },
- "twijfel": 568,
+ "twijfel": 565,
  "groot": {
   "aantal": 57,
   "redenen": {
@@ -869,9 +869,9 @@
   "groot": "Groot evenement"
  },
  "changes": {
-  "new": 38,
-  "changed": 43,
-  "removed": 116
+  "new": 0,
+  "changed": 1,
+  "removed": 2
  },
  "gate": {
   "passed": true,
@@ -879,7 +879,7 @@
    {
     "name": "aantal_tegenover_vorige_run",
     "passed": true,
-    "detail": "5005 nu, 4974 vorige keer (minimaal 85%)"
+    "detail": "5003 nu, 5005 vorige keer (minimaal 85%)"
    },
    {
     "name": "geen_bron_ineens_leeg",
@@ -889,7 +889,7 @@
    {
     "name": "overig_maximaal_10_procent",
     "passed": true,
-    "detail": "334 van 5005 (7%)"
+    "detail": "331 van 5003 (7%)"
    },
    {
     "name": "velden_compleet",

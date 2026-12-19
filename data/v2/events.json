@@ -9590,56 +9590,6 @@
   }
  },
  {
-  "id": "evt_639946fe7da7ec",
-  "slug": "zaterdag-19-december-hamburgeravond-adorp-2026-12-19",
-  "title": "Zaterdag 19 december, hamburgeravond",
-  "occurrences": [
-   {
-    "date": "2026-12-19",
-    "endDate": null,
-    "startTime": "17:00",
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "Adorp",
-   "city": "Adorp",
-   "lat": 53.2747,
-   "lon": 6.5344
-  },
-  "price": "Zie organisator",
-  "url": "https://adorp.com/category/algemeen-nieuws/",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://adorp.com/category/algemeen-nieuws/",
-    "host": "adorp.com",
-    "seenAt": "2026-12-19"
-   }
-  ],
-  "kind": "overig",
-  "kindLabel": "Overig",
-  "tags": [],
-  "classification": {
-   "method": "geen",
-   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
-   "confidence": 0.2
-  },
-  "hash": "0597d851c1a9",
-  "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Zuidzijde_-_Adorp_-_20004652_-_RCE.jpg/1280px-Zuidzijde_-_Adorp_-_20004652_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "type": "wikimedia",
-   "match": "plaats",
-   "alt": "Adorp",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zuidzijde_-_Adorp_-_20004652_-_RCE.jpg"
-  }
- },
- {
   "id": "evt_68a3df3aab5631",
   "slug": "lichtjeswandeling-drents-friese-wold-appelscha-2026-12-19",
   "title": "Lichtjeswandeling Drents-Friese Wold",
@@ -14814,15 +14764,15 @@
     "seenAt": "2026-12-18"
    }
   ],
-  "kind": "overig",
-  "kindLabel": "Overig",
+  "kind": "sport",
+  "kindLabel": "Sport",
   "tags": [],
   "classification": {
-   "method": "geen",
-   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
-   "confidence": 0.2
+   "method": "trefwoord",
+   "reason": "trefwoord 'wintercross'",
+   "confidence": 0.8
   },
-  "hash": "86010ded0be2",
+  "hash": "b68a52e510ec",
   "image": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Exterieur_SCHUUR_-_Sleen_-_20265393_-_RCE.jpg/1280px-Exterieur_SCHUUR_-_Sleen_-_20265393_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
@@ -38740,56 +38690,6 @@
   }
  },
  {
-  "id": "evt_999947dacf37ef",
-  "slug": "hervormde-kerk-visvliet-overig-visvliet-2026-12-24",
-  "title": "Hervormde Kerk Visvliet Overig",
-  "occurrences": [
-   {
-    "date": "2026-12-24",
-    "endDate": null,
-    "startTime": "15:30",
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "Visvliet",
-   "city": "Visvliet",
-   "lat": 53.26556,
-   "lon": 6.25194
-  },
-  "price": "Zie organisator",
-  "url": "https://visvliet.com/",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://visvliet.com/",
-    "host": "visvliet.com",
-    "seenAt": "2026-12-18"
-   }
-  ],
-  "kind": "overig",
-  "kindLabel": "Overig",
-  "tags": [],
-  "classification": {
-   "method": "geen",
-   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
-   "confidence": 0.2
-  },
-  "hash": "dea7ef40eb26",
-  "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Het_Koetshuis.JPG/1280px-Het_Koetshuis.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "type": "wikimedia",
-   "match": "plaats",
-   "alt": "Visvliet",
-   "credit": "Foto: Baykedevries · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "Baykedevries",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Het_Koetshuis.JPG"
-  }
- },
- {
   "id": "evt_fde9a3ba869920_e6159bc4e847",
   "slug": "jumanji-open-world-assen-2026-12-24",
   "title": "Jumanji: Open World",
@@ -49880,15 +49780,15 @@
   },
   "hash": "243bd8cd955a",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Station_Visvliet_%282010%29.jpg/1280px-Station_Visvliet_%282010%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Het_Koetshuis.JPG/1280px-Het_Koetshuis.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Visvliet",
-   "credit": "Foto: Hardscarf · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "Hardscarf",
+   "credit": "Foto: Baykedevries · CC BY-SA 3.0 · Wikimedia Commons",
+   "author": "Baykedevries",
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Station_Visvliet_(2010).jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Het_Koetshuis.JPG"
   }
  },
  {
@@ -49930,7 +49830,7 @@
   },
   "hash": "7133c7fdf79e",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Visvliet_-_Eise_Eisingastraat_%281%29.jpg/1280px-Visvliet_-_Eise_Eisingastraat_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Station_Visvliet_%282010%29.jpg/1280px-Station_Visvliet_%282010%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Visvliet",
@@ -49938,7 +49838,7 @@
    "author": "Hardscarf",
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Visvliet_-_Eise_Eisingastraat_(1).jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Station_Visvliet_(2010).jpg"
   }
  },
  {
@@ -57041,7 +56941,7 @@
   },
   "hash": "aed6bb2f0633",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Visvliet_-_Heirweg_%281%29.jpg/1280px-Visvliet_-_Heirweg_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Visvliet_-_Eise_Eisingastraat_%281%29.jpg/1280px-Visvliet_-_Eise_Eisingastraat_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Visvliet",
@@ -57049,7 +56949,7 @@
    "author": "Hardscarf",
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Visvliet_-_Heirweg_(1).jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Visvliet_-_Eise_Eisingastraat_(1).jpg"
   }
  },
  {
@@ -57188,15 +57088,15 @@
   },
   "hash": "fd3ca93d0f74",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Eise_Eisingastraat_Visvliet.JPG/1280px-Eise_Eisingastraat_Visvliet.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Visvliet_-_Heirweg_%281%29.jpg/1280px-Visvliet_-_Heirweg_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Visvliet",
-   "credit": "Foto: Baykedevries · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "Baykedevries",
+   "credit": "Foto: Hardscarf · CC BY-SA 3.0 · Wikimedia Commons",
+   "author": "Hardscarf",
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eise_Eisingastraat_Visvliet.JPG"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Visvliet_-_Heirweg_(1).jpg"
   }
  },
  {
@@ -58736,15 +58636,15 @@
   },
   "hash": "861ebf0dbe4a",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/20260525_Oude_Adorperweg.jpg/1280px-20260525_Oude_Adorperweg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Zuidzijde_-_Adorp_-_20004652_-_RCE.jpg/1280px-Zuidzijde_-_Adorp_-_20004652_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Adorp",
-   "credit": "Foto: AbvanG · CC0 · Wikimedia Commons",
-   "author": "AbvanG",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20260525_Oude_Adorperweg.jpg"
+   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "A. J. van der Wal",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zuidzijde_-_Adorp_-_20004652_-_RCE.jpg"
   }
  },
  {
@@ -99571,7 +99471,7 @@
   },
   "hash": "44c794a336d4",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Gezicht_op_De_Lauwers.JPG/1280px-Gezicht_op_De_Lauwers.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Eise_Eisingastraat_Visvliet.JPG/1280px-Eise_Eisingastraat_Visvliet.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Visvliet",
@@ -99579,7 +99479,7 @@
    "author": "Baykedevries",
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gezicht_op_De_Lauwers.JPG"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eise_Eisingastraat_Visvliet.JPG"
   }
  },
  {
