@@ -1165,3 +1165,13 @@ def test_dagcontrole_19_december():
     nieuws["title"] = "Vuurwerkshow 01-01-2027"
     assert not not_an_outing(nieuws)
     assert classify(_event("Wintercross"))["kind"] == "sport"
+
+
+def test_dagcontrole_20_december():
+    for t in ("About this event", "Binnenkort: Evenementen", "Heilige Familie"):
+        assert not_an_outing(_event(t)), t
+    assert not_an_outing(_event("Boeddha Bloeit: Leesgroep boek Ecodharma"))
+    assert not not_an_outing(_event("Boekpresentatie en lezing leesgroep"))
+    assert not not_an_outing(_event("Leesgroep schrijver te gast"))
+    assert clean_title("De Wichter van Champ Clark | UITVERKOCHT!") == "De Wichter van Champ Clark"
+    assert clean_title("Scrooge – Uitverkocht!") == "Scrooge"

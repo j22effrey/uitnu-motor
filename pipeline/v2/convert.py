@@ -61,7 +61,7 @@ def parse_time_range(value: str | None) -> tuple[str | None, str | None]:
 # Kaartverkoopsites: geen bron en geen link voor het uitje (vaste regel 1: de organisator is de bron;
 # Stager verbiedt bovendien alle bots). Dan wordt de agenda van de organisator de link.
 TICKET_HOSTS = re.compile(r"(?:^|\.)(?:stager\.co|ticketmaster\.\w+|eventix\.io|shop\.eventix\.io|ticketmatic\.com"
-                          r"|eventbrite\.\w+|tickettailor\.com|ticketkantoor\.nl|mijnetickets\.nl|shop\.weeztix\.com)$", re.I)
+                          r"|eventbrite\.\w+|tickettailor\.com|ticketkantoor\.nl|mijnetickets\.nl|shop\.weeztix\.com|paylogic\.com)$", re.I)
 
 
 def _web_link(value) -> str | None:
@@ -220,6 +220,8 @@ def clean_title(value: str | None, city: str | None = None, venue: str | None = 
     rest = timed if len(timed) >= 3 else rest
     rest = re.sub(r"^\+\s+(?=\w)", "", rest)   # '+ Annemarijn Maandag': het plusje is de voorprogramma-regel van de zaal
     rest = TRAILING_BUTTON.sub("", rest)
+    soldout = re.sub(r"\s*[|–-]\s*uitverkocht!?$", "", rest, flags=re.I)   # 'De Wichter | UITVERKOCHT!' (A-Theater)
+    rest = soldout if len(soldout) >= 3 else rest
     # Een tijd midden of achter in de naam ('Laitsje & Meitsje 19:30 – 22:00 Linedance', 'Armbandjes maken Van 13.00 tot 15.00 uur'):
     # de tijd staat al bij het uitje. Er moeten nog minstens twee woorden overblijven. (Dagcontrole 14 november 2026.)
     untimed_name = TIME_IN_NAME.sub("", rest)
