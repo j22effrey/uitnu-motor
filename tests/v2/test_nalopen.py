@@ -1175,3 +1175,6 @@ def test_dagcontrole_20_december():
     assert not not_an_outing(_event("Leesgroep schrijver te gast"))
     assert clean_title("De Wichter van Champ Clark | UITVERKOCHT!") == "De Wichter van Champ Clark"
     assert clean_title("Scrooge – Uitverkocht!") == "Scrooge"
+    assert not not_an_outing(_event("Kerstspel De Heilige Familie"))
+    assert not not_an_outing(_event("Leesgroep presentatie"))
+    assert clean_title("Scrooge - UITVERKOCHT!!") == "Scrooge"
