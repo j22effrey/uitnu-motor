@@ -2,6 +2,11 @@
  "uitleg": "Vaste correcties op de indeling, altijd met een reden (vaste regel 3). 'namen' werkt op de titel (kleine letters, zonder accenten, als zoekpatroon) en geldt ook voor volgende jaren. 'uitjes' werkt op het id van één uitje. Een festival is alleen een festival met een groot terrein of meerdere zalen, meerdere podia en vooral verschillende artiesten. Met 'nakijken': true is het een vuistregel; zulke uitjes komen op de twijfellijst (data/v2/twijfel.json) tot iemand ze bevestigt.",
  "namen": [
   {
+   "naam": "^oldtimershow",
+   "soort": "markt",
+   "reden": "Een oldtimershow (auto's of vrachtwagens kijken) is geen kunst; de pagina van de organisator zegt iets anders door het woord show."
+  },
+  {
    "naam": "^apex acoustic\\b",
    "soort": "muziek",
    "reden": "Apex Acoustic is een akoestische muziekavond in de klimhal; de pagina van de klimhal zegt 'sport' en dat is hier niet de soort."
