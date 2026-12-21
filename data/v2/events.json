@@ -2416,6 +2416,55 @@
   }
  },
  {
+  "id": "evt_5fc29ad76a3c04",
+  "slug": "kribjesroute-kerststalwandeling-sneek-2026-12-21",
+  "title": "Kribjesroute kerststalwandeling",
+  "occurrences": [
+   {
+    "date": "2026-12-21",
+    "endDate": null,
+    "startTime": null,
+    "endTime": null
+   }
+  ],
+  "venue": {
+   "name": "Sneek",
+   "city": "Sneek",
+   "lat": 53.0325,
+   "lon": 5.66
+  },
+  "price": "Zie organisator",
+  "url": "https://www.sneek.nl/activiteiten/kribjesroute-kerststalwandeling/111084",
+  "status": "bevestigd door de organisator",
+  "sources": [
+   {
+    "type": "organisator",
+    "url": "https://www.sneek.nl/activiteiten/kribjesroute-kerststalwandeling/111084",
+    "host": "sneek.nl",
+    "seenAt": "2026-12-21"
+   }
+  ],
+  "kind": "natuur",
+  "kindLabel": "Natuur en buiten",
+  "tags": [
+   "buiten"
+  ],
+  "classification": {
+   "method": "trefwoord",
+   "reason": "trefwoord 'wandel'",
+   "confidence": 0.8
+  },
+  "hash": "ec240b0e53d4",
+  "image": {
+   "url": "https://assets.plaece.nl/odp-friesland/image/sneek-kribjesroute_2602309816.jpg",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij Kribjesroute kerststalwandeling",
+   "credit": "Foto: Sneek = Meer",
+   "sourceUrl": "https://www.sneek.nl/activiteiten/kribjesroute-kerststalwandeling/111084"
+  }
+ },
+ {
   "id": "evt_e5c52b02dcc55e",
   "slug": "la-vie-d-une-femme-leeuwarden-2026-12-21",
   "title": "La vie d'une femme",
@@ -18393,56 +18442,6 @@
   }
  },
  {
-  "id": "evt_1af511cb3287d1",
-  "slug": "slappeterp-slappeterp-2026-12-24",
-  "title": "Slappeterp",
-  "occurrences": [
-   {
-    "date": "2026-12-24",
-    "endDate": null,
-    "startTime": null,
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "Slappeterp",
-   "city": "Slappeterp",
-   "lat": 53.21880426,
-   "lon": 5.6221196
-  },
-  "price": "Zie organisator",
-  "url": "https://pkn.ried-skingen.nl/events/",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://pkn.ried-skingen.nl/events/",
-    "host": "pkn.ried-skingen.nl",
-    "seenAt": "2026-12-20"
-   }
-  ],
-  "kind": "overig",
-  "kindLabel": "Overig",
-  "tags": [],
-  "classification": {
-   "method": "geen",
-   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
-   "confidence": 0.2
-  },
-  "hash": "44608bc0e078",
-  "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Slappeterp%2C_de_Slappeterpster_toer2.jpg/1280px-Slappeterp%2C_de_Slappeterpster_toer2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "type": "wikimedia",
-   "match": "plaats",
-   "alt": "Slappeterp",
-   "credit": "Foto: Ieneach fan 'e Esk · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Ieneach fan 'e Esk",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Slappeterp,_de_Slappeterpster_toer2.jpg"
-  }
- },
- {
   "id": "evt_9c2e0012cfdae7",
   "slug": "stappers-van-toen-kersteditie-workum-2026-12-24",
   "title": "Stappers van toen: Kersteditie",
@@ -23380,56 +23379,6 @@
    "license": "CC BY 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fries_Museum_Wilhelminaplein_Leeuwarden.jpg"
-  }
- },
- {
-  "id": "evt_2f6dfd4a5db0f2",
-  "slug": "slappeterp-slappeterp-2026-12-25",
-  "title": "Slappeterp",
-  "occurrences": [
-   {
-    "date": "2026-12-25",
-    "endDate": null,
-    "startTime": null,
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "Slappeterp",
-   "city": "Slappeterp",
-   "lat": 53.21880426,
-   "lon": 5.6221196
-  },
-  "price": "Zie organisator",
-  "url": "https://pkn.ried-skingen.nl/events/",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://pkn.ried-skingen.nl/events/",
-    "host": "pkn.ried-skingen.nl",
-    "seenAt": "2026-12-20"
-   }
-  ],
-  "kind": "overig",
-  "kindLabel": "Overig",
-  "tags": [],
-  "classification": {
-   "method": "geen",
-   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
-   "confidence": 0.2
-  },
-  "hash": "487e23495487",
-  "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Slappeterp%2C_Menamerdyk_7.jpg/1280px-Slappeterp%2C_Menamerdyk_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "type": "wikimedia",
-   "match": "plaats",
-   "alt": "Slappeterp",
-   "credit": "Foto: RomkeHoekstra · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "RomkeHoekstra",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Slappeterp,_Menamerdyk_7.jpg"
   }
  },
  {
@@ -28920,15 +28869,15 @@
   },
   "hash": "3e67a7b74c9d",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bolwerk_-_Sneek_-_20202080_-_RCE.jpg/1280px-Bolwerk_-_Sneek_-_20202080_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/20190529_De_Zwette2_Sneek.jpg/1280px-20190529_De_Zwette2_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
+   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Gouwenaar",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_-_Sneek_-_20202080_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette2_Sneek.jpg"
   }
  },
  {
@@ -29342,6 +29291,12 @@
     "url": "https://www.sneek.nl/",
     "host": "sneek.nl",
     "seenAt": "2026-12-21"
+   },
+   {
+    "type": "organisator",
+    "url": "https://www.sneek.nl/activiteiten/bewonder-bijzondere-oldtimers-open-dagen-motormuseum-friesland/112282",
+    "host": "sneek.nl",
+    "seenAt": "2026-12-21"
    }
   ],
   "kind": "kunst",
@@ -29354,15 +29309,12 @@
   },
   "hash": "ff6a366dc1f6",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/20190529_De_Zwette2_Sneek.jpg/1280px-20190529_De_Zwette2_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "type": "wikimedia",
-   "match": "plaats",
-   "alt": "Sneek",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gouwenaar",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette2_Sneek.jpg"
+   "url": "https://assets.plaece.nl/odp-friesland/image/ba1a12d2a12ab246ce251301a12fdab99767ff8c_01a235df-76b8-7aea-9b67-38274c00d4e4.jpg",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij Bewonder bijzondere oldtimers open dagen Motormuseum Friesland",
+   "credit": "Foto: Sneek = Meer",
+   "sourceUrl": "https://www.sneek.nl/activiteiten/bewonder-bijzondere-oldtimers-open-dagen-motormuseum-friesland/112282"
   }
  },
  {
@@ -32098,53 +32050,6 @@
   }
  },
  {
-  "id": "evt_225f40f5b39b27",
-  "slug": "meer-in-sneek-sneek-2026-12-27",
-  "title": "Meer in Sneek",
-  "occurrences": [
-   {
-    "date": "2026-12-27",
-    "endDate": null,
-    "startTime": null,
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "Sneek",
-   "city": "Sneek",
-   "lat": 53.0325,
-   "lon": 5.66
-  },
-  "price": "Zie organisator",
-  "url": "https://www.sneek.nl/activiteiten/open-dagen-bromfiets-museum/111067",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://www.sneek.nl/activiteiten/open-dagen-bromfiets-museum/111067",
-    "host": "sneek.nl",
-    "seenAt": "2026-12-21"
-   }
-  ],
-  "kind": "kunst",
-  "kindLabel": "Kunst en erfgoed",
-  "tags": [],
-  "classification": {
-   "method": "organisator",
-   "reason": "trefwoord 'museum' op de pagina van de organisator",
-   "confidence": 0.65
-  },
-  "hash": "ad1e84efa599",
-  "image": {
-   "url": "https://assets.plaece.nl/odp-friesland/image/09a22c75d369a8d856df49b0b5dd0bf27fddb2ae_01a197ad-9c70-75b7-9b3f-1ff572ffe308.jpg",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Meer in Sneek",
-   "credit": "Foto: Sneek = Meer",
-   "sourceUrl": "https://www.sneek.nl/activiteiten/open-dagen-bromfiets-museum/111067"
-  }
- },
- {
   "id": "evt_710e905036c48e",
   "slug": "mouse-leeuwarden-2026-12-27",
   "title": "Mouse",
@@ -32337,56 +32242,6 @@
    "alt": "Foto bij Seizoenswandeling Hondsrug",
    "credit": "Foto: Staatsbosbeheer",
    "sourceUrl": "https://www.staatsbosbeheer.nl/activiteiten/hondsrug/seizoenswandeling-hondsrug"
-  }
- },
- {
-  "id": "evt_209e265945b716",
-  "slug": "slappeterp-slappeterp-2026-12-27",
-  "title": "Slappeterp",
-  "occurrences": [
-   {
-    "date": "2026-12-27",
-    "endDate": null,
-    "startTime": null,
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "Slappeterp",
-   "city": "Slappeterp",
-   "lat": 53.21880426,
-   "lon": 5.6221196
-  },
-  "price": "Zie organisator",
-  "url": "https://pkn.ried-skingen.nl/wp-content/uploads/2018/08/Privacystatement-Ried-Skingen-c.a..pdf",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://pkn.ried-skingen.nl/wp-content/uploads/2018/08/Privacystatement-Ried-Skingen-c.a..pdf",
-    "host": "pkn.ried-skingen.nl",
-    "seenAt": "2026-12-20"
-   }
-  ],
-  "kind": "overig",
-  "kindLabel": "Overig",
-  "tags": [],
-  "classification": {
-   "method": "geen",
-   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
-   "confidence": 0.2
-  },
-  "hash": "64833b2230dd",
-  "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Slappeterp%2C_de_Slappeterpster_toer2.jpg/1280px-Slappeterp%2C_de_Slappeterpster_toer2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "type": "wikimedia",
-   "match": "plaats",
-   "alt": "Slappeterp",
-   "credit": "Foto: Ieneach fan 'e Esk · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Ieneach fan 'e Esk",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Slappeterp,_de_Slappeterpster_toer2.jpg"
   }
  },
  {
@@ -34127,9 +33982,9 @@
   }
  },
  {
-  "id": "evt_b9001ca6974964",
+  "id": "evt_225f40f5b39b27",
   "slug": "open-dagen-bromfiets-museum-sneek-2026-12-27",
-  "title": "Open dagen Bromfiets Museum",
+  "title": "Open dagen bromfiets museum",
   "occurrences": [
    {
     "date": "2026-12-27",
@@ -34145,9 +34000,15 @@
    "lon": 5.66
   },
   "price": "Zie organisator",
-  "url": "https://www.sneek.nl/",
+  "url": "https://www.sneek.nl/activiteiten/open-dagen-bromfiets-museum/111067",
   "status": "bevestigd door de organisator",
   "sources": [
+   {
+    "type": "organisator",
+    "url": "https://www.sneek.nl/activiteiten/open-dagen-bromfiets-museum/111067",
+    "host": "sneek.nl",
+    "seenAt": "2026-12-21"
+   },
    {
     "type": "organisator",
     "url": "https://www.sneek.nl/",
@@ -34163,17 +34024,14 @@
    "reason": "trefwoord 'museum'",
    "confidence": 0.8
   },
-  "hash": "ef9dd7a0854d",
+  "hash": "9187ecc619ad",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg/1280px-Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "type": "wikimedia",
-   "match": "plaats",
-   "alt": "Sneek",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg"
+   "url": "https://assets.plaece.nl/odp-friesland/image/09a22c75d369a8d856df49b0b5dd0bf27fddb2ae_01a197ad-9c70-75b7-9b3f-1ff572ffe308.jpg",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij Open dagen bromfiets museum",
+   "credit": "Foto: Sneek = Meer",
+   "sourceUrl": "https://www.sneek.nl/activiteiten/open-dagen-bromfiets-museum/111067"
   }
  },
  {
@@ -40360,15 +40218,15 @@
   },
   "hash": "6cb536e3c973",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/De_Fontein_van_Fortuna.jpg/1280px-De_Fontein_van_Fortuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bolwerk_-_Sneek_-_20202080_-_RCE.jpg/1280px-Bolwerk_-_Sneek_-_20202080_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Ytzen · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Ytzen",
+   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "A. J. van der Wal",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Fontein_van_Fortuna.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_-_Sneek_-_20202080_-_RCE.jpg"
   }
  },
  {
@@ -48340,15 +48198,15 @@
   },
   "hash": "3608e72ef92c",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sneek-waterpoort-1.JPG/1280px-Sneek-waterpoort-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg/1280px-Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Elmschrat · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "Elmschrat",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sneek-waterpoort-1.JPG"
+   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "A. J. van der Wal",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg"
   }
  },
  {
@@ -55168,15 +55026,15 @@
   },
   "hash": "f4ae491b1943",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20190529_De_Zwette1_Sneek.jpg/1280px-20190529_De_Zwette1_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/De_Fontein_van_Fortuna.jpg/1280px-De_Fontein_van_Fortuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gouwenaar",
+   "credit": "Foto: Ytzen · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Ytzen",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette1_Sneek.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Fontein_van_Fortuna.jpg"
   }
  },
  {
@@ -57238,15 +57096,15 @@
   },
   "hash": "34cbce544bc0",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/20190529_De_Zwette2_Sneek.jpg/1280px-20190529_De_Zwette2_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sneek-waterpoort-1.JPG/1280px-Sneek-waterpoort-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gouwenaar",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette2_Sneek.jpg"
+   "credit": "Foto: Elmschrat · CC BY-SA 3.0 · Wikimedia Commons",
+   "author": "Elmschrat",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sneek-waterpoort-1.JPG"
   }
  },
  {
@@ -58701,15 +58559,15 @@
   },
   "hash": "b401a5494d4d",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bolwerk_-_Sneek_-_20202080_-_RCE.jpg/1280px-Bolwerk_-_Sneek_-_20202080_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20190529_De_Zwette1_Sneek.jpg/1280px-20190529_De_Zwette1_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
+   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Gouwenaar",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_-_Sneek_-_20202080_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette1_Sneek.jpg"
   }
  },
  {
@@ -60207,15 +60065,15 @@
   },
   "hash": "5b4ec1a1d37f",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg/1280px-Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/20190529_De_Zwette2_Sneek.jpg/1280px-20190529_De_Zwette2_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
+   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Gouwenaar",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette2_Sneek.jpg"
   }
  },
  {
@@ -61607,15 +61465,15 @@
   },
   "hash": "83c6d930ed7d",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/De_Fontein_van_Fortuna.jpg/1280px-De_Fontein_van_Fortuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bolwerk_-_Sneek_-_20202080_-_RCE.jpg/1280px-Bolwerk_-_Sneek_-_20202080_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Ytzen · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Ytzen",
+   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "A. J. van der Wal",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Fontein_van_Fortuna.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_-_Sneek_-_20202080_-_RCE.jpg"
   }
  },
  {
@@ -62464,103 +62322,6 @@
    "alt": "Foto bij Jeugddag van het Drents Jeugdorkest",
    "credit": "Foto: Podium Zuidhaege",
    "sourceUrl": "https://podiumzuidhaege.nl/a/jeugddag-van-het-drents-jeugdorkest/"
-  }
- },
- {
-  "id": "evt_3598e8e7eb6adb",
-  "slug": "kerstbomeninzameling-2027-hallum-2027-01-09",
-  "title": "Kerstbomeninzameling 2027",
-  "occurrences": [
-   {
-    "date": "2027-01-09",
-    "endDate": null,
-    "startTime": "10:00",
-    "endTime": "12:00"
-   }
-  ],
-  "venue": {
-   "name": "Hallum",
-   "city": "Hallum",
-   "lat": 53.3064,
-   "lon": 5.7856
-  },
-  "price": "Zie organisator",
-  "url": "https://www.hallumonline.nl/voorzieningen-en-verenigingen/123/doarpsbelang-hallum-e-o",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://www.hallumonline.nl/voorzieningen-en-verenigingen/123/doarpsbelang-hallum-e-o",
-    "host": "hallumonline.nl",
-    "seenAt": "2026-12-21"
-   }
-  ],
-  "kind": "overig",
-  "kindLabel": "Overig",
-  "tags": [],
-  "classification": {
-   "method": "geen",
-   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
-   "confidence": 0.2
-  },
-  "hash": "34901ba214e6",
-  "image": {
-   "url": "https://www.hallumonline.nl/previews/2022/6/5/asset_988_113_w900_h473.jpg",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Kerstbomeninzameling 2027",
-   "credit": "Foto: Hallum Online",
-   "sourceUrl": "https://www.hallumonline.nl/voorzieningen-en-verenigingen/123/doarpsbelang-hallum-e-o"
-  }
- },
- {
-  "id": "evt_a21f00b91dbc0d",
-  "slug": "kerstbomeninzameling-holwert-holwert-2027-01-09",
-  "title": "Kerstbomeninzameling Holwert 🎄",
-  "occurrences": [
-   {
-    "date": "2027-01-09",
-    "endDate": null,
-    "startTime": "10:00",
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "SPAR",
-   "city": "Holwert",
-   "lat": 53.3683,
-   "lon": 5.9006
-  },
-  "price": "Zie organisator",
-  "url": "https://www.holwert.frl/agenda/kerstbomeninzameling-holwert-%f0%9f%8e%84/",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://www.holwert.frl/agenda/kerstbomeninzameling-holwert-%f0%9f%8e%84/",
-    "host": "holwert.frl",
-    "seenAt": "2026-12-21"
-   }
-  ],
-  "kind": "overig",
-  "kindLabel": "Overig",
-  "tags": [],
-  "classification": {
-   "method": "geen",
-   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
-   "confidence": 0.2
-  },
-  "hash": "cd6645d5f3c5",
-  "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Zicht_op_Holwerd.jpg/1280px-Zicht_op_Holwerd.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "type": "wikimedia",
-   "match": "plaats",
-   "alt": "Holwert",
-   "credit": "Foto: Gouwenaar · Public domain · Wikimedia Commons",
-   "author": "Gouwenaar",
-   "license": "Public domain",
-   "licenseUrl": null,
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zicht_op_Holwerd.jpg"
   }
  },
  {
@@ -64234,15 +63995,15 @@
   },
   "hash": "517fbbb2d55b",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sneek-waterpoort-1.JPG/1280px-Sneek-waterpoort-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg/1280px-Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Elmschrat · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "Elmschrat",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sneek-waterpoort-1.JPG"
+   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "A. J. van der Wal",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg"
   }
  },
  {
@@ -67249,15 +67010,15 @@
   },
   "hash": "c3b612e86101",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20190529_De_Zwette1_Sneek.jpg/1280px-20190529_De_Zwette1_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/De_Fontein_van_Fortuna.jpg/1280px-De_Fontein_van_Fortuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gouwenaar",
+   "credit": "Foto: Ytzen · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Ytzen",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette1_Sneek.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Fontein_van_Fortuna.jpg"
   }
  },
  {
@@ -68188,15 +67949,15 @@
   },
   "hash": "6d47a07cbef1",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/20190529_De_Zwette2_Sneek.jpg/1280px-20190529_De_Zwette2_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sneek-waterpoort-1.JPG/1280px-Sneek-waterpoort-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gouwenaar",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette2_Sneek.jpg"
+   "credit": "Foto: Elmschrat · CC BY-SA 3.0 · Wikimedia Commons",
+   "author": "Elmschrat",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sneek-waterpoort-1.JPG"
   }
  },
  {
@@ -69509,15 +69270,15 @@
   },
   "hash": "87c90db37820",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bolwerk_-_Sneek_-_20202080_-_RCE.jpg/1280px-Bolwerk_-_Sneek_-_20202080_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20190529_De_Zwette1_Sneek.jpg/1280px-20190529_De_Zwette1_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
+   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Gouwenaar",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_-_Sneek_-_20202080_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette1_Sneek.jpg"
   }
  },
  {
@@ -70685,15 +70446,15 @@
   },
   "hash": "7eda002a0089",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg/1280px-Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/20190529_De_Zwette2_Sneek.jpg/1280px-20190529_De_Zwette2_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
+   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Gouwenaar",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette2_Sneek.jpg"
   }
  },
  {
@@ -70782,15 +70543,15 @@
   },
   "hash": "2c83ff15d6f7",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/De_Fontein_van_Fortuna.jpg/1280px-De_Fontein_van_Fortuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bolwerk_-_Sneek_-_20202080_-_RCE.jpg/1280px-Bolwerk_-_Sneek_-_20202080_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Ytzen · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Ytzen",
+   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "A. J. van der Wal",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Fontein_van_Fortuna.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_-_Sneek_-_20202080_-_RCE.jpg"
   }
  },
  {
@@ -72629,15 +72390,15 @@
   },
   "hash": "5af461de027a",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sneek-waterpoort-1.JPG/1280px-Sneek-waterpoort-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg/1280px-Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Elmschrat · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "Elmschrat",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sneek-waterpoort-1.JPG"
+   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "A. J. van der Wal",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg"
   }
  },
  {
@@ -73506,53 +73267,6 @@
    "alt": "Foto bij Schrijfsessies voor de",
    "credit": "Foto: Bibliotheken Westerkwartier",
    "sourceUrl": "https://ticketing.groningsebibliotheken.nl/inschrijven/775037/Schrijfsessies-voor-de-wandelpodcast-Luusterpad.html"
-  }
- },
- {
-  "id": "evt_1e3805d94ffa47",
-  "slug": "verhalenvertellers-gezocht-voor-luusterpad-musselkanaal-2027-01-16",
-  "title": "Verhalenvertellers gezocht voor Luusterpad!",
-  "occurrences": [
-   {
-    "date": "2027-01-16",
-    "endDate": null,
-    "startTime": "10:00",
-    "endTime": "12:30"
-   }
-  ],
-  "venue": {
-   "name": "Musselkanaal",
-   "city": "Musselkanaal",
-   "lat": 52.9292,
-   "lon": 7.0153
-  },
-  "price": "Zie organisator",
-  "url": "https://levendigmusselkanaal.nl/agenda/156556/2027-01-16/verhalenvertellers-gezocht-voor-luusterpad",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://levendigmusselkanaal.nl/agenda/156556/2027-01-16/verhalenvertellers-gezocht-voor-luusterpad",
-    "host": "levendigmusselkanaal.nl",
-    "seenAt": "2026-12-21"
-   }
-  ],
-  "kind": "lezing",
-  "kindLabel": "Lezing en workshop",
-  "tags": [],
-  "classification": {
-   "method": "trefwoord",
-   "reason": "trefwoord 'verhalen'",
-   "confidence": 0.8
-  },
-  "hash": "b647214baab5",
-  "image": {
-   "url": "https://mijnbuurtje.imgix.net/2611/508f6e10-ea66-11f1-ab04-3b7c8f1d85fa.png?h=2000&w=1414&s=848aa931aa3108b8b526c7b3159aa6eb",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Verhalenvertellers gezocht voor Luusterpad!",
-   "credit": "Foto: LevendigMusselkanaal",
-   "sourceUrl": "https://levendigmusselkanaal.nl/agenda/156556/2027-01-16/verhalenvertellers-gezocht-voor-luusterpad"
   }
  },
  {
@@ -78406,15 +78120,15 @@
   },
   "hash": "a0f8622dc225",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20190529_De_Zwette1_Sneek.jpg/1280px-20190529_De_Zwette1_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/De_Fontein_van_Fortuna.jpg/1280px-De_Fontein_van_Fortuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gouwenaar",
+   "credit": "Foto: Ytzen · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Ytzen",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette1_Sneek.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Fontein_van_Fortuna.jpg"
   }
  },
  {
@@ -80509,15 +80223,15 @@
   },
   "hash": "4ee6ae417dd2",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/20190529_De_Zwette2_Sneek.jpg/1280px-20190529_De_Zwette2_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sneek-waterpoort-1.JPG/1280px-Sneek-waterpoort-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gouwenaar",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette2_Sneek.jpg"
+   "credit": "Foto: Elmschrat · CC BY-SA 3.0 · Wikimedia Commons",
+   "author": "Elmschrat",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sneek-waterpoort-1.JPG"
   }
  },
  {
@@ -81727,15 +81441,15 @@
   },
   "hash": "80e2a2856e07",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bolwerk_-_Sneek_-_20202080_-_RCE.jpg/1280px-Bolwerk_-_Sneek_-_20202080_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20190529_De_Zwette1_Sneek.jpg/1280px-20190529_De_Zwette1_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
+   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Gouwenaar",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_-_Sneek_-_20202080_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette1_Sneek.jpg"
   }
  },
  {
@@ -83415,15 +83129,15 @@
   },
   "hash": "08325d99da04",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Nieuwe_Zeedijk_Holwerd._21-08-2023._%28actm.%29_14.jpg/1280px-Nieuwe_Zeedijk_Holwerd._21-08-2023._%28actm.%29_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Zicht_op_Holwerd.jpg/1280px-Zicht_op_Holwerd.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Holwert",
-   "credit": "Foto: Agnes Monkelbaan · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Agnes Monkelbaan",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nieuwe_Zeedijk_Holwerd._21-08-2023._(actm.)_14.jpg"
+   "credit": "Foto: Gouwenaar · Public domain · Wikimedia Commons",
+   "author": "Gouwenaar",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zicht_op_Holwerd.jpg"
   }
  },
  {
@@ -84041,15 +83755,15 @@
   },
   "hash": "05ea1f424d70",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg/1280px-Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/20190529_De_Zwette2_Sneek.jpg/1280px-20190529_De_Zwette2_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
+   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Gouwenaar",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette2_Sneek.jpg"
   }
  },
  {
@@ -84685,15 +84399,15 @@
   },
   "hash": "547ec086a49b",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/De_Fontein_van_Fortuna.jpg/1280px-De_Fontein_van_Fortuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bolwerk_-_Sneek_-_20202080_-_RCE.jpg/1280px-Bolwerk_-_Sneek_-_20202080_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Ytzen · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Ytzen",
+   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "A. J. van der Wal",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Fontein_van_Fortuna.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_-_Sneek_-_20202080_-_RCE.jpg"
   }
  },
  {
@@ -84975,15 +84689,15 @@
   },
   "hash": "181a31abe74d",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sneek-waterpoort-1.JPG/1280px-Sneek-waterpoort-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg/1280px-Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Elmschrat · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "Elmschrat",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sneek-waterpoort-1.JPG"
+   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "A. J. van der Wal",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg"
   }
  },
  {
@@ -87287,15 +87001,15 @@
   },
   "hash": "576bd0bda76b",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/20141101_Boeg-en_hekgolf_MS_Sier_%28IMO_9075761%29.jpg/1280px-20141101_Boeg-en_hekgolf_MS_Sier_%28IMO_9075761%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Nieuwe_Zeedijk_Holwerd._21-08-2023._%28actm.%29_14.jpg/1280px-Nieuwe_Zeedijk_Holwerd._21-08-2023._%28actm.%29_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Holwert",
-   "credit": "Foto: Wutsje · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Wutsje",
+   "credit": "Foto: Agnes Monkelbaan · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Agnes Monkelbaan",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20141101_Boeg-en_hekgolf_MS_Sier_(IMO_9075761).jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nieuwe_Zeedijk_Holwerd._21-08-2023._(actm.)_14.jpg"
   }
  },
  {
@@ -90274,15 +89988,15 @@
   },
   "hash": "d3647ec72466",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/9151_Holwerd%2C_Netherlands_-_panoramio_%281%29.jpg/1280px-9151_Holwerd%2C_Netherlands_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/20141101_Boeg-en_hekgolf_MS_Sier_%28IMO_9075761%29.jpg/1280px-20141101_Boeg-en_hekgolf_MS_Sier_%28IMO_9075761%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Holwert",
-   "credit": "Foto: Ben Bender · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "Ben Bender",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:9151_Holwerd,_Netherlands_-_panoramio_(1).jpg"
+   "credit": "Foto: Wutsje · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Wutsje",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20141101_Boeg-en_hekgolf_MS_Sier_(IMO_9075761).jpg"
   }
  },
  {
@@ -91431,15 +91145,15 @@
   },
   "hash": "9ca378ea610a",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20190529_De_Zwette1_Sneek.jpg/1280px-20190529_De_Zwette1_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/De_Fontein_van_Fortuna.jpg/1280px-De_Fontein_van_Fortuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gouwenaar",
+   "credit": "Foto: Ytzen · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Ytzen",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette1_Sneek.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Fontein_van_Fortuna.jpg"
   }
  },
  {
@@ -93544,15 +93258,15 @@
   },
   "hash": "cc14016d834f",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/20190529_De_Zwette2_Sneek.jpg/1280px-20190529_De_Zwette2_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sneek-waterpoort-1.JPG/1280px-Sneek-waterpoort-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gouwenaar",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette2_Sneek.jpg"
+   "credit": "Foto: Elmschrat · CC BY-SA 3.0 · Wikimedia Commons",
+   "author": "Elmschrat",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sneek-waterpoort-1.JPG"
   }
  },
  {
@@ -95138,15 +94852,15 @@
   },
   "hash": "9cd8eb84525c",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bolwerk_-_Sneek_-_20202080_-_RCE.jpg/1280px-Bolwerk_-_Sneek_-_20202080_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20190529_De_Zwette1_Sneek.jpg/1280px-20190529_De_Zwette1_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
+   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Gouwenaar",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_-_Sneek_-_20202080_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette1_Sneek.jpg"
   }
  },
  {
@@ -96629,15 +96343,15 @@
   },
   "hash": "90729d0aa84b",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Fietselfstedentocht_-_stempelpost_Holwerd.jpg/1280px-Fietselfstedentocht_-_stempelpost_Holwerd.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/9151_Holwerd%2C_Netherlands_-_panoramio_%281%29.jpg/1280px-9151_Holwerd%2C_Netherlands_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Holwert",
-   "credit": "Foto: Handige Harrie · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Handige Harrie",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fietselfstedentocht_-_stempelpost_Holwerd.jpg"
+   "credit": "Foto: Ben Bender · CC BY-SA 3.0 · Wikimedia Commons",
+   "author": "Ben Bender",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:9151_Holwerd,_Netherlands_-_panoramio_(1).jpg"
   }
  },
  {
@@ -97897,15 +97611,15 @@
   },
   "hash": "acaaabdc699e",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg/1280px-Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/20190529_De_Zwette2_Sneek.jpg/1280px-20190529_De_Zwette2_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
+   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Gouwenaar",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette2_Sneek.jpg"
   }
  },
  {
@@ -97947,15 +97661,15 @@
   },
   "hash": "e9c92dd3fb62",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/De_Fontein_van_Fortuna.jpg/1280px-De_Fontein_van_Fortuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bolwerk_-_Sneek_-_20202080_-_RCE.jpg/1280px-Bolwerk_-_Sneek_-_20202080_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Ytzen · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Ytzen",
+   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "A. J. van der Wal",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Fontein_van_Fortuna.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_-_Sneek_-_20202080_-_RCE.jpg"
   }
  },
  {
@@ -98046,15 +97760,15 @@
   },
   "hash": "88267d82a45d",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sneek-waterpoort-1.JPG/1280px-Sneek-waterpoort-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg/1280px-Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Elmschrat · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "Elmschrat",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sneek-waterpoort-1.JPG"
+   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "A. J. van der Wal",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg"
   }
  },
  {
@@ -98388,15 +98102,15 @@
   },
   "hash": "9d170f0136c4",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Zicht_op_Holwerd.jpg/1280px-Zicht_op_Holwerd.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Holwerd_%28NL%29_-_panoramio_%281%29.jpg/1280px-Holwerd_%28NL%29_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Holwert",
-   "credit": "Foto: Gouwenaar · Public domain · Wikimedia Commons",
-   "author": "Gouwenaar",
-   "license": "Public domain",
-   "licenseUrl": null,
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zicht_op_Holwerd.jpg"
+   "credit": "Foto: Geert Budenaerts · CC BY 3.0 · Wikimedia Commons",
+   "author": "Geert Budenaerts",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Holwerd_(NL)_-_panoramio_(1).jpg"
   }
  },
  {
@@ -99136,15 +98850,15 @@
   },
   "hash": "7d8084365fdd",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Holwerd_%28NL%29_-_panoramio_%281%29.jpg/1280px-Holwerd_%28NL%29_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Fietselfstedentocht_-_stempelpost_Holwerd.jpg/1280px-Fietselfstedentocht_-_stempelpost_Holwerd.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Holwert",
-   "credit": "Foto: Geert Budenaerts · CC BY 3.0 · Wikimedia Commons",
-   "author": "Geert Budenaerts",
-   "license": "CC BY 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Holwerd_(NL)_-_panoramio_(1).jpg"
+   "credit": "Foto: Handige Harrie · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Handige Harrie",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fietselfstedentocht_-_stempelpost_Holwerd.jpg"
   }
  },
  {
@@ -100981,15 +100695,15 @@
   },
   "hash": "66f84afa9523",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20190529_De_Zwette1_Sneek.jpg/1280px-20190529_De_Zwette1_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/De_Fontein_van_Fortuna.jpg/1280px-De_Fontein_van_Fortuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gouwenaar",
+   "credit": "Foto: Ytzen · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Ytzen",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette1_Sneek.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Fontein_van_Fortuna.jpg"
   }
  },
  {
@@ -105830,15 +105544,15 @@
   },
   "hash": "31634f6ae5dd",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/20190529_De_Zwette2_Sneek.jpg/1280px-20190529_De_Zwette2_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sneek-waterpoort-1.JPG/1280px-Sneek-waterpoort-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gouwenaar",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette2_Sneek.jpg"
+   "credit": "Foto: Elmschrat · CC BY-SA 3.0 · Wikimedia Commons",
+   "author": "Elmschrat",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sneek-waterpoort-1.JPG"
   }
  },
  {
@@ -109302,15 +109016,15 @@
   },
   "hash": "5abefc0f5152",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bolwerk_-_Sneek_-_20202080_-_RCE.jpg/1280px-Bolwerk_-_Sneek_-_20202080_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20190529_De_Zwette1_Sneek.jpg/1280px-20190529_De_Zwette1_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
+   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Gouwenaar",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_-_Sneek_-_20202080_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette1_Sneek.jpg"
   }
  },
  {
@@ -109352,15 +109066,15 @@
   },
   "hash": "4c4f2f3954c2",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg/1280px-Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/20190529_De_Zwette2_Sneek.jpg/1280px-20190529_De_Zwette2_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
+   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Gouwenaar",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette2_Sneek.jpg"
   }
  },
  {
@@ -111912,15 +111626,15 @@
   },
   "hash": "65f720d30625",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/De_Fontein_van_Fortuna.jpg/1280px-De_Fontein_van_Fortuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bolwerk_-_Sneek_-_20202080_-_RCE.jpg/1280px-Bolwerk_-_Sneek_-_20202080_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Ytzen · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Ytzen",
+   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "A. J. van der Wal",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Fontein_van_Fortuna.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_-_Sneek_-_20202080_-_RCE.jpg"
   }
  },
  {
@@ -112059,15 +111773,15 @@
   },
   "hash": "ba4bd534f13d",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sneek-waterpoort-1.JPG/1280px-Sneek-waterpoort-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg/1280px-Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Elmschrat · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "Elmschrat",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sneek-waterpoort-1.JPG"
+   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "A. J. van der Wal",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg"
   }
  },
  {
@@ -112109,15 +111823,15 @@
   },
   "hash": "c221bc55a65d",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20190529_De_Zwette1_Sneek.jpg/1280px-20190529_De_Zwette1_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/De_Fontein_van_Fortuna.jpg/1280px-De_Fontein_van_Fortuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gouwenaar",
+   "credit": "Foto: Ytzen · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Ytzen",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette1_Sneek.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Fontein_van_Fortuna.jpg"
   }
  },
  {
@@ -112496,15 +112210,15 @@
   },
   "hash": "ea9be4297fe1",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/20190529_De_Zwette2_Sneek.jpg/1280px-20190529_De_Zwette2_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sneek-waterpoort-1.JPG/1280px-Sneek-waterpoort-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gouwenaar",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette2_Sneek.jpg"
+   "credit": "Foto: Elmschrat · CC BY-SA 3.0 · Wikimedia Commons",
+   "author": "Elmschrat",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sneek-waterpoort-1.JPG"
   }
  },
  {
@@ -115942,15 +115656,15 @@
   },
   "hash": "34df5e29ecac",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bolwerk_-_Sneek_-_20202080_-_RCE.jpg/1280px-Bolwerk_-_Sneek_-_20202080_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20190529_De_Zwette1_Sneek.jpg/1280px-20190529_De_Zwette1_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
+   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Gouwenaar",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_-_Sneek_-_20202080_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette1_Sneek.jpg"
   }
  },
  {
@@ -117005,15 +116719,15 @@
   },
   "hash": "2228d719397c",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg/1280px-Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/20190529_De_Zwette2_Sneek.jpg/1280px-20190529_De_Zwette2_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
+   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Gouwenaar",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette2_Sneek.jpg"
   }
  },
  {
@@ -117348,15 +117062,15 @@
   },
   "hash": "9f2036b0a496",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/De_Fontein_van_Fortuna.jpg/1280px-De_Fontein_van_Fortuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bolwerk_-_Sneek_-_20202080_-_RCE.jpg/1280px-Bolwerk_-_Sneek_-_20202080_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Ytzen · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Ytzen",
+   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "A. J. van der Wal",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Fontein_van_Fortuna.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_-_Sneek_-_20202080_-_RCE.jpg"
   }
  },
  {
@@ -118851,15 +118565,15 @@
   },
   "hash": "78b519b45203",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sneek-waterpoort-1.JPG/1280px-Sneek-waterpoort-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg/1280px-Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Elmschrat · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "Elmschrat",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sneek-waterpoort-1.JPG"
+   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "A. J. van der Wal",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg"
   }
  },
  {
@@ -119346,15 +119060,15 @@
   },
   "hash": "15d5b454fb07",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20190529_De_Zwette1_Sneek.jpg/1280px-20190529_De_Zwette1_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/De_Fontein_van_Fortuna.jpg/1280px-De_Fontein_van_Fortuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gouwenaar",
+   "credit": "Foto: Ytzen · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Ytzen",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette1_Sneek.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Fontein_van_Fortuna.jpg"
   }
  },
  {
@@ -122345,15 +122059,15 @@
   },
   "hash": "3bf55d641b8d",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/20190529_De_Zwette2_Sneek.jpg/1280px-20190529_De_Zwette2_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sneek-waterpoort-1.JPG/1280px-Sneek-waterpoort-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gouwenaar",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette2_Sneek.jpg"
+   "credit": "Foto: Elmschrat · CC BY-SA 3.0 · Wikimedia Commons",
+   "author": "Elmschrat",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sneek-waterpoort-1.JPG"
   }
  },
  {
@@ -124516,15 +124230,15 @@
   },
   "hash": "0bfb0e76f8fb",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Nieuwe_Zeedijk_Holwerd._21-08-2023._%28actm.%29_14.jpg/1280px-Nieuwe_Zeedijk_Holwerd._21-08-2023._%28actm.%29_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Zicht_op_Holwerd.jpg/1280px-Zicht_op_Holwerd.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Holwert",
-   "credit": "Foto: Agnes Monkelbaan · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Agnes Monkelbaan",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nieuwe_Zeedijk_Holwerd._21-08-2023._(actm.)_14.jpg"
+   "credit": "Foto: Gouwenaar · Public domain · Wikimedia Commons",
+   "author": "Gouwenaar",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zicht_op_Holwerd.jpg"
   }
  },
  {
@@ -125869,15 +125583,15 @@
   },
   "hash": "560326bc5893",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bolwerk_-_Sneek_-_20202080_-_RCE.jpg/1280px-Bolwerk_-_Sneek_-_20202080_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20190529_De_Zwette1_Sneek.jpg/1280px-20190529_De_Zwette1_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
+   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Gouwenaar",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_-_Sneek_-_20202080_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette1_Sneek.jpg"
   }
  },
  {
@@ -126974,15 +126688,15 @@
   },
   "hash": "b02df87f0a74",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg/1280px-Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/20190529_De_Zwette2_Sneek.jpg/1280px-20190529_De_Zwette2_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
+   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Gouwenaar",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette2_Sneek.jpg"
   }
  },
  {
@@ -128186,15 +127900,15 @@
   },
   "hash": "bc13a0c5d3de",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/De_Fontein_van_Fortuna.jpg/1280px-De_Fontein_van_Fortuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bolwerk_-_Sneek_-_20202080_-_RCE.jpg/1280px-Bolwerk_-_Sneek_-_20202080_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Ytzen · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Ytzen",
+   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "A. J. van der Wal",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Fontein_van_Fortuna.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_-_Sneek_-_20202080_-_RCE.jpg"
   }
  },
  {
@@ -130171,15 +129885,15 @@
   },
   "hash": "4e69b39aa6a6",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sneek-waterpoort-1.JPG/1280px-Sneek-waterpoort-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg/1280px-Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Elmschrat · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "Elmschrat",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sneek-waterpoort-1.JPG"
+   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "A. J. van der Wal",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg"
   }
  },
  {
@@ -130355,15 +130069,15 @@
   },
   "hash": "8d0ae935e473",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20190529_De_Zwette1_Sneek.jpg/1280px-20190529_De_Zwette1_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/De_Fontein_van_Fortuna.jpg/1280px-De_Fontein_van_Fortuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gouwenaar",
+   "credit": "Foto: Ytzen · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Ytzen",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette1_Sneek.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Fontein_van_Fortuna.jpg"
   }
  },
  {
@@ -131168,15 +130882,15 @@
   },
   "hash": "37762c534ea6",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/20141101_Boeg-en_hekgolf_MS_Sier_%28IMO_9075761%29.jpg/1280px-20141101_Boeg-en_hekgolf_MS_Sier_%28IMO_9075761%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Nieuwe_Zeedijk_Holwerd._21-08-2023._%28actm.%29_14.jpg/1280px-Nieuwe_Zeedijk_Holwerd._21-08-2023._%28actm.%29_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Holwert",
-   "credit": "Foto: Wutsje · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Wutsje",
+   "credit": "Foto: Agnes Monkelbaan · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Agnes Monkelbaan",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20141101_Boeg-en_hekgolf_MS_Sier_(IMO_9075761).jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nieuwe_Zeedijk_Holwerd._21-08-2023._(actm.)_14.jpg"
   }
  },
  {
@@ -132132,15 +131846,15 @@
   },
   "hash": "a0771048c00d",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/20190529_De_Zwette2_Sneek.jpg/1280px-20190529_De_Zwette2_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sneek-waterpoort-1.JPG/1280px-Sneek-waterpoort-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gouwenaar",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette2_Sneek.jpg"
+   "credit": "Foto: Elmschrat · CC BY-SA 3.0 · Wikimedia Commons",
+   "author": "Elmschrat",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sneek-waterpoort-1.JPG"
   }
  },
  {
@@ -132184,15 +131898,15 @@
   },
   "hash": "fe186614ec2e",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bolwerk_-_Sneek_-_20202080_-_RCE.jpg/1280px-Bolwerk_-_Sneek_-_20202080_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20190529_De_Zwette1_Sneek.jpg/1280px-20190529_De_Zwette1_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
+   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Gouwenaar",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_-_Sneek_-_20202080_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette1_Sneek.jpg"
   }
  },
  {
@@ -132236,15 +131950,15 @@
   },
   "hash": "cb517ea86df4",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg/1280px-Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/20190529_De_Zwette2_Sneek.jpg/1280px-20190529_De_Zwette2_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
+   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Gouwenaar",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette2_Sneek.jpg"
   }
  },
  {
@@ -133140,15 +132854,15 @@
   },
   "hash": "cf47328fcbbe",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/9151_Holwerd%2C_Netherlands_-_panoramio_%281%29.jpg/1280px-9151_Holwerd%2C_Netherlands_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/20141101_Boeg-en_hekgolf_MS_Sier_%28IMO_9075761%29.jpg/1280px-20141101_Boeg-en_hekgolf_MS_Sier_%28IMO_9075761%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Holwert",
-   "credit": "Foto: Ben Bender · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "Ben Bender",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:9151_Holwerd,_Netherlands_-_panoramio_(1).jpg"
+   "credit": "Foto: Wutsje · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Wutsje",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20141101_Boeg-en_hekgolf_MS_Sier_(IMO_9075761).jpg"
   }
  },
  {
@@ -135342,15 +135056,15 @@
   },
   "hash": "47eeb1d313b4",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/De_Fontein_van_Fortuna.jpg/1280px-De_Fontein_van_Fortuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bolwerk_-_Sneek_-_20202080_-_RCE.jpg/1280px-Bolwerk_-_Sneek_-_20202080_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Ytzen · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Ytzen",
+   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "A. J. van der Wal",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Fontein_van_Fortuna.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_-_Sneek_-_20202080_-_RCE.jpg"
   }
  },
  {
@@ -138254,15 +137968,15 @@
   },
   "hash": "3ef312d26ade",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sneek-waterpoort-1.JPG/1280px-Sneek-waterpoort-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg/1280px-Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Elmschrat · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "Elmschrat",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sneek-waterpoort-1.JPG"
+   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "A. J. van der Wal",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg"
   }
  },
  {
@@ -140335,15 +140049,15 @@
   },
   "hash": "839b26aa9958",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20190529_De_Zwette1_Sneek.jpg/1280px-20190529_De_Zwette1_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/De_Fontein_van_Fortuna.jpg/1280px-De_Fontein_van_Fortuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gouwenaar",
+   "credit": "Foto: Ytzen · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Ytzen",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette1_Sneek.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Fontein_van_Fortuna.jpg"
   }
  },
  {
@@ -140385,15 +140099,15 @@
   },
   "hash": "394e228a48c7",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/20190529_De_Zwette2_Sneek.jpg/1280px-20190529_De_Zwette2_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sneek-waterpoort-1.JPG/1280px-Sneek-waterpoort-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gouwenaar",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette2_Sneek.jpg"
+   "credit": "Foto: Elmschrat · CC BY-SA 3.0 · Wikimedia Commons",
+   "author": "Elmschrat",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sneek-waterpoort-1.JPG"
   }
  },
  {
@@ -142813,53 +142527,6 @@
   }
  },
  {
-  "id": "evt_8a2df9663a3fb9",
-  "slug": "meer-in-sneek-sneek-2027-02-28",
-  "title": "Meer in Sneek",
-  "occurrences": [
-   {
-    "date": "2027-02-28",
-    "endDate": null,
-    "startTime": null,
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "Sneek",
-   "city": "Sneek",
-   "lat": 53.0325,
-   "lon": 5.66
-  },
-  "price": "Zie organisator",
-  "url": "https://www.sneek.nl/activiteiten/nacht-van-de-nostalgie-legendarische-nederlandse-artiesten-komen-samen-in-sneek/110920",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://www.sneek.nl/activiteiten/nacht-van-de-nostalgie-legendarische-nederlandse-artiesten-komen-samen-in-sneek/110920",
-    "host": "sneek.nl",
-    "seenAt": "2026-12-21"
-   }
-  ],
-  "kind": "muziek",
-  "kindLabel": "Muziek",
-  "tags": [],
-  "classification": {
-   "method": "organisator",
-   "reason": "trefwoord 'liveband' op de pagina van de organisator",
-   "confidence": 0.65
-  },
-  "hash": "e106f153f426",
-  "image": {
-   "url": "https://assets.plaece.nl/odp-friesland/image/imca-marina-1_3669173499.jpg",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Meer in Sneek",
-   "credit": "Foto: Sneek = Meer",
-   "sourceUrl": "https://www.sneek.nl/activiteiten/nacht-van-de-nostalgie-legendarische-nederlandse-artiesten-komen-samen-in-sneek/110920"
-  }
- },
- {
   "id": "evt_6f50af192924d1",
   "slug": "mozart-winds-ensemble-groningen-2027-02-28",
   "title": "Mozart Winds Ensemble",
@@ -142948,15 +142615,62 @@
   },
   "hash": "e62a2b334454",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bolwerk_-_Sneek_-_20202080_-_RCE.jpg/1280px-Bolwerk_-_Sneek_-_20202080_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20190529_De_Zwette1_Sneek.jpg/1280px-20190529_De_Zwette1_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
+   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Gouwenaar",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_-_Sneek_-_20202080_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette1_Sneek.jpg"
+  }
+ },
+ {
+  "id": "evt_8a2df9663a3fb9",
+  "slug": "nacht-van-de-nostalgie-legendarische-nederlandse-artiesten-komen-samen-in-sneek",
+  "title": "Nacht van de nostalgie legendarische nederlandse artiesten komen samen in sneek",
+  "occurrences": [
+   {
+    "date": "2027-02-28",
+    "endDate": null,
+    "startTime": null,
+    "endTime": null
+   }
+  ],
+  "venue": {
+   "name": "Sneek",
+   "city": "Sneek",
+   "lat": 53.0325,
+   "lon": 5.66
+  },
+  "price": "Zie organisator",
+  "url": "https://www.sneek.nl/activiteiten/nacht-van-de-nostalgie-legendarische-nederlandse-artiesten-komen-samen-in-sneek/110920",
+  "status": "bevestigd door de organisator",
+  "sources": [
+   {
+    "type": "organisator",
+    "url": "https://www.sneek.nl/activiteiten/nacht-van-de-nostalgie-legendarische-nederlandse-artiesten-komen-samen-in-sneek/110920",
+    "host": "sneek.nl",
+    "seenAt": "2026-12-21"
+   }
+  ],
+  "kind": "muziek",
+  "kindLabel": "Muziek",
+  "tags": [],
+  "classification": {
+   "method": "organisator",
+   "reason": "trefwoord 'liveband' op de pagina van de organisator",
+   "confidence": 0.65
+  },
+  "hash": "f6c648a67985",
+  "image": {
+   "url": "https://assets.plaece.nl/odp-friesland/image/imca-marina-1_3669173499.jpg",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij Nacht van de nostalgie legendarische nederlandse artiesten komen samen in sneek",
+   "credit": "Foto: Sneek = Meer",
+   "sourceUrl": "https://www.sneek.nl/activiteiten/nacht-van-de-nostalgie-legendarische-nederlandse-artiesten-komen-samen-in-sneek/110920"
   }
  },
  {
@@ -145092,15 +144806,15 @@
   },
   "hash": "392350356f0c",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg/1280px-Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/20190529_De_Zwette2_Sneek.jpg/1280px-20190529_De_Zwette2_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
+   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Gouwenaar",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette2_Sneek.jpg"
   }
  },
  {
@@ -145715,15 +145429,15 @@
   },
   "hash": "1957416256d3",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/De_Fontein_van_Fortuna.jpg/1280px-De_Fontein_van_Fortuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bolwerk_-_Sneek_-_20202080_-_RCE.jpg/1280px-Bolwerk_-_Sneek_-_20202080_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Ytzen · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Ytzen",
+   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "A. J. van der Wal",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Fontein_van_Fortuna.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_-_Sneek_-_20202080_-_RCE.jpg"
   }
  },
  {
@@ -145765,15 +145479,15 @@
   },
   "hash": "4bb3cd3ec9bd",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sneek-waterpoort-1.JPG/1280px-Sneek-waterpoort-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg/1280px-Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Elmschrat · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "Elmschrat",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sneek-waterpoort-1.JPG"
+   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "A. J. van der Wal",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg"
   }
  },
  {
@@ -146577,15 +146291,15 @@
   },
   "hash": "ae0d1a0b3e5a",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20190529_De_Zwette1_Sneek.jpg/1280px-20190529_De_Zwette1_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/De_Fontein_van_Fortuna.jpg/1280px-De_Fontein_van_Fortuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gouwenaar",
+   "credit": "Foto: Ytzen · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Ytzen",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette1_Sneek.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Fontein_van_Fortuna.jpg"
   }
  },
  {
@@ -146824,15 +146538,15 @@
   },
   "hash": "1720373f4c7a",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/20190529_De_Zwette2_Sneek.jpg/1280px-20190529_De_Zwette2_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sneek-waterpoort-1.JPG/1280px-Sneek-waterpoort-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gouwenaar",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette2_Sneek.jpg"
+   "credit": "Foto: Elmschrat · CC BY-SA 3.0 · Wikimedia Commons",
+   "author": "Elmschrat",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sneek-waterpoort-1.JPG"
   }
  },
  {
@@ -148845,15 +148559,15 @@
   },
   "hash": "7b65af527012",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bolwerk_-_Sneek_-_20202080_-_RCE.jpg/1280px-Bolwerk_-_Sneek_-_20202080_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20190529_De_Zwette1_Sneek.jpg/1280px-20190529_De_Zwette1_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
+   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Gouwenaar",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_-_Sneek_-_20202080_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette1_Sneek.jpg"
   }
  },
  {
@@ -149042,15 +148756,15 @@
   },
   "hash": "785eba14b619",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg/1280px-Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/20190529_De_Zwette2_Sneek.jpg/1280px-20190529_De_Zwette2_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
+   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Gouwenaar",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette2_Sneek.jpg"
   }
  },
  {
@@ -151694,15 +151408,15 @@
   },
   "hash": "8321f69e547d",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/De_Fontein_van_Fortuna.jpg/1280px-De_Fontein_van_Fortuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bolwerk_-_Sneek_-_20202080_-_RCE.jpg/1280px-Bolwerk_-_Sneek_-_20202080_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Ytzen · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Ytzen",
+   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "A. J. van der Wal",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Fontein_van_Fortuna.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_-_Sneek_-_20202080_-_RCE.jpg"
   }
  },
  {
@@ -151744,15 +151458,15 @@
   },
   "hash": "62c4ee00cdaf",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sneek-waterpoort-1.JPG/1280px-Sneek-waterpoort-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg/1280px-Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Elmschrat · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "Elmschrat",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sneek-waterpoort-1.JPG"
+   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "A. J. van der Wal",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg"
   }
  },
  {
@@ -153917,15 +153631,15 @@
   },
   "hash": "68b14f315ec5",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20190529_De_Zwette1_Sneek.jpg/1280px-20190529_De_Zwette1_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/De_Fontein_van_Fortuna.jpg/1280px-De_Fontein_van_Fortuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gouwenaar",
+   "credit": "Foto: Ytzen · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Ytzen",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette1_Sneek.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Fontein_van_Fortuna.jpg"
   }
  },
  {
@@ -154448,15 +154162,15 @@
   },
   "hash": "c60e429b438d",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/20190529_De_Zwette2_Sneek.jpg/1280px-20190529_De_Zwette2_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sneek-waterpoort-1.JPG/1280px-Sneek-waterpoort-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gouwenaar",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette2_Sneek.jpg"
+   "credit": "Foto: Elmschrat · CC BY-SA 3.0 · Wikimedia Commons",
+   "author": "Elmschrat",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sneek-waterpoort-1.JPG"
   }
  },
  {
@@ -155217,15 +154931,15 @@
   },
   "hash": "f24ed5286b6a",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bolwerk_-_Sneek_-_20202080_-_RCE.jpg/1280px-Bolwerk_-_Sneek_-_20202080_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20190529_De_Zwette1_Sneek.jpg/1280px-20190529_De_Zwette1_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
+   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Gouwenaar",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_-_Sneek_-_20202080_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette1_Sneek.jpg"
   }
  },
  {
@@ -156372,15 +156086,15 @@
   },
   "hash": "9dedd0a7aa1f",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg/1280px-Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/20190529_De_Zwette2_Sneek.jpg/1280px-20190529_De_Zwette2_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
+   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Gouwenaar",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette2_Sneek.jpg"
   }
  },
  {
@@ -156569,15 +156283,15 @@
   },
   "hash": "5ead09ace1c7",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/De_Fontein_van_Fortuna.jpg/1280px-De_Fontein_van_Fortuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bolwerk_-_Sneek_-_20202080_-_RCE.jpg/1280px-Bolwerk_-_Sneek_-_20202080_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Ytzen · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Ytzen",
+   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "A. J. van der Wal",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Fontein_van_Fortuna.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_-_Sneek_-_20202080_-_RCE.jpg"
   }
  },
  {
@@ -158240,15 +157954,15 @@
   },
   "hash": "e326d2625f31",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sneek-waterpoort-1.JPG/1280px-Sneek-waterpoort-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg/1280px-Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Elmschrat · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "Elmschrat",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sneek-waterpoort-1.JPG"
+   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "A. J. van der Wal",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg"
   }
  },
  {
@@ -158583,15 +158297,15 @@
   },
   "hash": "13323afdd68a",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20190529_De_Zwette1_Sneek.jpg/1280px-20190529_De_Zwette1_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/De_Fontein_van_Fortuna.jpg/1280px-De_Fontein_van_Fortuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gouwenaar",
+   "credit": "Foto: Ytzen · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Ytzen",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette1_Sneek.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Fontein_van_Fortuna.jpg"
   }
  },
  {
@@ -158972,15 +158686,15 @@
   },
   "hash": "be33aee3e751",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/20190529_De_Zwette2_Sneek.jpg/1280px-20190529_De_Zwette2_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sneek-waterpoort-1.JPG/1280px-Sneek-waterpoort-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gouwenaar",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette2_Sneek.jpg"
+   "credit": "Foto: Elmschrat · CC BY-SA 3.0 · Wikimedia Commons",
+   "author": "Elmschrat",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sneek-waterpoort-1.JPG"
   }
  },
  {
@@ -161078,15 +160792,15 @@
   },
   "hash": "fc291cf5f455",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bolwerk_-_Sneek_-_20202080_-_RCE.jpg/1280px-Bolwerk_-_Sneek_-_20202080_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20190529_De_Zwette1_Sneek.jpg/1280px-20190529_De_Zwette1_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
+   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Gouwenaar",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_-_Sneek_-_20202080_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette1_Sneek.jpg"
   }
  },
  {
@@ -161320,15 +161034,15 @@
   },
   "hash": "6af535e6ac8f",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg/1280px-Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/20190529_De_Zwette2_Sneek.jpg/1280px-20190529_De_Zwette2_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
+   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Gouwenaar",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette2_Sneek.jpg"
   }
  },
  {
@@ -161417,15 +161131,15 @@
   },
   "hash": "579436f4ff15",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/De_Fontein_van_Fortuna.jpg/1280px-De_Fontein_van_Fortuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bolwerk_-_Sneek_-_20202080_-_RCE.jpg/1280px-Bolwerk_-_Sneek_-_20202080_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Ytzen · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Ytzen",
+   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "A. J. van der Wal",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Fontein_van_Fortuna.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_-_Sneek_-_20202080_-_RCE.jpg"
   }
  },
  {
@@ -164952,15 +164666,15 @@
   },
   "hash": "87cffb585beb",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sneek-waterpoort-1.JPG/1280px-Sneek-waterpoort-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg/1280px-Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Elmschrat · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "Elmschrat",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sneek-waterpoort-1.JPG"
+   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "A. J. van der Wal",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg"
   }
  },
  {
@@ -165383,15 +165097,15 @@
   },
   "hash": "6a108266257e",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20190529_De_Zwette1_Sneek.jpg/1280px-20190529_De_Zwette1_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/De_Fontein_van_Fortuna.jpg/1280px-De_Fontein_van_Fortuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gouwenaar",
+   "credit": "Foto: Ytzen · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Ytzen",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette1_Sneek.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Fontein_van_Fortuna.jpg"
   }
  },
  {
@@ -166801,15 +166515,15 @@
   },
   "hash": "0874287eb609",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/20190529_De_Zwette2_Sneek.jpg/1280px-20190529_De_Zwette2_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sneek-waterpoort-1.JPG/1280px-Sneek-waterpoort-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gouwenaar",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette2_Sneek.jpg"
+   "credit": "Foto: Elmschrat · CC BY-SA 3.0 · Wikimedia Commons",
+   "author": "Elmschrat",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sneek-waterpoort-1.JPG"
   }
  },
  {
@@ -169231,15 +168945,15 @@
   },
   "hash": "769f1e6b50f5",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bolwerk_-_Sneek_-_20202080_-_RCE.jpg/1280px-Bolwerk_-_Sneek_-_20202080_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20190529_De_Zwette1_Sneek.jpg/1280px-20190529_De_Zwette1_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
+   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Gouwenaar",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_-_Sneek_-_20202080_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette1_Sneek.jpg"
   }
  },
  {
@@ -173130,15 +172844,15 @@
   },
   "hash": "8fddfa10a9dd",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg/1280px-Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/20190529_De_Zwette2_Sneek.jpg/1280px-20190529_De_Zwette2_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
+   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Gouwenaar",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette2_Sneek.jpg"
   }
  },
  {
@@ -173180,15 +172894,15 @@
   },
   "hash": "e806ded7f134",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/De_Fontein_van_Fortuna.jpg/1280px-De_Fontein_van_Fortuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bolwerk_-_Sneek_-_20202080_-_RCE.jpg/1280px-Bolwerk_-_Sneek_-_20202080_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Ytzen · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Ytzen",
+   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "A. J. van der Wal",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Fontein_van_Fortuna.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_-_Sneek_-_20202080_-_RCE.jpg"
   }
  },
  {
@@ -174287,15 +174001,15 @@
   },
   "hash": "1caeb891708f",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sneek-waterpoort-1.JPG/1280px-Sneek-waterpoort-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg/1280px-Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Elmschrat · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "Elmschrat",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sneek-waterpoort-1.JPG"
+   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "A. J. van der Wal",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg"
   }
  },
  {
@@ -176996,15 +176710,15 @@
   },
   "hash": "229e62c26d52",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20190529_De_Zwette1_Sneek.jpg/1280px-20190529_De_Zwette1_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/De_Fontein_van_Fortuna.jpg/1280px-De_Fontein_van_Fortuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gouwenaar",
+   "credit": "Foto: Ytzen · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Ytzen",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette1_Sneek.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Fontein_van_Fortuna.jpg"
   }
  },
  {
@@ -178775,15 +178489,15 @@
   },
   "hash": "2e0a8ed256fd",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/20190529_De_Zwette2_Sneek.jpg/1280px-20190529_De_Zwette2_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sneek-waterpoort-1.JPG/1280px-Sneek-waterpoort-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gouwenaar",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette2_Sneek.jpg"
+   "credit": "Foto: Elmschrat · CC BY-SA 3.0 · Wikimedia Commons",
+   "author": "Elmschrat",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sneek-waterpoort-1.JPG"
   }
  },
  {
@@ -180666,15 +180380,15 @@
   },
   "hash": "81dffca92179",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bolwerk_-_Sneek_-_20202080_-_RCE.jpg/1280px-Bolwerk_-_Sneek_-_20202080_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20190529_De_Zwette1_Sneek.jpg/1280px-20190529_De_Zwette1_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
+   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Gouwenaar",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_-_Sneek_-_20202080_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette1_Sneek.jpg"
   }
  },
  {
@@ -183263,55 +182977,6 @@
   }
  },
  {
-  "id": "evt_2fe6d01ca4df71",
-  "slug": "hovo-cursus-een-verkenning-van-de-chinese-tuin-haren-gn-2027-04-05",
-  "title": "HOVO-cursus: Een verkenning van de Chinese Tuin",
-  "occurrences": [
-   {
-    "date": "2027-04-05",
-    "endDate": "2027-05-03",
-    "startTime": null,
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "Hortus Haren",
-   "city": "Haren Gn",
-   "lat": 53.1800071,
-   "lon": 6.6036346
-  },
-  "price": "Zie organisator",
-  "url": "https://www.hortusharen.nl/agenda/hovo-een-verkenning-van-de-chinese-tuin/",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://www.hortusharen.nl/agenda/hovo-een-verkenning-van-de-chinese-tuin/",
-    "host": "hortusharen.nl",
-    "seenAt": "2026-12-21"
-   }
-  ],
-  "kind": "lezing",
-  "kindLabel": "Lezing en workshop",
-  "tags": [
-   "meerdaags"
-  ],
-  "classification": {
-   "method": "trefwoord",
-   "reason": "trefwoord 'cursus'",
-   "confidence": 0.8
-  },
-  "hash": "a23295495944",
-  "image": {
-   "url": "https://www.hortusharen.nl/wp-content/uploads/2026/11/Kopie-van-Website-activiteitenoverzicht3.webp",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij HOVO-cursus: Een verkenning van de Chinese Tuin",
-   "credit": "Foto: Hortus Haren",
-   "sourceUrl": "https://www.hortusharen.nl/agenda/hovo-een-verkenning-van-de-chinese-tuin/"
-  }
- },
- {
   "id": "evt_41ade853853f54",
   "slug": "grownup-movies-baby-friendly-groningen-2027-04-05",
   "title": "Grownup movies, baby friendly",
@@ -184486,15 +184151,15 @@
   },
   "hash": "a5921dd86c1e",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg/1280px-Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/20190529_De_Zwette2_Sneek.jpg/1280px-20190529_De_Zwette2_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
+   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Gouwenaar",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette2_Sneek.jpg"
   }
  },
  {
@@ -185106,15 +184771,15 @@
   },
   "hash": "8220eed6c753",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/De_Fontein_van_Fortuna.jpg/1280px-De_Fontein_van_Fortuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bolwerk_-_Sneek_-_20202080_-_RCE.jpg/1280px-Bolwerk_-_Sneek_-_20202080_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Ytzen · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Ytzen",
+   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "A. J. van der Wal",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Fontein_van_Fortuna.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_-_Sneek_-_20202080_-_RCE.jpg"
   }
  },
  {
@@ -185347,15 +185012,15 @@
   },
   "hash": "5eb3b5014047",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sneek-waterpoort-1.JPG/1280px-Sneek-waterpoort-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg/1280px-Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Elmschrat · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "Elmschrat",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sneek-waterpoort-1.JPG"
+   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "A. J. van der Wal",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg"
   }
  },
  {
@@ -186520,15 +186185,15 @@
   },
   "hash": "7ca07cc4d286",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20190529_De_Zwette1_Sneek.jpg/1280px-20190529_De_Zwette1_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/De_Fontein_van_Fortuna.jpg/1280px-De_Fontein_van_Fortuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gouwenaar",
+   "credit": "Foto: Ytzen · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Ytzen",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette1_Sneek.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Fontein_van_Fortuna.jpg"
   }
  },
  {
@@ -188098,15 +187763,15 @@
   },
   "hash": "579b35e1c62b",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/20190529_De_Zwette2_Sneek.jpg/1280px-20190529_De_Zwette2_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sneek-waterpoort-1.JPG/1280px-Sneek-waterpoort-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gouwenaar",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette2_Sneek.jpg"
+   "credit": "Foto: Elmschrat · CC BY-SA 3.0 · Wikimedia Commons",
+   "author": "Elmschrat",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sneek-waterpoort-1.JPG"
   }
  },
  {
@@ -191827,15 +191492,15 @@
   },
   "hash": "e17b5802296a",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bolwerk_-_Sneek_-_20202080_-_RCE.jpg/1280px-Bolwerk_-_Sneek_-_20202080_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20190529_De_Zwette1_Sneek.jpg/1280px-20190529_De_Zwette1_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
+   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Gouwenaar",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_-_Sneek_-_20202080_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette1_Sneek.jpg"
   }
  },
  {
@@ -191971,15 +191636,15 @@
   },
   "hash": "772509d34c80",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg/1280px-Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/20190529_De_Zwette2_Sneek.jpg/1280px-20190529_De_Zwette2_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
+   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Gouwenaar",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette2_Sneek.jpg"
   }
  },
  {
@@ -193282,15 +192947,15 @@
   },
   "hash": "5032213acb4a",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/De_Fontein_van_Fortuna.jpg/1280px-De_Fontein_van_Fortuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bolwerk_-_Sneek_-_20202080_-_RCE.jpg/1280px-Bolwerk_-_Sneek_-_20202080_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Ytzen · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Ytzen",
+   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "A. J. van der Wal",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Fontein_van_Fortuna.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_-_Sneek_-_20202080_-_RCE.jpg"
   }
  },
  {
@@ -197116,15 +196781,15 @@
   },
   "hash": "3c79dcfd940a",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sneek-waterpoort-1.JPG/1280px-Sneek-waterpoort-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg/1280px-Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Elmschrat · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "Elmschrat",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sneek-waterpoort-1.JPG"
+   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "A. J. van der Wal",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg"
   }
  },
  {
@@ -198752,15 +198417,15 @@
   },
   "hash": "a1b1c4d2e81c",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20190529_De_Zwette1_Sneek.jpg/1280px-20190529_De_Zwette1_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/De_Fontein_van_Fortuna.jpg/1280px-De_Fontein_van_Fortuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gouwenaar",
+   "credit": "Foto: Ytzen · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Ytzen",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette1_Sneek.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Fontein_van_Fortuna.jpg"
   }
  },
  {
@@ -200151,15 +199816,15 @@
   },
   "hash": "fbdc3ba3cd77",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/20190529_De_Zwette2_Sneek.jpg/1280px-20190529_De_Zwette2_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sneek-waterpoort-1.JPG/1280px-Sneek-waterpoort-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gouwenaar",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette2_Sneek.jpg"
+   "credit": "Foto: Elmschrat · CC BY-SA 3.0 · Wikimedia Commons",
+   "author": "Elmschrat",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sneek-waterpoort-1.JPG"
   }
  },
  {
@@ -200251,15 +199916,15 @@
   },
   "hash": "41bff5dd1175",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bolwerk_-_Sneek_-_20202080_-_RCE.jpg/1280px-Bolwerk_-_Sneek_-_20202080_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20190529_De_Zwette1_Sneek.jpg/1280px-20190529_De_Zwette1_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
+   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Gouwenaar",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_-_Sneek_-_20202080_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette1_Sneek.jpg"
   }
  },
  {
@@ -200445,15 +200110,15 @@
   },
   "hash": "4e8a719d3c67",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg/1280px-Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/20190529_De_Zwette2_Sneek.jpg/1280px-20190529_De_Zwette2_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
+   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Gouwenaar",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette2_Sneek.jpg"
   }
  },
  {
@@ -201656,15 +201321,15 @@
   },
   "hash": "ede8d39233a3",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/De_Fontein_van_Fortuna.jpg/1280px-De_Fontein_van_Fortuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bolwerk_-_Sneek_-_20202080_-_RCE.jpg/1280px-Bolwerk_-_Sneek_-_20202080_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Ytzen · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Ytzen",
+   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "A. J. van der Wal",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Fontein_van_Fortuna.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_-_Sneek_-_20202080_-_RCE.jpg"
   }
  },
  {
@@ -201808,15 +201473,15 @@
   },
   "hash": "66328ea946ea",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sneek-waterpoort-1.JPG/1280px-Sneek-waterpoort-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg/1280px-Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Elmschrat · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "Elmschrat",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sneek-waterpoort-1.JPG"
+   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "A. J. van der Wal",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg"
   }
  },
  {
@@ -203056,15 +202721,15 @@
   },
   "hash": "5dcc00d4bb81",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20190529_De_Zwette1_Sneek.jpg/1280px-20190529_De_Zwette1_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/De_Fontein_van_Fortuna.jpg/1280px-De_Fontein_van_Fortuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gouwenaar",
+   "credit": "Foto: Ytzen · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Ytzen",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette1_Sneek.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Fontein_van_Fortuna.jpg"
   }
  },
  {
@@ -203454,15 +203119,15 @@
   },
   "hash": "ed9b5d7b536c",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/20190529_De_Zwette2_Sneek.jpg/1280px-20190529_De_Zwette2_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sneek-waterpoort-1.JPG/1280px-Sneek-waterpoort-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gouwenaar",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette2_Sneek.jpg"
+   "credit": "Foto: Elmschrat · CC BY-SA 3.0 · Wikimedia Commons",
+   "author": "Elmschrat",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sneek-waterpoort-1.JPG"
   }
  },
  {
@@ -204228,15 +203893,15 @@
   },
   "hash": "90917671e9d9",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bolwerk_-_Sneek_-_20202080_-_RCE.jpg/1280px-Bolwerk_-_Sneek_-_20202080_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20190529_De_Zwette1_Sneek.jpg/1280px-20190529_De_Zwette1_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
+   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Gouwenaar",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_-_Sneek_-_20202080_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette1_Sneek.jpg"
   }
  },
  {
@@ -204807,15 +204472,15 @@
   },
   "hash": "1cdeb23928e8",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg/1280px-Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/20190529_De_Zwette2_Sneek.jpg/1280px-20190529_De_Zwette2_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
+   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Gouwenaar",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette2_Sneek.jpg"
   }
  },
  {
@@ -205160,15 +204825,15 @@
   },
   "hash": "772dc364092c",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/De_Fontein_van_Fortuna.jpg/1280px-De_Fontein_van_Fortuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bolwerk_-_Sneek_-_20202080_-_RCE.jpg/1280px-Bolwerk_-_Sneek_-_20202080_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Ytzen · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Ytzen",
+   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "A. J. van der Wal",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Fontein_van_Fortuna.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_-_Sneek_-_20202080_-_RCE.jpg"
   }
  },
  {
@@ -205797,15 +205462,15 @@
   },
   "hash": "123c9d13d594",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sneek-waterpoort-1.JPG/1280px-Sneek-waterpoort-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg/1280px-Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Elmschrat · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "Elmschrat",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sneek-waterpoort-1.JPG"
+   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "A. J. van der Wal",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg"
   }
  },
  {
@@ -205847,15 +205512,15 @@
   },
   "hash": "9c0b5de2a319",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20190529_De_Zwette1_Sneek.jpg/1280px-20190529_De_Zwette1_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/De_Fontein_van_Fortuna.jpg/1280px-De_Fontein_van_Fortuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gouwenaar",
+   "credit": "Foto: Ytzen · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Ytzen",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette1_Sneek.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Fontein_van_Fortuna.jpg"
   }
  },
  {
@@ -207473,15 +207138,15 @@
   },
   "hash": "5cd67d3a2e76",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/20190529_De_Zwette2_Sneek.jpg/1280px-20190529_De_Zwette2_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sneek-waterpoort-1.JPG/1280px-Sneek-waterpoort-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gouwenaar",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette2_Sneek.jpg"
+   "credit": "Foto: Elmschrat · CC BY-SA 3.0 · Wikimedia Commons",
+   "author": "Elmschrat",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sneek-waterpoort-1.JPG"
   }
  },
  {
@@ -208103,15 +207768,15 @@
   },
   "hash": "1ab29a06c23e",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bolwerk_-_Sneek_-_20202080_-_RCE.jpg/1280px-Bolwerk_-_Sneek_-_20202080_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20190529_De_Zwette1_Sneek.jpg/1280px-20190529_De_Zwette1_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
+   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Gouwenaar",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_-_Sneek_-_20202080_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette1_Sneek.jpg"
   }
  },
  {
@@ -209317,15 +208982,15 @@
   },
   "hash": "b836183caae9",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg/1280px-Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/20190529_De_Zwette2_Sneek.jpg/1280px-20190529_De_Zwette2_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
+   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Gouwenaar",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette2_Sneek.jpg"
   }
  },
  {
@@ -209367,15 +209032,15 @@
   },
   "hash": "337fa1776462",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/De_Fontein_van_Fortuna.jpg/1280px-De_Fontein_van_Fortuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bolwerk_-_Sneek_-_20202080_-_RCE.jpg/1280px-Bolwerk_-_Sneek_-_20202080_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Ytzen · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Ytzen",
+   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "A. J. van der Wal",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Fontein_van_Fortuna.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_-_Sneek_-_20202080_-_RCE.jpg"
   }
  },
  {
@@ -210726,15 +210391,15 @@
   },
   "hash": "bac2369e4d19",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sneek-waterpoort-1.JPG/1280px-Sneek-waterpoort-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg/1280px-Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Elmschrat · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "Elmschrat",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sneek-waterpoort-1.JPG"
+   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "A. J. van der Wal",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg"
   }
  },
  {
@@ -210776,15 +210441,15 @@
   },
   "hash": "b7bb953b7ad6",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Fietselfstedentocht_-_stempelpost_Holwerd.jpg/1280px-Fietselfstedentocht_-_stempelpost_Holwerd.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/9151_Holwerd%2C_Netherlands_-_panoramio_%281%29.jpg/1280px-9151_Holwerd%2C_Netherlands_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Holwert",
-   "credit": "Foto: Handige Harrie · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Handige Harrie",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fietselfstedentocht_-_stempelpost_Holwerd.jpg"
+   "credit": "Foto: Ben Bender · CC BY-SA 3.0 · Wikimedia Commons",
+   "author": "Ben Bender",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:9151_Holwerd,_Netherlands_-_panoramio_(1).jpg"
   }
  },
  {
@@ -211547,15 +211212,15 @@
   },
   "hash": "97559b816901",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20190529_De_Zwette1_Sneek.jpg/1280px-20190529_De_Zwette1_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/De_Fontein_van_Fortuna.jpg/1280px-De_Fontein_van_Fortuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gouwenaar",
+   "credit": "Foto: Ytzen · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Ytzen",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette1_Sneek.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Fontein_van_Fortuna.jpg"
   }
  },
  {
@@ -211649,15 +211314,15 @@
   },
   "hash": "f99dd2975fcf",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/20190529_De_Zwette2_Sneek.jpg/1280px-20190529_De_Zwette2_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sneek-waterpoort-1.JPG/1280px-Sneek-waterpoort-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gouwenaar",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette2_Sneek.jpg"
+   "credit": "Foto: Elmschrat · CC BY-SA 3.0 · Wikimedia Commons",
+   "author": "Elmschrat",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sneek-waterpoort-1.JPG"
   }
  },
  {
@@ -215759,15 +215424,15 @@
   },
   "hash": "dc2d80ad57e9",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bolwerk_-_Sneek_-_20202080_-_RCE.jpg/1280px-Bolwerk_-_Sneek_-_20202080_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20190529_De_Zwette1_Sneek.jpg/1280px-20190529_De_Zwette1_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
+   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Gouwenaar",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_-_Sneek_-_20202080_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette1_Sneek.jpg"
   }
  },
  {
@@ -216475,15 +216140,15 @@
   },
   "hash": "73644bbe0e8b",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg/1280px-Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/20190529_De_Zwette2_Sneek.jpg/1280px-20190529_De_Zwette2_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
+   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Gouwenaar",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette2_Sneek.jpg"
   }
  },
  {
@@ -219586,15 +219251,15 @@
   },
   "hash": "2196250f9e09",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/De_Fontein_van_Fortuna.jpg/1280px-De_Fontein_van_Fortuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bolwerk_-_Sneek_-_20202080_-_RCE.jpg/1280px-Bolwerk_-_Sneek_-_20202080_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Ytzen · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Ytzen",
+   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "A. J. van der Wal",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Fontein_van_Fortuna.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_-_Sneek_-_20202080_-_RCE.jpg"
   }
  },
  {
@@ -220307,15 +219972,15 @@
   },
   "hash": "d808ce558c1d",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sneek-waterpoort-1.JPG/1280px-Sneek-waterpoort-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg/1280px-Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Elmschrat · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "Elmschrat",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sneek-waterpoort-1.JPG"
+   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "A. J. van der Wal",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg"
   }
  },
  {
@@ -220556,15 +220221,15 @@
   },
   "hash": "016e27e4ec0b",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20190529_De_Zwette1_Sneek.jpg/1280px-20190529_De_Zwette1_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/De_Fontein_van_Fortuna.jpg/1280px-De_Fontein_van_Fortuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gouwenaar",
+   "credit": "Foto: Ytzen · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Ytzen",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette1_Sneek.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Fontein_van_Fortuna.jpg"
   }
  },
  {
@@ -220909,15 +220574,15 @@
   },
   "hash": "2db77e0b7037",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Holwerd_%28NL%29_-_panoramio_%281%29.jpg/1280px-Holwerd_%28NL%29_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Fietselfstedentocht_-_stempelpost_Holwerd.jpg/1280px-Fietselfstedentocht_-_stempelpost_Holwerd.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Holwert",
-   "credit": "Foto: Geert Budenaerts · CC BY 3.0 · Wikimedia Commons",
-   "author": "Geert Budenaerts",
-   "license": "CC BY 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Holwerd_(NL)_-_panoramio_(1).jpg"
+   "credit": "Foto: Handige Harrie · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Handige Harrie",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fietselfstedentocht_-_stempelpost_Holwerd.jpg"
   }
  },
  {
@@ -221729,15 +221394,15 @@
   },
   "hash": "6b107912dd80",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Zicht_op_Holwerd.jpg/1280px-Zicht_op_Holwerd.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Holwerd_%28NL%29_-_panoramio_%281%29.jpg/1280px-Holwerd_%28NL%29_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Holwert",
-   "credit": "Foto: Gouwenaar · Public domain · Wikimedia Commons",
-   "author": "Gouwenaar",
-   "license": "Public domain",
-   "licenseUrl": null,
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zicht_op_Holwerd.jpg"
+   "credit": "Foto: Geert Budenaerts · CC BY 3.0 · Wikimedia Commons",
+   "author": "Geert Budenaerts",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Holwerd_(NL)_-_panoramio_(1).jpg"
   }
  },
  {
@@ -222383,55 +222048,6 @@
   }
  },
  {
-  "id": "evt_d31959835987f4",
-  "slug": "hovo-cursus-plant-evolutie-en-systematiek-haren-gn-2027-05-31",
-  "title": "HOVO-cursus: Plant­evolutie en systematiek",
-  "occurrences": [
-   {
-    "date": "2027-05-31",
-    "endDate": "2027-06-09",
-    "startTime": null,
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "Hortus Haren",
-   "city": "Haren Gn",
-   "lat": 53.1800071,
-   "lon": 6.6036346
-  },
-  "price": "Zie organisator",
-  "url": "https://www.hortusharen.nl/agenda/hovo-plantevolutie-en-systematiek/",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://www.hortusharen.nl/agenda/hovo-plantevolutie-en-systematiek/",
-    "host": "hortusharen.nl",
-    "seenAt": "2026-12-21"
-   }
-  ],
-  "kind": "lezing",
-  "kindLabel": "Lezing en workshop",
-  "tags": [
-   "meerdaags"
-  ],
-  "classification": {
-   "method": "trefwoord",
-   "reason": "trefwoord 'cursus'",
-   "confidence": 0.8
-  },
-  "hash": "0869bc33253a",
-  "image": {
-   "url": "https://www.hortusharen.nl/wp-content/uploads/2026/11/20260423_Evolutiepad_detail_varen_varenkrul-1024x683.webp",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij HOVO-cursus: Plant­evolutie en systematiek",
-   "credit": "Foto: Hortus Haren",
-   "sourceUrl": "https://www.hortusharen.nl/agenda/hovo-plantevolutie-en-systematiek/"
-  }
- },
- {
   "id": "evt_f6a9061dd279dc",
   "slug": "avondvierdaagse-dokkum-2027-06-01",
   "title": "Avondvierdaagse",
@@ -222982,15 +222598,15 @@
   },
   "hash": "77f5670f582f",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/20190529_De_Zwette2_Sneek.jpg/1280px-20190529_De_Zwette2_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sneek-waterpoort-1.JPG/1280px-Sneek-waterpoort-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gouwenaar",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette2_Sneek.jpg"
+   "credit": "Foto: Elmschrat · CC BY-SA 3.0 · Wikimedia Commons",
+   "author": "Elmschrat",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sneek-waterpoort-1.JPG"
   }
  },
  {
@@ -223795,15 +223411,15 @@
   },
   "hash": "df7cdafab345",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bolwerk_-_Sneek_-_20202080_-_RCE.jpg/1280px-Bolwerk_-_Sneek_-_20202080_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20190529_De_Zwette1_Sneek.jpg/1280px-20190529_De_Zwette1_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
+   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Gouwenaar",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_-_Sneek_-_20202080_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette1_Sneek.jpg"
   }
  },
  {
@@ -223989,15 +223605,15 @@
   },
   "hash": "3492cac8ab46",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg/1280px-Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/20190529_De_Zwette2_Sneek.jpg/1280px-20190529_De_Zwette2_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
+   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Gouwenaar",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette2_Sneek.jpg"
   }
  },
  {
@@ -226362,15 +225978,15 @@
   },
   "hash": "cb26c5e2fefa",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/De_Fontein_van_Fortuna.jpg/1280px-De_Fontein_van_Fortuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bolwerk_-_Sneek_-_20202080_-_RCE.jpg/1280px-Bolwerk_-_Sneek_-_20202080_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Ytzen · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Ytzen",
+   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "A. J. van der Wal",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Fontein_van_Fortuna.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_-_Sneek_-_20202080_-_RCE.jpg"
   }
  },
  {
@@ -226903,55 +226519,6 @@
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harkstede_-_protest_tegen_skaeve_huse_(1).jpg"
-  }
- },
- {
-  "id": "evt_6669f8067ab0ae",
-  "slug": "hovo-cursus-planten-ecologie-en-bio-diversiteit-haren-gn-2027-06-14",
-  "title": "HOVO-cursus: Planten­ecologie en bio­diversiteit",
-  "occurrences": [
-   {
-    "date": "2027-06-14",
-    "endDate": "2027-06-23",
-    "startTime": null,
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "Hortus Haren",
-   "city": "Haren Gn",
-   "lat": 53.1800071,
-   "lon": 6.6036346
-  },
-  "price": "Zie organisator",
-  "url": "https://www.hortusharen.nl/agenda/hovo-plantenecologie-en-biodiversiteit/",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://www.hortusharen.nl/agenda/hovo-plantenecologie-en-biodiversiteit/",
-    "host": "hortusharen.nl",
-    "seenAt": "2026-12-21"
-   }
-  ],
-  "kind": "lezing",
-  "kindLabel": "Lezing en workshop",
-  "tags": [
-   "meerdaags"
-  ],
-  "classification": {
-   "method": "trefwoord",
-   "reason": "trefwoord 'cursus'",
-   "confidence": 0.8
-  },
-  "hash": "151a03de15ba",
-  "image": {
-   "url": "https://www.hortusharen.nl/wp-content/uploads/2026/11/Kopie-van-Website-reguliere-afbeelding5.webp",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij HOVO-cursus: Planten­ecologie en bio­diversiteit",
-   "credit": "Foto: Hortus Haren",
-   "sourceUrl": "https://www.hortusharen.nl/agenda/hovo-plantenecologie-en-biodiversiteit/"
   }
  },
  {
@@ -227959,15 +227526,15 @@
   },
   "hash": "03e912330ddd",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sneek-waterpoort-1.JPG/1280px-Sneek-waterpoort-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg/1280px-Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Elmschrat · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "Elmschrat",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sneek-waterpoort-1.JPG"
+   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "A. J. van der Wal",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg"
   }
  },
  {
@@ -229474,15 +229041,15 @@
   },
   "hash": "8ec79d508c77",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Nieuwe_Zeedijk_Holwerd._21-08-2023._%28actm.%29_14.jpg/1280px-Nieuwe_Zeedijk_Holwerd._21-08-2023._%28actm.%29_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Zicht_op_Holwerd.jpg/1280px-Zicht_op_Holwerd.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Holwert",
-   "credit": "Foto: Agnes Monkelbaan · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Agnes Monkelbaan",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nieuwe_Zeedijk_Holwerd._21-08-2023._(actm.)_14.jpg"
+   "credit": "Foto: Gouwenaar · Public domain · Wikimedia Commons",
+   "author": "Gouwenaar",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zicht_op_Holwerd.jpg"
   }
  },
  {
@@ -230008,15 +229575,15 @@
   },
   "hash": "ce5b638f6d74",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20190529_De_Zwette1_Sneek.jpg/1280px-20190529_De_Zwette1_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/De_Fontein_van_Fortuna.jpg/1280px-De_Fontein_van_Fortuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gouwenaar",
+   "credit": "Foto: Ytzen · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Ytzen",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette1_Sneek.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Fontein_van_Fortuna.jpg"
   }
  },
  {
@@ -230353,15 +229920,15 @@
   },
   "hash": "9e12e5810005",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/20141101_Boeg-en_hekgolf_MS_Sier_%28IMO_9075761%29.jpg/1280px-20141101_Boeg-en_hekgolf_MS_Sier_%28IMO_9075761%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Nieuwe_Zeedijk_Holwerd._21-08-2023._%28actm.%29_14.jpg/1280px-Nieuwe_Zeedijk_Holwerd._21-08-2023._%28actm.%29_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Holwert",
-   "credit": "Foto: Wutsje · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Wutsje",
+   "credit": "Foto: Agnes Monkelbaan · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Agnes Monkelbaan",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20141101_Boeg-en_hekgolf_MS_Sier_(IMO_9075761).jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nieuwe_Zeedijk_Holwerd._21-08-2023._(actm.)_14.jpg"
   }
  },
  {
@@ -231289,15 +230856,15 @@
   },
   "hash": "d32be0d531b9",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/20190529_De_Zwette2_Sneek.jpg/1280px-20190529_De_Zwette2_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sneek-waterpoort-1.JPG/1280px-Sneek-waterpoort-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gouwenaar",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette2_Sneek.jpg"
+   "credit": "Foto: Elmschrat · CC BY-SA 3.0 · Wikimedia Commons",
+   "author": "Elmschrat",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sneek-waterpoort-1.JPG"
   }
  },
  {
@@ -234728,15 +234295,15 @@
   "hash": "299b55eea9c4",
   "groot": "publiekstrekker: 'sks'",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bolwerk_-_Sneek_-_20202080_-_RCE.jpg/1280px-Bolwerk_-_Sneek_-_20202080_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20190529_De_Zwette1_Sneek.jpg/1280px-20190529_De_Zwette1_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
+   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Gouwenaar",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_-_Sneek_-_20202080_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette1_Sneek.jpg"
   }
  },
  {
@@ -234787,15 +234354,15 @@
   "hash": "185a9545dc09",
   "groot": "publiekstrekker: 'sks'",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg/1280px-Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/20190529_De_Zwette2_Sneek.jpg/1280px-20190529_De_Zwette2_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
+   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Gouwenaar",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette2_Sneek.jpg"
   }
  },
  {
@@ -235178,15 +234745,15 @@
   },
   "hash": "8a282a83dce3",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/De_Fontein_van_Fortuna.jpg/1280px-De_Fontein_van_Fortuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bolwerk_-_Sneek_-_20202080_-_RCE.jpg/1280px-Bolwerk_-_Sneek_-_20202080_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Ytzen · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Ytzen",
+   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "A. J. van der Wal",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Fontein_van_Fortuna.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_-_Sneek_-_20202080_-_RCE.jpg"
   }
  },
  {
@@ -239479,15 +239046,15 @@
   },
   "hash": "1df94fd94a18",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sneek-waterpoort-1.JPG/1280px-Sneek-waterpoort-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg/1280px-Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Elmschrat · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "Elmschrat",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sneek-waterpoort-1.JPG"
+   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "A. J. van der Wal",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg"
   }
  },
  {
@@ -240249,15 +239816,15 @@
   },
   "hash": "cf767c6fef13",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20190529_De_Zwette1_Sneek.jpg/1280px-20190529_De_Zwette1_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/De_Fontein_van_Fortuna.jpg/1280px-De_Fontein_van_Fortuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gouwenaar",
+   "credit": "Foto: Ytzen · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Ytzen",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette1_Sneek.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Fontein_van_Fortuna.jpg"
   }
  },
  {
@@ -241889,15 +241456,15 @@
   },
   "hash": "a9faa16e3cfc",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/9151_Holwerd%2C_Netherlands_-_panoramio_%281%29.jpg/1280px-9151_Holwerd%2C_Netherlands_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/20141101_Boeg-en_hekgolf_MS_Sier_%28IMO_9075761%29.jpg/1280px-20141101_Boeg-en_hekgolf_MS_Sier_%28IMO_9075761%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Holwert",
-   "credit": "Foto: Ben Bender · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "Ben Bender",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:9151_Holwerd,_Netherlands_-_panoramio_(1).jpg"
+   "credit": "Foto: Wutsje · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Wutsje",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20141101_Boeg-en_hekgolf_MS_Sier_(IMO_9075761).jpg"
   }
  },
  {
@@ -242237,15 +241804,15 @@
   },
   "hash": "d5e4a732ad86",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/20190529_De_Zwette2_Sneek.jpg/1280px-20190529_De_Zwette2_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sneek-waterpoort-1.JPG/1280px-Sneek-waterpoort-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gouwenaar",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette2_Sneek.jpg"
+   "credit": "Foto: Elmschrat · CC BY-SA 3.0 · Wikimedia Commons",
+   "author": "Elmschrat",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sneek-waterpoort-1.JPG"
   }
  },
  {
@@ -242674,15 +242241,15 @@
   },
   "hash": "089a471b8a2d",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bolwerk_-_Sneek_-_20202080_-_RCE.jpg/1280px-Bolwerk_-_Sneek_-_20202080_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20190529_De_Zwette1_Sneek.jpg/1280px-20190529_De_Zwette1_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
+   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Gouwenaar",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_-_Sneek_-_20202080_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette1_Sneek.jpg"
   }
  },
  {
@@ -242870,15 +242437,15 @@
   },
   "hash": "1ae3361ac688",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg/1280px-Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/20190529_De_Zwette2_Sneek.jpg/1280px-20190529_De_Zwette2_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "A. J. van der Wal",
+   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Gouwenaar",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette2_Sneek.jpg"
   }
  },
  {
@@ -244844,15 +244411,15 @@
   },
   "hash": "5e59df9cbcb5",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/De_Fontein_van_Fortuna.jpg/1280px-De_Fontein_van_Fortuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Bolwerk_-_Sneek_-_20202080_-_RCE.jpg/1280px-Bolwerk_-_Sneek_-_20202080_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Ytzen · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Ytzen",
+   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "A. J. van der Wal",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Fontein_van_Fortuna.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_-_Sneek_-_20202080_-_RCE.jpg"
   }
  },
  {
@@ -246074,15 +245641,15 @@
   },
   "hash": "a4dc799e3b88",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Sneek-waterpoort-1.JPG/1280px-Sneek-waterpoort-1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg/1280px-Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Elmschrat · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "Elmschrat",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sneek-waterpoort-1.JPG"
+   "credit": "Foto: A. J. van der Wal · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "A. J. van der Wal",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolwerk_oost-zijde_-_Sneek_-_20202081_-_RCE.jpg"
   }
  },
  {
@@ -247189,15 +246756,15 @@
   },
   "hash": "8e4fa8ffc4a3",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/20190529_De_Zwette1_Sneek.jpg/1280px-20190529_De_Zwette1_Sneek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/De_Fontein_van_Fortuna.jpg/1280px-De_Fontein_van_Fortuna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Sneek",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gouwenaar",
+   "credit": "Foto: Ytzen · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Ytzen",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190529_De_Zwette1_Sneek.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:De_Fontein_van_Fortuna.jpg"
   }
  },
  {
