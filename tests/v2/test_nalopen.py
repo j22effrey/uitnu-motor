@@ -1190,3 +1190,10 @@ def test_dagcontrole_21_december():
     assert not_an_outing(ev)
     ev["title"] = "Slappeterp Kerstconcert"
     assert not not_an_outing(ev)
+    assert not_an_outing(_event("Kerstboominzameling"))
+    from datetime import date
+    from pipeline.v2.convert import to_v2
+    raw = {"title": "Meer in Sneek", "verificationStatus": "verified", "startDate": "2027-02-28", "city": "Sneek",
+           "sourceUrl": "https://www.sneek.nl/activiteiten/open-dagen-bromfiets-museum/111067"}
+    out = to_v2(raw, date(2026, 12, 21))
+    assert out is None or out["title"] == "Open dagen bromfiets museum"

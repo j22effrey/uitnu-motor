@@ -281,7 +281,7 @@ def to_v2(raw: dict, today: date) -> dict | None:
     # Een slogan van de website als titel ('Meer in Sneek', gemeente Sudwest-Fryslan): de naam staat in het webadres.
     # (Dagcontrole 21 december 2026.)
     page = str(raw.get("url") or raw.get("sourceUrl") or "")
-    slug = re.match(r"^https?://[^/]+/activiteiten/([a-z0-9-]{6,100})(?:/\d+)?/?$", page)
+    slug = re.match(r"^https?://[^/]+/activiteiten/([a-z0-9-]{6,200})(?:/\d+)?/?$", page)
     if slug and title.strip().lower() == "meer in sneek":
         title = re.sub(r"\s+", " ", slug.group(1).replace("-", " ")).strip().capitalize()
     return {
