@@ -1178,3 +1178,22 @@ def test_dagcontrole_20_december():
     assert not not_an_outing(_event("Kerstspel De Heilige Familie"))
     assert not not_an_outing(_event("Leesgroep presentatie"))
     assert clean_title("Scrooge - UITVERKOCHT!!") == "Scrooge"
+
+
+def test_dagcontrole_21_december():
+    for t in ("HOVO-cursus: Plantevolutie", "Kerstbomeninzameling 2027", "Verhalenvertellers gezocht voor Luusterpad!"):
+        assert not_an_outing(_event(t)), t
+    assert not not_an_outing(_event("HOVO-concert in de Hortus"))
+    ev = _event("Slappeterp")
+    ev["venue"] = {"city": "Slappeterp"}
+    ev["url"] = "https://pkn.ried-skingen.nl/events/"
+    assert not_an_outing(ev)
+    ev["title"] = "Slappeterp Kerstconcert"
+    assert not not_an_outing(ev)
+    assert not_an_outing(_event("Kerstboominzameling"))
+    from datetime import date
+    from pipeline.v2.convert import to_v2
+    raw = {"title": "Meer in Sneek", "verificationStatus": "verified", "startDate": "2027-02-28", "city": "Sneek",
+           "sourceUrl": "https://www.sneek.nl/activiteiten/open-dagen-bromfiets-museum/111067"}
+    out = to_v2(raw, date(2026, 12, 21))
+    assert out is None or out["title"] == "Open dagen bromfiets museum"
