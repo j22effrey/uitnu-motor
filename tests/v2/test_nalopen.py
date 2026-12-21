@@ -1190,5 +1190,3 @@ def test_dagcontrole_21_december():
     assert not_an_outing(ev)
     ev["title"] = "Slappeterp Kerstconcert"
     assert not not_an_outing(ev)
-    from pipeline.v2.convert import _web_link
-    assert _web_link("https://debontewever.avayo.nl/bestel/tickets/1") is None

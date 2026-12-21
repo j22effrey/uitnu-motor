@@ -61,7 +61,7 @@ def parse_time_range(value: str | None) -> tuple[str | None, str | None]:
 # Kaartverkoopsites: geen bron en geen link voor het uitje (vaste regel 1: de organisator is de bron;
 # Stager verbiedt bovendien alle bots). Dan wordt de agenda van de organisator de link.
 TICKET_HOSTS = re.compile(r"(?:^|\.)(?:stager\.co|ticketmaster\.\w+|eventix\.io|shop\.eventix\.io|ticketmatic\.com"
-                          r"|eventbrite\.\w+|tickettailor\.com|ticketkantoor\.nl|mijnetickets\.nl|shop\.weeztix\.com|paylogic\.com|avayo\.nl)$", re.I)
+                          r"|eventbrite\.\w+|tickettailor\.com|ticketkantoor\.nl|mijnetickets\.nl|shop\.weeztix\.com|paylogic\.com)$", re.I)
 
 
 def _web_link(value) -> str | None:
