@@ -61,7 +61,7 @@ def parse_time_range(value: str | None) -> tuple[str | None, str | None]:
 # Kaartverkoopsites: geen bron en geen link voor het uitje (vaste regel 1: de organisator is de bron;
 # Stager verbiedt bovendien alle bots). Dan wordt de agenda van de organisator de link.
 TICKET_HOSTS = re.compile(r"(?:^|\.)(?:stager\.co|ticketmaster\.\w+|eventix\.io|shop\.eventix\.io|ticketmatic\.com"
-                          r"|eventbrite\.\w+|tickettailor\.com|ticketkantoor\.nl|mijnetickets\.nl|shop\.weeztix\.com|paylogic\.com)$", re.I)
+                          r"|eventbrite\.\w+|tickettailor\.com|ticketkantoor\.nl|mijnetickets\.nl|shop\.weeztix\.com|paylogic\.com|avayo\.nl)$", re.I)
 
 
 def _web_link(value) -> str | None:
@@ -278,6 +278,12 @@ def to_v2(raw: dict, today: date) -> dict | None:
                             "seenAt": raw.get("lastSourceAudit")})
 
     title = clean_title(raw.get("title"), city, raw.get("location"))
+    # Een slogan van de website als titel ('Meer in Sneek', gemeente Sudwest-Fryslan): de naam staat in het webadres.
+    # (Dagcontrole 21 december 2026.)
+    page = str(raw.get("url") or raw.get("sourceUrl") or "")
+    slug = re.match(r"^https?://[^/]+/activiteiten/([a-z0-9-]{6,100})(?:/\d+)?/?$", page)
+    if slug and title.strip().lower() == "meer in sneek":
+        title = re.sub(r"\s+", " ", slug.group(1).replace("-", " ")).strip().capitalize()
     return {
         "id": raw.get("id") or slugify(f"{title}-{city}-{start}"),
         "slug": slugify(f"{title}-{city}-{start}"),

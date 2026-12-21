@@ -1178,3 +1178,17 @@ def test_dagcontrole_20_december():
     assert not not_an_outing(_event("Kerstspel De Heilige Familie"))
     assert not not_an_outing(_event("Leesgroep presentatie"))
     assert clean_title("Scrooge - UITVERKOCHT!!") == "Scrooge"
+
+
+def test_dagcontrole_21_december():
+    for t in ("HOVO-cursus: Plantevolutie", "Kerstbomeninzameling 2027", "Verhalenvertellers gezocht voor Luusterpad!"):
+        assert not_an_outing(_event(t)), t
+    assert not not_an_outing(_event("HOVO-concert in de Hortus"))
+    ev = _event("Slappeterp")
+    ev["venue"] = {"city": "Slappeterp"}
+    ev["url"] = "https://pkn.ried-skingen.nl/events/"
+    assert not_an_outing(ev)
+    ev["title"] = "Slappeterp Kerstconcert"
+    assert not not_an_outing(ev)
+    from pipeline.v2.convert import _web_link
+    assert _web_link("https://debontewever.avayo.nl/bestel/tickets/1") is None
