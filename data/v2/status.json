@@ -1,18 +1,18 @@
 {
  "version": 2,
- "refreshedAt": "2026-12-27T03:16:52+00:00",
+ "refreshedAt": "2026-12-27T10:39:06+00:00",
  "today": "2026-12-27",
- "total": 4916,
+ "total": 4909,
  "bewaardVanVorigeKeer": {
   "hethogeland.nl": 16
  },
  "nogAanwezigAnderAdres": {},
  "nietBewaardDoorRegel": {},
- "inputRecords": 12003,
+ "inputRecords": 11993,
  "outsideArea": 55,
- "geenUitje": 4437,
+ "geenUitje": 4438,
  "vasteActiviteit": 1377,
- "vertaling": 5,
+ "vertaling": 6,
  "teVerVooruit": 340,
  "uitgeslotenBron": 11,
  "onleesbaar": [],
@@ -31,27 +31,27 @@
   "radiusKm": 110
  },
  "byKind": {
-  "muziek": 1195,
+  "muziek": 1194,
   "theater": 980,
-  "film": 570,
+  "film": 565,
   "lezing": 325,
-  "overig": 324,
-  "kunst": 287,
+  "overig": 323,
+  "kunst": 288,
   "natuur": 276,
   "sport": 267,
-  "feest": 262,
+  "feest": 261,
   "kinderen": 227,
   "markt": 137,
   "eten": 44,
   "festival": 22
  },
  "byCity": {
-  "Groningen": 1167,
+  "Groningen": 1164,
   "Leeuwarden": 508,
-  "Assen": 238,
+  "Assen": 234,
   "Sneek": 169,
   "Emmen": 163,
-  "Schiermonnikoog": 122,
+  "Schiermonnikoog": 121,
   "Hoogezand": 110,
   "Stadskanaal": 97,
   "Appelscha": 96,
@@ -209,6 +209,7 @@
   "Klazienaveen": 4,
   "Aldwâld": 4,
   "Sloten": 4,
+  "Schoonloo": 3,
   "Drouwen": 3,
   "Pieterburen": 3,
   "Wedde": 3,
@@ -237,7 +238,6 @@
   "Feankleaster": 3,
   "Eelde": 2,
   "Wijster": 2,
-  "Schoonloo": 2,
   "Elim": 2,
   "Ruinen": 2,
   "Brucht": 2,
@@ -377,11 +377,11 @@
  },
  "bySourceHost": {
   "spotgroningen.nl": 418,
-  "forum.nl": 313,
+  "forum.nl": 310,
   "harmonie.nl": 222,
   "ontdekpoort.nl": 146,
   "atlastheater.nl": 138,
-  "denieuwekolk.nl": 118,
+  "denieuwekolk.nl": 116,
   "dewittehaas.nl": 111,
   "kielzog.nl": 110,
   "appelscha.nl": 103,
@@ -392,7 +392,7 @@
   "theatergeertteis.nl": 81,
   "vanberesteyn.nl": 78,
   "neushoorn.nl": 77,
-  "noardeast-fryslan.nl": 75,
+  "noardeast-fryslan.nl": 74,
   "vera-groningen.nl": 68,
   "ticketing.groningsebibliotheken.nl": 60,
   "assen.nu": 60,
@@ -431,11 +431,11 @@
   "miluk.nl": 16,
   "facet-emmen.op-shop.nl": 16,
   "waark.nl": 16,
-  "debontewever.nl": 15,
   "historischcentrumleeuwarden.nl": 15,
   "delantearne.nl": 15,
   "wier.frl": 15,
   "gasselternijveen-online.nl": 15,
+  "debontewever.nl": 14,
   "reduzum.com": 14,
   "skans.nl": 14,
   "onstwedde.info": 13,
@@ -487,7 +487,6 @@
   "fcgroningen.nl": 8,
   "sc-heerenveen.nl": 8,
   "engelstede.nl": 8,
-  "debontewever.avayo.nl": 8,
   "karstenhoeve.nl": 8,
   "margarethakerknorg.nl": 8,
   "dorpsbelangentenboer.com": 8,
@@ -503,6 +502,7 @@
   "bantega.net": 7,
   "museumhindeloopen.nl": 7,
   "marrumonline.nl": 7,
+  "debontewever.avayo.nl": 7,
   "skkw.nl": 7,
   "bontebok.frl": 7,
   "vlechttheater.nl": 7,
@@ -590,6 +590,7 @@
   "princessehof.nl": 4,
   "dekemastate.nl": 4,
   "groningermuseum.nl": 3,
+  "schoonloo.com": 3,
   "dinoparklandgoedtenaxx.nl": 3,
   "stadslabgroningen.nl": 3,
   "zwartsluisactueel.nl": 3,
@@ -626,7 +627,6 @@
   "dmdebuitenplaats.nl": 2,
   "wijster.info": 2,
   "kampwesterbork.nl": 2,
-  "schoonloo.com": 2,
   "dotgroningen.nl": 2,
   "jirnsum.com": 2,
   "elim-drenthe.nl": 2,
@@ -813,15 +813,15 @@
   "boeddhawierde.nl": 1
  },
  "photos": {
-  "organisator": 2956,
-  "wikimedia": 1842,
+  "organisator": 2953,
+  "wikimedia": 1838,
   "zonder": 102
  },
- "twijfel": 565,
+ "twijfel": 564,
  "groot": {
-  "aantal": 72,
+  "aantal": 71,
   "redenen": {
-   "publiekstrekker": 37,
+   "publiekstrekker": 36,
    "Showcasefestival met honderden artiesten op tientallen podia in de binnenstad van Groningen.": 11,
    "wedstrijd in Euroborg": 8,
    "wedstrijd in Abe Lenstra Stadion": 8,
@@ -852,9 +852,9 @@
   "groot": "Groot evenement"
  },
  "changes": {
-  "new": 52,
-  "changed": 29,
-  "removed": 85
+  "new": 9,
+  "changed": 4,
+  "removed": 16
  },
  "gate": {
   "passed": true,
@@ -862,7 +862,7 @@
    {
     "name": "aantal_tegenover_vorige_run",
     "passed": true,
-    "detail": "4916 nu, 4896 vorige keer (minimaal 85%)"
+    "detail": "4909 nu, 4916 vorige keer (minimaal 85%)"
    },
    {
     "name": "geen_bron_ineens_leeg",
@@ -872,7 +872,7 @@
    {
     "name": "overig_maximaal_10_procent",
     "passed": true,
-    "detail": "324 van 4916 (7%)"
+    "detail": "323 van 4909 (7%)"
    },
    {
     "name": "velden_compleet",

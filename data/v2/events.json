@@ -1729,7 +1729,7 @@
     "type": "organisator",
     "url": "https://schoonloo.com/het-dorp/boerhoorn/bakkers-klaar-smullen-maar",
     "host": "schoonloo.com",
-    "seenAt": "2026-12-26"
+    "seenAt": "2026-12-27"
    }
   ],
   "kind": "overig",
@@ -2720,56 +2720,6 @@
   }
  },
  {
-  "id": "evt_84b64f96bbe076",
-  "slug": "kijkmiddag-boeldag-2026-schoonloo-2026-12-27",
-  "title": "Kijkmiddag Boeldag 2026",
-  "occurrences": [
-   {
-    "date": "2026-12-27",
-    "endDate": null,
-    "startTime": null,
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "Schoonloo",
-   "city": "Schoonloo",
-   "lat": 52.9044,
-   "lon": 6.7003
-  },
-  "price": "Zie organisator",
-  "url": "https://schoonloo.com/agenda",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://schoonloo.com/agenda",
-    "host": "schoonloo.com",
-    "seenAt": "2026-12-26"
-   }
-  ],
-  "kind": "overig",
-  "kindLabel": "Overig",
-  "tags": [],
-  "classification": {
-   "method": "geen",
-   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
-   "confidence": 0.2
-  },
-  "hash": "793c820fa291",
-  "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/20190820_Iberenplas.jpg/1280px-20190820_Iberenplas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "type": "wikimedia",
-   "match": "plaats",
-   "alt": "Schoonloo",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gouwenaar",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190820_Iberenplas.jpg"
-  }
- },
- {
   "id": "evt_160b049248ae4a",
   "slug": "la-vie-d-une-femme-leeuwarden-2026-12-27",
   "title": "La vie d'une femme",
@@ -3156,53 +3106,6 @@
    "alt": "Foto bij Seizoenswandeling Hondsrug",
    "credit": "Foto: Staatsbosbeheer",
    "sourceUrl": "https://www.staatsbosbeheer.nl/activiteiten/hondsrug/seizoenswandeling-hondsrug"
-  }
- },
- {
-  "id": "evt_225f40f5b39b27",
-  "slug": "spelen-bij-ballorig-sneek-sneek-2026-12-27",
-  "title": "Spelen bij ballorig sneek",
-  "occurrences": [
-   {
-    "date": "2026-12-27",
-    "endDate": null,
-    "startTime": null,
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "Sneek",
-   "city": "Sneek",
-   "lat": 53.0325,
-   "lon": 5.66
-  },
-  "price": "Zie organisator",
-  "url": "https://www.sneek.nl/activiteiten/spelen-bij-ballorig-sneek/113023",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://www.sneek.nl/activiteiten/spelen-bij-ballorig-sneek/113023",
-    "host": "sneek.nl",
-    "seenAt": "2026-12-27"
-   }
-  ],
-  "kind": "overig",
-  "kindLabel": "Overig",
-  "tags": [],
-  "classification": {
-   "method": "geen",
-   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
-   "confidence": 0.2
-  },
-  "hash": "8acce436abdd",
-  "image": {
-   "url": "https://assets.plaece.nl/odp-friesland/image/sneek8-1380771160_132186748.webp",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Spelen bij ballorig sneek",
-   "credit": "Foto: Sneek = Meer",
-   "sourceUrl": "https://www.sneek.nl/activiteiten/spelen-bij-ballorig-sneek/113023"
   }
  },
  {
@@ -3785,6 +3688,53 @@
   }
  },
  {
+  "id": "evt_225f40f5b39b27",
+  "slug": "winterexpositie-galerie-offingawier-sneek-2026-12-27",
+  "title": "Winterexpositie galerie offingawier",
+  "occurrences": [
+   {
+    "date": "2026-12-27",
+    "endDate": null,
+    "startTime": null,
+    "endTime": null
+   }
+  ],
+  "venue": {
+   "name": "Sneek",
+   "city": "Sneek",
+   "lat": 53.0325,
+   "lon": 5.66
+  },
+  "price": "Zie organisator",
+  "url": "https://www.sneek.nl/activiteiten/winterexpositie-galerie-offingawier/111801",
+  "status": "bevestigd door de organisator",
+  "sources": [
+   {
+    "type": "organisator",
+    "url": "https://www.sneek.nl/activiteiten/winterexpositie-galerie-offingawier/111801",
+    "host": "sneek.nl",
+    "seenAt": "2026-12-27"
+   }
+  ],
+  "kind": "kunst",
+  "kindLabel": "Kunst en erfgoed",
+  "tags": [],
+  "classification": {
+   "method": "trefwoord",
+   "reason": "trefwoord 'expositie'",
+   "confidence": 0.8
+  },
+  "hash": "2768ff3dac7c",
+  "image": {
+   "url": "https://assets.plaece.nl/odp-friesland/image/frieswinterlandschap30x50cmgjveenstra_1030313598.jpg",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij Winterexpositie galerie offingawier",
+   "credit": "Foto: Sneek = Meer",
+   "sourceUrl": "https://www.sneek.nl/activiteiten/winterexpositie-galerie-offingawier/111801"
+  }
+ },
+ {
   "id": "evt_fd338887ef47e8",
   "slug": "winterwandeling-door-bearn-bilker-leeuwarden-2026-12-27",
   "title": "Winterwandeling door Bearn Bilker",
@@ -3930,61 +3880,14 @@
   }
  },
  {
-  "id": "evt_9a763e69a49cd7",
-  "slug": "asterix-het-koninkrijk-van-nubie-assen-2026-12-27",
-  "title": "Asterix: Het Koninkrijk van Nubië",
-  "occurrences": [
-   {
-    "date": "2026-12-27",
-    "endDate": null,
-    "startTime": "10:15",
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "De Nieuwe Kolk",
-   "city": "Assen",
-   "lat": 52.994304,
-   "lon": 6.5586416
-  },
-  "price": "Zie organisator",
-  "url": "https://denieuwekolk.nl/bios/agenda/asterix-het-koninkrijk-van-nubie",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://denieuwekolk.nl/bios/agenda/asterix-het-koninkrijk-van-nubie",
-    "host": "denieuwekolk.nl",
-    "seenAt": "2026-12-27"
-   }
-  ],
-  "kind": "film",
-  "kindLabel": "Film",
-  "tags": [],
-  "classification": {
-   "method": "organisator",
-   "reason": "de organisator zet het in de rubriek 'bios'",
-   "confidence": 0.7
-  },
-  "hash": "0afc9a5d2835",
-  "image": {
-   "url": "https://media.denieuwekolk.nl/757b464f-c24c-80d7-9fc2-1c82f5f9427f/asterix-het-koninkrijk-van-nubi-ps-1-jpg-sd-high?crop=2105%2C1263%2C0%2C868&scale=1920&optimizer=image",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Asterix: Het Koninkrijk van Nubië",
-   "credit": "Foto: De Nieuwe Kolk (bios)",
-   "sourceUrl": "https://denieuwekolk.nl/bios/agenda/asterix-het-koninkrijk-van-nubie"
-  }
- },
- {
-  "id": "evt_fc70f0b8830ac1_6dca877337b9",
+  "id": "evt_f49b757c787233",
   "slug": "disney-s-hexed-nl-assen-2026-12-27",
   "title": "Disney's Hexed NL",
   "occurrences": [
    {
     "date": "2026-12-27",
     "endDate": null,
-    "startTime": "10:15",
+    "startTime": "10:25",
     "endTime": null
    }
   ],
@@ -4013,7 +3916,7 @@
    "reason": "de organisator zet het in de rubriek 'bios'",
    "confidence": 0.7
   },
-  "hash": "da9948229826",
+  "hash": "b4670eb0cc9a",
   "image": {
    "url": "https://media.denieuwekolk.nl/c22b0709-2c26-5c9a-228e-2e8ae1d7176d/disneys-hexed-nl?crop=2688%2C1613%2C0%2C1113&scale=1920&optimizer=image",
    "type": "organisator",
@@ -4024,110 +3927,14 @@
   }
  },
  {
-  "id": "evt_72115088a96b5e_7ff7cef50141",
-  "slug": "dikkie-dik-3-dikkie-dik-krijgt-bezoek-3-groningen-2026-12-27",
-  "title": "Dikkie Dik 3: Dikkie Dik krijgt bezoek (3+)",
-  "occurrences": [
-   {
-    "date": "2026-12-27",
-    "endDate": null,
-    "startTime": "10:20",
-    "endTime": "11:38"
-   }
-  ],
-  "venue": {
-   "name": "Forum Groningen",
-   "city": "Groningen",
-   "lat": 53.2187,
-   "lon": 6.5701
-  },
-  "price": "Zie organisator",
-  "url": "https://forum.nl/nl/agenda/film/dikkie-dik-3-dikkie-dik-krijgt-bezoek?date=27-12-2026",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://forum.nl/nl/agenda/film/dikkie-dik-3-dikkie-dik-krijgt-bezoek?date=27-12-2026",
-    "host": "forum.nl",
-    "seenAt": "2026-12-27"
-   }
-  ],
-  "kind": "film",
-  "kindLabel": "Film",
-  "tags": [
-   "kinderen"
-  ],
-  "classification": {
-   "method": "organisator",
-   "reason": "de organisator zet het in de rubriek 'film'",
-   "confidence": 0.7
-  },
-  "hash": "3c7a6a2725fa",
-  "image": {
-   "url": "https://static.forum.nl/cache/dikkie-dik-3-dikkie-dik-krijgt-bezoek-3.28780/dikkie-dik-3-dikkie-dik-krijgt-bezoek-3-s1920x1080.png",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Dikkie Dik 3: Dikkie Dik krijgt bezoek (3+)",
-   "credit": "Foto: Forum Groningen",
-   "sourceUrl": "https://forum.nl/nl/agenda/film/dikkie-dik-3-dikkie-dik-krijgt-bezoek?date=27-12-2026"
-  }
- },
- {
-  "id": "evt_cb6204d5969f04",
-  "slug": "docs-tin-castle-groningen-2026-12-27",
-  "title": "Docs: Tin Castle",
-  "occurrences": [
-   {
-    "date": "2026-12-27",
-    "endDate": null,
-    "startTime": "10:20",
-    "endTime": "12:06"
-   }
-  ],
-  "venue": {
-   "name": "Forum Groningen",
-   "city": "Groningen",
-   "lat": 53.2187,
-   "lon": 6.5701
-  },
-  "price": "Zie organisator",
-  "url": "https://forum.nl/nl/agenda/film/docs-tin-castle?date=27-12-2026",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://forum.nl/nl/agenda/film/docs-tin-castle?date=27-12-2026",
-    "host": "forum.nl",
-    "seenAt": "2026-12-27"
-   }
-  ],
-  "kind": "film",
-  "kindLabel": "Film",
-  "tags": [],
-  "classification": {
-   "method": "trefwoord",
-   "reason": "trefwoord 'docs:'",
-   "confidence": 0.8
-  },
-  "hash": "d7e9911c10a6",
-  "image": {
-   "url": "https://static.forum.nl/cache/28950.28950/28950.jpg",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Docs: Tin Castle",
-   "credit": "Foto: Forum Groningen",
-   "sourceUrl": "https://forum.nl/nl/agenda/film/docs-tin-castle?date=27-12-2026"
-  }
- },
- {
-  "id": "evt_132134c8329412_d374c5a1fcac",
+  "id": "evt_c591d579723a5c",
   "slug": "juf-braaksel-en-het-meesterbrein-assen-2026-12-27",
   "title": "Juf Braaksel en het Meesterbrein",
   "occurrences": [
    {
     "date": "2026-12-27",
     "endDate": null,
-    "startTime": "10:25",
+    "startTime": "10:30",
     "endTime": null
    }
   ],
@@ -4156,7 +3963,7 @@
    "reason": "de organisator zet het in de rubriek 'bios'",
    "confidence": 0.7
   },
-  "hash": "001b0bbbf222",
+  "hash": "4750079fa5d9",
   "image": {
    "url": "https://media.denieuwekolk.nl/64ad2210-98fe-d1d9-cdb3-c024b36c6cdb/juf-braaksel-en-het-meesterbrein-ps-1-jpg-sd-high?crop=2688%2C1613%2C0%2C1113&scale=1920&optimizer=image",
    "type": "organisator",
@@ -4167,54 +3974,7 @@
   }
  },
  {
-  "id": "evt_1d7d36566302c1",
-  "slug": "dikkie-dik-krijgt-bezoek-assen-2026-12-27",
-  "title": "Dikkie Dik krijgt bezoek",
-  "occurrences": [
-   {
-    "date": "2026-12-27",
-    "endDate": null,
-    "startTime": "10:30",
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "De Nieuwe Kolk",
-   "city": "Assen",
-   "lat": 52.994304,
-   "lon": 6.5586416
-  },
-  "price": "Zie organisator",
-  "url": "https://denieuwekolk.nl/bios/agenda/cinekid-presenteert-dikkie-dik-krijgt-bezoek",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://denieuwekolk.nl/bios/agenda/cinekid-presenteert-dikkie-dik-krijgt-bezoek",
-    "host": "denieuwekolk.nl",
-    "seenAt": "2026-12-27"
-   }
-  ],
-  "kind": "film",
-  "kindLabel": "Film",
-  "tags": [],
-  "classification": {
-   "method": "organisator",
-   "reason": "de organisator zet het in de rubriek 'bios'",
-   "confidence": 0.7
-  },
-  "hash": "22c9f0f9baf1",
-  "image": {
-   "url": "https://media.denieuwekolk.nl/01a23734-fa69-7d04-9adb-4363c7eafabf/cinekid-presenteert-dikkie-dik-3-675x1000?crop=1406%2C844%2C0%2C619&scale=1406&optimizer=image",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Dikkie Dik krijgt bezoek",
-   "credit": "Foto: De Nieuwe Kolk (bios)",
-   "sourceUrl": "https://denieuwekolk.nl/bios/agenda/cinekid-presenteert-dikkie-dik-krijgt-bezoek"
-  }
- },
- {
-  "id": "evt_09ac878c9b1e26_f61d60e06b02",
+  "id": "evt_64f7cdd1e59420",
   "slug": "racing-johnny-assen-2026-12-27",
   "title": "Racing Johnny",
   "occurrences": [
@@ -4258,149 +4018,6 @@
    "alt": "Foto bij Racing Johnny",
    "credit": "Foto: De Nieuwe Kolk (bios)",
    "sourceUrl": "https://denieuwekolk.nl/bios/agenda/racing-johnny"
-  }
- },
- {
-  "id": "evt_11dd700ff0029b",
-  "slug": "spruit-cinema-2-2026-groningen-2026-12-27",
-  "title": "Spruit Cinema (2+) 2026",
-  "occurrences": [
-   {
-    "date": "2026-12-27",
-    "endDate": null,
-    "startTime": "10:30",
-    "endTime": "11:30"
-   }
-  ],
-  "venue": {
-   "name": "Forum Groningen",
-   "city": "Groningen",
-   "lat": 53.2187,
-   "lon": 6.5701
-  },
-  "price": "Zie organisator",
-  "url": "https://forum.nl/nl/agenda/spruit-cinema-2-2026?date=27-12-2026",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://forum.nl/nl/agenda/spruit-cinema-2-2026?date=27-12-2026",
-    "host": "forum.nl",
-    "seenAt": "2026-12-27"
-   }
-  ],
-  "kind": "film",
-  "kindLabel": "Film",
-  "tags": [
-   "kinderen"
-  ],
-  "classification": {
-   "method": "trefwoord",
-   "reason": "trefwoord 'cinema'",
-   "confidence": 0.8
-  },
-  "hash": "29d08f6293ca",
-  "image": {
-   "url": "https://static.forum.nl/cache/spruit-cinema-2.13654/spruit-cinema-2-s1920x1080.jpg",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Spruit Cinema (2+) 2026",
-   "credit": "Foto: Forum Groningen",
-   "sourceUrl": "https://forum.nl/nl/agenda/spruit-cinema-2-2026?date=27-12-2026"
-  }
- },
- {
-  "id": "evt_8a6451c1a9b7ea_f5ae2524cd7e",
-  "slug": "the-debut-groningen-2026-12-27",
-  "title": "The Debut",
-  "occurrences": [
-   {
-    "date": "2026-12-27",
-    "endDate": null,
-    "startTime": "10:40",
-    "endTime": "12:36"
-   }
-  ],
-  "venue": {
-   "name": "Forum Groningen",
-   "city": "Groningen",
-   "lat": 53.2187,
-   "lon": 6.5701
-  },
-  "price": "Zie organisator",
-  "url": "https://forum.nl/nl/agenda/film/the-debut?date=27-12-2026",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://forum.nl/nl/agenda/film/the-debut?date=27-12-2026",
-    "host": "forum.nl",
-    "seenAt": "2026-12-27"
-   }
-  ],
-  "kind": "film",
-  "kindLabel": "Film",
-  "tags": [],
-  "classification": {
-   "method": "organisator",
-   "reason": "de organisator noemt het een ScreeningEvent",
-   "confidence": 0.75
-  },
-  "hash": "8099c082cc26",
-  "image": {
-   "url": "https://static.forum.nl/cache/28451.28451/28451.jpg",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij The Debut",
-   "credit": "Foto: Forum Groningen",
-   "sourceUrl": "https://forum.nl/nl/agenda/film/the-debut?date=27-12-2026"
-  }
- },
- {
-  "id": "evt_643a5c2686600a",
-  "slug": "fjord-groningen-2026-12-27",
-  "title": "Fjord",
-  "occurrences": [
-   {
-    "date": "2026-12-27",
-    "endDate": null,
-    "startTime": "10:50",
-    "endTime": "13:26"
-   }
-  ],
-  "venue": {
-   "name": "Forum Groningen",
-   "city": "Groningen",
-   "lat": 53.2187,
-   "lon": 6.5701
-  },
-  "price": "Zie organisator",
-  "url": "https://forum.nl/nl/agenda/film/fjord?date=27-12-2026",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://forum.nl/nl/agenda/film/fjord?date=27-12-2026",
-    "host": "forum.nl",
-    "seenAt": "2026-12-27"
-   }
-  ],
-  "kind": "film",
-  "kindLabel": "Film",
-  "tags": [],
-  "classification": {
-   "method": "organisator",
-   "reason": "de organisator noemt het een ScreeningEvent",
-   "confidence": 0.75
-  },
-  "hash": "e27ad746df7d",
-  "image": {
-   "url": "https://static.forum.nl/cache/28332.28332/28332.jpg",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Fjord",
-   "credit": "Foto: Forum Groningen",
-   "sourceUrl": "https://forum.nl/nl/agenda/film/fjord?date=27-12-2026"
   }
  },
  {
@@ -5672,6 +5289,55 @@
    "alt": "Foto bij Classics: Fanny and Alexander",
    "credit": "Foto: Forum Groningen",
    "sourceUrl": "https://forum.nl/nl/agenda/film/classics-fanny-and-alexander?date=27-12-2026"
+  }
+ },
+ {
+  "id": "evt_72115088a96b5e",
+  "slug": "dikkie-dik-3-dikkie-dik-krijgt-bezoek-3-groningen-2026-12-27",
+  "title": "Dikkie Dik 3: Dikkie Dik krijgt bezoek (3+)",
+  "occurrences": [
+   {
+    "date": "2026-12-27",
+    "endDate": null,
+    "startTime": "14:20",
+    "endTime": "15:38"
+   }
+  ],
+  "venue": {
+   "name": "Forum Groningen",
+   "city": "Groningen",
+   "lat": 53.2187,
+   "lon": 6.5701
+  },
+  "price": "Zie organisator",
+  "url": "https://forum.nl/nl/agenda/film/dikkie-dik-3-dikkie-dik-krijgt-bezoek?date=27-12-2026",
+  "status": "bevestigd door de organisator",
+  "sources": [
+   {
+    "type": "organisator",
+    "url": "https://forum.nl/nl/agenda/film/dikkie-dik-3-dikkie-dik-krijgt-bezoek?date=27-12-2026",
+    "host": "forum.nl",
+    "seenAt": "2026-12-27"
+   }
+  ],
+  "kind": "film",
+  "kindLabel": "Film",
+  "tags": [
+   "kinderen"
+  ],
+  "classification": {
+   "method": "organisator",
+   "reason": "de organisator zet het in de rubriek 'film'",
+   "confidence": 0.7
+  },
+  "hash": "d90fbda8e7a0",
+  "image": {
+   "url": "https://static.forum.nl/cache/dikkie-dik-3-dikkie-dik-krijgt-bezoek-3.28780/dikkie-dik-3-dikkie-dik-krijgt-bezoek-3-s1920x1080.png",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij Dikkie Dik 3: Dikkie Dik krijgt bezoek (3+)",
+   "credit": "Foto: Forum Groningen",
+   "sourceUrl": "https://forum.nl/nl/agenda/film/dikkie-dik-3-dikkie-dik-krijgt-bezoek?date=27-12-2026"
   }
  },
  {
@@ -7389,6 +7055,53 @@
   }
  },
  {
+  "id": "evt_8a6451c1a9b7ea",
+  "slug": "the-debut-groningen-2026-12-27",
+  "title": "The Debut",
+  "occurrences": [
+   {
+    "date": "2026-12-27",
+    "endDate": null,
+    "startTime": "21:20",
+    "endTime": "23:16"
+   }
+  ],
+  "venue": {
+   "name": "Forum Groningen",
+   "city": "Groningen",
+   "lat": 53.2187,
+   "lon": 6.5701
+  },
+  "price": "Zie organisator",
+  "url": "https://forum.nl/nl/agenda/film/the-debut?date=27-12-2026",
+  "status": "bevestigd door de organisator",
+  "sources": [
+   {
+    "type": "organisator",
+    "url": "https://forum.nl/nl/agenda/film/the-debut?date=27-12-2026",
+    "host": "forum.nl",
+    "seenAt": "2026-12-27"
+   }
+  ],
+  "kind": "film",
+  "kindLabel": "Film",
+  "tags": [],
+  "classification": {
+   "method": "organisator",
+   "reason": "de organisator noemt het een ScreeningEvent",
+   "confidence": 0.75
+  },
+  "hash": "b93a2e648563",
+  "image": {
+   "url": "https://static.forum.nl/cache/28451.28451/28451.jpg",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij The Debut",
+   "credit": "Foto: Forum Groningen",
+   "sourceUrl": "https://forum.nl/nl/agenda/film/the-debut?date=27-12-2026"
+  }
+ },
+ {
   "id": "evt_639570eda79828",
   "slug": "meet-the-parents-focker-in-law-assen-2026-12-27",
   "title": "Meet the Parents: Focker In-Law",
@@ -7532,6 +7245,56 @@
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Witte_Kerk_Hemrik.JPG"
+  }
+ },
+ {
+  "id": "evt_b95698ccb6c31c",
+  "slug": "boeldag-2026-schoonloo-2026-12-28",
+  "title": "Boeldag 2026",
+  "occurrences": [
+   {
+    "date": "2026-12-28",
+    "endDate": null,
+    "startTime": null,
+    "endTime": null
+   }
+  ],
+  "venue": {
+   "name": "Schoonloo",
+   "city": "Schoonloo",
+   "lat": 52.9044,
+   "lon": 6.7003
+  },
+  "price": "Zie organisator",
+  "url": "https://schoonloo.com/agenda",
+  "status": "bevestigd door de organisator",
+  "sources": [
+   {
+    "type": "organisator",
+    "url": "https://schoonloo.com/agenda",
+    "host": "schoonloo.com",
+    "seenAt": "2026-12-27"
+   }
+  ],
+  "kind": "overig",
+  "kindLabel": "Overig",
+  "tags": [],
+  "classification": {
+   "method": "geen",
+   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
+   "confidence": 0.2
+  },
+  "hash": "79f047c7894f",
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/20190820_Iberenplas.jpg/1280px-20190820_Iberenplas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "type": "wikimedia",
+   "match": "plaats",
+   "alt": "Schoonloo",
+   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Gouwenaar",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190820_Iberenplas.jpg"
   }
  },
  {
@@ -18051,56 +17814,6 @@
    "license": "CC BY 2.0",
    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ameland_Hollum_aerial_2.jpg"
-  }
- },
- {
-  "id": "evt_a947165a433b6b",
-  "slug": "spring-festival-assen-2026-12-30",
-  "title": "Spring festival",
-  "occurrences": [
-   {
-    "date": "2026-12-30",
-    "endDate": null,
-    "startTime": null,
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "De Bonte Wever",
-   "city": "Assen",
-   "lat": 52.9840952,
-   "lon": 6.5428525
-  },
-  "price": "Zie organisator",
-  "url": "https://www.debontewever.nl/",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://www.debontewever.nl/",
-    "host": "debontewever.nl",
-    "seenAt": "2026-12-27"
-   }
-  ],
-  "kind": "overig",
-  "kindLabel": "Overig",
-  "tags": [],
-  "classification": {
-   "method": "geen",
-   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
-   "confidence": 0.2
-  },
-  "hash": "78fb250e35d4",
-  "image": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Bonte_Wever.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "type": "wikimedia",
-   "match": "plek",
-   "alt": "De Bonte Wever",
-   "credit": "Foto: Ronn · Public domain · Wikimedia Commons",
-   "author": "Ronn",
-   "license": "Public domain",
-   "licenseUrl": null,
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bonte_Wever.jpg"
   }
  },
  {
@@ -33801,6 +33514,56 @@
   }
  },
  {
+  "id": "evt_48cf480316bcd5",
+  "slug": "grijs-schoonloo-2027-01-04",
+  "title": "Grijs",
+  "occurrences": [
+   {
+    "date": "2027-01-04",
+    "endDate": null,
+    "startTime": null,
+    "endTime": null
+   }
+  ],
+  "venue": {
+   "name": "Schoonloo",
+   "city": "Schoonloo",
+   "lat": 52.9044,
+   "lon": 6.7003
+  },
+  "price": "Zie organisator",
+  "url": "https://schoonloo.com/agenda",
+  "status": "bevestigd door de organisator",
+  "sources": [
+   {
+    "type": "organisator",
+    "url": "https://schoonloo.com/agenda",
+    "host": "schoonloo.com",
+    "seenAt": "2026-12-27"
+   }
+  ],
+  "kind": "overig",
+  "kindLabel": "Overig",
+  "tags": [],
+  "classification": {
+   "method": "geen",
+   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
+   "confidence": 0.2
+  },
+  "hash": "f95a6104500e",
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/20190820_langs_de_Zwatte_bij_Schoonloo.jpg/1280px-20190820_langs_de_Zwatte_bij_Schoonloo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "type": "wikimedia",
+   "match": "plaats",
+   "alt": "Schoonloo",
+   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Gouwenaar",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190820_langs_de_Zwatte_bij_Schoonloo.jpg"
+  }
+ },
+ {
   "id": "evt_23212841ff262c",
   "slug": "opening-dorpsgarage-hooghalen-hooghalen-2027-01-04",
   "title": "Opening Dorpsgarage Hooghalen",
@@ -41400,8 +41163,9 @@
   "venue": {
    "name": "Lösploats, Hooilandseweg 18 Roodeschool",
    "city": "Roodeschool",
-   "lat": 53.4153079,
-   "lon": 6.78167162
+   "lat": 53.4206,
+   "lon": 6.7636,
+   "pin": "plaats"
   },
   "price": "Zie organisator",
   "url": "https://roodeschool.com/event/nieuwjaarsfeest/",
@@ -41411,7 +41175,7 @@
     "type": "organisator",
     "url": "https://roodeschool.com/event/nieuwjaarsfeest/",
     "host": "roodeschool.com",
-    "seenAt": "2026-12-26"
+    "seenAt": "2026-12-27"
    }
   ],
   "kind": "feest",
@@ -41422,7 +41186,7 @@
    "reason": "trefwoord 'feest'",
    "confidence": 0.8
   },
-  "hash": "24118e837aca",
+  "hash": "b021c691f8d4",
   "image": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Overzicht_westgevel_met_dakruiter_en_voorgevel_en_rechter_zijgevel_pastorie_-_Roodeschool_-_20364796_-_RCE.jpg/1280px-Overzicht_westgevel_met_dakruiter_en_voorgevel_en_rechter_zijgevel_pastorie_-_Roodeschool_-_20364796_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
@@ -43263,7 +43027,7 @@
     "type": "organisator",
     "url": "https://rigpa.nl/evenement/workshop-wetenschap-en-boeddhisme/",
     "host": "rigpa.nl",
-    "seenAt": "2026-12-26"
+    "seenAt": "2026-12-27"
    }
   ],
   "kind": "lezing",
@@ -54810,7 +54574,7 @@
     "type": "organisator",
     "url": "https://noorderlicht.com/zien-en-doen/esns-photo-make-air-not-war",
     "host": "noorderlicht.com",
-    "seenAt": "2026-12-26"
+    "seenAt": "2026-12-27"
    }
   ],
   "kind": "festival",
@@ -54959,7 +54723,7 @@
     "type": "organisator",
     "url": "https://kloosterterapel.nl/activiteiten/lezing-ronald-hunneman/",
     "host": "kloosterterapel.nl",
-    "seenAt": "2026-12-26"
+    "seenAt": "2026-12-27"
    }
   ],
   "kind": "lezing",
@@ -74699,7 +74463,7 @@
   }
  },
  {
-  "id": "evt_b430f5299c4c2f",
+  "id": "evt_bdfbdf69229fc6",
   "slug": "opening-poeziepad-in-smeerling-stadskanaal-2027-01-28",
   "title": "Opening Poëziepad in Smeerling",
   "occurrences": [
@@ -93967,7 +93731,7 @@
     "type": "organisator",
     "url": "https://rigpa.nl/evenement/losar-2027/",
     "host": "rigpa.nl",
-    "seenAt": "2026-12-26"
+    "seenAt": "2026-12-27"
    }
   ],
   "kind": "overig",
@@ -102660,7 +102424,7 @@
     "type": "organisator",
     "url": "https://www.bontebok.frl/agenda/pubquiz-3/",
     "host": "bontebok.frl",
-    "seenAt": "2026-12-26"
+    "seenAt": "2026-12-27"
    }
   ],
   "kind": "feest",
@@ -104356,7 +104120,7 @@
     "type": "organisator",
     "url": "https://kloosterterapel.nl/activiteiten/lezing-debra-hemminga/",
     "host": "kloosterterapel.nl",
-    "seenAt": "2026-12-26"
+    "seenAt": "2026-12-27"
    }
   ],
   "kind": "lezing",
@@ -105400,7 +105164,7 @@
     "type": "organisator",
     "url": "https://kloosterterapel.nl/activiteiten/lezing-debra-hemminga/",
     "host": "kloosterterapel.nl",
-    "seenAt": "2026-12-26"
+    "seenAt": "2026-12-27"
    }
   ],
   "kind": "kunst",
@@ -117883,7 +117647,7 @@
     "type": "organisator",
     "url": "https://luthersbachensemble.nl/event/lbe-familie-mattheus-passie-edwin-rutten-brengt-de-matthaus-passion-tot-leven-voor-jong-en-oud-nunspeet-driestwegkerk-24-februari-2027-aanvang-15-00-uur-jongeren-t-m-27-j/",
     "host": "luthersbachensemble.nl",
-    "seenAt": "2026-12-26"
+    "seenAt": "2026-12-27"
    }
   ],
   "kind": "muziek",
@@ -119521,7 +119285,7 @@
     "type": "organisator",
     "url": "https://luthersbachensemble.nl/event/lbe-familie-mattheus-passie-edwin-rutten-brengt-de-matthaus-passion-tot-leven-voor-jong-en-oud-groningen-akerk-25-februari-2027-aanvang-19-00-uur-kinderen-en-jongeren-t-m-18-jaar/",
     "host": "luthersbachensemble.nl",
-    "seenAt": "2026-12-26"
+    "seenAt": "2026-12-27"
    }
   ],
   "kind": "muziek",
@@ -127462,7 +127226,7 @@
     "type": "organisator",
     "url": "https://luthersbachensemble.nl/event/lbe-matthaus-passion-bwv-244-johann-sebastian-bach-semi-scenisch-sneek-martinikerk-4-maart-2027-aanvang-1930-uur-eerste-rang-ticket-zaal-open-45-minuten-voor-aanva/",
     "host": "luthersbachensemble.nl",
-    "seenAt": "2026-12-26"
+    "seenAt": "2026-12-27"
    }
   ],
   "kind": "muziek",
@@ -128370,7 +128134,7 @@
     "type": "organisator",
     "url": "https://luthersbachensemble.nl/event/lbe-matthaus-passion-bwv-244-johann-sebastian-bach-semi-scenisch-harderwijk-grote-kerk-3-maart-2027-aanvang-1930-uur-eerste-rang-ticket-zaal-open-45-minuten-voor-aanvang-c/",
     "host": "luthersbachensemble.nl",
-    "seenAt": "2026-12-26"
+    "seenAt": "2026-12-27"
    }
   ],
   "kind": "muziek",
@@ -129753,7 +129517,7 @@
     "type": "organisator",
     "url": "https://luthersbachensemble.nl/event/lbe-matthaus-passion-bwv-244-johann-sebastian-bach-semi-scenisch-groningen-martinikerk-5-maart-2027-aanvang-1930-uur-eerste-rang-ticket-zaal-open-45-minuten-voor-a/",
     "host": "luthersbachensemble.nl",
-    "seenAt": "2026-12-26"
+    "seenAt": "2026-12-27"
    }
   ],
   "kind": "muziek",
@@ -132813,7 +132577,7 @@
     "type": "organisator",
     "url": "https://luthersbachensemble.nl/event/lbe-matthaus-passion-bwv-244-johann-sebastian-bach-semi-scenisch-doesburg-martinikerk-6-maart-2027-aanvang-1930-uur-eerste-rang-ticket-zaal-open-45-minuten-voor-aa/",
     "host": "luthersbachensemble.nl",
-    "seenAt": "2026-12-26"
+    "seenAt": "2026-12-27"
    }
   ],
   "kind": "muziek",
@@ -136768,7 +136532,7 @@
     "type": "organisator",
     "url": "https://luthersbachensemble.nl/event/lbe-matthaus-passion-bwv-244-johann-sebastian-bach-semi-scenisch-antwerpen-sint-carolus-borromeuskerk-9-maart-2027-aanvang-1900-uur-eerste-rang-ticket-zaal/",
     "host": "luthersbachensemble.nl",
-    "seenAt": "2026-12-26"
+    "seenAt": "2026-12-27"
    }
   ],
   "kind": "muziek",
@@ -144184,7 +143948,7 @@
     "type": "organisator",
     "url": "https://kloosterterapel.nl/activiteiten/lezing-catrien-santing/",
     "host": "kloosterterapel.nl",
-    "seenAt": "2026-12-26"
+    "seenAt": "2026-12-27"
    }
   ],
   "kind": "lezing",
@@ -156635,56 +156399,6 @@
   }
  },
  {
-  "id": "evt_1d72e3949ed78a",
-  "slug": "abba-tribute-assen-2027-03-26",
-  "title": "Abba Tribute",
-  "occurrences": [
-   {
-    "date": "2027-03-26",
-    "endDate": null,
-    "startTime": null,
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "De Bonte Wever",
-   "city": "Assen",
-   "lat": 52.9840952,
-   "lon": 6.5428525
-  },
-  "price": "EUR 25.00",
-  "url": "https://debontewever.avayo.nl/bestel/tickets/108535?p_id=525016",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://debontewever.avayo.nl/bestel/tickets/108535?p_id=525016",
-    "host": "debontewever.avayo.nl",
-    "seenAt": "2026-12-27"
-   }
-  ],
-  "kind": "muziek",
-  "kindLabel": "Muziek",
-  "tags": [],
-  "classification": {
-   "method": "trefwoord",
-   "reason": "trefwoord 'tribute'",
-   "confidence": 0.8
-  },
-  "hash": "b48739a7fe74",
-  "image": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Bonte_Wever.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "type": "wikimedia",
-   "match": "plek",
-   "alt": "De Bonte Wever",
-   "credit": "Foto: Ronn · Public domain · Wikimedia Commons",
-   "author": "Ronn",
-   "license": "Public domain",
-   "licenseUrl": null,
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bonte_Wever.jpg"
-  }
- },
- {
   "id": "evt_0f6c6f5b5eef45",
   "slug": "cats-leeuwarden-2027-03-26",
   "title": "CATS",
@@ -166889,7 +166603,7 @@
     "type": "organisator",
     "url": "https://niehove.eu/agenda-item/paasactiviteit-voor-de-kinderen/",
     "host": "niehove.eu",
-    "seenAt": "2026-12-26"
+    "seenAt": "2026-12-27"
    }
   ],
   "kind": "kinderen",
@@ -171581,15 +171295,12 @@
   },
   "hash": "fe987f4799c8",
   "image": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Bonte_Wever.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "type": "wikimedia",
-   "match": "plek",
-   "alt": "De Bonte Wever",
-   "credit": "Foto: Ronn · Public domain · Wikimedia Commons",
-   "author": "Ronn",
-   "license": "Public domain",
-   "licenseUrl": null,
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bonte_Wever.jpg"
+   "url": "https://s3.eu-central-1.amazonaws.com/media.2025.debontewever.nl/media/12494/colorful-interlocking-plastic-building-bricks-back-2026-09-21-16-10-15-utc.jpg",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij DNS Brick Event",
+   "credit": "Foto: De Bonte Wever",
+   "sourceUrl": "https://www.debontewever.nl/nl/events/dns-brick-event"
   }
  },
  {
@@ -187457,56 +187168,6 @@
   }
  },
  {
-  "id": "evt_d072d2882a64ac",
-  "slug": "koningsdag-schiermonnikoog-2027-04-27",
-  "title": "Koningsdag",
-  "occurrences": [
-   {
-    "date": "2027-04-27",
-    "endDate": null,
-    "startTime": null,
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "Schiermonnikoog",
-   "city": "Schiermonnikoog",
-   "lat": 53.49,
-   "lon": 6.225
-  },
-  "price": "Zie organisator",
-  "url": "https://www.dorpsbelangschiermonnikoog.nl/events/koningsdag-4/",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://www.dorpsbelangschiermonnikoog.nl/events/koningsdag-4/",
-    "host": "dorpsbelangschiermonnikoog.nl",
-    "seenAt": "2026-12-27"
-   }
-  ],
-  "kind": "feest",
-  "kindLabel": "Feest en kermis",
-  "tags": [
-   "groot"
-  ],
-  "classification": {
-   "method": "trefwoord",
-   "reason": "trefwoord 'koningsdag'",
-   "confidence": 0.8
-  },
-  "hash": "1060b003f350",
-  "groot": "publiekstrekker: 'koningsdag'",
-  "image": {
-   "url": "https://www.dorpsbelangschiermonnikoog.nl/wp-content/uploads/2024/08/oranje.jpg",
-   "type": "organisator",
-   "match": "uitje",
-   "alt": "Foto bij Koningsdag",
-   "credit": "Foto: Dorpsbelang Schiermonnikoog",
-   "sourceUrl": "https://www.dorpsbelangschiermonnikoog.nl/events/koningsdag-4/"
-  }
- },
- {
   "id": "evt_597d547c881ea6",
   "slug": "koningsdag-stedum-2027-04-27",
   "title": "Koningsdag",
@@ -187660,6 +187321,53 @@
    "license": "CC BY 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Forum_in_Groningen.jpg"
+  }
+ },
+ {
+  "id": "evt_d072d2882a64ac",
+  "slug": "koningsdag-schiermonnikoog-2027-04-27",
+  "title": "Koningsdag",
+  "occurrences": [
+   {
+    "date": "2027-04-27",
+    "endDate": null,
+    "startTime": null,
+    "endTime": null
+   }
+  ],
+  "venue": {
+   "name": "Schiermonnikoog",
+   "city": "Schiermonnikoog",
+   "lat": 53.49,
+   "lon": 6.225
+  },
+  "price": "Zie organisator",
+  "url": "https://www.dorpsbelangschiermonnikoog.nl/events/koningsdag-4/",
+  "status": "bevestigd door de organisator",
+  "sources": [
+   {
+    "type": "organisator",
+    "url": "https://www.dorpsbelangschiermonnikoog.nl/events/koningsdag-4/",
+    "host": "dorpsbelangschiermonnikoog.nl",
+    "seenAt": "2026-12-27"
+   }
+  ],
+  "kind": "feest",
+  "kindLabel": "Feest en kermis",
+  "tags": [],
+  "classification": {
+   "method": "trefwoord",
+   "reason": "trefwoord 'koningsdag'",
+   "confidence": 0.8
+  },
+  "hash": "73fffb9a733c",
+  "image": {
+   "url": "https://www.dorpsbelangschiermonnikoog.nl/wp-content/uploads/2024/08/oranje.jpg",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij Koningsdag",
+   "credit": "Foto: Dorpsbelang Schiermonnikoog",
+   "sourceUrl": "https://www.dorpsbelangschiermonnikoog.nl/events/koningsdag-4/"
   }
  },
  {
@@ -195456,15 +195164,12 @@
   },
   "hash": "9bebb8c99d5c",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Kloosterveen_vanaf_de_bult_in_het_Arboretum_-_panoramio.jpg/1280px-Kloosterveen_vanaf_de_bult_in_het_Arboretum_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "type": "wikimedia",
-   "match": "plaats",
-   "alt": "Assen",
-   "credit": "Foto: Marco Roepers · CC BY-SA 3.0 · Wikimedia Commons",
-   "author": "Marco Roepers",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kloosterveen_vanaf_de_bult_in_het_Arboretum_-_panoramio.jpg"
+   "url": "https://podiumzuidhaege.nl/wp-content/uploads/2026/05/2027-05-09-Katona-Twins-en-Noe-Inui-4-1071x1080.jpg",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij Concert Muziekkamer: Katona Twins & Noé Inui",
+   "credit": "Foto: Podium Zuidhaege",
+   "sourceUrl": "https://podiumzuidhaege.nl/a/concert-muziekkamer-katona-twins-noe-inui/"
   }
  },
  {
@@ -208332,56 +208037,6 @@
   }
  },
  {
-  "id": "evt_4d3d4688086788",
-  "slug": "assen-card-convention-assen-2027-05-30",
-  "title": "Assen Card Convention",
-  "occurrences": [
-   {
-    "date": "2027-05-30",
-    "endDate": null,
-    "startTime": null,
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "De Bonte Wever",
-   "city": "Assen",
-   "lat": 52.9840952,
-   "lon": 6.5428525
-  },
-  "price": "Zie organisator",
-  "url": "https://www.assencardconvention.nl/standhouders",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://www.assencardconvention.nl/standhouders",
-    "host": "assencardconvention.nl",
-    "seenAt": "2026-12-27"
-   }
-  ],
-  "kind": "overig",
-  "kindLabel": "Overig",
-  "tags": [],
-  "classification": {
-   "method": "geen",
-   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
-   "confidence": 0.2
-  },
-  "hash": "c76dbef9cc53",
-  "image": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Bonte_Wever.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "type": "wikimedia",
-   "match": "plek",
-   "alt": "De Bonte Wever",
-   "credit": "Foto: Ronn · Public domain · Wikimedia Commons",
-   "author": "Ronn",
-   "license": "Public domain",
-   "licenseUrl": null,
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bonte_Wever.jpg"
-  }
- },
- {
   "id": "evt_68098ab6175ec9",
   "slug": "bonifatiusdag-bonifatiuskapel-dokkum-2027-05-30",
   "title": "Bonifatiusdag Bonifatiuskapel",
@@ -208819,6 +208474,56 @@
    "alt": "Foto bij de poptaschat",
    "credit": "Foto: Fries Museum",
    "sourceUrl": "https://www.friesmuseum.nl/te-zien-en-te-doen/tentoonstellingen/de-poptaschat"
+  }
+ },
+ {
+  "id": "evt_7b2307a1538c04",
+  "slug": "2e-editie-assen-card-convention-29-assen-2027-05-30",
+  "title": "2e editie Assen Card Convention 29",
+  "occurrences": [
+   {
+    "date": "2027-05-30",
+    "endDate": null,
+    "startTime": "10:00",
+    "endTime": "16:00"
+   }
+  ],
+  "venue": {
+   "name": "De Bonte Wever",
+   "city": "Assen",
+   "lat": 52.9840952,
+   "lon": 6.5428525
+  },
+  "price": "Zie organisator",
+  "url": "https://www.assencardconvention.nl/standhouders",
+  "status": "bevestigd door de organisator",
+  "sources": [
+   {
+    "type": "organisator",
+    "url": "https://www.assencardconvention.nl/standhouders",
+    "host": "assencardconvention.nl",
+    "seenAt": "2026-12-27"
+   }
+  ],
+  "kind": "overig",
+  "kindLabel": "Overig",
+  "tags": [],
+  "classification": {
+   "method": "geen",
+   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
+   "confidence": 0.2
+  },
+  "hash": "bb65657bbbcf",
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Bonte_Wever.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "type": "wikimedia",
+   "match": "plek",
+   "alt": "De Bonte Wever",
+   "credit": "Foto: Ronn · Public domain · Wikimedia Commons",
+   "author": "Ronn",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bonte_Wever.jpg"
   }
  },
  {
@@ -227702,7 +227407,7 @@
     "type": "organisator",
     "url": "https://kloosterterapel.nl/activiteiten/middeleeuws-ter-apel-2026/",
     "host": "kloosterterapel.nl",
-    "seenAt": "2026-12-26"
+    "seenAt": "2026-12-27"
    }
   ],
   "kind": "markt",
@@ -235302,8 +235007,8 @@
   "image": null
  },
  {
-  "id": "evt_6bba71c7cae28d",
-  "slug": "sinterklaasintocht-schiermonnikoog-2027-11-20",
+  "id": "evt_70e52891356c84",
+  "slug": "sinterklaasintocht-aldwald-2027-11-20",
   "title": "Sinterklaasintocht",
   "occurrences": [
    {
@@ -235315,9 +235020,9 @@
   ],
   "venue": {
    "name": "Dorpshuis Baaiermerstee",
-   "city": "Schiermonnikoog",
-   "lat": 53.49,
-   "lon": 6.225
+   "city": "Aldwâld",
+   "lat": 53.29420422,
+   "lon": 6.11605687
   },
   "price": "Zie organisator",
   "url": "https://www.bierum.net/activiteit/sinterklaas-intocht/",
@@ -235340,59 +235045,7 @@
    "reason": "trefwoord 'sinterklaas'",
    "confidence": 0.8
   },
-  "hash": "540b9f4c2592",
-  "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Aerial_image_of_Schiermonnikoog_%28view_from_the_southwest%29.jpg/1280px-Aerial_image_of_Schiermonnikoog_%28view_from_the_southwest%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "type": "wikimedia",
-   "match": "plaats",
-   "alt": "Schiermonnikoog",
-   "credit": "Foto: Carsten Steger · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Carsten Steger",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Schiermonnikoog_(view_from_the_southwest).jpg"
-  }
- },
- {
-  "id": "evt_70e52891356c84",
-  "slug": "sinterklaasintocht-aldwald-2027-11-20",
-  "title": "Sinterklaasintocht",
-  "occurrences": [
-   {
-    "date": "2027-11-20",
-    "endDate": null,
-    "startTime": null,
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "Aldwâld",
-   "city": "Aldwâld",
-   "lat": 53.29420422,
-   "lon": 6.11605687
-  },
-  "price": "Zie organisator",
-  "url": "https://www.noardeast-fryslan.nl/evenementenkalender-2027",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://www.noardeast-fryslan.nl/evenementenkalender-2027",
-    "host": "noardeast-fryslan.nl",
-    "seenAt": "2026-12-27"
-   }
-  ],
-  "kind": "feest",
-  "kindLabel": "Feest en kermis",
-  "tags": [
-   "kinderen"
-  ],
-  "classification": {
-   "method": "trefwoord",
-   "reason": "trefwoord 'sinterklaas'",
-   "confidence": 0.8
-  },
-  "hash": "8b562e0e10d3",
+  "hash": "0d59a3cb871d",
   "image": null
  },
  {
@@ -236157,7 +235810,7 @@
     "type": "organisator",
     "url": "https://noorderlicht.com/zien-en-doen/save-the-date-noorderlicht-biennale-play",
     "host": "noorderlicht.com",
-    "seenAt": "2026-12-26"
+    "seenAt": "2026-12-27"
    }
   ],
   "kind": "kunst",
