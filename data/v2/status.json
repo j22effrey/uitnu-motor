@@ -1,17 +1,17 @@
 {
  "version": 2,
- "refreshedAt": "2026-12-31T00:29:35+00:00",
+ "refreshedAt": "2026-12-31T01:52:10+00:00",
  "today": "2026-12-31",
- "total": 4791,
+ "total": 4792,
  "bewaardVanVorigeKeer": {
   "hethogeland.nl": 16
  },
  "nogAanwezigAnderAdres": {},
  "nietBewaardDoorRegel": {},
- "inputRecords": 12098,
- "outsideArea": 77,
- "geenUitje": 4647,
- "vasteActiviteit": 1335,
+ "inputRecords": 12131,
+ "outsideArea": 80,
+ "geenUitje": 4676,
+ "vasteActiviteit": 1336,
  "vertaling": 2,
  "teVerVooruit": 373,
  "uitgeslotenBron": 9,
@@ -31,15 +31,15 @@
   "radiusKm": 110
  },
  "byKind": {
-  "muziek": 1184,
-  "theater": 959,
-  "film": 555,
-  "overig": 321,
+  "muziek": 1177,
+  "theater": 966,
+  "film": 558,
   "lezing": 320,
+  "overig": 318,
   "kunst": 270,
   "sport": 266,
   "natuur": 258,
-  "feest": 245,
+  "feest": 246,
   "kinderen": 214,
   "markt": 135,
   "eten": 43,
@@ -47,7 +47,7 @@
  },
  "byCity": {
   "Groningen": 1175,
-  "Leeuwarden": 475,
+  "Leeuwarden": 478,
   "Assen": 239,
   "Sneek": 163,
   "Emmen": 159,
@@ -85,9 +85,9 @@
   "Ten Boer": 19,
   "Kollum": 18,
   "Hoogeveen": 18,
+  "Reduzum": 17,
   "Steenwijk": 17,
   "Workum": 17,
-  "Reduzum": 16,
   "Jubbega": 16,
   "Stiens": 16,
   "Surhuisterveen": 15,
@@ -317,14 +317,11 @@
   "Wilhelminaoord": 1,
   "Garyp": 1,
   "Wedde": 1,
-  "Nunspeet": 1,
   "Sappemeer": 1,
   "Hegebeintum": 1,
   "Schouwerzijl": 1,
-  "Harderwijk": 1,
   "De Groeve": 1,
   "Holwerd": 1,
-  "Doesburg": 1,
   "Antwerkpen": 1,
   "Ferwert": 1,
   "Oosterhoogebrug": 1,
@@ -383,11 +380,11 @@
   "indeklinker.nl": 75,
   "noardeast-fryslan.nl": 75,
   "theaterdekoornbeurs.nl": 73,
-  "sliekerfilm.nl": 69,
+  "sliekerfilm.nl": 72,
   "vera-groningen.nl": 68,
   "ticketing.groningsebibliotheken.nl": 61,
-  "assen.nu": 60,
   "simplon.nl": 56,
+  "assen.nu": 55,
   "schouwburgogterop.nl": 48,
   "societeitdeharmonie.nl": 45,
   "ameland.nl": 45,
@@ -409,10 +406,10 @@
   "wier.frl": 21,
   "rottevalle.com": 20,
   "uithuizermeeden.nl": 20,
-  "waark.nl": 20,
   "wommels.nl": 20,
   "museumindruk.nl": 20,
   "schierstins.nl": 20,
+  "waark.nl": 19,
   "demeenthe.nl": 18,
   "tumultgroningen.nl": 18,
   "uutgaon.nl": 17,
@@ -424,9 +421,9 @@
   "jubbega-hoornsterzwaag.nl": 15,
   "gasselternijveen-online.nl": 15,
   "lippenhuizen.frl": 15,
+  "reduzum.com": 14,
   "skans.nl": 14,
   "historischcentrumleeuwarden.nl": 14,
-  "reduzum.com": 13,
   "onstwedde.info": 13,
   "delantearne.nl": 13,
   "terherne.nl": 12,
@@ -439,6 +436,7 @@
   "doopsgezindengroningen.nl": 12,
   "buckshotcafe.nl": 11,
   "houtstad-ijlst.nl": 11,
+  "podiumzuidhaege.nl": 11,
   "theaterkerknes.nl": 11,
   "minnertsga.frl": 11,
   "podiumgorter.nl": 11,
@@ -490,7 +488,6 @@
   "skkw.nl": 7,
   "bontebok.frl": 7,
   "vlechttheater.nl": 7,
-  "luthersbachensemble.nl": 7,
   "shakespearetheaterdiever.nl": 7,
   "bierum.net": 7,
   "kloosterterapel.nl": 6,
@@ -500,7 +497,6 @@
   "grou.nl": 6,
   "natuurmuseumfryslan.nl": 6,
   "flal.nl": 6,
-  "podiumzuidhaege.nl": 6,
   "slavernijverledengroningen.nl": 6,
   "dorpshuisannen.nl": 6,
   "despylder.nl": 6,
@@ -519,6 +515,7 @@
   "jorwert.nl": 5,
   "dorpsbelangenmidwolda.nl": 5,
   "sleen.nu": 5,
+  "niehove.eu": 5,
   "degaastmar.nl": 5,
   "elsloo-fr.nl": 5,
   "dorpsbelangenschildwolde.nl": 5,
@@ -544,7 +541,6 @@
   "stedum.com": 4,
   "winsum.frl": 4,
   "jirnsum.com": 4,
-  "niehove.eu": 4,
   "parkzicht.com": 4,
   "abbegea.frl": 4,
   "hildegardparochie.nl": 4,
@@ -574,6 +570,7 @@
   "westerlee.nl": 4,
   "veelerveen.eu": 4,
   "princessehof.nl": 4,
+  "luthersbachensemble.nl": 4,
   "stichtingnobilis.nl": 4,
   "groningermuseum.nl": 3,
   "hooghalen.nu": 3,
@@ -800,10 +797,10 @@
  },
  "photos": {
   "organisator": 2882,
-  "wikimedia": 1794,
+  "wikimedia": 1795,
   "zonder": 99
  },
- "twijfel": 550,
+ "twijfel": 552,
  "groot": {
   "aantal": 70,
   "redenen": {
@@ -839,9 +836,9 @@
   "groot": "Groot evenement"
  },
  "changes": {
-  "new": 57,
-  "changed": 81,
-  "removed": 141
+  "new": 5,
+  "changed": 48,
+  "removed": 4
  },
  "gate": {
   "passed": true,
@@ -849,7 +846,7 @@
    {
     "name": "aantal_tegenover_vorige_run",
     "passed": true,
-    "detail": "4791 nu, 4775 vorige keer (minimaal 85%)"
+    "detail": "4792 nu, 4791 vorige keer (minimaal 85%)"
    },
    {
     "name": "geen_bron_ineens_leeg",
@@ -859,7 +856,7 @@
    {
     "name": "overig_maximaal_10_procent",
     "passed": true,
-    "detail": "321 van 4791 (7%)"
+    "detail": "318 van 4792 (7%)"
    },
    {
     "name": "velden_compleet",
@@ -2735,7 +2732,7 @@
     "verwacht": 1,
     "periode": "volgende editie",
     "type": "museum",
-    "waarom": "de website gaf een storing bij de test"
+    "waarom": "de test vond geen leesbare agenda: uitzoeken waar het programma staat"
    },
    {
     "naam": "Restaurant Slaait'nhoes",
