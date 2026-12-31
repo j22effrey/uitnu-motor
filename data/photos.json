@@ -22348,6 +22348,10 @@
    "checkedAt": "2026-11-13",
    "url": null
   },
+  "plek:karstenhoeve|koekangerveld": {
+   "checkedAt": "2026-12-31",
+   "url": null
+  },
   "plek:keramiekmuseum princessehof|leeuwarden": {
    "checkedAt": "2026-10-27",
    "photos": [
@@ -30947,11 +30951,6 @@
    "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/bitgum/branding/h30YtIbWxJGaHtMcN6L3p5yk9ogP8GkMnOsXTqqa.jpg",
    "via": "og:image"
   },
-  "https://bitgum.nl/evenement/soos-142": {
-   "checkedAt": "2026-11-09",
-   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/bitgum/branding/h30YtIbWxJGaHtMcN6L3p5yk9ogP8GkMnOsXTqqa.jpg",
-   "via": "og:image"
-  },
   "https://blije.frl/evenement/algemene-ledenvergadering": {
    "checkedAt": "2026-12-22",
    "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/blija/library/variants/msWuVUocHIvrPZKwH9LeZSpJktPoisW2kJ8U4tK5-m.webp",
@@ -34091,15 +34090,6 @@
     "woord": "biljart"
    },
    "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/gauw/library/variants/cz0gizjNZin5frTzqU8GWzHC56Nt3OfVlMTtJyz0-l.webp",
-   "via": "og:image"
-  },
-  "https://dearsum.nl/evenement/de-22e-silvesterloop-komt-eraan": {
-   "checkedAt": "2026-11-05",
-   "hints": {
-    "soort": "sport",
-    "woord": "loop"
-   },
-   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/gauw/library/variants/98HtdI3xkOUe589eMhnXfYrsvNMs2UQLWl2sumMw-l.webp",
    "via": "og:image"
   },
   "https://dearsum.nl/evenement/de-22e-silvesterloop-komt-eraan-2027-12-31": {
@@ -39777,6 +39767,15 @@
    "image": "https://dorpshuisdewijk.nl/wp-content/uploads/2026/07/dhvjr.jpg",
    "via": "schema.org"
   },
+  "https://dorpshuisdewijk.nl/event/wieker-kennis-quiz/": {
+   "checkedAt": "2026-12-31",
+   "hints": {
+    "soort": "feest",
+    "woord": "quiz"
+   },
+   "image": "https://dorpshuisdewijk.nl/wp-content/uploads/2026/12/wieker-kenniskwis-fwbr-2027.jpg",
+   "via": "schema.org"
+  },
   "https://dorpshuisechtenerbrug.nl/?tribe_events=algemene-ledenvergadering-plaatselijk-belang-de-trije-doarpen": {
    "checkedAt": "2026-12-11",
    "image": null,
@@ -40010,11 +40009,6 @@
    "checkedAt": "2026-12-22",
    "image": null,
    "via": null
-  },
-  "https://dorpshuislutten.nl/index.php/agenda/1-buurtkamer/2026-12-31-14-00.html": {
-   "checkedAt": "2026-11-04",
-   "image": "https://dorpshuislutten.nl/images/Afbeeldingen%20Agenda/Buurtkamer-dorpshuis-lutten.jpg",
-   "via": "og:image"
   },
   "https://dorpshuislutten.nl/index.php/agenda/57-55-actief-lutten-burgemeester-offinga.html": {
    "checkedAt": "2026-11-08",
@@ -47848,12 +47842,6 @@
    "type": "ScreeningEvent",
    "via": "schema.org"
   },
-  "https://forum.nl/nl/agenda/film/the-lord-of-the-rings-the-fellowship-of-the-ring-extended-edition?date=31-12-2026": {
-   "checkedAt": "2026-11-23",
-   "image": "https://static.forum.nl/cache/24832.24832/24832.png",
-   "type": "ScreeningEvent",
-   "via": "schema.org"
-  },
   "https://forum.nl/nl/agenda/film/the-lord-of-the-rings-the-return-of-the-king-extended-edition?date=02-01-2027": {
    "checkedAt": "2026-11-24",
    "image": "https://static.forum.nl/cache/24836.24836/24836.jpg",
@@ -49487,11 +49475,6 @@
    "image": "https://static.forum.nl/cache/storyworld.17364/storyworld-s1920x1080.jpg",
    "via": "og:image"
   },
-  "https://forum.nl/nl/agenda/storyworld?date=31-12-2026": {
-   "checkedAt": "2026-11-04",
-   "image": "https://static.forum.nl/cache/storyworld.17364/storyworld-s1920x1080.jpg",
-   "via": "og:image"
-  },
   "https://forum.nl/nl/agenda/tabletop-testing-night?date=02-04-2027": {
    "checkedAt": "2026-11-12",
    "image": "https://static.forum.nl/cache/tabletop-testing-night.9404/tabletop-testing-night-s1920x1080.jpg",
@@ -50416,8 +50399,8 @@
    "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/gauw/library/variants/Q7Bbqaf3bQg4I3XfNPclhjtFI0MbPEWG4zHAAqYb-l.webp",
    "via": "og:image"
   },
-  "https://gauw.frl/evenement/de-22e-silvesterloop-komt-eraan": {
-   "checkedAt": "2026-11-05",
+  "https://gauw.frl/evenement/de-22e-silvesterloop-komt-eraan-2027-12-31": {
+   "checkedAt": "2026-12-31",
    "hints": {
     "soort": "sport",
     "woord": "loop"
@@ -56974,11 +56957,6 @@
    "image": "https://koekangerveld.com/storage/site-settings/background-images/01KS25Z0SCTF6WT5BYVP431K0M.jpg",
    "via": "og:image"
   },
-  "https://koekangerveld.com/agenda/paaseieren-zoeken": {
-   "checkedAt": "2026-11-12",
-   "image": "https://koekangerveld.com/storage/31/conversions/01M1N6QXW001FR8F2YBSJT73TP-hero.webp",
-   "via": "og:image"
-  },
   "https://koekangerveld.com/agenda/pubquiz": {
    "checkedAt": "2026-12-24",
    "image": "https://koekangerveld.com/storage/site-settings/background-images/01KS25Z0SCTF6WT5BYVP431K0M.jpg",
@@ -57000,6 +56978,11 @@
   },
   "https://koekangerveld.com/clubs-organisaties/dorpshuis-de-veldhoek/agenda-de-veldhoek/reserveren": {
    "checkedAt": "2026-12-27",
+   "image": "https://koekangerveld.com/storage/site-settings/background-images/01KS25Z0SCTF6WT5BYVP431K0M.jpg",
+   "via": "og:image"
+  },
+  "https://koekangerveld.com/koekangerveld-update": {
+   "checkedAt": "2026-12-31",
    "image": "https://koekangerveld.com/storage/site-settings/background-images/01KS25Z0SCTF6WT5BYVP431K0M.jpg",
    "via": "og:image"
   },
@@ -57797,6 +57780,15 @@
    "via": "og:image"
   },
   "https://levendigmusselkanaal.nl/agenda/153587/2027-02-12/bouw-mee-aan-onze-foto-expositie": {
+   "checkedAt": "2026-12-31",
+   "hints": {
+    "soort": "kunst",
+    "woord": "expositie"
+   },
+   "image": "https://mijnbuurtje.imgix.net/2610/5be89920-c87f-11f1-988a-0b8f8153cb26.jpg?h=283&w=425&s=1bea14a83d142ae87bd4796d1bfbb8f3",
+   "via": "og:image"
+  },
+  "https://levendigmusselkanaal.nl/agenda/153587/2027-02-15/bouw-mee-aan-onze-foto-expositie": {
    "checkedAt": "2026-12-31",
    "hints": {
     "soort": "kunst",
@@ -58736,6 +58728,11 @@
   },
   "https://marssum.info/agenda/waarme-huskeamer-19/": {
    "checkedAt": "2026-12-24",
+   "image": null,
+   "via": null
+  },
+  "https://marssum.info/bolekoer-weer-open-vanaf-8-januari/": {
+   "checkedAt": "2026-12-31",
    "image": null,
    "via": null
   },
@@ -63044,6 +63041,271 @@
    "image": null,
    "via": null
   },
+  "https://noardburgum.nl/evenement/bloedprikken": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-01-11": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-01-18": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-01-25": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-02-01": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-02-08": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-02-15": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-02-22": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-03-01": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-03-08": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-03-15": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-03-22": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-03-29": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-04-05": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-04-12": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-04-19": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-04-26": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-05-03": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-05-10": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-05-17": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-05-24": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-05-31": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-06-07": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-06-14": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-06-21": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-06-28": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-07-05": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-07-12": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-07-19": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-07-26": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-08-02": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-08-09": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-08-16": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-08-23": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-08-30": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-09-06": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-09-13": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-09-20": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-09-27": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-10-04": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-10-11": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-10-18": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-10-25": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-11-01": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-11-08": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-11-15": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-11-22": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-11-29": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-12-06": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-12-13": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-12-20": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2027-12-27": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
+  "https://noardburgum.nl/evenement/bloedprikken-2028-01-03": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/library/variants/U3eIxh35FpbrJkCtMIvIwnSTPRCz76dt1F1VTviw-l.webp",
+   "via": "og:image"
+  },
   "https://noardburgum.nl/evenement/kerstnachtdienst": {
    "checkedAt": "2026-12-12",
    "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/noardburgum/branding/Jmkyp0OvVNmSxqhzhlj2hXdDl88cp7TzzBcl872h.webp",
@@ -63787,15 +64049,6 @@
     "woord": "biljart"
    },
    "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/gauw/library/variants/cz0gizjNZin5frTzqU8GWzHC56Nt3OfVlMTtJyz0-l.webp",
-   "via": "og:image"
-  },
-  "https://offingawier.nl/evenement/de-22e-silvesterloop-komt-eraan": {
-   "checkedAt": "2026-11-05",
-   "hints": {
-    "soort": "sport",
-    "woord": "loop"
-   },
-   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/gauw/library/variants/98HtdI3xkOUe589eMhnXfYrsvNMs2UQLWl2sumMw-l.webp",
    "via": "og:image"
   },
   "https://offingawier.nl/evenement/de-22e-silvesterloop-komt-eraan-2027-12-31": {
@@ -66019,6 +66272,11 @@
    "image": "https://ontdekwec.nl/wp-content/uploads/2026/03/voorleesverhaal-detective-Billy.jpeg",
    "via": "og:image"
   },
+  "https://ontdekwec.nl/agenda/voorleesverhaal-kerstverhaal-van-pup-lotus/": {
+   "checkedAt": "2026-12-31",
+   "image": "https://ontdekwec.nl/wp-content/uploads/2026/03/voorleesverhaal-detective-Billy.jpeg",
+   "via": "og:image"
+  },
   "https://ontdekwec.nl/agenda/workshop-jutvondsten-lichtje-versieren-2/": {
    "checkedAt": "2026-12-16",
    "hints": {
@@ -66444,6 +66702,11 @@
    "image": "https://overentinghe.nl/wp-content/uploads/2024/06/Fietsvierdaagse-1-1.jpg",
    "via": "schema.org"
   },
+  "https://overentinghe.nl/evenementen/fikmhuis-dwingeloo-laatbloeier/": {
+   "checkedAt": "2026-12-31",
+   "image": null,
+   "via": null
+  },
   "https://overentinghe.nl/evenementen/filmhuis-dwingeloo-500-miles/": {
    "checkedAt": "2026-12-18",
    "hints": {
@@ -66479,6 +66742,11 @@
    },
    "image": "https://overentinghe.nl/wp-content/uploads/2026/12/The-Rivels-of-Amziah-King-xx.jpg",
    "via": "schema.org"
+  },
+  "https://overentinghe.nl/evenementen/filmhuis-dwingeloo-wicker/": {
+   "checkedAt": "2026-12-31",
+   "image": null,
+   "via": null
   },
   "https://overentinghe.nl/evenementen/jeugdsoos-nieuwjaars-party/": {
    "checkedAt": "2026-12-25",
@@ -77974,11 +78242,6 @@
    "image": "https://ticketing.groningsebibliotheken.nl/index.php?cmd=file&action=open&file=5824",
    "via": "og:image"
   },
-  "https://ticketing.groningsebibliotheken.nl/inschrijven/775013/Expositie-schildersgroep-De-Foxies.html": {
-   "checkedAt": "2026-11-30",
-   "image": "https://ticketing.groningsebibliotheken.nl/index.php?cmd=file&action=open&file=8780",
-   "via": "og:image"
-  },
   "https://ticketing.groningsebibliotheken.nl/inschrijven/775018/Tekenclub.html": {
    "checkedAt": "2026-11-24",
    "image": "https://ticketing.groningsebibliotheken.nl/index.php?cmd=file&action=open&file=3180",
@@ -78223,6 +78486,11 @@
   },
   "https://ticketing.groningsebibliotheken.nl/inschrijven/775907/Mantelzorg-&-Ontmoeting.html": {
    "checkedAt": "2026-12-03",
+   "image": "https://ticketing.groningsebibliotheken.nl/index.php?cmd=file&action=open&file=7112",
+   "via": "og:image"
+  },
+  "https://ticketing.groningsebibliotheken.nl/inschrijven/775908/Mantelzorg-&-Ontmoeting.html": {
+   "checkedAt": "2026-12-31",
    "image": "https://ticketing.groningsebibliotheken.nl/index.php?cmd=file&action=open&file=7112",
    "via": "og:image"
   },
@@ -78983,6 +79251,11 @@
    "image": null,
    "tijdelijk": true
   },
+  "https://ticketing.groningsebibliotheken.nl/inschrijven/778983/Taalcafé.html": {
+   "checkedAt": "2026-12-31",
+   "image": null,
+   "tijdelijk": true
+  },
   "https://ticketing.groningsebibliotheken.nl/inschrijven/779024/Vertelcafé.html": {
    "checkedAt": "2026-12-29",
    "image": null,
@@ -79031,6 +79304,15 @@
   },
   "https://ticketing.groningsebibliotheken.nl/inschrijven/779203/Voorleesuurtje.html": {
    "checkedAt": "2026-12-22",
+   "hints": {
+    "soort": "lezing",
+    "woord": "voorlees"
+   },
+   "image": "https://ticketing.groningsebibliotheken.nl/index.php?cmd=file&action=open&file=8178",
+   "via": "og:image"
+  },
+  "https://ticketing.groningsebibliotheken.nl/inschrijven/779204/Voorleesuurtje.html": {
+   "checkedAt": "2026-12-31",
    "hints": {
     "soort": "lezing",
     "woord": "voorlees"
@@ -79100,6 +79382,11 @@
    },
    "image": "https://ticketing.groningsebibliotheken.nl/index.php?cmd=file&action=open&file=8641",
    "via": "og:image"
+  },
+  "https://ticketing.groningsebibliotheken.nl/inschrijven/779245/Grunneger-Laidjescafé.html": {
+   "checkedAt": "2026-12-31",
+   "image": null,
+   "tijdelijk": true
   },
   "https://ticketing.groningsebibliotheken.nl/inschrijven/779298/Damtraining.html": {
    "checkedAt": "2026-12-22",
@@ -79266,6 +79553,48 @@
     "woord": "bewegen"
    },
    "image": "https://ticketing.groningsebibliotheken.nl/index.php?cmd=file&action=open&file=8796",
+   "via": "og:image"
+  },
+  "https://ticketing.groningsebibliotheken.nl/inschrijven/779570/Voorlezen-en-knutsel-een-vrolijke-kip.html": {
+   "checkedAt": "2026-12-31",
+   "image": "https://ticketing.groningsebibliotheken.nl/index.php?cmd=file&action=open&file=8797",
+   "via": "og:image"
+  },
+  "https://ticketing.groningsebibliotheken.nl/inschrijven/779571/Voorlezen-door-de-burgemeester.html": {
+   "checkedAt": "2026-12-31",
+   "hints": {
+    "soort": "lezing",
+    "woord": "voorlez"
+   },
+   "image": "https://ticketing.groningsebibliotheken.nl/index.php?cmd=file&action=open&file=8940",
+   "via": "og:image"
+  },
+  "https://ticketing.groningsebibliotheken.nl/inschrijven/779572/Peuterswing.html": {
+   "checkedAt": "2026-12-31",
+   "hints": {
+    "soort": "sport",
+    "woord": "bewegen"
+   },
+   "image": "https://ticketing.groningsebibliotheken.nl/index.php?cmd=file&action=open&file=8796",
+   "via": "og:image"
+  },
+  "https://ticketing.groningsebibliotheken.nl/inschrijven/779573/Peuterswing.html": {
+   "checkedAt": "2026-12-31",
+   "hints": {
+    "soort": "sport",
+    "woord": "bewegen"
+   },
+   "image": "https://ticketing.groningsebibliotheken.nl/index.php?cmd=file&action=open&file=8796",
+   "via": "og:image"
+  },
+  "https://ticketing.groningsebibliotheken.nl/inschrijven/779574/Mizzemos.html": {
+   "checkedAt": "2026-12-31",
+   "image": "https://ticketing.groningsebibliotheken.nl/index.php?cmd=file&action=open&file=8795",
+   "via": "og:image"
+  },
+  "https://ticketing.groningsebibliotheken.nl/inschrijven/779575/Poppentheater-Inkipinki.html": {
+   "checkedAt": "2026-12-31",
+   "image": "https://ticketing.groningsebibliotheken.nl/index.php?cmd=file&action=open&file=8794",
    "via": "og:image"
   },
   "https://ticketshop.barontheater.nl/programma/adri-de-boer-zingt-stef-bos-714": {
@@ -83589,6 +83918,11 @@
    "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/winsum/library/variants/yvzaNv4yBXC5yPpKPik5LcTCbfToXPbTOwjpa2Tr-s.webp",
    "via": "og:image"
   },
+  "https://winsum.frl/evenement/nieuwjaarsreceptie-de-helling": {
+   "checkedAt": "2026-12-31",
+   "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/winsum/library/variants/yvzaNv4yBXC5yPpKPik5LcTCbfToXPbTOwjpa2Tr-s.webp",
+   "via": "og:image"
+  },
   "https://winsum.frl/evenement/nijjiersresepsje-2027": {
    "checkedAt": "2026-12-14",
    "image": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/winsum/branding/1ECFqxqRiwG9oOxiDEYqrsDlSYOlIlSIIQfTUMG5.jpeg",
@@ -84321,6 +84655,11 @@
     "soort": "lezing",
     "woord": "workshop"
    },
+   "image": "https://wommels.nl/wp-content/uploads/2025/09/DJI_20250619180657_0098_D.jpg",
+   "via": "og:image"
+  },
+  "https://wommels.nl/activiteit/laatste-dag-van-2026-20261231-1542/": {
+   "checkedAt": "2026-12-31",
    "image": "https://wommels.nl/wp-content/uploads/2025/09/DJI_20250619180657_0098_D.jpg",
    "via": "og:image"
   },
@@ -85266,6 +85605,15 @@
   },
   "https://workum.nl/agenda/nieuwjaarsconcert/": {
    "checkedAt": "2026-12-12",
+   "image": null,
+   "via": null
+  },
+  "https://workum.nl/agenda/nieuwjaarsduik/": {
+   "checkedAt": "2026-12-31",
+   "hints": {
+    "soort": "feest",
+    "woord": "nieuwjaarsduik"
+   },
    "image": null,
    "via": null
   },
@@ -87862,6 +88210,16 @@
   },
   "https://www.bierum.net/activiteit/55middag/": {
    "checkedAt": "2026-12-16",
+   "image": null,
+   "via": null
+  },
+  "https://www.bierum.net/activiteit/bierummerschuurfeest-2027-vrijdag/": {
+   "checkedAt": "2026-12-31",
+   "image": null,
+   "via": null
+  },
+  "https://www.bierum.net/activiteit/bierummerschuurfeest-2027-zaterdag/": {
+   "checkedAt": "2026-12-31",
    "image": null,
    "via": null
   },
@@ -90675,6 +91033,15 @@
    "hints": {
     "soort": "sport",
     "woord": "tennis"
+   },
+   "image": null,
+   "via": null
+  },
+  "https://www.dorpsbelangenroderwolde.nl/events/oudejaarsborrel/": {
+   "checkedAt": "2026-12-31",
+   "hints": {
+    "soort": "eten",
+    "woord": "borrel"
    },
    "image": null,
    "via": null
@@ -98201,6 +98568,34 @@
    "image": null,
    "via": null
   },
+  "https://www.opendeonline.nl/agenda/50-plus-club": {
+   "checkedAt": "2026-12-31",
+   "hints": {
+    "soort": "lezing",
+    "woord": "verhalen"
+   },
+   "image": null,
+   "via": null
+  },
+  "https://www.opendeonline.nl/agenda/50-plus-club-17-2-27": {
+   "checkedAt": "2026-12-31",
+   "image": null,
+   "via": null
+  },
+  "https://www.opendeonline.nl/agenda/50-plus-club-17-3-27": {
+   "checkedAt": "2026-12-31",
+   "image": "https://www.opendeonline.nl/assets/cache_image/uploads/agenda/ramadan-vakantieviering-traditionele-arabische-familie-oude-en-jonge-personages-eten-ifthar-zittend-aan-tafel-met-maaltijden_87771-21385_1200x630_a33.png",
+   "via": "og:image"
+  },
+  "https://www.opendeonline.nl/agenda/50-plus-club-20-1-27": {
+   "checkedAt": "2026-12-31",
+   "hints": {
+    "soort": "sport",
+    "woord": "sjoel"
+   },
+   "image": null,
+   "via": null
+  },
   "https://www.opendeonline.nl/agenda/50-plus-club-231226": {
    "checkedAt": "2026-12-14",
    "hints": {
@@ -98209,6 +98604,29 @@
    },
    "image": null,
    "via": null
+  },
+  "https://www.opendeonline.nl/agenda/50-plus-club-3-3-27": {
+   "checkedAt": "2026-12-31",
+   "hints": {
+    "soort": "feest",
+    "woord": "quiz"
+   },
+   "image": "https://www.opendeonline.nl/assets/cache_image/uploads/agenda/vraagteken-6906191_1200x630_a33.png",
+   "via": "og:image"
+  },
+  "https://www.opendeonline.nl/agenda/50-plus-club-6-1-27": {
+   "checkedAt": "2026-12-31",
+   "hints": {
+    "soort": "feest",
+    "woord": "nieuwjaarsvisite"
+   },
+   "image": "https://www.opendeonline.nl/assets/cache_image/uploads/agenda/2027_1200x630_a33.png",
+   "via": "og:image"
+  },
+  "https://www.opendeonline.nl/agenda/algemene-ledenvergadering-ijsvereniging-kaatspoel": {
+   "checkedAt": "2026-12-31",
+   "image": "https://www.opendeonline.nl/assets/cache_image/uploads/agenda/ijsbaan_1200x630_a33.png",
+   "via": "og:image"
   },
   "https://www.opendeonline.nl/agenda/diny-wassenaar-toernooi-26": {
    "checkedAt": "2026-12-11",
@@ -98226,6 +98644,24 @@
     "woord": "toernooi"
    },
    "image": "https://www.opendeonline.nl/assets/cache_image/uploads/agenda/Diny Wassenaar_1200x630_a33.png",
+   "via": "og:image"
+  },
+  "https://www.opendeonline.nl/agenda/dorpsbakkie": {
+   "checkedAt": "2026-12-31",
+   "hints": {
+    "soort": "eten",
+    "woord": "bakkie"
+   },
+   "image": "https://www.opendeonline.nl/assets/cache_image/uploads/agenda/dorspbakkie_1200x630_a33.png",
+   "via": "og:image"
+  },
+  "https://www.opendeonline.nl/agenda/dorpsbakkie-mrt": {
+   "checkedAt": "2026-12-31",
+   "hints": {
+    "soort": "eten",
+    "woord": "bakkie"
+   },
+   "image": "https://www.opendeonline.nl/assets/cache_image/uploads/agenda/dorspbakkie_1200x630_a33.png",
    "via": "og:image"
   },
   "https://www.opendeonline.nl/agenda/dorpsbrunch": {
@@ -98246,6 +98682,15 @@
    "image": "https://www.opendeonline.nl/assets/cache_image/uploads/agenda/Flyer disco 18 dec_1200x630_a33.png",
    "via": "og:image"
   },
+  "https://www.opendeonline.nl/agenda/kookclub-and-eetcafe-vestienie": {
+   "checkedAt": "2026-12-31",
+   "hints": {
+    "soort": "eten",
+    "woord": "eetcaf"
+   },
+   "image": "https://www.opendeonline.nl/assets/cache_image/uploads/agenda/opende-project-droomwonen-eten-met-gehandicapten-bordermaker_1200x630_a33.png",
+   "via": "og:image"
+  },
   "https://www.opendeonline.nl/agenda/kookclub-and-eetcafe-vestienie-dec26": {
    "checkedAt": "2026-12-13",
    "hints": {
@@ -98254,6 +98699,47 @@
    },
    "image": null,
    "via": null
+  },
+  "https://www.opendeonline.nl/agenda/kookclub-and-eetcafe-vestienie-feb-27": {
+   "checkedAt": "2026-12-31",
+   "hints": {
+    "soort": "eten",
+    "woord": "eetcaf"
+   },
+   "image": "https://www.opendeonline.nl/assets/cache_image/uploads/agenda/opende-project-droomwonen-eten-met-gehandicapten-bordermaker_1200x630_a33.png",
+   "via": "og:image"
+  },
+  "https://www.opendeonline.nl/agenda/kookclub-and-eetcafe-vestienie-jun27": {
+   "checkedAt": "2026-12-31",
+   "hints": {
+    "soort": "eten",
+    "woord": "eetcaf"
+   },
+   "image": "https://www.opendeonline.nl/assets/cache_image/uploads/agenda/opende-project-droomwonen-eten-met-gehandicapten-bordermaker_1200x630_a33.png",
+   "via": "og:image"
+  },
+  "https://www.opendeonline.nl/agenda/kookclub-and-eetcafe-vestienie-mei27": {
+   "checkedAt": "2026-12-31",
+   "hints": {
+    "soort": "eten",
+    "woord": "eetcaf"
+   },
+   "image": "https://www.opendeonline.nl/assets/cache_image/uploads/agenda/opende-project-droomwonen-eten-met-gehandicapten-bordermaker_1200x630_a33.png",
+   "via": "og:image"
+  },
+  "https://www.opendeonline.nl/agenda/kookclub-and-eetcafe-vestienie-mrt-27": {
+   "checkedAt": "2026-12-31",
+   "hints": {
+    "soort": "eten",
+    "woord": "eetcaf"
+   },
+   "image": "https://www.opendeonline.nl/assets/cache_image/uploads/agenda/opende-project-droomwonen-eten-met-gehandicapten-bordermaker_1200x630_a33.png",
+   "via": "og:image"
+  },
+  "https://www.opendeonline.nl/agenda/open-ochtend-het-hooge-heem-te-grootegast": {
+   "checkedAt": "2026-12-31",
+   "image": "https://www.opendeonline.nl/assets/cache_image/uploads/agenda/het hooge heem_1200x630_a33.png",
+   "via": "og:image"
   },
   "https://www.opendeonline.nl/agenda/sportmiddag-springen-klimmen-en-spelen": {
    "checkedAt": "2026-12-11",
@@ -108503,6 +108989,11 @@
     "soort": "sport",
     "woord": "loop"
    },
+   "image": null,
+   "via": null
+  },
+  "https://www.tuingoedfoltz.nl/artikel/we-wensen-je-/": {
+   "checkedAt": "2026-12-31",
    "image": null,
    "via": null
   },
