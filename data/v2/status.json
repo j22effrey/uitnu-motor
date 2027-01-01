@@ -1,20 +1,19 @@
 {
  "version": 2,
- "refreshedAt": "2027-01-01T08:04:05+00:00",
+ "refreshedAt": "2027-01-01T17:30:54+00:00",
  "today": "2027-01-01",
- "total": 4757,
+ "total": 4760,
  "bewaardVanVorigeKeer": {
-  "hethogeland.nl": 16,
-  "sensedokkum.nl": 10
+  "hethogeland.nl": 16
  },
  "nogAanwezigAnderAdres": {},
  "nietBewaardDoorRegel": {},
- "inputRecords": 12188,
- "outsideArea": 66,
- "geenUitje": 4738,
+ "inputRecords": 12256,
+ "outsideArea": 55,
+ "geenUitje": 4856,
  "vasteActiviteit": 1337,
  "vertaling": 1,
- "teVerVooruit": 424,
+ "teVerVooruit": 382,
  "uitgeslotenBron": 9,
  "onleesbaar": [],
  "area": {
@@ -32,25 +31,25 @@
   "radiusKm": 110
  },
  "byKind": {
-  "muziek": 1179,
-  "theater": 977,
-  "film": 528,
-  "lezing": 326,
-  "overig": 299,
+  "muziek": 1184,
+  "theater": 972,
+  "film": 518,
+  "lezing": 329,
+  "overig": 301,
   "kunst": 271,
-  "sport": 265,
+  "sport": 266,
   "natuur": 258,
-  "feest": 238,
+  "feest": 243,
   "kinderen": 214,
-  "markt": 132,
+  "markt": 133,
   "eten": 49,
-  "festival": 21
+  "festival": 22
  },
  "byCity": {
-  "Groningen": 1152,
+  "Groningen": 1147,
   "Leeuwarden": 470,
-  "Assen": 226,
-  "Sneek": 161,
+  "Assen": 225,
+  "Sneek": 162,
   "Emmen": 159,
   "Schiermonnikoog": 121,
   "Hoogezand": 101,
@@ -61,19 +60,19 @@
   "Franeker": 78,
   "Roden": 68,
   "Meppel": 68,
-  "Dokkum": 48,
+  "Dokkum": 47,
   "Delfzijl": 44,
-  "Drachten": 40,
+  "Drachten": 39,
   "Coevorden": 38,
   "Heerenveen": 34,
   "Dwingeloo": 34,
   "Winsum": 32,
   "Emden": 31,
   "Wolvega": 30,
+  "Scharnegoutum": 27,
   "Holwert": 25,
-  "Scharnegoutum": 24,
-  "Wommels": 24,
-  "Wier": 23,
+  "Wommels": 25,
+  "Wier": 24,
   "Nes": 22,
   "Noordwolde": 21,
   "Midwolda": 21,
@@ -129,6 +128,7 @@
   "Marrum": 8,
   "Witteveen": 8,
   "Oranjewoud": 7,
+  "Krummhörn": 7,
   "Oostwold": 7,
   "Klazienaveen": 7,
   "Zuidlaren": 7,
@@ -141,7 +141,6 @@
   "Westeremden": 7,
   "Bontebok": 7,
   "Sleen": 6,
-  "Krummhörn": 6,
   "Earnewald": 6,
   "Grootegast": 6,
   "Rolde": 6,
@@ -199,6 +198,7 @@
   "Eext": 4,
   "Westerlee": 4,
   "Veelerveen": 4,
+  "Jelsum": 4,
   "Lauwerzijl": 4,
   "Aldwâld": 4,
   "Sloten": 4,
@@ -280,7 +280,6 @@
   "Oosteinde": 1,
   "Adorp": 1,
   "Woltersum": 1,
-  "Schettens": 1,
   "Akkrum": 1,
   "Oosternijkerk": 1,
   "Midwolde": 1,
@@ -311,6 +310,7 @@
   "Garyp": 1,
   "IJsbrechtum": 1,
   "Terwispel": 1,
+  "Schettens": 1,
   "de Wijk": 1,
   "Oosternieland": 1,
   "Wedde": 1,
@@ -364,12 +364,12 @@
   "Boulder": 1
  },
  "bySourceHost": {
-  "spotgroningen.nl": 411,
-  "forum.nl": 299,
+  "spotgroningen.nl": 412,
+  "forum.nl": 292,
   "harmonie.nl": 222,
-  "ontdekpoort.nl": 146,
+  "ontdekpoort.nl": 147,
   "atlastheater.nl": 135,
-  "denieuwekolk.nl": 122,
+  "denieuwekolk.nl": 118,
   "dewittehaas.nl": 110,
   "martiniplaza.nl": 108,
   "kielzog.nl": 101,
@@ -386,8 +386,8 @@
   "simplon.nl": 56,
   "assen.nu": 50,
   "schouwburgogterop.nl": 48,
+  "societeitdeharmonie.nl": 45,
   "ameland.nl": 45,
-  "societeitdeharmonie.nl": 44,
   "demolenberg.nl": 44,
   "theaterroden.nl": 43,
   "iduna.nl": 39,
@@ -398,14 +398,14 @@
   "bind.op-shop.nl": 31,
   "itfryskegea.nl": 29,
   "filmkerkwolvega.nl": 28,
+  "scharnegoutum.nl": 27,
   "ontdekdebieb.op-shop.nl": 24,
   "holwert.frl": 24,
-  "scharnegoutum.nl": 24,
   "wier.frl": 24,
   "elfstedenhal.frl": 23,
   "dbieb.op-shop.nl": 22,
+  "wommels.nl": 21,
   "uithuizermeeden.nl": 20,
-  "wommels.nl": 20,
   "museumindruk.nl": 20,
   "schierstins.nl": 20,
   "rottevalle.com": 19,
@@ -430,6 +430,8 @@
   "staatsbosbeheer.nl": 12,
   "kunstencentrumk38.nl": 12,
   "a-theater.nl": 12,
+  "ioannistheatertsjerkewier.nl": 12,
+  "debontewever.nl": 12,
   "opmaarhuizen.nl": 12,
   "cafedelijst.nl": 12,
   "doopsgezindengroningen.nl": 12,
@@ -442,13 +444,10 @@
   "theaterkerknes.nl": 11,
   "podiumgorter.nl": 11,
   "hartvandiever.nl": 11,
-  "ioannistheatertsjerkewier.nl": 11,
   "reduzum.com": 11,
   "levendigmusselkanaal.nl": 10,
   "workum.nl": 10,
-  "sensedokkum.nl": 10,
   "heeg.frl": 10,
-  "debontewever.nl": 10,
   "ticketshop.barontheater.nl": 10,
   "dorpsbelangschiermonnikoog.nl": 10,
   "dorpsbelangentenboer.com": 10,
@@ -457,6 +456,7 @@
   "fcemmen.nl": 9,
   "podiumverwondering.nl": 9,
   "groatekerk.nl": 9,
+  "sensedokkum.nl": 9,
   "hortusharen.nl": 9,
   "2gemeenten.nl": 9,
   "buurthuus-noordwolde.nl": 9,
@@ -473,9 +473,11 @@
   "scheepsjoagers.nl": 8,
   "sc-heerenveen.nl": 8,
   "engelstede.nl": 8,
+  "debontewever.avayo.nl": 8,
   "margarethakerknorg.nl": 8,
   "witteveenseboys.nl": 8,
   "ifks.frl": 8,
+  "greetsiel.de": 7,
   "wjukken.nl": 7,
   "hildegardparochie.nl": 7,
   "bantega.net": 7,
@@ -483,7 +485,6 @@
   "museumhindeloopen.nl": 7,
   "bitgum.nl": 7,
   "marrumonline.nl": 7,
-  "debontewever.avayo.nl": 7,
   "skkw.nl": 7,
   "bontebok.frl": 7,
   "vlechttheater.nl": 7,
@@ -492,7 +493,6 @@
   "simmerdeis.nl": 7,
   "kloosterterapel.nl": 6,
   "museumbelvedere.nl": 6,
-  "greetsiel.de": 6,
   "natuurmuseumfryslan.nl": 6,
   "flal.nl": 6,
   "easterein.nl": 6,
@@ -569,6 +569,7 @@
   "dorpsbelangenmidwolda.nl": 4,
   "veelerveen.eu": 4,
   "princessehof.nl": 4,
+  "dekemastate.nl": 4,
   "stichtingnobilis.nl": 4,
   "leens.info": 4,
   "groningermuseum.nl": 3,
@@ -664,7 +665,6 @@
   "adorp.com": 1,
   "woltersum.net": 1,
   "stichtingjazzingroningen.nl": 1,
-  "schettens-longerhouw.nl": 1,
   "onderdendam.com": 1,
   "sagittariusemmen.nl": 1,
   "beetsterzwaag.frl": 1,
@@ -673,7 +673,6 @@
   "midwolde.info": 1,
   "kvmidfryslan.nl": 1,
   "vijfpoort.nl": 1,
-  "arkedrachten.nl": 1,
   "ngkassenwest.nl": 1,
   "wijster.info": 1,
   "ontdekwec.nl": 1,
@@ -724,6 +723,7 @@
   "ysbrechtum.com": 1,
   "terwispel.info": 1,
   "welzijninnoordenveld.nl": 1,
+  "schettens-longerhouw.nl": 1,
   "dorpshuisdewijk.nl": 1,
   "gevangenismuseum.nl": 1,
   "oosternieland.nl": 1,
@@ -787,20 +787,20 @@
   "dorpsbelangenscheemda.nl": 1
  },
  "photos": {
-  "organisator": 2831,
-  "wikimedia": 1799,
+  "organisator": 2833,
+  "wikimedia": 1810,
   "zonder": 101
  },
- "twijfel": 535,
+ "twijfel": 540,
  "groot": {
-  "aantal": 69,
+  "aantal": 70,
   "redenen": {
    "publiekstrekker": 36,
    "Showcasefestival met honderden artiesten op tientallen podia in de binnenstad van Groningen.": 11,
    "wedstrijd in Euroborg": 8,
    "wedstrijd in Abe Lenstra Stadion": 8,
    "Supervlooi in het WTC Expo (Leeuwarden)": 4,
-   "festival": 1,
+   "festival": 2,
    "groot evenement over de grens (grensregister)": 1
   }
  },
@@ -827,9 +827,9 @@
   "groot": "Groot evenement"
  },
  "changes": {
-  "new": 40,
-  "changed": 27,
-  "removed": 27
+  "new": 29,
+  "changed": 12,
+  "removed": 26
  },
  "gate": {
   "passed": true,
@@ -837,7 +837,7 @@
    {
     "name": "aantal_tegenover_vorige_run",
     "passed": true,
-    "detail": "4757 nu, 4747 vorige keer (minimaal 85%)"
+    "detail": "4760 nu, 4757 vorige keer (minimaal 85%)"
    },
    {
     "name": "geen_bron_ineens_leeg",
@@ -847,7 +847,7 @@
    {
     "name": "overig_maximaal_10_procent",
     "passed": true,
-    "detail": "299 van 4757 (6%)"
+    "detail": "301 van 4760 (6%)"
    },
    {
     "name": "velden_compleet",
@@ -858,8 +858,8 @@
  },
  "dekking": {
   "gecontroleerd": 461,
-  "goed": 97,
-  "ontbreektTotaal": 356,
+  "goed": 98,
+  "ontbreektTotaal": 355,
   "ontbreekt": [
    {
     "naam": "Duinen Zathe",
@@ -2379,15 +2379,6 @@
     "waarom": "de test vond geen leesbare agenda: uitzoeken waar het programma staat"
    },
    {
-    "naam": "Dekemastate",
-    "plaats": "Jelsum",
-    "website": "https://www.dekemastate.nl/",
-    "gevonden": 0,
-    "verwacht": 1,
-    "periode": "volgende editie",
-    "type": "museum"
-   },
-   {
     "naam": "Puzzelmuseum",
     "plaats": "Joure",
     "website": "https://www.puzzelmuseum.nl/Home.html",
@@ -2830,6 +2821,16 @@
     "periode": "volgende editie",
     "type": "pretpark",
     "waarom": "de test vond geen leesbare agenda: uitzoeken waar het programma staat"
+   },
+   {
+    "naam": "Bij Jacques | De Drie Pilaren",
+    "plaats": "Oudeschoot",
+    "website": "https://www.dedriepilaren.com/",
+    "gevonden": 0,
+    "verwacht": 1,
+    "periode": "90 dagen",
+    "type": "evenementenlocatie",
+    "waarom": "de test vond geen leesbare agenda: uitzoeken waar het programma staat"
    }
   ],
   "teWeinig": [
@@ -2916,7 +2917,7 @@
     "teWeinig": 0
    },
    "museum": {
-    "ontbreekt": 159,
+    "ontbreekt": 158,
     "teWeinig": 0
    },
    "club": {
