@@ -7411,7 +7411,7 @@
     "type": "organisator",
     "url": "https://ontdekwec.nl/de/agenda/",
     "host": "ontdekwec.nl",
-    "seenAt": "2027-01-01"
+    "seenAt": "2027-01-02"
    }
   ],
   "kind": "kunst",
@@ -22445,9 +22445,8 @@
   "venue": {
    "name": "Museum en Werkplaats Houtstad IJlst",
    "city": "IJlst",
-   "lat": 53.0097,
-   "lon": 5.6264,
-   "pin": "plaats"
+   "lat": 53.00874943,
+   "lon": 5.6274603
   },
   "price": "Zie organisator",
   "url": "https://www.houtstad-ijlst.nl/event/ambachtelijke-praktische-tips-in-de-werkplaats/2027-01-09/",
@@ -22468,7 +22467,7 @@
    "reason": "trefwoord 'museum' op de pagina van de organisator",
    "confidence": 0.65
   },
-  "hash": "d13e0cd95b3e",
+  "hash": "b3d602a06801",
   "image": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Drielts-2.JPG/1280px-Drielts-2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
@@ -26291,7 +26290,7 @@
   }
  },
  {
-  "id": "evt_f556dfebf55a85_d24c24c3fb0e",
+  "id": "evt_f556dfebf55a85_e40f996e8363",
   "slug": "adri-de-boer-55-jaar-op-het-podium-en-nog-altijd-on-tour-wier-2027-01-10",
   "title": "Adri de Boer, 55 jaar op het podium en nog altijd on tour",
   "occurrences": [
@@ -26305,9 +26304,8 @@
   "venue": {
    "name": "Ioannis Teater Tsjerke Wier",
    "city": "Wier",
-   "lat": 53.2519,
-   "lon": 5.6242,
-   "pin": "plaats"
+   "lat": 53.24787447,
+   "lon": 5.62718198
   },
   "price": "€15",
   "url": "https://www.ioannistheatertsjerkewier.nl/event/adrie-de-boer/",
@@ -26334,7 +26332,7 @@
    "reason": "trefwoord 'feest' op de pagina van de organisator",
    "confidence": 0.65
   },
-  "hash": "7358f96c057d",
+  "hash": "4ebe3844fbd6",
   "image": {
    "url": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/wier/content/variants/xTvM1uuKFSNOFIvEw1ml2q6Oz59TrxbIXSIgggHO-l.webp",
    "type": "organisator",
@@ -27615,9 +27613,8 @@
   "venue": {
    "name": "Museum en Werkplaats Houtstad IJlst",
    "city": "IJlst",
-   "lat": 53.0097,
-   "lon": 5.6264,
-   "pin": "plaats"
+   "lat": 53.00874943,
+   "lon": 5.6274603
   },
   "price": "€5",
   "url": "https://www.houtstad-ijlst.nl/event/houtmeesters-seizoen-2026-2027/2027-01-11/",
@@ -27638,7 +27635,7 @@
    "reason": "website houtstad-ijlst.nl",
    "confidence": 0.6
   },
-  "hash": "763a931ae014",
+  "hash": "cca719ff91ab",
   "image": {
    "url": "https://www.houtstad-ijlst.nl/wp-content/uploads/2026/10/Houtmeesters.jpg",
    "type": "organisator",
@@ -31224,7 +31221,7 @@
     "type": "organisator",
     "url": "https://ferwertonline.nl/evenement/schuif-je-aan-bij-het-dorpsmaal/",
     "host": "ferwertonline.nl",
-    "seenAt": "2027-01-01"
+    "seenAt": "2027-01-02"
    }
   ],
   "kind": "eten",
@@ -34174,6 +34171,53 @@
   }
  },
  {
+  "id": "evt_368a2fee886c58",
+  "slug": "cafe-de-drie-koningen-dj-avond-bolsward-2027-01-16",
+  "title": "Café de Drie Koningen - DJ Avond",
+  "occurrences": [
+   {
+    "date": "2027-01-16",
+    "endDate": null,
+    "startTime": null,
+    "endTime": null
+   }
+  ],
+  "venue": {
+   "name": "Bolsward",
+   "city": "Bolsward",
+   "lat": 53.0618,
+   "lon": 5.5214
+  },
+  "price": "Zie organisator",
+  "url": "https://www.bolsward.nl/agenda/dj-nextbeat-cafe-de-drie-koningen-2/",
+  "status": "bevestigd door de organisator",
+  "sources": [
+   {
+    "type": "organisator",
+    "url": "https://www.bolsward.nl/agenda/dj-nextbeat-cafe-de-drie-koningen-2/",
+    "host": "bolsward.nl",
+    "seenAt": "2027-01-02"
+   }
+  ],
+  "kind": "muziek",
+  "kindLabel": "Muziek",
+  "tags": [],
+  "classification": {
+   "method": "trefwoord",
+   "reason": "trefwoord 'dj'",
+   "confidence": 0.8
+  },
+  "hash": "d41a00345dc8",
+  "image": {
+   "url": "https://www.bolsward.nl/wp-content/uploads/2025/08/visual_driekoningen.jpg",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij Café de Drie Koningen - DJ Avond",
+   "credit": "Foto: Bolsward",
+   "sourceUrl": "https://www.bolsward.nl/agenda/dj-nextbeat-cafe-de-drie-koningen-2/"
+  }
+ },
+ {
   "id": "evt_aff0fcf6150bf7",
   "slug": "dance-stars-assen-assen-2027-01-16",
   "title": "Dance Stars Assen",
@@ -37054,7 +37098,7 @@
     "type": "organisator",
     "url": "https://www.cafedelijst.nl/holybodies.php",
     "host": "cafedelijst.nl",
-    "seenAt": "2027-01-01"
+    "seenAt": "2027-01-02"
    }
   ],
   "kind": "eten",
@@ -42685,9 +42729,8 @@
   "venue": {
    "name": "Museum en Werkplaats Houtstad IJlst",
    "city": "IJlst",
-   "lat": 53.0097,
-   "lon": 5.6264,
-   "pin": "plaats"
+   "lat": 53.00874943,
+   "lon": 5.6274603
   },
   "price": "€2",
   "url": "https://www.houtstad-ijlst.nl/event/kom-fierder-4/",
@@ -42708,7 +42751,7 @@
    "reason": "trefwoord 'verhalen' op de pagina van de organisator",
    "confidence": 0.65
   },
-  "hash": "2aa5912c1e19",
+  "hash": "51372ab509be",
   "image": {
    "url": "https://www.houtstad-ijlst.nl/wp-content/uploads/2026/09/header-mobile.png",
    "type": "organisator",
@@ -43297,7 +43340,7 @@
     "type": "organisator",
     "url": "https://www.cafedelijst.nl/quiznight.php",
     "host": "cafedelijst.nl",
-    "seenAt": "2027-01-01"
+    "seenAt": "2027-01-02"
    }
   ],
   "kind": "feest",
@@ -54235,7 +54278,7 @@
   }
  },
  {
-  "id": "evt_79e1e0d557cbbd_f94f3588157c",
+  "id": "evt_79e1e0d557cbbd_47a6a3cf0004",
   "slug": "tim-in-een-tasje-albert-meijer-wier-2027-01-24",
   "title": "Tim in een tasje – Albert Meijer",
   "occurrences": [
@@ -54249,9 +54292,8 @@
   "venue": {
    "name": "Ioannis Teater Tsjerke Wier",
    "city": "Wier",
-   "lat": 53.2519,
-   "lon": 5.6242,
-   "pin": "plaats"
+   "lat": 53.24787447,
+   "lon": 5.62718198
   },
   "price": "€15",
   "url": "https://www.ioannistheatertsjerkewier.nl/event/tim/",
@@ -54278,7 +54320,7 @@
    "reason": "trefwoord 'verhalen' op de pagina van de organisator",
    "confidence": 0.65
   },
-  "hash": "dc3fe175d9d5",
+  "hash": "cc51cca9655b",
   "image": {
    "url": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/wier/content/variants/JzC7DpSUYiC5LeQ7LNuVckpbaUuc7htbsDVV8fJB-l.webp",
    "type": "organisator",
@@ -58492,7 +58534,7 @@
   }
  },
  {
-  "id": "evt_b430f5299c4c2f",
+  "id": "evt_bdfbdf69229fc6",
   "slug": "opening-poeziepad-in-smeerling-stadskanaal-2027-01-28",
   "title": "Opening Poëziepad in Smeerling",
   "occurrences": [
@@ -60462,7 +60504,7 @@
     "type": "organisator",
     "url": "https://visvliet.com/agenda/",
     "host": "visvliet.com",
-    "seenAt": "2027-01-01"
+    "seenAt": "2027-01-02"
    }
   ],
   "kind": "overig",
@@ -60512,7 +60554,7 @@
     "type": "organisator",
     "url": "https://visvliet.com/agenda/nacht-van-visvliet/",
     "host": "visvliet.com",
-    "seenAt": "2027-01-01"
+    "seenAt": "2027-01-02"
    }
   ],
   "kind": "natuur",
@@ -61715,7 +61757,7 @@
     "type": "organisator",
     "url": "https://www.cafedelijst.nl/jamsessie.php",
     "host": "cafedelijst.nl",
-    "seenAt": "2027-01-01"
+    "seenAt": "2027-01-02"
    }
   ],
   "kind": "muziek",
@@ -65850,7 +65892,7 @@
     "type": "organisator",
     "url": "https://2gemeenten.nl/agenda/jm-teaterwurk-presenteert-hulde/",
     "host": "2gemeenten.nl",
-    "seenAt": "2027-01-01"
+    "seenAt": "2027-01-02"
    }
   ],
   "kind": "theater",
@@ -79696,7 +79738,7 @@
   }
  },
  {
-  "id": "evt_23ba8377717524_5e8a8441f286",
+  "id": "evt_23ba8377717524_a70f983ad64d",
   "slug": "mal-o-maniacs-wier-2027-02-07",
   "title": "MAL-O-MANIACS",
   "occurrences": [
@@ -79710,9 +79752,8 @@
   "venue": {
    "name": "Ioannis Teater Tsjerke Wier",
    "city": "Wier",
-   "lat": 53.2519,
-   "lon": 5.6242,
-   "pin": "plaats"
+   "lat": 53.24787447,
+   "lon": 5.62718198
   },
   "price": "€15",
   "url": "https://www.ioannistheatertsjerkewier.nl/event/mal-o/",
@@ -79739,7 +79780,7 @@
    "reason": "trefwoord 'muzika' op de pagina van de organisator",
    "confidence": 0.65
   },
-  "hash": "74dde4d4e981",
+  "hash": "e88cc7907456",
   "image": {
    "url": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/wier/content/variants/PctnKywzGGVJbAgKYTjKSrJ26luAdJUfTXUh8qBx-s.webp",
    "type": "organisator",
@@ -80019,7 +80060,7 @@
     "type": "organisator",
     "url": "https://cafedelijst.avayo.nl/transactions/new/110431-tee-ice-friends",
     "host": "cafedelijst.avayo.nl",
-    "seenAt": "2027-01-01"
+    "seenAt": "2027-01-02"
    }
   ],
   "kind": "muziek",
@@ -80593,9 +80634,8 @@
   "venue": {
    "name": "Museum en Werkplaats Houtstad IJlst",
    "city": "IJlst",
-   "lat": 53.0097,
-   "lon": 5.6264,
-   "pin": "plaats"
+   "lat": 53.00874943,
+   "lon": 5.6274603
   },
   "price": "€5",
   "url": "https://www.houtstad-ijlst.nl/event/houtmeesters-seizoen-2026-2027/2027-02-08/",
@@ -80616,7 +80656,7 @@
    "reason": "website houtstad-ijlst.nl",
    "confidence": 0.6
   },
-  "hash": "fe9c6d4c9c5d",
+  "hash": "7e60fd0656af",
   "image": {
    "url": "https://www.houtstad-ijlst.nl/wp-content/uploads/2026/10/Houtmeesters.jpg",
    "type": "organisator",
@@ -83637,7 +83677,7 @@
     "type": "organisator",
     "url": "https://2gemeenten.nl/agenda/pubquiz-3/",
     "host": "2gemeenten.nl",
-    "seenAt": "2027-01-01"
+    "seenAt": "2027-01-02"
    }
   ],
   "kind": "feest",
@@ -85664,7 +85704,7 @@
     "type": "organisator",
     "url": "https://2gemeenten.nl/agenda/fries-carnaval-met-danny-pannadero-orange-river-dj-fireking/",
     "host": "2gemeenten.nl",
-    "seenAt": "2027-01-01"
+    "seenAt": "2027-01-02"
    }
   ],
   "kind": "feest",
@@ -85956,7 +85996,7 @@
     "type": "organisator",
     "url": "https://www.groningermuseum.nl/nathalie-du-pasquier-8-rooms",
     "host": "groningermuseum.nl",
-    "seenAt": "2027-01-01"
+    "seenAt": "2027-01-02"
    }
   ],
   "kind": "overig",
@@ -86767,9 +86807,8 @@
   "venue": {
    "name": "Museum en Werkplaats Houtstad IJlst",
    "city": "IJlst",
-   "lat": 53.0097,
-   "lon": 5.6264,
-   "pin": "plaats"
+   "lat": 53.00874943,
+   "lon": 5.6274603
   },
   "price": "Zie organisator",
   "url": "https://www.houtstad-ijlst.nl/event/ambachtelijke-praktische-tips-in-de-werkplaats/2027-02-13/",
@@ -86790,7 +86829,7 @@
    "reason": "trefwoord 'museum' op de pagina van de organisator",
    "confidence": 0.65
   },
-  "hash": "f0b7ac2af519",
+  "hash": "6ad9abe93f39",
   "image": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/20190529_Zicht1_op_IJlst.jpg/1280px-20190529_Zicht1_op_IJlst.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
@@ -91187,7 +91226,7 @@
     "type": "organisator",
     "url": "https://ferwertonline.nl/evenement/lezing-fan-stichting-missing-airman-frylan-fan-it-pleatselik-nut-ferwert-en-hegebeintum/",
     "host": "ferwertonline.nl",
-    "seenAt": "2027-01-01"
+    "seenAt": "2027-01-02"
    }
   ],
   "kind": "lezing",
@@ -91683,7 +91722,7 @@
     "type": "organisator",
     "url": "https://www.jongeharten.nl/programma/deep-democracy-level-1/",
     "host": "jongeharten.nl",
-    "seenAt": "2027-01-01"
+    "seenAt": "2027-01-02"
    }
   ],
   "kind": "overig",
@@ -92062,7 +92101,7 @@
     "type": "organisator",
     "url": "https://www.jongeharten.nl/programma/deep-democracy-level-1/",
     "host": "jongeharten.nl",
-    "seenAt": "2027-01-01"
+    "seenAt": "2027-01-02"
    }
   ],
   "kind": "overig",
@@ -93302,7 +93341,7 @@
     "type": "organisator",
     "url": "https://www.cafedelijst.nl/quiznight.php",
     "host": "cafedelijst.nl",
-    "seenAt": "2027-01-01"
+    "seenAt": "2027-01-02"
    }
   ],
   "kind": "feest",
@@ -96634,7 +96673,7 @@
     "type": "organisator",
     "url": "https://www.cafedelijst.nl/thesouthernbluessociety.php",
     "host": "cafedelijst.nl",
-    "seenAt": "2027-01-01"
+    "seenAt": "2027-01-02"
    }
   ],
   "kind": "muziek",
@@ -100687,7 +100726,7 @@
   }
  },
  {
-  "id": "evt_8894906bb3b88b_4c240d54e1e3",
+  "id": "evt_8894906bb3b88b_b804853d1c9d",
   "slug": "marica-van-der-meer-presentatie-van-haar-reis-rond-de-wereld-wier-2027-02-21",
   "title": "Marica van der Meer – Presentatie van haar reis rond de wereld",
   "occurrences": [
@@ -100701,9 +100740,8 @@
   "venue": {
    "name": "Ioannis Teater Tsjerke Wier",
    "city": "Wier",
-   "lat": 53.2519,
-   "lon": 5.6242,
-   "pin": "plaats"
+   "lat": 53.24787447,
+   "lon": 5.62718198
   },
   "price": "€15",
   "url": "https://www.ioannistheatertsjerkewier.nl/event/marica-van-der-meer-presentatie-van-haar-reis-rond-de-wereld/",
@@ -100730,7 +100768,7 @@
    "reason": "trefwoord 'presentatie'",
    "confidence": 0.8
   },
-  "hash": "5abd24e23ffc",
+  "hash": "d3405b387739",
   "image": {
    "url": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/wier/content/variants/rpUFMZkjzHIC4MahQSiRjccWwuQoZZOmfET6yH9z-l.webp",
    "type": "organisator",
@@ -102843,9 +102881,8 @@
   "venue": {
    "name": "Museum en Werkplaats Houtstad IJlst",
    "city": "IJlst",
-   "lat": 53.0097,
-   "lon": 5.6264,
-   "pin": "plaats"
+   "lat": 53.00874943,
+   "lon": 5.6274603
   },
   "price": "Zie organisator",
   "url": "https://www.houtstad-ijlst.nl/event/voorjaarsvakantie-in-museum-houtstad-ijlst/",
@@ -102868,7 +102905,7 @@
    "reason": "trefwoord 'museum'",
    "confidence": 0.8
   },
-  "hash": "4d325688a72f",
+  "hash": "6e66161bc57c",
   "image": {
    "url": "https://www.houtstad-ijlst.nl/wp-content/uploads/2026/02/algemene-pake-en-beppe.jpg",
    "type": "organisator",
@@ -102893,9 +102930,8 @@
   "venue": {
    "name": "Museum en Werkplaats Houtstad IJlst",
    "city": "IJlst",
-   "lat": 53.0097,
-   "lon": 5.6264,
-   "pin": "plaats"
+   "lat": 53.00874943,
+   "lon": 5.6274603
   },
   "price": "€2",
   "url": "https://www.houtstad-ijlst.nl/event/ooit-gedacht-aan-nooitgedagt/",
@@ -102916,7 +102952,7 @@
    "reason": "trefwoord 'schaats' op de pagina van de organisator",
    "confidence": 0.65
   },
-  "hash": "84710faf1b8d",
+  "hash": "cf10be47a026",
   "image": {
    "url": "https://www.houtstad-ijlst.nl/wp-content/uploads/2026/09/header-mobile.png",
    "type": "organisator",
@@ -104103,12 +104139,12 @@
    "pin": "plaats"
   },
   "price": "EUR 9.00",
-  "url": "https://www.debontewever.nl/nl/events/dutch-open-darts-2027",
+  "url": "https://www.debontewever.nl/en/business/conferences-and-events/dutch-open-darts-2027",
   "status": "bevestigd door de organisator",
   "sources": [
    {
     "type": "organisator",
-    "url": "https://www.debontewever.nl/nl/events/dutch-open-darts-2027",
+    "url": "https://www.debontewever.nl/en/business/conferences-and-events/dutch-open-darts-2027",
     "host": "debontewever.nl",
     "seenAt": "2027-01-02"
    }
@@ -104123,14 +104159,14 @@
    "reason": "trefwoord 'dart'",
    "confidence": 0.8
   },
-  "hash": "ff98ff13abcc",
+  "hash": "6ea3595928d2",
   "image": {
    "url": "https://s3.eu-central-1.amazonaws.com/media.2025.debontewever.nl/media/3307/DOdarts2.jpg",
    "type": "organisator",
    "match": "uitje",
    "alt": "Foto bij Dutch Open Darts 2027",
    "credit": "Foto: De Bonte Wever",
-   "sourceUrl": "https://www.debontewever.nl/nl/events/dutch-open-darts-2027"
+   "sourceUrl": "https://www.debontewever.nl/en/business/conferences-and-events/dutch-open-darts-2027"
   }
  },
  {
@@ -107096,7 +107132,7 @@
     "type": "organisator",
     "url": "https://www.cafedelijst.nl/jamsessie.php",
     "host": "cafedelijst.nl",
-    "seenAt": "2027-01-01"
+    "seenAt": "2027-01-02"
    }
   ],
   "kind": "muziek",
@@ -108016,7 +108052,7 @@
     "type": "organisator",
     "url": "https://www.groningermuseum.nl/stille-poezie-keramiek-uit-de-song-dynastie",
     "host": "groningermuseum.nl",
-    "seenAt": "2027-01-01"
+    "seenAt": "2027-01-02"
    }
   ],
   "kind": "overig",
@@ -110243,9 +110279,9 @@
   }
  },
  {
-  "id": "evt_acf3dddf280f2f",
-  "slug": "dutch-open-darts-2027-25-assen-2027-02-28",
-  "title": "Dutch Open Darts 2027 25",
+  "id": "evt_367b437a9d59ff",
+  "slug": "dutch-open-darts-2027-assen-2027-02-28",
+  "title": "Dutch Open Darts 2027",
   "occurrences": [
    {
     "date": "2027-02-28",
@@ -110279,12 +110315,12 @@
    "reason": "trefwoord 'dart'",
    "confidence": 0.8
   },
-  "hash": "f9957d95883b",
+  "hash": "e9904fa363f1",
   "image": {
    "url": "https://s3.eu-central-1.amazonaws.com/media.2025.debontewever.nl/media/3307/DOdarts2.jpg",
    "type": "organisator",
    "match": "uitje",
-   "alt": "Foto bij Dutch Open Darts 2027 25",
+   "alt": "Foto bij Dutch Open Darts 2027",
    "credit": "Foto: De Bonte Wever",
    "sourceUrl": "https://www.debontewever.nl/nl/events/dutch-open-darts-2027"
   }
@@ -113029,7 +113065,7 @@
     "type": "organisator",
     "url": "https://skans.nl/agenda-voorstelling/weggeefmarkt/2027-03-03/",
     "host": "skans.nl",
-    "seenAt": "2027-01-01"
+    "seenAt": "2027-01-02"
    }
   ],
   "kind": "markt",
@@ -115270,7 +115306,7 @@
     "type": "organisator",
     "url": "https://www.westerlee.nl/agenda/toneeluitvoering-dindua-1/",
     "host": "westerlee.nl",
-    "seenAt": "2027-01-01"
+    "seenAt": "2027-01-02"
    }
   ],
   "kind": "theater",
@@ -115412,7 +115448,7 @@
     "type": "organisator",
     "url": "https://skans.nl/agenda-voorstelling/plate-fan-freed-5/",
     "host": "skans.nl",
-    "seenAt": "2027-01-01"
+    "seenAt": "2027-01-02"
    }
   ],
   "kind": "muziek",
@@ -116131,7 +116167,7 @@
     "type": "organisator",
     "url": "https://skans.nl/agenda-voorstelling/skans-pubquiz-4/",
     "host": "skans.nl",
-    "seenAt": "2027-01-01"
+    "seenAt": "2027-01-02"
    }
   ],
   "kind": "feest",
@@ -116666,7 +116702,7 @@
     "type": "organisator",
     "url": "https://www.cafedelijst.nl/mojoclinton.php",
     "host": "cafedelijst.nl",
-    "seenAt": "2027-01-01"
+    "seenAt": "2027-01-02"
    }
   ],
   "kind": "eten",
@@ -116860,7 +116896,7 @@
     "type": "organisator",
     "url": "https://2gemeenten.nl/agenda/avondvibes-met-jesse-hoefnagels-lies-zhara-dj-jagai/",
     "host": "2gemeenten.nl",
-    "seenAt": "2027-01-01"
+    "seenAt": "2027-01-02"
    }
   ],
   "kind": "muziek",
@@ -117814,6 +117850,53 @@
    "alt": "Foto bij Theatergroep WAARK – De wichter van Champ Clark",
    "credit": "Foto: Theater De Molenberg",
    "sourceUrl": "https://www.demolenberg.nl/voorstellingen/theatergroep-waark/"
+  }
+ },
+ {
+  "id": "evt_47cf9957d6e153",
+  "slug": "toneeluitvoering-dindua-westerlee-2027-03-06",
+  "title": "Toneeluitvoering DINDUA",
+  "occurrences": [
+   {
+    "date": "2027-03-06",
+    "endDate": null,
+    "startTime": null,
+    "endTime": null
+   }
+  ],
+  "venue": {
+   "name": "Westerlee",
+   "city": "Westerlee",
+   "lat": 53.145,
+   "lon": 6.9869
+  },
+  "price": "Zie organisator",
+  "url": "https://www.westerlee.nl/agenda/toneeluitvoering-dindua-3/",
+  "status": "bevestigd door de organisator",
+  "sources": [
+   {
+    "type": "organisator",
+    "url": "https://www.westerlee.nl/agenda/toneeluitvoering-dindua-3/",
+    "host": "westerlee.nl",
+    "seenAt": "2027-01-02"
+   }
+  ],
+  "kind": "theater",
+  "kindLabel": "Theater en comedy",
+  "tags": [],
+  "classification": {
+   "method": "trefwoord",
+   "reason": "trefwoord 'toneel'",
+   "confidence": 0.8
+  },
+  "hash": "d81ac5b5e680",
+  "image": {
+   "url": "https://www.westerlee.nl/dynamic/image/4a0fc117285df275668ec4932de90d56cd8624e032642998e086418009cf635a/width=1200/image.jpg",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij Toneeluitvoering DINDUA",
+   "credit": "Foto: Welkom bij Digitaal Dorpsplein Westerlee, hét digitale platform van Westerlee",
+   "sourceUrl": "https://www.westerlee.nl/agenda/toneeluitvoering-dindua-3/"
   }
  },
  {
@@ -120265,7 +120348,7 @@
     "type": "organisator",
     "url": "https://2gemeenten.nl/agenda/kleinte-matinee-met-sytse-haima/",
     "host": "2gemeenten.nl",
-    "seenAt": "2027-01-01"
+    "seenAt": "2027-01-02"
    }
   ],
   "kind": "overig",
@@ -121363,7 +121446,7 @@
   }
  },
  {
-  "id": "evt_329ad6630222ce_96a6f5214f93",
+  "id": "evt_329ad6630222ce_20d37fd9514f",
   "slug": "inez-timmer-met-carrousel-wier-2027-03-07",
   "title": "Inez Timmer ,met ‘Carrousel’",
   "occurrences": [
@@ -121377,9 +121460,8 @@
   "venue": {
    "name": "Ioannis Teater Tsjerke Wier",
    "city": "Wier",
-   "lat": 53.2519,
-   "lon": 5.6242,
-   "pin": "plaats"
+   "lat": 53.24787447,
+   "lon": 5.62718198
   },
   "price": "€15",
   "url": "https://www.ioannistheatertsjerkewier.nl/event/4660/",
@@ -121406,7 +121488,7 @@
    "reason": "website ioannistheatertsjerkewier.nl",
    "confidence": 0.6
   },
-  "hash": "51a7282edbcf",
+  "hash": "f15adae6efd3",
   "image": {
    "url": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/wier/content/variants/NiErtiBDaUvyYDh9co7sMH4pvbtPAXFEFlKkuSqV-m.webp",
    "type": "organisator",
@@ -121784,7 +121866,7 @@
     "type": "organisator",
     "url": "https://cafedelijst.avayo.nl/transactions/new/110431-tee-ice-friends",
     "host": "cafedelijst.avayo.nl",
-    "seenAt": "2027-01-01"
+    "seenAt": "2027-01-02"
    }
   ],
   "kind": "muziek",
@@ -122256,9 +122338,8 @@
   "venue": {
    "name": "Museum en Werkplaats Houtstad IJlst",
    "city": "IJlst",
-   "lat": 53.0097,
-   "lon": 5.6264,
-   "pin": "plaats"
+   "lat": 53.00874943,
+   "lon": 5.6274603
   },
   "price": "€5",
   "url": "https://www.houtstad-ijlst.nl/event/houtmeesters-seizoen-2026-2027/2027-03-08/",
@@ -122279,7 +122360,7 @@
    "reason": "website houtstad-ijlst.nl",
    "confidence": 0.6
   },
-  "hash": "d4697a0cdaaa",
+  "hash": "3161f241e099",
   "image": {
    "url": "https://www.houtstad-ijlst.nl/wp-content/uploads/2026/10/Houtmeesters.jpg",
    "type": "organisator",
@@ -128361,9 +128442,8 @@
   "venue": {
    "name": "Museum en Werkplaats Houtstad IJlst",
    "city": "IJlst",
-   "lat": 53.0097,
-   "lon": 5.6264,
-   "pin": "plaats"
+   "lat": 53.00874943,
+   "lon": 5.6274603
   },
   "price": "Zie organisator",
   "url": "https://www.houtstad-ijlst.nl/event/ambachtelijke-praktische-tips-in-de-werkplaats/2027-03-13/",
@@ -128384,7 +128464,7 @@
    "reason": "trefwoord 'museum' op de pagina van de organisator",
    "confidence": 0.65
   },
-  "hash": "54ac4a646c14",
+  "hash": "a3a3e6ad2372",
   "image": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/20190529_Zicht2_op_IJlst.jpg/1280px-20190529_Zicht2_op_IJlst.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
@@ -130025,7 +130105,7 @@
     "type": "organisator",
     "url": "https://cafedelijst.avayo.nl/transactions/new/110437-bunch-of-bastards",
     "host": "cafedelijst.avayo.nl",
-    "seenAt": "2027-01-01"
+    "seenAt": "2027-01-02"
    }
   ],
   "kind": "feest",
@@ -133226,7 +133306,7 @@
     "type": "organisator",
     "url": "https://www.cafedelijst.nl/quiznight.php",
     "host": "cafedelijst.nl",
-    "seenAt": "2027-01-01"
+    "seenAt": "2027-01-02"
    }
   ],
   "kind": "feest",
@@ -138840,7 +138920,7 @@
     "type": "organisator",
     "url": "https://skans.nl/agenda-voorstelling/skans-muziekquiz-live/",
     "host": "skans.nl",
-    "seenAt": "2027-01-01"
+    "seenAt": "2027-01-02"
    }
   ],
   "kind": "feest",
@@ -139950,7 +140030,7 @@
     "type": "organisator",
     "url": "https://2gemeenten.nl/agenda/zondagmiddaglive-met-rolling-stones-tribute-band/",
     "host": "2gemeenten.nl",
-    "seenAt": "2027-01-01"
+    "seenAt": "2027-01-02"
    }
   ],
   "kind": "muziek",
@@ -140843,7 +140923,7 @@
   }
  },
  {
-  "id": "evt_fd034c129ea565_0edca9fa56d4",
+  "id": "evt_fd034c129ea565_031a5e907cf5",
   "slug": "kars-van-nus-wier-2027-03-21",
   "title": "Kars van Nus",
   "occurrences": [
@@ -140857,9 +140937,8 @@
   "venue": {
    "name": "Ioannis Teater Tsjerke Wier",
    "city": "Wier",
-   "lat": 53.2519,
-   "lon": 5.6242,
-   "pin": "plaats"
+   "lat": 53.24787447,
+   "lon": 5.62718198
   },
   "price": "€15",
   "url": "https://www.ioannistheatertsjerkewier.nl/event/kars-van-nus-2/",
@@ -140886,7 +140965,7 @@
    "reason": "trefwoord 'blues' op de pagina van de organisator",
    "confidence": 0.65
   },
-  "hash": "b42cff7be0ef",
+  "hash": "f4a0b0f77d25",
   "image": {
    "url": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/wier/content/variants/8dknghGSQNtjPFhPgPRfPSfO4i40AylReQbfADbc-l.webp",
    "type": "organisator",
@@ -144577,7 +144656,7 @@
     "type": "organisator",
     "url": "https://www.cafedelijst.nl/jamsessie.php",
     "host": "cafedelijst.nl",
-    "seenAt": "2027-01-01"
+    "seenAt": "2027-01-02"
    }
   ],
   "kind": "muziek",
@@ -145476,6 +145555,56 @@
    "alt": "Foto bij The Minimal Sessions met AMIMEA",
    "credit": "Foto: Stadsschouwburg de Harmonie",
    "sourceUrl": "https://harmonie.nl/agenda/the-minimal-sessions-met-amimea/53098"
+  }
+ },
+ {
+  "id": "evt_70cc7cfb434997",
+  "slug": "tribute-to-the-cats-band-assen-2027-03-27",
+  "title": "Tribute To The Cats Band",
+  "occurrences": [
+   {
+    "date": "2027-03-27",
+    "endDate": null,
+    "startTime": null,
+    "endTime": null
+   }
+  ],
+  "venue": {
+   "name": "De Bonte Wever",
+   "city": "Assen",
+   "lat": 52.9840952,
+   "lon": 6.5428525
+  },
+  "price": "EUR 25.00",
+  "url": "https://debontewever.avayo.nl/bestel/tickets/108538?p_id=525019",
+  "status": "bevestigd door de organisator",
+  "sources": [
+   {
+    "type": "organisator",
+    "url": "https://debontewever.avayo.nl/bestel/tickets/108538?p_id=525019",
+    "host": "debontewever.avayo.nl",
+    "seenAt": "2027-01-02"
+   }
+  ],
+  "kind": "muziek",
+  "kindLabel": "Muziek",
+  "tags": [],
+  "classification": {
+   "method": "trefwoord",
+   "reason": "trefwoord 'band'",
+   "confidence": 0.8
+  },
+  "hash": "ce9bcf6836b6",
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Bonte_Wever.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "type": "wikimedia",
+   "match": "plek",
+   "alt": "De Bonte Wever",
+   "credit": "Foto: Ronn · Public domain · Wikimedia Commons",
+   "author": "Ronn",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bonte_Wever.jpg"
   }
  },
  {
@@ -152155,7 +152284,7 @@
     "type": "organisator",
     "url": "https://2gemeenten.nl/agenda/de-2-gemeenten-live-met-rutger-van-barneveldt-romano-jan-wolters-meer/",
     "host": "2gemeenten.nl",
-    "seenAt": "2027-01-01"
+    "seenAt": "2027-01-02"
    }
   ],
   "kind": "feest",
@@ -154096,7 +154225,7 @@
     "type": "organisator",
     "url": "https://niehove.eu/agenda-item/paasactiviteit-voor-de-kinderen/",
     "host": "niehove.eu",
-    "seenAt": "2027-01-01"
+    "seenAt": "2027-01-02"
    }
   ],
   "kind": "kinderen",
@@ -154787,7 +154916,7 @@
     "type": "organisator",
     "url": "https://cafedelijst.avayo.nl/transactions/new/110581-the-stingers",
     "host": "cafedelijst.avayo.nl",
-    "seenAt": "2027-01-01"
+    "seenAt": "2027-01-02"
    }
   ],
   "kind": "muziek",
@@ -155547,7 +155676,7 @@
     "type": "organisator",
     "url": "https://skans.nl/agenda-voorstelling/weggeefmarkt/2027-04-07/",
     "host": "skans.nl",
-    "seenAt": "2027-01-01"
+    "seenAt": "2027-01-02"
    }
   ],
   "kind": "markt",
@@ -158804,9 +158933,8 @@
   "venue": {
    "name": "Museum en Werkplaats Houtstad IJlst",
    "city": "IJlst",
-   "lat": 53.0097,
-   "lon": 5.6264,
-   "pin": "plaats"
+   "lat": 53.00874943,
+   "lon": 5.6274603
   },
   "price": "Zie organisator",
   "url": "https://www.houtstad-ijlst.nl/event/ambachtelijke-praktische-tips-in-de-werkplaats/2027-04-10/",
@@ -158827,7 +158955,7 @@
    "reason": "trefwoord 'museum' op de pagina van de organisator",
    "confidence": 0.65
   },
-  "hash": "c1519063594c",
+  "hash": "9e49fea2faa3",
   "image": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/20190529_zicht_op_IJlst_vanuit_het_noordoosten1.jpg/1280px-20190529_zicht_op_IJlst_vanuit_het_noordoosten1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
@@ -160805,7 +160933,7 @@
   }
  },
  {
-  "id": "evt_c52dfaa5fd4ab6_eb5b306396d9",
+  "id": "evt_c52dfaa5fd4ab6_a7893f85b081",
   "slug": "alexander-broussard-in-het-nederlands-van-shaffy-tot-van-roozendaal-wier-2027-04",
   "title": "Alexander Broussard; In het Nederlands: van Shaffy tot Van Roozendaal",
   "occurrences": [
@@ -160819,9 +160947,8 @@
   "venue": {
    "name": "Ioannis Teater Tsjerke Wier",
    "city": "Wier",
-   "lat": 53.2519,
-   "lon": 5.6242,
-   "pin": "plaats"
+   "lat": 53.24787447,
+   "lon": 5.62718198
   },
   "price": "€15",
   "url": "https://www.ioannistheatertsjerkewier.nl/event/alexander-broussard-in-het-nederlands-van-shaffy-tot-van-roozendaal/",
@@ -160848,7 +160975,7 @@
    "reason": "trefwoord 'muziek' op de pagina van de organisator",
    "confidence": 0.65
   },
-  "hash": "7208206b8974",
+  "hash": "089e93232a11",
   "image": {
    "url": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/wier/content/variants/mqCXMoP0PHX9ycZaYIfyevl2CVP2T0yhMURJ9VAV-s.webp",
    "type": "organisator",
@@ -161508,9 +161635,8 @@
   "venue": {
    "name": "Museum en Werkplaats Houtstad IJlst",
    "city": "IJlst",
-   "lat": 53.0097,
-   "lon": 5.6264,
-   "pin": "plaats"
+   "lat": 53.00874943,
+   "lon": 5.6274603
   },
   "price": "€5",
   "url": "https://www.houtstad-ijlst.nl/event/houtmeesters-seizoen-2026-2027/2027-04-12/",
@@ -161531,7 +161657,7 @@
    "reason": "website houtstad-ijlst.nl",
    "confidence": 0.6
   },
-  "hash": "18a575130f1b",
+  "hash": "205eeef37ef9",
   "image": {
    "url": "https://www.houtstad-ijlst.nl/wp-content/uploads/2026/10/Houtmeesters.jpg",
    "type": "organisator",
@@ -164055,7 +164181,7 @@
     "type": "organisator",
     "url": "https://2gemeenten.nl/agenda/quiz-je-mee-pubquiz-3/",
     "host": "2gemeenten.nl",
-    "seenAt": "2027-01-01"
+    "seenAt": "2027-01-02"
    }
   ],
   "kind": "feest",
@@ -169787,7 +169913,7 @@
     "type": "organisator",
     "url": "https://www.cafedelijst.nl/quiznight.php",
     "host": "cafedelijst.nl",
-    "seenAt": "2027-01-01"
+    "seenAt": "2027-01-02"
    }
   ],
   "kind": "feest",
@@ -171331,7 +171457,7 @@
     "type": "organisator",
     "url": "https://skans.nl/agenda-voorstelling/plate-fan-freed-6/",
     "host": "skans.nl",
-    "seenAt": "2027-01-01"
+    "seenAt": "2027-01-02"
    }
   ],
   "kind": "muziek",
@@ -174406,7 +174532,7 @@
   }
  },
  {
-  "id": "evt_13f22fd888f3f8_f4eb9bbbbff5",
+  "id": "evt_13f22fd888f3f8_b126c6988bd8",
   "slug": "los-abuelos-wier-2027-04-25",
   "title": "Los Abuelos",
   "occurrences": [
@@ -174420,9 +174546,8 @@
   "venue": {
    "name": "Ioannis Teater Tsjerke Wier",
    "city": "Wier",
-   "lat": 53.2519,
-   "lon": 5.6242,
-   "pin": "plaats"
+   "lat": 53.24787447,
+   "lon": 5.62718198
   },
   "price": "€15",
   "url": "https://www.ioannistheatertsjerkewier.nl/event/los-abuelos-2/",
@@ -174449,7 +174574,7 @@
    "reason": "trefwoord 'optreden' op de pagina van de organisator",
    "confidence": 0.65
   },
-  "hash": "88f7884179d9",
+  "hash": "fcc3d36a3eb7",
   "image": {
    "url": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/wier/content/variants/HE1CniIz0q6rPoLx2RUMRMKtwjMlMtJ6FhtxlIMx-l.webp",
    "type": "organisator",
@@ -175162,6 +175287,59 @@
   }
  },
  {
+  "id": "evt_0e121188d5198a",
+  "slug": "koningsdag-bolsward-2027-bolsward-2027-04-27",
+  "title": "Koningsdag Bolsward 2027",
+  "occurrences": [
+   {
+    "date": "2027-04-27",
+    "endDate": null,
+    "startTime": null,
+    "endTime": null
+   }
+  ],
+  "venue": {
+   "name": "Bolsward",
+   "city": "Bolsward",
+   "lat": 53.0618,
+   "lon": 5.5214
+  },
+  "price": "Zie organisator",
+  "url": "https://www.bolsward.nl/agenda/koningsdag-bolsward-2027/",
+  "status": "bevestigd door de organisator",
+  "sources": [
+   {
+    "type": "organisator",
+    "url": "https://www.bolsward.nl/agenda/koningsdag-bolsward-2027/",
+    "host": "bolsward.nl",
+    "seenAt": "2027-01-02"
+   }
+  ],
+  "kind": "feest",
+  "kindLabel": "Feest en kermis",
+  "tags": [
+   "groot"
+  ],
+  "classification": {
+   "method": "trefwoord",
+   "reason": "trefwoord 'koningsdag'",
+   "confidence": 0.8
+  },
+  "hash": "798e3a813b2d",
+  "groot": "publiekstrekker: 'koningsdag'",
+  "image": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/20190821_Bolsward_Marktstraat_Appelmarkt.jpg/1280px-20190821_Bolsward_Marktstraat_Appelmarkt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "type": "wikimedia",
+   "match": "plaats",
+   "alt": "Bolsward",
+   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Gouwenaar",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190821_Bolsward_Marktstraat_Appelmarkt.jpg"
+  }
+ },
+ {
   "id": "koningsdag-hollum-2027-04-27",
   "slug": "koningsdag-hollum-hollum-2027-04-27",
   "title": "Koningsdag Hollum",
@@ -175577,7 +175755,7 @@
     "type": "organisator",
     "url": "https://www.cafedelijst.nl/koningsdag.php",
     "host": "cafedelijst.nl",
-    "seenAt": "2027-01-01"
+    "seenAt": "2027-01-02"
    }
   ],
   "kind": "feest",
@@ -177476,7 +177654,7 @@
     "type": "organisator",
     "url": "https://www.cafedelijst.nl/jamsessie.php",
     "host": "cafedelijst.nl",
-    "seenAt": "2027-01-01"
+    "seenAt": "2027-01-02"
    }
   ],
   "kind": "muziek",
@@ -179853,7 +180031,7 @@
     "type": "organisator",
     "url": "https://skans.nl/agenda-voorstelling/weggeefmarkt/2027-05-05/",
     "host": "skans.nl",
-    "seenAt": "2027-01-01"
+    "seenAt": "2027-01-02"
    }
   ],
   "kind": "markt",
@@ -183111,7 +183289,7 @@
   }
  },
  {
-  "id": "evt_7ed93ce290caaf_ad95ce3e25ff",
+  "id": "evt_7ed93ce290caaf_2317f2164e2f",
   "slug": "smoute-ferhalen-fan-johan-veenstra-en-gjalt-de-groot-wier-2027-05-09",
   "title": "Smoute ferhalen fan Johan Veenstra en Gjalt de Groot",
   "occurrences": [
@@ -183125,9 +183303,8 @@
   "venue": {
    "name": "Ioannis Teater Tsjerke Wier",
    "city": "Wier",
-   "lat": 53.2519,
-   "lon": 5.6242,
-   "pin": "plaats"
+   "lat": 53.24787447,
+   "lon": 5.62718198
   },
   "price": "€15",
   "url": "https://www.ioannistheatertsjerkewier.nl/event/smoute-ferhalen-fan-johan-veenstra-en-gjalt-de-groot-2/",
@@ -183154,7 +183331,7 @@
    "reason": "trefwoord 'ferhale'",
    "confidence": 0.8
   },
-  "hash": "abc6d7960afd",
+  "hash": "774bf81a7418",
   "image": {
    "url": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/wier/content/variants/5hg1YPqZvLwjhCAxe0EfWbV0oDeU3dRM48wR2x4J-l.webp",
    "type": "organisator",
@@ -188389,15 +188566,15 @@
   },
   "hash": "e617eee58c83",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/20190821_Bolsward_Marktstraat_Appelmarkt.jpg/1280px-20190821_Bolsward_Marktstraat_Appelmarkt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Agritechnica_2023%2C_Hanover_%28P1150055%29.jpg/1280px-Agritechnica_2023%2C_Hanover_%28P1150055%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Bolsward",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gouwenaar",
+   "credit": "Foto: MB-one · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "MB-one",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20190821_Bolsward_Marktstraat_Appelmarkt.jpg"
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agritechnica_2023,_Hanover_(P1150055).jpg"
   }
  },
  {
@@ -190199,7 +190376,7 @@
     "type": "organisator",
     "url": "https://skans.nl/agenda-voorstelling/skans-pubquiz-5/",
     "host": "skans.nl",
-    "seenAt": "2027-01-01"
+    "seenAt": "2027-01-02"
    }
   ],
   "kind": "feest",
@@ -192205,7 +192382,7 @@
   }
  },
  {
-  "id": "evt_0f341e423f2000_4ec64f01bee3",
+  "id": "evt_0f341e423f2000_58dae530b8b1",
   "slug": "nataliia-en-victoriia-een-oekraiens-repertoire-wier-2027-05-23",
   "title": "Nataliia en Victoriia, een Oekraïens repertoire",
   "occurrences": [
@@ -192219,9 +192396,8 @@
   "venue": {
    "name": "Ioannis Teater Tsjerke Wier",
    "city": "Wier",
-   "lat": 53.2519,
-   "lon": 5.6242,
-   "pin": "plaats"
+   "lat": 53.24787447,
+   "lon": 5.62718198
   },
   "price": "€15",
   "url": "https://www.ioannistheatertsjerkewier.nl/event/nataliia-en-victoriia/",
@@ -192248,7 +192424,7 @@
    "reason": "trefwoord 'theater' op de pagina van de organisator",
    "confidence": 0.65
   },
-  "hash": "5255d6cfdce9",
+  "hash": "db631fb222d2",
   "image": {
    "url": "https://fls-a27880a3-1ed0-4e98-a4f7-5628e9f5897f.laravel.cloud/villages/wier/content/variants/FNEuyKordIDMQiZGZdNfXuKbpwkblbUfSKsqsDae-l.webp",
    "type": "organisator",
@@ -196131,56 +196307,6 @@
   }
  },
  {
-  "id": "evt_4d3d4688086788",
-  "slug": "assen-card-convention-assen-2027-05-30",
-  "title": "Assen Card Convention",
-  "occurrences": [
-   {
-    "date": "2027-05-30",
-    "endDate": null,
-    "startTime": null,
-    "endTime": null
-   }
-  ],
-  "venue": {
-   "name": "De Bonte Wever",
-   "city": "Assen",
-   "lat": 52.9840952,
-   "lon": 6.5428525
-  },
-  "price": "Zie organisator",
-  "url": "https://www.assencardconvention.nl/standhouders",
-  "status": "bevestigd door de organisator",
-  "sources": [
-   {
-    "type": "organisator",
-    "url": "https://www.assencardconvention.nl/standhouders",
-    "host": "assencardconvention.nl",
-    "seenAt": "2027-01-02"
-   }
-  ],
-  "kind": "overig",
-  "kindLabel": "Overig",
-  "tags": [],
-  "classification": {
-   "method": "geen",
-   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
-   "confidence": 0.2
-  },
-  "hash": "c76dbef9cc53",
-  "image": {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Bonte_Wever.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "type": "wikimedia",
-   "match": "plek",
-   "alt": "De Bonte Wever",
-   "credit": "Foto: Ronn · Public domain · Wikimedia Commons",
-   "author": "Ronn",
-   "license": "Public domain",
-   "licenseUrl": null,
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bonte_Wever.jpg"
-  }
- },
- {
   "id": "evt_68098ab6175ec9",
   "slug": "bonifatiusdag-bonifatiuskapel-dokkum-2027-05-30",
   "title": "Bonifatiusdag Bonifatiuskapel",
@@ -196667,6 +196793,56 @@
    "alt": "Foto bij de poptaschat",
    "credit": "Foto: Fries Museum",
    "sourceUrl": "https://www.friesmuseum.nl/te-zien-en-te-doen/tentoonstellingen/de-poptaschat"
+  }
+ },
+ {
+  "id": "evt_7b2307a1538c04",
+  "slug": "2e-editie-assen-card-convention-29-assen-2027-05-30",
+  "title": "2e editie Assen Card Convention 29",
+  "occurrences": [
+   {
+    "date": "2027-05-30",
+    "endDate": null,
+    "startTime": "10:00",
+    "endTime": "16:00"
+   }
+  ],
+  "venue": {
+   "name": "De Bonte Wever",
+   "city": "Assen",
+   "lat": 52.9840952,
+   "lon": 6.5428525
+  },
+  "price": "Zie organisator",
+  "url": "https://www.assencardconvention.nl/standhouders",
+  "status": "bevestigd door de organisator",
+  "sources": [
+   {
+    "type": "organisator",
+    "url": "https://www.assencardconvention.nl/standhouders",
+    "host": "assencardconvention.nl",
+    "seenAt": "2027-01-02"
+   }
+  ],
+  "kind": "overig",
+  "kindLabel": "Overig",
+  "tags": [],
+  "classification": {
+   "method": "geen",
+   "reason": "geen trefwoord, organisatorgegevens, locatie of hint",
+   "confidence": 0.2
+  },
+  "hash": "bb65657bbbcf",
+  "image": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Bonte_Wever.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "type": "wikimedia",
+   "match": "plek",
+   "alt": "De Bonte Wever",
+   "credit": "Foto: Ronn · Public domain · Wikimedia Commons",
+   "author": "Ronn",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bonte_Wever.jpg"
   }
  },
  {
@@ -197529,7 +197705,7 @@
     "type": "organisator",
     "url": "https://skans.nl/agenda-voorstelling/weggeefmarkt/2027-06-02/",
     "host": "skans.nl",
-    "seenAt": "2027-01-01"
+    "seenAt": "2027-01-02"
    }
   ],
   "kind": "markt",
@@ -206701,7 +206877,7 @@
     "type": "organisator",
     "url": "https://www.pridegroningen.nl/",
     "host": "pridegroningen.nl",
-    "seenAt": "2027-01-01"
+    "seenAt": "2027-01-02"
    }
   ],
   "kind": "overig",
@@ -209151,15 +209327,12 @@
   },
   "hash": "3bad289b55bb",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Overzicht_met_op_de_voorgrond_een_vijver_-_Veenhuizen_-_20343639_-_RCE.jpg/1280px-Overzicht_met_op_de_voorgrond_een_vijver_-_Veenhuizen_-_20343639_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "type": "wikimedia",
-   "match": "plaats",
-   "alt": "Veenhuizen",
-   "credit": "Foto: Kris Roderburg · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Kris Roderburg",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Overzicht_met_op_de_voorgrond_een_vijver_-_Veenhuizen_-_20343639_-_RCE.jpg"
+   "url": "https://maallust.nl/wp-content/uploads/2026/12/Maallust-tapas_juli.jpg",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij Tapasavond",
+   "credit": "Foto: Café - Bierbrouwerij Maallust",
+   "sourceUrl": "https://maallust.nl/event/tapasavond/"
   }
  },
  {
@@ -214817,15 +214990,12 @@
   },
   "hash": "1e7234825788",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/20160923_Sculptuur1_Hoofdweg_bij_PI_Veenhuizen.jpg/1280px-20160923_Sculptuur1_Hoofdweg_bij_PI_Veenhuizen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "type": "wikimedia",
-   "match": "plaats",
-   "alt": "Veenhuizen",
-   "credit": "Foto: Gouwenaar · CC0 · Wikimedia Commons",
-   "author": "Gouwenaar",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20160923_Sculptuur1_Hoofdweg_bij_PI_Veenhuizen.jpg"
+   "url": "https://maallust.nl/wp-content/uploads/2026/12/Maallust_ribs-en-beers-aug.jpg",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij Ribs en Beers",
+   "credit": "Foto: Café - Bierbrouwerij Maallust",
+   "sourceUrl": "https://maallust.nl/event/ribs-en-beers-3/"
   }
  },
  {
@@ -215691,15 +215861,12 @@
   },
   "hash": "c6f1b4e8f2ce",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Oudeschip_%27t_Eilsgat_met_molen.jpg/1280px-Oudeschip_%27t_Eilsgat_met_molen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "type": "wikimedia",
-   "match": "plaats",
-   "alt": "Oudeschip",
-   "credit": "Foto: Klaasjanpol · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Klaasjanpol",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oudeschip_%27t_Eilsgat_met_molen.jpg"
+   "url": "https://oudeschip.nl/wp-content/uploads/2022/08/2f83e7e0-7391-42a6-aed9-7c059b0e71e9.jpg",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij Cultuur aan t stuur!",
+   "credit": "Foto: Dorp Oudeschip",
+   "sourceUrl": "https://oudeschip.nl/activiteiten/3-september-cultuur-aan-t-stuur/"
   }
  },
  {
@@ -216338,7 +216505,7 @@
   }
  },
  {
-  "id": "evt_d5a995b503dbaf_b4bbb402c9a9",
+  "id": "evt_d5a995b503dbaf_ac6a7f6e22ad",
   "slug": "alexander-broussard-les-chanson-francaises-wier-2027-09-05",
   "title": "Alexander Broussard: Les Chanson Françaises",
   "occurrences": [
@@ -216352,9 +216519,8 @@
   "venue": {
    "name": "Ioannis Teater Tsjerke Wier",
    "city": "Wier",
-   "lat": 53.2519,
-   "lon": 5.6242,
-   "pin": "plaats"
+   "lat": 53.24787447,
+   "lon": 5.62718198
   },
   "price": "€15",
   "url": "https://www.ioannistheatertsjerkewier.nl/event/alexander-broussard-les-chanson-francaises/",
@@ -216381,7 +216547,7 @@
    "reason": "trefwoord 'chanson'",
    "confidence": 0.8
   },
-  "hash": "ffc5fb13cc57",
+  "hash": "e88bbdd14a55",
   "image": {
    "url": "https://www.ioannistheatertsjerkewier.nl/wp-content/uploads/2022/09/cropped-cropped-2022-09-21-scaled-1-1.jpg",
    "type": "organisator",
@@ -217333,7 +217499,7 @@
     "type": "organisator",
     "url": "https://museumsloten.nl/te-zien-te-doen/activiteiten/12-september-presentatie-en-demonstratie-tweehandszwaarden",
     "host": "museumsloten.nl",
-    "seenAt": "2027-01-01"
+    "seenAt": "2027-01-02"
    }
   ],
   "kind": "lezing",
@@ -218602,7 +218768,7 @@
     "type": "organisator",
     "url": "https://museumsloten.nl/te-zien-te-doen/activiteiten/26-september-museumnacht",
     "host": "museumsloten.nl",
-    "seenAt": "2027-01-01"
+    "seenAt": "2027-01-02"
    }
   ],
   "kind": "kunst",
@@ -219552,15 +219718,12 @@
   },
   "hash": "4397c4c12c2b",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/20160923_Sculptuur2_Hoofdweg_bij_PI_Veenhuizen.jpg/1280px-20160923_Sculptuur2_Hoofdweg_bij_PI_Veenhuizen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "type": "wikimedia",
-   "match": "plaats",
-   "alt": "Veenhuizen",
-   "credit": "Foto: Gouwenaar · CC0 · Wikimedia Commons",
-   "author": "Gouwenaar",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20160923_Sculptuur2_Hoofdweg_bij_PI_Veenhuizen.jpg"
+   "url": "https://maallust.nl/wp-content/uploads/2026/12/Maallust_bockfestival_2027.jpg",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij Maallust Bockfestival 2027",
+   "credit": "Foto: Café - Bierbrouwerij Maallust",
+   "sourceUrl": "https://maallust.nl/event/maallust-bockfestival-2027/"
   }
  },
  {
@@ -220816,7 +220979,7 @@
     "type": "organisator",
     "url": "https://museumsloten.nl/te-zien-te-doen/activiteiten/15-oktober-specialistenlezing-tweehandszwaarden",
     "host": "museumsloten.nl",
-    "seenAt": "2027-01-01"
+    "seenAt": "2027-01-02"
    }
   ],
   "kind": "lezing",
@@ -221644,7 +221807,7 @@
     "type": "organisator",
     "url": "https://2gemeenten.nl/agenda/zondagmiddag-live-met-drukwerk-gaatze-bosma-johan-terpstra/",
     "host": "2gemeenten.nl",
-    "seenAt": "2027-01-01"
+    "seenAt": "2027-01-02"
    }
   ],
   "kind": "muziek",
@@ -222676,15 +222839,15 @@
   },
   "hash": "af8ad095e922",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/20180408_17_Veenhuizen_%2841346467851%29.jpg/1280px-20180408_17_Veenhuizen_%2841346467851%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Overzicht_met_op_de_voorgrond_een_vijver_-_Veenhuizen_-_20343639_-_RCE.jpg/1280px-Overzicht_met_op_de_voorgrond_een_vijver_-_Veenhuizen_-_20343639_-_RCE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Veenhuizen",
-   "credit": "Foto: Sjaak Kempe from Groningen, The Netherlands · CC BY 2.0 · Wikimedia Commons",
-   "author": "Sjaak Kempe from Groningen, The Netherlands",
-   "license": "CC BY 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20180408_17_Veenhuizen_(41346467851).jpg"
+   "credit": "Foto: Kris Roderburg · CC BY-SA 4.0 · Wikimedia Commons",
+   "author": "Kris Roderburg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Overzicht_met_op_de_voorgrond_een_vijver_-_Veenhuizen_-_20343639_-_RCE.jpg"
   }
  },
  {
@@ -223374,15 +223537,15 @@
   },
   "hash": "75259cfaf6dd",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/20180506_Veenhuizerkanaal_Drenthe.jpg/1280px-20180506_Veenhuizerkanaal_Drenthe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/20160923_Sculptuur1_Hoofdweg_bij_PI_Veenhuizen.jpg/1280px-20160923_Sculptuur1_Hoofdweg_bij_PI_Veenhuizen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "type": "wikimedia",
    "match": "plaats",
    "alt": "Veenhuizen",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
+   "credit": "Foto: Gouwenaar · CC0 · Wikimedia Commons",
    "author": "Gouwenaar",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20180506_Veenhuizerkanaal_Drenthe.jpg"
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20160923_Sculptuur1_Hoofdweg_bij_PI_Veenhuizen.jpg"
   }
  },
  {
@@ -223979,7 +224142,7 @@
   }
  },
  {
-  "id": "evt_5f1c93a8dee1ef_358eaca43768",
+  "id": "evt_5f1c93a8dee1ef_0c9bb0f6f191",
   "slug": "johanna-s-mountainboys-wier-2027-11-14",
   "title": "Johanna’s Mountainboys",
   "occurrences": [
@@ -223993,9 +224156,8 @@
   "venue": {
    "name": "Ioannis Teater Tsjerke Wier",
    "city": "Wier",
-   "lat": 53.2519,
-   "lon": 5.6242,
-   "pin": "plaats"
+   "lat": 53.24787447,
+   "lon": 5.62718198
   },
   "price": "€15",
   "url": "https://www.ioannistheatertsjerkewier.nl/event/johannas-mountainboys/",
@@ -224022,7 +224184,7 @@
    "reason": "trefwoord 'theater' op de pagina van de organisator",
    "confidence": 0.65
   },
-  "hash": "d25fafc005e9",
+  "hash": "9b19c936495a",
   "image": {
    "url": "https://www.ioannistheatertsjerkewier.nl/wp-content/uploads/2022/09/cropped-cropped-2022-09-21-scaled-1-1.jpg",
    "type": "organisator",
@@ -227499,15 +227661,12 @@
   },
   "hash": "05e0bfd16c61",
   "image": {
-   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/20201125_Veenhuizerkanaal_Drenthe.jpg/1280px-20201125_Veenhuizerkanaal_Drenthe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "type": "wikimedia",
-   "match": "plaats",
-   "alt": "Veenhuizen",
-   "credit": "Foto: Gouwenaar · CC BY-SA 4.0 · Wikimedia Commons",
-   "author": "Gouwenaar",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "sourceUrl": "https://commons.wikimedia.org/wiki/File:20201125_Veenhuizerkanaal_Drenthe.jpg"
+   "url": "https://maallust.nl/wp-content/uploads/2026/12/Maallust-live_19-dec.jpg",
+   "type": "organisator",
+   "match": "uitje",
+   "alt": "Foto bij Maallust Live | Kersteditie",
+   "credit": "Foto: Café - Bierbrouwerij Maallust",
+   "sourceUrl": "https://maallust.nl/event/maallust-live-kersteditie-3/"
   }
  },
  {

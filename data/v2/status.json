@@ -1,16 +1,16 @@
 {
  "version": 2,
- "refreshedAt": "2027-01-02T00:36:00+00:00",
+ "refreshedAt": "2027-01-02T07:34:10+00:00",
  "today": "2027-01-02",
- "total": 4721,
+ "total": 4725,
  "bewaardVanVorigeKeer": {
   "hethogeland.nl": 15
  },
  "nogAanwezigAnderAdres": {},
  "nietBewaardDoorRegel": {},
- "inputRecords": 12193,
- "outsideArea": 55,
- "geenUitje": 4835,
+ "inputRecords": 12207,
+ "outsideArea": 56,
+ "geenUitje": 4843,
  "vasteActiviteit": 1337,
  "vertaling": 1,
  "teVerVooruit": 380,
@@ -31,15 +31,15 @@
   "radiusKm": 110
  },
  "byKind": {
-  "muziek": 1187,
-  "theater": 972,
+  "muziek": 1189,
+  "theater": 973,
   "film": 488,
   "lezing": 332,
   "overig": 303,
   "kunst": 267,
   "sport": 266,
   "natuur": 257,
-  "feest": 230,
+  "feest": 231,
   "kinderen": 215,
   "markt": 132,
   "eten": 50,
@@ -48,7 +48,7 @@
  "byCity": {
   "Groningen": 1134,
   "Leeuwarden": 459,
-  "Assen": 215,
+  "Assen": 216,
   "Sneek": 162,
   "Emmen": 160,
   "Schiermonnikoog": 119,
@@ -98,6 +98,7 @@
   "Reduzum": 14,
   "Minnertsga": 14,
   "Opende": 14,
+  "Bolsward": 13,
   "Terherne": 13,
   "Musselkanaal": 13,
   "Gorredijk": 13,
@@ -105,7 +106,6 @@
   "Lutten": 13,
   "Ter Apel": 12,
   "Oosterwolde": 12,
-  "Bolsward": 11,
   "Balk": 11,
   "Jirnsum": 11,
   "Lemmer": 10,
@@ -197,6 +197,7 @@
   "Kollumersweach": 4,
   "Twijzelerheide": 4,
   "Eext": 4,
+  "Westerlee": 4,
   "Veelerveen": 4,
   "Jelsum": 4,
   "Lauwerzijl": 4,
@@ -224,7 +225,6 @@
   "Steendam": 3,
   "Noordlaren": 3,
   "Zurich": 3,
-  "Westerlee": 3,
   "Oudeschans": 3,
   "West-Terschelling": 3,
   "Koekangerveld": 3,
@@ -432,6 +432,7 @@
   "opmaarhuizen.nl": 12,
   "cafedelijst.nl": 12,
   "doopsgezindengroningen.nl": 12,
+  "bolsward.nl": 11,
   "terherne.nl": 11,
   "buckshotcafe.nl": 11,
   "levendigmusselkanaal.nl": 11,
@@ -445,7 +446,6 @@
   "ticketshop.barontheater.nl": 10,
   "dorpsbelangschiermonnikoog.nl": 10,
   "dorpsbelangentenboer.com": 10,
-  "bolsward.nl": 9,
   "stinze-stiens.nl": 9,
   "deblauweschuit-winsum.nl": 9,
   "fcemmen.nl": 9,
@@ -470,6 +470,7 @@
   "scheepsjoagers.nl": 8,
   "sc-heerenveen.nl": 8,
   "engelstede.nl": 8,
+  "debontewever.avayo.nl": 8,
   "margarethakerknorg.nl": 8,
   "witteveenseboys.nl": 8,
   "ifks.frl": 8,
@@ -480,7 +481,6 @@
   "museumhindeloopen.nl": 7,
   "bitgum.nl": 7,
   "marrumonline.nl": 7,
-  "debontewever.avayo.nl": 7,
   "skkw.nl": 7,
   "bontebok.frl": 7,
   "vlechttheater.nl": 7,
@@ -561,6 +561,7 @@
   "cafedelijst.avayo.nl": 4,
   "twijzelerheide.net": 4,
   "eextinfo.nl": 4,
+  "westerlee.nl": 4,
   "dorpsbelangenmidwolda.nl": 4,
   "veelerveen.eu": 4,
   "princessehof.nl": 4,
@@ -597,7 +598,6 @@
   "noordlaren.eu": 3,
   "dorpzurich.nl": 3,
   "plazasportzassen.nl": 3,
-  "westerlee.nl": 3,
   "vestingoudeschans.com": 3,
   "koekangerveld.com": 3,
   "museumjoure.nl": 3,
@@ -780,15 +780,15 @@
   "dorpsbelangenscheemda.nl": 1
  },
  "photos": {
-  "organisator": 2805,
-  "wikimedia": 1800,
+  "organisator": 2812,
+  "wikimedia": 1797,
   "zonder": 101
  },
  "twijfel": 540,
  "groot": {
-  "aantal": 70,
+  "aantal": 71,
   "redenen": {
-   "publiekstrekker": 36,
+   "publiekstrekker": 37,
    "Showcasefestival met honderden artiesten op tientallen podia in de binnenstad van Groningen.": 11,
    "wedstrijd in Euroborg": 8,
    "wedstrijd in Abe Lenstra Stadion": 8,
@@ -820,9 +820,9 @@
   "groot": "Groot evenement"
  },
  "changes": {
-  "new": 43,
-  "changed": 24,
-  "removed": 85
+  "new": 19,
+  "changed": 15,
+  "removed": 15
  },
  "gate": {
   "passed": true,
@@ -830,7 +830,7 @@
    {
     "name": "aantal_tegenover_vorige_run",
     "passed": true,
-    "detail": "4721 nu, 4698 vorige keer (minimaal 85%)"
+    "detail": "4725 nu, 4721 vorige keer (minimaal 85%)"
    },
    {
     "name": "geen_bron_ineens_leeg",
@@ -840,7 +840,7 @@
    {
     "name": "overig_maximaal_10_procent",
     "passed": true,
-    "detail": "303 van 4721 (6%)"
+    "detail": "303 van 4725 (6%)"
    },
    {
     "name": "velden_compleet",

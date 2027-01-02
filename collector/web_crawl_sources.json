@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-29",
+  "updated": "2027-01-02",
   "policy": {
     "goal": "Eigen first-party crawl-laag zodat UITNU niet afhankelijk is van een externe zoek- of toerisme-API.",
     "rules": [
@@ -18364,6 +18364,27 @@
         "lon": 6.5526325
       },
       "policyReviewedAt": "2026-12-29"
+    },
+    {
+      "id": "gaast-eu-web",
+      "name": "Dorp Gaast",
+      "rootUrl": "https://www.gaast.eu/",
+      "role": "venue",
+      "enabled": true,
+      "maxPages": 40,
+      "maxDepth": 3,
+      "minDelaySeconds": 0.5,
+      "extractorHint": "html_agenda_dutch",
+      "extractorConfig": {
+        "agendaUrl": "https://www.gaast.eu/"
+      },
+      "activatedFromCandidate": "gaast.eu",
+      "defaultPlace": {
+        "city": "Gaast",
+        "lat": 53.0164,
+        "lon": 5.4083
+      },
+      "policyReviewedAt": "2027-01-02"
     }
   ]
 }
